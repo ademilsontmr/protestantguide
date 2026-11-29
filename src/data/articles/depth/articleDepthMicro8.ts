@@ -4,40 +4,40 @@ export const ARTICLE_DEPTH_MICRO8: Record<string, ContentBlock[]> = {
   "weekly-biblical-messages-for-life": [
     {
       type: "p",
-      text: "Archive PDFs yearly so new leaders inherit themes instead of reinventing wheel while veterans forget prior fruit.",
+      text: "Save each year’s PDFs in an archive so incoming leaders can build on past themes rather than starting from scratch while longtime members lose track of earlier fruit.",
     },
   ],
   "90-day-new-testament-devotional": [
     {
       type: "p",
-      text: "Invite baptism candidates to complete this sprint before immersion so public faith rests on witnessed Word saturation.",
+      text: "Encourage people preparing for baptism to finish this ninety-day run first, so their public profession stands on a season of deep immersion in the Word.",
     },
   ],
   "daily-bible-verse-habit": [
     {
       type: "p",
-      text: "Grandparents mail grandchildren verse postcards weekly; tactile mail outlasts ephemeral chat stickers.",
+      text: "Grandparents can send a verse on a postcard to their grandchildren every week; paper in the mailbox lasts far longer than a fleeting emoji in a chat.",
     },
   ],
   "one-year-bible-reading-plan": [
-    { type: "p", text: "Partner with a shut-in calling weekly; mutual reading knits generations." },
+    { type: "p", text: "Pair up with a homebound member for a weekly phone call; reading together binds the generations." },
   ],
   "evening-devotional-reflection": [
     {
       type: "p",
-      text: "Keep pen beside bed but finish writing before lights out to protect sleep hygiene pastors preach.",
+      text: "Leave a pen on the nightstand, but wrap up your journaling before turning off the light so you keep the healthy sleep habits your pastor recommends.",
     },
   ],
   "chapter-by-chapter-bible-study-method": [
     {
       type: "p",
-      text: "Celebrate chapter milestones with plain donut fellowship—cheap joy beats programmatic complexity.",
+      text: "Mark finished chapters with a simple box of donuts after group; inexpensive joy works better than an elaborate program.",
     },
   ],
   "major-bible-characters-study-guide": [
-    { type: "p", text: "Publish teen essays on characters in church newsletter; affirm emerging teachers early." },
+    { type: "p", text: "Print short essays by teenagers on biblical figures in the church newsletter to encourage budding teachers while they are young." },
   ],
   "how-to-study-a-bible-passage": [
-    { type: "p", text: "Offer this URL in discipleship covenant signed by mentor and mentee together." },
+    { type: "p", text: "Include a link to this page in the discipleship covenant that mentor and mentee sign side by side." },
   ],
 };

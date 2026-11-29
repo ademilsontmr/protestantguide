@@ -4,25 +4,25 @@ export const ARTICLE_DEPTH_MICRO9: Record<string, ContentBlock[]> = {
   "weekly-biblical-messages-for-life": [
     {
       type: "p",
-      text: "Record ten-minute audio each theme for members without literacy confidence; listening honors dignity while Scripture still governs content.",
+      text: "For members who struggle with reading, record a ten-minute audio version of each theme; hearing the message respects their dignity, and Scripture still sets the content.",
     },
   ],
   "90-day-new-testament-devotional": [
     {
       type: "p",
-      text: "Print certificate on day ninety for refrigerator pride; visible milestone invites church to applaud perseverance, not perfection.",
+      text: "On day ninety, print a certificate to hang on the fridge; a visible marker gives the church a reason to cheer endurance rather than flawless performance.",
     },
   ],
   "daily-bible-verse-habit": [
     {
       type: "p",
-      text: "Church website sidebar rotates daily verse API-free using this discipline article as pastoral curation source.",
+      text: "A church site can rotate a daily verse in its sidebar without any external API, relying on this article on the discipline as its pastoral guide for choosing passages.",
     },
   ],
   "evening-devotional-reflection": [
     {
       type: "p",
-      text: "Dim lights while praying; biology and symbolism together tell body that day belongs to Lord who never sleeps.",
+      text: "Lower the lights as you pray; body and symbol together signal that the day now rests with the Lord, who neither slumbers nor sleeps.",
     },
   ],
 };

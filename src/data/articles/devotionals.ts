@@ -6,106 +6,120 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "daily-reflection-messages-scripture",
     title: "Daily Reflection: Scripture Life Messages",
     description:
-      "How to write a two-minute gospel reflection after reading—questions, journaling, and obedience steps for busy believers.",
-    keywords: "daily Scripture reflection, devotional journal Christian, Bible reflection questions Protestant",
+      "Write a short, gospel-centered reflection after each Bible reading—simple questions, journaling tips, and one step of obedience for busy days.",
+    keywords: "daily Scripture reflection, Bible journaling questions, devotional reflection for busy Christians",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 16,
     faq: [
       {
-        q: "How long should a daily reflection take?",
-        a: "Many believers spend five to fifteen minutes: read, answer two questions, write one sentence of application, and pray.",
+        q: "How much time does a daily reflection need?",
+        a: "Five to fifteen minutes is common: read the passage, answer a couple of questions, jot one line of application, and close in prayer.",
       },
       {
-        q: "Is journaling required?",
-        a: "No. Speaking reflections aloud or discussing them with family works too. Writing simply sharpens memory and obedience.",
+        q: "Do I have to journal?",
+        a: "Not at all. You can talk through your reflection out loud or share it with your family. Writing just helps you remember and follow through.",
       },
       {
-        q: "How do I avoid making devotion about me instead of Christ?",
-        a: "Start with what the text reveals about God before asking what it demands of you. The gospel order is indicatives then imperatives.",
+        q: "How do I keep devotions focused on Christ rather than on myself?",
+        a: "Ask first what the passage shows about God, and only then what it asks of you. The gospel always puts what God has done ahead of what we must do.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — James 1 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=James+1&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Romans 8 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Romans+8&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Psalm 119 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+119&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "A devotional is not a mood board—it is a meeting with the living Christ through His Word. Daily reflection turns reading into conversation: God speaks in Scripture; you answer in prayer and action. Protestant piety since the Reformation has prized Bible in the vernacular so every believer can hear and respond.",
+        text: "A devotional time is not about collecting pleasant feelings; it is an encounter with the risen Christ through what He has spoken. Reflecting each day turns reading into a dialogue—God addresses you in Scripture, and you reply through prayer and obedience. Ever since the [Reformation](/protestantism/protestant-reformation-history-guide) put the Bible into ordinary languages, Protestants have treasured the idea that every believer can hear God’s Word and answer it.",
       },
       {
         type: "h2",
-        text: "Why reflection matters",
+        text: "Why reflecting is worth the effort",
       },
       {
         type: "p",
-        text: "Reading without reflection breeds forgetfulness. James warns hearers who deceive themselves (James 1:22–25). A brief written message forces the question: What will I do because I met Christ in this text today?",
+        text: "If we read and never pause to think, we quickly forget. James describes the person who hears the Word but walks away unchanged as self-deceived (James 1:22–25). Writing a short message to yourself presses one question home: having met Christ in this passage, what will I actually do today?",
       },
       {
         type: "h2",
-        text: "Four reflection questions",
+        text: "Four questions to ask the text",
       },
       {
         type: "ul",
         items: [
-          "What does this passage say about God the Father, Son, or Spirit?",
-          "What sin or idol does it expose in me?",
-          "What promise can I thank God for today?",
-          "What one thing will I do differently before sunset?",
+          "What does this passage reveal about the Father, the Son, or the Holy Spirit?",
+          "Which sin or idol in my life does it bring to light?",
+          "Which promise here can I give thanks for today?",
+          "What is one thing I will do differently before the day ends?",
         ],
       },
       {
         type: "h3",
-        text: "Add one Christ-centered question",
+        text: "A fifth question about Christ",
       },
       {
         type: "p",
-        text: "Where does this passage fit the storyline from creation to Christ to new creation? Reformed teachers call this biblical theology—it keeps devotion from moralizing isolated verses.",
+        text: "Ask how the passage fits into the Bible’s big story, from creation to Christ to the new creation. Reformed teachers call this biblical theology, and it guards your devotions against turning stand-alone verses into mere moral lessons.",
       },
       {
         type: "h2",
-        text: "Sample weekday message",
+        text: "An example from a weekday",
       },
       {
         type: "p",
-        text: "After reading Romans 8:1, write: \"No condemnation today—not because I performed, but because Christ stood in my place. I will encourage a coworker instead of competing for praise.\"",
+        text: "Suppose you have just read Romans 8:1. You might write: \"I am not condemned today, and that is not because I did well—it is because Christ took my place. Instead of competing for credit, I will build up a coworker.\"",
       },
       {
         type: "h2",
-        text: "Tools that help",
+        text: "Helpful tools",
       },
       {
         type: "ul",
         items: [
-          "A notebook or notes app dated by day.",
-          "A study Bible with cross-references.",
-          "One trusted commentary for hard passages—not to replace Scripture.",
-          "Protestant Guide reader for chapter context and search.",
+          "A paper notebook or a notes app with an entry for each date.",
+          "A study Bible that includes cross-references.",
+          "A single reliable commentary for difficult texts—a help, never a substitute for the Bible.",
+          "The Protestant Guide reader for searching and seeing the surrounding chapter.",
         ],
       },
       {
         type: "h2",
-        text: "When the text feels dry",
+        text: "When a passage seems dull",
       },
       {
         type: "p",
-        text: "Genealogies, laws, and temple details still reveal God's holiness and patience. Ask what they teach about sin, sacrifice, and the need for a greater priest. Skim less; ask more.",
+        text: "Even family trees, legal codes, and descriptions of the temple display God’s holiness and His patience. Ask what they show about sin, about sacrifice, and about our need for a better high priest. Rather than skimming, slow down and ask more questions, using the steps in [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage).",
       },
       {
         type: "h2",
-        text: "Share reflections in community",
+        text: "Reflect together with others",
       },
       {
         type: "p",
-        text: "Small groups can trade weekly messages. Accountability turns private insight into mutual encouragement, echoing the priesthood of all believers.",
+        text: "A small group might swap their reflections once a week. That kind of mutual accountability turns a private insight into shared encouragement, a practical expression of the priesthood of all believers.",
       },
       {
         type: "h2",
-        text: "Avoid common mistakes",
+        text: "Pitfalls to watch for",
       },
       {
         type: "ul",
         items: [
-          "Do not claim promises meant for Israel alone without New Testament bridge.",
-          "Do not skip confession when the Spirit convicts.",
-          "Do not grade spirituality by eloquence—faithful obedience beats pretty sentences.",
+          "Claiming promises given specifically to Israel without seeing how the New Testament applies them.",
+          "Rushing past confession when the Spirit is convicting you.",
+          "Measuring your spiritual life by how well you write—quiet obedience matters more than polished words.",
         ],
       },
     ],
@@ -115,97 +129,115 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "weekly-biblical-messages-for-life",
     title: "Weekly Biblical Themes for Daily Life",
     description:
-      "Seven gospel-centered topics—grace, holiness, prayer, church, work, suffering, hope—to structure your devotional week. Read free on Protestant Guide.",
-    keywords: "weekly devotional themes, Bible messages for life, Protestant devotional topics",
+      "Organize your devotional week around seven gospel themes—grace, holiness, prayer, church, work, suffering, and hope. Free on Protestant Guide.",
+    keywords: "weekly devotional themes, Bible themes for each day of the week, gospel-centered devotional plan",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 17,
     faq: [
       {
-        q: "Why use themes instead of random reading?",
-        a: "Themes help Scripture interpret Scripture. Seeing grace across Galatians, Ephesians, and the Gospels deepens doctrine better than isolated verses.",
+        q: "Why follow themes instead of reading at random?",
+        a: "Themes let one part of Scripture shed light on another. Tracing grace through the Gospels, Galatians, and Ephesians builds sounder doctrine than picking scattered verses.",
       },
       {
-        q: "Can I swap days around?",
-        a: "Yes. The goal is coverage, not rigidity. Adjust for church sermon series or personal needs.",
+        q: "Is it okay to rearrange the days?",
+        a: "Of course. The point is to cover the ground, not to follow a rigid grid. Shift things around to match your church’s sermon series or what you are facing.",
       },
       {
-        q: "How does this differ from Catholic lectio divina?",
-        a: "Both meditate on Scripture. Protestant weekly themes often add systematic doctrine and application without requiring prescribed spiritual stages.",
+        q: "How is this different from Catholic lectio divina?",
+        a: "Both involve meditating on the Bible. A Protestant themed week usually adds doctrinal structure and practical application, without a set sequence of spiritual stages.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Isaiah 46 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Isaiah+46&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Psalm 103 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+103&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Romans 8 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Romans+8&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Romans 12 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Romans+12&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Rotating weekly themes prevents random-verse fatigue. Each day revisits one doctrine from a different Bible passage, training you to think with the whole canon.",
+        text: "A weekly cycle of themes keeps you from the weariness of grabbing a random verse every morning. Each day you return to one doctrine through a different passage, and over time you learn to think with the whole Bible instead of fragments of it.",
       },
       {
         type: "h2",
-        text: "Gospel-shaped weeks",
+        text: "A week shaped by the gospel",
       },
       {
         type: "p",
-        text: "The Reformation recovered doctrine for laypeople. A themed week is a mini-catechism: God rules, sinners need grace, Christ saves, the Spirit sanctifies, the church gathers, workers serve, sufferers hope.",
+        text: "One fruit of the Reformation was teaching doctrine to ordinary church members. A themed week works like a small catechism: God reigns, sinners need grace, Christ rescues, the Spirit makes holy, the church assembles, workers serve, and those who suffer hold on to hope.",
       },
       {
         type: "h2",
-        text: "Suggested weekly rotation",
+        text: "A sample seven-day rotation",
       },
       {
         type: "ul",
         items: [
-          "Monday — God's sovereignty (Psalms 103, 115; Isaiah 46)",
-          "Tuesday — confession and forgiveness (1 John 1, Psalm 32, Luke 15)",
-          "Wednesday — Spirit and holiness (Galatians 5, Romans 8, John 16)",
-          "Thursday — love and neighbor (Matthew 22, James 2, Romans 12)",
+          "Monday — the sovereignty of God (Psalms 103, 115; Isaiah 46)",
+          "Tuesday — confession and pardon (1 John 1, Psalm 32, Luke 15)",
+          "Wednesday — the Spirit and holiness (Galatians 5, Romans 8, John 16)",
+          "Thursday — loving your neighbor (Matthew 22, James 2, Romans 12)",
           "Friday — work and money (Proverbs, Colossians 3, 1 Timothy 6)",
           "Saturday — rest and creation (Genesis 1–2, Mark 6:30–32)",
-          "Sunday — resurrection hope (John 11, Romans 6, Revelation 21)",
+          "Sunday — the hope of resurrection (John 11, Romans 6, Revelation 21)",
         ],
       },
       {
         type: "h3",
-        text: "Stretch themes monthly",
+        text: "Extending the themes across a month",
       },
       {
         type: "p",
-        text: "Week four can focus on mission, week five on prayer, rotating through the year. Tie each theme to one hymn or Psalm sung in church that month.",
+        text: "In the fourth week you might concentrate on mission and in the fifth on prayer, cycling through other emphases over the year. Connect each theme to a psalm or hymn your congregation is singing that month.",
       },
       {
         type: "h2",
-        text: "Sample Monday reflection on sovereignty",
+        text: "Example: a Monday on God’s sovereignty",
       },
       {
         type: "p",
-        text: "Read Isaiah 46:9–10. Write: \"God declares the end from the beginning. My uncertainty does not unmake His counsel. I will trust His wisdom in a decision at work today.\"",
+        text: "Read Isaiah 46:9–10, then write something like: \"God announces the end from the beginning. My not knowing does not undo His plan. Today I will trust His wisdom in a work decision.\"",
       },
       {
         type: "h2",
-        text: "Involve the household",
+        text: "Bring the whole household in",
       },
       {
         type: "ul",
         items: [
-          "Post the weekly theme on the fridge.",
-          "Ask children one evening question matching the theme.",
-          "Pray the theme at dinner in one sentence each.",
+          "Stick the week’s theme on the refrigerator.",
+          "Ask your kids one question about the theme each evening.",
+          "Let everyone pray one sentence on the theme at dinner.",
         ],
       },
       {
         type: "h2",
-        text: "When life disrupts the plan",
+        text: "When plans fall apart",
       },
       {
         type: "p",
-        text: "Illness, travel, or grief may compress a week into one rich Psalm. Mercy, not guilt, defines Protestant devotion.",
+        text: "Sickness, a trip, or a loss may shrink a whole week into one psalm read slowly. Protestant devotion is marked by mercy, not by guilt over a missed schedule.",
       },
       {
         type: "h2",
-        text: "Connect to preaching",
+        text: "Tie it to Sunday’s sermon",
       },
       {
         type: "p",
-        text: "Align themes with your pastor's preaching when possible. Sermon and devotional then echo, like Ephesians read at home and declared from the pulpit.",
+        text: "Where you can, match your themes to what your pastor is preaching. Then the pulpit and the kitchen table reinforce each other, the way a letter like Ephesians might be read at home and proclaimed on the Lord’s Day.",
       },
     ],
   },
@@ -214,98 +246,116 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "90-day-new-testament-devotional",
     title: "90-Day New Testament Devotional Plan",
     description:
-      "Read the entire New Testament in three months with Psalms on weekends—ideal for new believers and Re-starters. Read free on Protestant Guide.",
-    keywords: "90 day New Testament plan, short Bible reading plan, Protestant devotional PDF schedule",
+      "Get through the whole New Testament in three months, with Psalms on weekends—great for new Christians and anyone starting over. Free on Protestant Guide.",
+    keywords: "90 day New Testament plan, read the New Testament in 3 months, New Testament reading schedule",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 18,
     faq: [
       {
-        q: "How many chapters per day?",
-        a: "Roughly three to four New Testament chapters on weekdays, about one Psalm on Saturday and Sunday, adjusts slightly by book length.",
+        q: "How many chapters do I read each day?",
+        a: "About three or four New Testament chapters on weekdays, and roughly one psalm each Saturday and Sunday, with small adjustments depending on the length of each book.",
       },
       {
-        q: "Is ninety days too fast?",
-        a: "It is an overview, not deep exegesis. Pair speed with one reflection question daily; slow down later on books that grip you.",
+        q: "Isn’t ninety days too quick?",
+        a: "Think of it as a survey rather than an in-depth study. Balance the pace with one reflection question a day, and come back later to linger in the books that capture you.",
       },
       {
-        q: "Which translation should I use?",
-        a: "Any faithful Protestant translation (ESV, NIV, CSB, NKJV, NLT for beginners). Consistency beats translation debates for this plan.",
+        q: "What translation works best?",
+        a: "Any reliable translation used in Protestant churches will do—ESV, NIV, CSB, NKJV, or the NLT for newcomers. Sticking with one matters more than debating which is best.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Matthew 1 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Matthew+1&version=WEB",
+      },
+      {
+        label: "Bible Gateway — John 20 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=John+20&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Psalm 1 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+1&version=WEB",
+      },
+      {
+        label: "Martin Luther — Preface to the Letter to the Romans (CCEL)",
+        url: "https://ccel.org/ccel/luther/prefacetoromans",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "The New Testament fits roughly three chapters per day over ninety days. Weekend Psalms keep prayer language fresh while Epistles and Gospels alternate during the week.",
+        text: "Spread over ninety days, the New Testament comes to around three chapters a day. Weekdays alternate between the Gospels and the letters, while psalms on Saturdays and Sundays keep the language of prayer fresh.",
       },
       {
         type: "h2",
-        text: "Why start with the New Testament",
+        text: "Why begin with the New Testament",
       },
       {
         type: "p",
-        text: "New believers often begin with Jesus and the apostles, then read the Old Testament as promise fulfilled. Luther urged reading John and Romans early. This plan mirrors that evangelical path while keeping Psalms for worship words.",
+        text: "Many new Christians start with Jesus and His apostles and then go back to the Old Testament to see the promises He fulfilled. Luther encouraged believers to read [John](/bible-study/book-of-john-study-guide) and Romans early on. This plan follows that well-worn evangelical route and keeps the Psalms in the mix to supply words for worship.",
       },
       {
         type: "h2",
-        text: "Sample first two weeks",
+        text: "The first two weeks",
       },
       {
         type: "ul",
         items: [
           "Week 1 weekdays: Matthew 1–14; weekends Psalm 1, Psalm 8.",
           "Week 2 weekdays: Matthew 15–28; weekends Psalm 19, Psalm 23.",
-          "Continue through Mark, Luke, John, then Acts and Epistles.",
+          "Then move on through Mark, Luke, and John, followed by Acts and the letters.",
         ],
       },
       {
         type: "h2",
-        text: "How to stay on track",
+        text: "Staying on schedule",
       },
       {
         type: "ul",
         items: [
-          "Use Protestant Guide chapter links for mobile reading.",
-          "Pair reading with the Daily Verse page for variety.",
-          "Skip makeup days without quitting—resume tomorrow.",
-          "Read aloud with a friend or accountability partner weekly.",
+          "Read on your phone using the Protestant Guide chapter links.",
+          "Add the Daily Verse page now and then for variety.",
+          "If you miss a day, don’t try to make it all up—just keep going tomorrow.",
+          "Once a week, read aloud with a friend or accountability partner.",
         ],
       },
       {
         type: "h3",
-        text: "One reflection per day",
+        text: "A single reflection each day",
       },
       {
         type: "p",
-        text: "After reading, ask: What does this teach about Jesus? Write one sentence. That habit prevents skimming without faith.",
+        text: "When you finish, ask yourself what the passage taught you about Jesus and write it in one sentence. That small habit keeps you reading with faith instead of just skimming.",
       },
       {
         type: "h2",
-        text: "Heavier books and lighter days",
+        text: "Balancing dense books and short ones",
       },
       {
         type: "p",
-        text: "Hebrews and Romans deserve slow attention even in a fast plan. Double up a short day (Philemon, Jude) to allow extra time for Romans 6–8.",
+        text: "Even at a brisk pace, Romans and Hebrews deserve slower reading. Combine a brief book such as Philemon or Jude into one day so you can give Romans 6–8 extra room.",
       },
       {
         type: "h2",
-        text: "After day ninety",
+        text: "Once you reach day ninety",
       },
       {
         type: "ul",
         items: [
-          "Re-read your favorite Gospel chapter by chapter with OIA study.",
-          "Begin Genesis alongside a Psalm a day.",
-          "Join a church small group studying one Epistle.",
+          "Go back to your favorite Gospel and study it [chapter by chapter](/bible-study/chapter-by-chapter-bible-study-method) using observation, interpretation, and application.",
+          "Start Genesis while reading a psalm each day.",
+          "Join a small group at church that is working through one of the letters.",
         ],
       },
       {
         type: "h2",
-        text: "Protestant distinctives while reading",
+        text: "Protestant emphases to notice",
       },
       {
         type: "p",
-        text: "Notice justification language in Romans and Galatians, church order in 1 Timothy, and Spirit gifts in 1 Corinthians. These texts shaped Reformation confessions and still train evangelical churches.",
+        text: "Watch for the language of justification in Galatians and Romans, the ordering of church life in 1 Timothy, and the gifts of the Spirit in 1 Corinthians. These passages shaped the [Reformation](/protestantism/protestant-reformation-history-guide) confessions and continue to form evangelical congregations today.",
       },
     ],
   },
@@ -314,92 +364,106 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "daily-bible-verse-habit",
     title: "How to Build a Daily Bible Verse Habit",
     description:
-      "Sustainable devotional habits: one verse, one reflection, one act of obedience—without guilt-driven streaks. Read free on Protestant Guide.",
-    keywords: "daily Bible verse, devotional habit, quiet time routine Protestant",
+      "A devotional habit you can keep: one verse, one reflection, and one act of obedience each day—no guilt over broken streaks. Free on Protestant Guide.",
+    keywords: "daily Bible verse, daily Bible reading habit, simple quiet time routine",
     published: "2026-02-01",
     updated: "2026-11-09",
     readMinutes: 15,
     faq: [
       {
-        q: "Is a verse a day enough?",
-        a: "It is a starting point. Growth usually expands to paragraphs and chapters as hunger increases (1 Peter 2:2).",
+        q: "Is one verse a day enough?",
+        a: "It’s a good place to begin. As your appetite for the Word grows, you will usually move on to paragraphs and whole chapters (1 Peter 2:2).",
       },
       {
-        q: "Are verse-of-the-day apps helpful?",
-        a: "They spark interest but can isolate verses from context. Always read surrounding verses in the app or Bible.",
+        q: "Do verse-of-the-day apps actually help?",
+        a: "They can spark curiosity, but they often pull verses out of their setting. Make a habit of reading the verses around it, whether in the app or in your Bible.",
       },
       {
-        q: "What if I break a long streak?",
-        a: "God's love is not a streak counter. Return gently; legalism kills joy in the Word.",
+        q: "What if my streak breaks?",
+        a: "God does not love you by the number of days in a row. Come back without fuss; legalism drains the joy out of Scripture.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Psalm 119 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+119&version=WEB",
+      },
+      {
+        label: "Bible Gateway — 1 Peter 2 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=1+Peter+2&version=WEB",
+      },
+      {
+        label: "Bible Gateway — 2 Timothy 3 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=2+Timothy+3&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Verse-of-the-day apps help, but devotion is relationship—not a streak scoreboard. Anchor your habit to the same chair, the same opened Bible, and a short written prayer.",
+        text: "Apps that serve up a verse each day can be useful, yet devotion is about a relationship, not a leaderboard. Tie your habit to a fixed place—the same chair, your Bible already open—and finish with a brief prayer you write down.",
       },
       {
         type: "h2",
-        text: "Habit science meets Reformation piety",
+        text: "What habit research and the Reformers share",
       },
       {
         type: "p",
-        text: "Small cues—coffee, lamp, bookmark—signal your brain. Reformers urged daily contact with Scripture in the home. Habit design simply lowers friction for what God already commands.",
+        text: "Simple cues like a cup of coffee, a lamp, or a ribbon marker tell your brain what comes next. The Reformers pressed families to meet with Scripture every day at home. Designing a habit simply removes obstacles to something God already asks of us.",
       },
       {
         type: "h2",
-        text: "Keep it small",
+        text: "Start small",
       },
       {
         type: "p",
-        text: "One chapter beats an ambitious plan you abandon in February. Pair reading with breakfast or your commute audio Bible. Five faithful minutes outlast thirty imaginary ones.",
+        text: "A single chapter you actually read is better than a grand plan you quit by February. Read with your breakfast or listen to an audio Bible on the drive. Five minutes you keep will outlast thirty minutes you only intend.",
       },
       {
         type: "h2",
-        text: "Three-step loop",
+        text: "A three-part cycle",
       },
       {
         type: "ul",
         items: [
-          "Verse: read in context, not wallpaper.",
-          "Reflection: one question—What does God say about Himself?",
-          "Obedience: one concrete step today.",
+          "The verse: read it within its passage, not as a decoration.",
+          "The reflection: ask one thing—what does God reveal about Himself here?",
+          "The obedience: choose one practical step for today.",
         ],
       },
       {
         type: "h2",
-        text: "Memorization optional but powerful",
+        text: "Memorizing: not required, but valuable",
       },
       {
         type: "p",
-        text: "Puritans and Sunday schools memorized verses to hide the Word in the heart (Psalm 119:11). Choose one verse per month; review on walks.",
+        text: "Generations of Puritans and Sunday school children committed verses to memory so the Word would be stored in their hearts (Psalm 119:11). Pick one verse a month and go over it while you walk.",
       },
       {
         type: "h2",
-        text: "Family and children",
+        text: "Children and the family",
       },
       {
         type: "p",
-        text: "Young children can learn one short verse weekly at bedtime. Teens may prefer discussion over recitation. The goal is love for Scripture, not performance.",
+        text: "Little ones can learn a brief verse each week at bedtime, while teenagers often engage better through conversation than recitation. What you want is a love for the Bible, not a performance.",
       },
       {
         type: "h2",
-        text: "When life seasons change",
+        text: "Adjusting as seasons change",
       },
       {
         type: "p",
-        text: "New parents, shift workers, and caregivers adapt times. Audio Bibles during chores still feed the soul. Grace covers rearrangement.",
+        text: "Caregivers, shift workers, and parents of newborns will need to move their time around. Listening to Scripture while folding laundry still nourishes the soul, and grace allows for rearranging.",
       },
       {
         type: "h2",
-        text: "Warning signs of hollow habit",
+        text: "Signs a habit has gone hollow",
       },
       {
         type: "ul",
         items: [
-          "Checking boxes without prayer.",
-          "Quoting verses to win arguments, not worship.",
-          "Ignoring hard passages you dislike.",
+          "Ticking off the reading but never praying.",
+          "Using verses as ammunition in arguments instead of for worship.",
+          "Steering around passages you find uncomfortable.",
         ],
       },
     ],
@@ -409,111 +473,125 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "one-year-bible-reading-plan",
     title: "One-Year Bible Reading Plan (Protestant)",
     description:
-      "A balanced 365-day plan through the Old and New Testaments with Psalms and Proverbs woven in each week. Read free on Protestant Guide.",
-    keywords: "one year Bible reading plan, read Bible in a year, Bible plan Protestant",
+      "A well-balanced 365-day plan through both Testaments, with Psalms and Proverbs mixed into every week. Free on Protestant Guide.",
+    keywords: "one year Bible reading plan, read through the Bible in a year, 365-day Bible schedule",
     published: "2026-02-08",
     updated: "2026-11-09",
     readMinutes: 16,
     faq: [
       {
-        q: "How much time per day?",
-        a: "Most plans need fifteen to twenty-five minutes at moderate pace—about three to four chapters daily.",
+        q: "How much time will it take each day?",
+        a: "At a steady pace most plans take fifteen to twenty-five minutes, which works out to three or four chapters a day.",
       },
       {
-        q: "What if I fall behind?",
-        a: "Use catch-up days or skip ahead and mark unread portions for a slower read later. Finishing is not more holy than feasting well.",
+        q: "What happens if I fall behind?",
+        a: "Set aside a catch-up day, or simply jump ahead and mark what you missed to read more slowly later. Crossing the finish line is not holier than reading well.",
       },
       {
-        q: "Does the Protestant canon differ in reading order?",
-        a: "Order matches the 66-book canon. Catholic plans may include deuterocanonical books; Protestant plans focus on the 66 used for doctrine.",
+        q: "Is the reading order different in a Protestant plan?",
+        a: "The plan follows the 66-book Protestant canon. Catholic plans may add the deuterocanonical books, while Protestant plans stay with the 66 books used to establish doctrine.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — 2 Timothy 3 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=2+Timothy+3&version=WEB",
+      },
+      {
+        label: "Bible Gateway — John 5 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=John+5&version=WEB",
+      },
+      {
+        label: "Robert Murray M'Cheyne — One-year Bible reading calendar (PDF)",
+        url: "https://www.mcheyne.info/calendar.pdf",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Most Protestants finish the Bible by reading about three to four chapters daily. Mix Gospels, Epistles, History, and Prophets so themes echo through the year. New readers: see [How to Read the Bible for Beginners](/bible/how-to-read-the-bible-for-beginners); for lighter pace try the [90-day New Testament devotional](/devotionals/90-day-new-testament-devotional).",
+        text: "Reading roughly three or four chapters a day is how most Protestants get through the whole Bible in a year. Blending Gospels, letters, historical books, and prophets lets themes echo back and forth across the months. If you are just starting out, read [How to Read the Bible for Beginners](/bible/how-to-read-the-bible-for-beginners) first, or take a gentler pace with the [90-day New Testament plan](/devotionals/90-day-new-testament-devotional).",
       },
       {
         type: "h2",
-        text: "Why read the whole Bible",
+        text: "Reasons to read the entire Bible",
       },
       {
         type: "p",
-        text: "Paul told Timothy all Scripture is God-breathed (2 Timothy 3:16–17). Jesus said the Scriptures testify about Him (John 5:39). A year plan exposes you to genres and doctrines no topical plan alone can supply.",
+        text: "Jesus taught that the Scriptures bear witness to Him (John 5:39), and Paul reminded Timothy that all Scripture is breathed out by God (2 Timothy 3:16–17). A full-year plan brings you into contact with every genre and doctrine, something no topical plan can do by itself.",
       },
       {
         type: "h2",
-        text: "Weekly rhythm",
+        text: "A weekly pattern",
       },
       {
         type: "ul",
         items: [
-          "Sunday: Gospels or Acts.",
-          "Monday–Tuesday: Old Testament narrative or prophecy.",
-          "Wednesday: Psalms.",
-          "Thursday–Friday: Epistles.",
-          "Saturday: catch-up or Proverbs.",
+          "Sunday: a Gospel or Acts.",
+          "Monday and Tuesday: Old Testament history or prophets.",
+          "Wednesday: the Psalms.",
+          "Thursday and Friday: the New Testament letters.",
+          "Saturday: Proverbs or catching up.",
         ],
       },
       {
         type: "h2",
-        text: "Chronological vs canonical",
+        text: "Chronological or canonical?",
       },
       {
         type: "p",
-        text: "Chronological plans reorder events for storyline; canonical plans follow your Bible's table of contents. Both work; choose one and stay for a year.",
+        text: "A canonical plan follows the order in your Bible’s contents page, while a chronological plan rearranges books to follow the flow of events. Either is fine—pick one and stick with it for the year.",
       },
       {
         type: "h3",
-        text: "Old Testament patience",
+        text: "Persevering in the Old Testament",
       },
       {
         type: "p",
-        text: "Leviticus and Chronicles reward readers who ask how they point to Christ. Use study notes sparingly on difficult days.",
+        text: "Books like Chronicles and Leviticus pay off when you ask how they point ahead to Christ. On hard days, lean on study notes lightly rather than heavily.",
       },
       {
         type: "h2",
-        text: "Track progress simply",
+        text: "Keeping track without fuss",
       },
       {
         type: "ul",
         items: [
-          "Printable checklist or Bible app plan.",
-          "Highlight one insight weekly in a journal.",
-          "Discuss tough passages in church small group.",
+          "Use a printed checklist or a reading plan in a Bible app.",
+          "Note one insight each week in a journal.",
+          "Bring difficult passages to your church small group.",
         ],
       },
       {
         type: "h2",
-        text: "Year-end review",
+        text: "Looking back at year’s end",
       },
       {
         type: "p",
-        text: "List three doctrines you understand better, one book to re-study deeply, and one habit to keep next year. Celebrate God's faithfulness to speak daily.",
+        text: "Write down three doctrines that have become clearer, one book you want to dig into more deeply, and one habit worth carrying into next year. Then give thanks that God has spoken to you day after day.",
       },
       {
         type: "h2",
-        text: "Community reading",
+        text: "Reading as a congregation",
       },
       {
         type: "p",
-        text: "Some congregations read the same plan together, praying for the nations in Acts while reading prophets. Protestant mission has long flowed from Bible saturation.",
+        text: "Some churches follow a single plan together, praying for the nations as they read Acts and the prophets. Historically, Protestant missions have grown out of people soaked in the Bible.",
       },
       {
         type: "h2",
-        text: "Printable schedule (search intent)",
+        text: "Looking for a printable schedule?",
       },
       {
         type: "p",
-        text: "Searches for \"one year bible reading plan printable\" want tick boxes. Divide 1,189 chapters: roughly 3.25 chapters daily, or four with Psalms on Wednesday. Use Protestant Guide chapter reader to check off online if paper piles up.",
+        text: "People who search for a \"one year bible reading plan printable\" usually want boxes to check. The Bible has 1,189 chapters, so you need about 3.25 a day—or four, if Wednesdays are reserved for Psalms. If paper gets lost, the Protestant Guide chapter reader lets you track progress online.",
       },
       {
         type: "h2",
-        text: "January vs September starts",
+        text: "Starting in January or September",
       },
       {
         type: "p",
-        text: "New Year resolutions fuel January joins; academic calendars push September church resets. Start today beats perfect Monday. Pair with daily bible verse habit when you miss a day.",
+        text: "New Year’s resolutions draw many readers in January, while the school calendar prompts fresh church starts in September. Beginning today is better than waiting for an ideal Monday. If you miss days, our daily Bible verse habit guide can help you get back on track.",
       },
     ],
   },
@@ -522,98 +600,116 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "evening-devotional-reflection",
     title: "Evening Devotional: Reflect and Repent",
     description:
-      "End the day with examination, confession, and gratitude—a Protestant pattern for peaceful sleep. Read free on Protestant Guide.",
-    keywords: "evening devotional, night prayer Christian, examen Protestant",
+      "Close each day with self-examination, confession, and thanks—a Protestant evening pattern that prepares the heart for restful sleep. Free on Protestant Guide.",
+    keywords: "evening devotional, bedtime prayer and reflection, Protestant evening examen",
     published: "2026-02-10",
     updated: "2026-11-09",
     readMinutes: 14,
     faq: [
       {
-        q: "Is evening examen only Catholic?",
-        a: "Ignatius popularized a form, but Protestants have practiced daily review for centuries—Puritan diaries, Lutheran bedtime prayer, and Psalm-based night worship.",
+        q: "Is the evening examen only a Catholic practice?",
+        a: "Ignatius of Loyola made one version famous, but Protestants have long reviewed their days before God—in Puritan journals, Lutheran bedtime prayers, and night worship built on the Psalms.",
       },
       {
-        q: "What if I fall asleep during prayer?",
-        a: "God knows your weariness. Keep prayers short or pray before you get into bed.",
+        q: "What if I doze off while praying?",
+        a: "God understands how tired you are. Keep your evening prayer brief, or pray before you climb into bed.",
       },
       {
-        q: "Should children do evening reflection?",
-        a: "Gentle questions—Where did you see kindness today?—build conscience without harsh interrogation.",
+        q: "Can children practice evening reflection?",
+        a: "Yes, with gentle questions such as “Where did you notice kindness today?” Those help form a conscience without making bedtime an interrogation.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Psalm 4 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+4&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Lamentations 3 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Lamentations+3&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Ephesians 4 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Ephesians+4&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Psalm 136 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+136&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Review where you saw Christ at work and where you resisted Him. Confess plainly, receive forgiveness, and sleep without carrying the day's weight.",
+        text: "Look back over the day for the places Christ was at work and the moments you pushed Him away. Confess honestly, receive His pardon, and go to sleep without hauling the day’s burdens into bed.",
       },
       {
         type: "h2",
-        text: "Night in the Psalms",
+        text: "Evening in the Psalms",
       },
       {
         type: "p",
-        text: "Psalm 4, 63, and 127 frame evening as gift and trust. Israelites ended days with God's name; Christians add thanks for redemption.",
+        text: "Psalms 4, 63, and 127 present the evening as a time of gift and trust. Israel closed the day by calling on God’s name, and Christians join in with thanks for redemption in Christ.",
       },
       {
         type: "h2",
-        text: "Night questions",
+        text: "Questions for the end of the day",
       },
       {
         type: "ul",
         items: [
-          "Where did I love God and neighbor today?",
-          "Where did I need forgiveness?",
-          "What am I thankful for before sleep?",
-          "What burden will I entrust to Christ overnight?",
+          "Where did I show love to God and to others today?",
+          "Where do I need to ask forgiveness?",
+          "What am I grateful for as I go to sleep?",
+          "Which worry will I hand over to Christ for the night?",
         ],
       },
       {
         type: "h2",
-        text: "Sample evening prayer",
+        text: "An evening prayer",
       },
       {
         type: "p",
-        text: "Lord, You have kept me this day. Forgive angry words and hidden pride. Thank You for food, friendship, and Your Word. Into Your hands I commend my spirit (Luke 23:46). Guard my sleep. Amen.",
+        text: "Lord, You have carried me through this day. Forgive my sharp words and the pride I kept hidden. Thank You for my meals, my friends, and Your Word. Into Your hands I commend my spirit (Luke 23:46). Watch over my rest. Amen.",
       },
       {
         type: "h3",
-        text: "Reconcile before sleep",
+        text: "Make peace before bed",
       },
       {
         type: "p",
-        text: "Ephesians 4:26 urges not letting the sun go down on anger. Text an apology if needed; peace with people aids peace with God.",
+        text: "Paul tells us not to let the sun go down while we are still angry (Ephesians 4:26). If an apology is owed, send it tonight; being at peace with others helps us rest at peace with God.",
       },
       {
         type: "h2",
-        text: "Quiet technology",
+        text: "Turning down the screens",
       },
       {
         type: "p",
-        text: "Evening devotion struggles against late scrolling. A phone basket or last screen-free fifteen minutes honors the Sabbath rest principle without legalism.",
+        text: "Late-night scrolling is the chief rival of evening devotion. Dropping your phone in a basket or keeping the last fifteen minutes screen-free reflects the principle of Sabbath rest without becoming a rule to judge others by.",
       },
       {
         type: "h2",
-        text: "When the day held suffering",
+        text: "After a day of suffering",
       },
       {
         type: "p",
-        text: "Lament Psalms become evening companions. You need not manufacture gratitude—only honesty and trust that morning mercies return (Lamentations 3:22–23).",
+        text: "On painful days, the lament psalms make good bedtime company. You don’t have to force gratitude; honesty is enough, along with trust that God’s mercies will be new again in the morning (Lamentations 3:22–23).",
       },
       {
         type: "h2",
-        text: "Morning ties to evening",
+        text: "Linking evening and morning",
       },
       {
         type: "p",
-        text: "Note one intention for tomorrow before sleep. Evening examen bookends with morning dedication, framing twenty-four hours as God's.",
+        text: "Before you sleep, write down one intention for tomorrow. Evening review and morning dedication then frame the whole twenty-four hours as belonging to God.",
       },
       {
         type: "h2",
-        text: "Evening prayer Bible habit",
+        text: "A repeatable evening Bible routine",
       },
       {
         type: "p",
-        text: "Searches for \"evening prayer bible\" want a repeatable five-minute close. Read Psalm 4 or 127, confess with 1 John 1:9, thank with Psalm 136, sleep with our prayer for peace and sleep guide when thoughts race.",
+        text: "People who search for \"evening prayer bible\" are usually after a five-minute routine they can repeat. Read Psalm 4 or 127, confess using 1 John 1:9, give thanks with Psalm 136, and if your mind is racing, turn to our prayer for peace and sleep guide.",
       },
     ],
   },

@@ -4,74 +4,74 @@ export const PROTESTANTISM_TRENDS_FAQ: Partial<
 > = {
   "what-is-protestantism": [
     {
-      q: "What does Protestantism mean?",
-      a: "It names churches rooted in the Reformation call to reform belief and practice by Scripture and the gospel of grace—especially justification by faith in Christ alone.",
+      q: "What does the word Protestantism mean?",
+      a: "The term covers the churches that grew from the Reformation’s push to renew doctrine and worship under Scripture and the gospel of grace, above all the teaching that sinners are justified by faith in Christ alone.",
     },
     {
       q: "When was Protestantism founded?",
-      a: "Historians usually begin with the 1517–1520s crisis in Western Europe; Protestants spiritually locate the faith in the apostles' gospel, not a single calendar date.",
+      a: "Most historians point to the upheaval in Western Europe between 1517 and the 1520s. Protestants themselves, though, trace their faith back to the gospel the apostles preached rather than to any one year on the calendar.",
     },
     {
-      q: "How did Protestantism start?",
-      a: "Reform spread through Bible translation, preaching, print culture, and political protection after disputes over indulgences, authority, and assurance of salvation.",
+      q: "How did Protestantism begin?",
+      a: "Arguments over indulgences, church authority, and whether believers can be sure of salvation set things in motion; vernacular Bibles, pulpits, printing presses, and protective princes carried reform outward.",
     },
   ],
   "protestant-reformation-history-guide": [
     {
-      q: "What is the Reformation in simple terms?",
-      a: "A 16th-century recovery of biblical authority and justification by faith that reshaped churches, nations, and Bible access.",
+      q: "What was the Reformation, put simply?",
+      a: "In the 1500s, reformers recovered the Bible’s authority and the message of justification by faith, and that recovery remade churches, reshaped nations, and put Scripture into ordinary hands.",
     },
     {
       q: "What were indulgences?",
-      a: "Church declarations about penalty relief after confession; abusive fundraising linked to them sparked Luther's protest.",
+      a: "They were official grants of relief from temporal penalty for sin after confession. When they became tools for aggressive fundraising, Luther objected, and his protest followed.",
     },
   ],
   "who-founded-protestantism": [
     {
-      q: "Who is the founder of Protestant Christianity?",
-      a: "Historically, Martin Luther starts most timelines, but Zwingli, Calvin, Cranmer, Knox, and many lay believers co-founded national Protestant churches. Theologically, Protestants look to Christ and the apostles.",
+      q: "Who founded Protestant Christianity?",
+      a: "Timelines usually open with Martin Luther, yet Zwingli, Calvin, Cranmer, Knox, and countless ordinary believers helped build the national Protestant churches. In theological terms, Protestants claim Christ and his apostles as their foundation.",
     },
     {
-      q: "Did Henry VIII found Protestantism?",
-      a: "Henry broke with Rome for political and personal reasons, but English Protestant doctrine developed through Cranmer and later Reformers—not Henry's marital annulments alone.",
+      q: "Was Henry VIII the founder of Protestantism?",
+      a: "Henry’s split from Rome was driven by politics and his own marriage troubles. The Protestant theology of the English church took shape later through Cranmer and other Reformers, not through the king’s annulment efforts.",
     },
     {
-      q: "What is the Protestantism definition in one sentence?",
-      a: "Western churches that root faith and practice in Scripture and the Reformation gospel of justification by grace through faith in Christ alone.",
+      q: "Can Protestantism be defined in one sentence?",
+      a: "It is the family of Western churches that ground belief and practice in Scripture and hold the Reformation gospel that God justifies sinners by grace through faith in Christ alone.",
     },
   ],
   "martin-luther-reformation-timeline": [
     {
-      q: "What is the definition of the 95 Theses?",
-      a: "Ninety-five Latin propositions for academic debate about repentance and indulgences, posted in 1517 and spread by printing.",
+      q: "What were the 95 Theses?",
+      a: "A list of ninety-five Latin statements Luther drew up in 1517 for scholarly debate on repentance and indulgences; the printing press carried them far beyond Wittenberg.",
     },
     {
-      q: "What are indulgences in Luther's context?",
-      a: "Certificates related to penalty remission that Luther feared were replacing heartfelt repentance and trust in Christ's merit.",
+      q: "What did indulgences mean in Luther’s day?",
+      a: "They were documents tied to remitting the penalties of sin, and Luther worried that people were trusting them in place of sincere repentance and reliance on the merit of Christ.",
     },
   ],
   "main-protestant-denominations-explained": [
     {
-      q: "What are the main types of Protestantism?",
-      a: "Lutheran, Reformed/Presbyterian, Anglican, Baptist, Methodist, Pentecostal, and many nondenominational churches—united on core gospel, diverse on governance and worship.",
+      q: "What are the main branches of Protestantism?",
+      a: "The major streams are Lutheran, Reformed or Presbyterian, Anglican, Baptist, Methodist, and Pentecostal, alongside a wide range of nondenominational congregations. They share the core gospel while differing over church government and worship.",
     },
     {
-      q: "Is Pentecostalism Protestant?",
-      a: "Yes. Pentecostal churches arose within Protestant renewal movements, emphasizing the Holy Spirit's work and global mission.",
+      q: "Do Pentecostals count as Protestant?",
+      a: "They do. Pentecostalism grew out of Protestant revival movements and stresses the work of the Holy Spirit and worldwide evangelism.",
     },
   ],
   "counter-reformation-council-of-trent": [
     {
       q: "What was the Counter-Reformation?",
-      a: "Catholic institutional and spiritual renewal after 1517, including the Council of Trent, new religious orders, and resistance to Protestant expansion.",
+      a: "It was the Catholic Church’s renewal effort after 1517, both institutional and devotional, marked by the Council of Trent, the founding of new orders, and pushback against the spread of Protestantism.",
     },
     {
       q: "What did the Council of Trent affirm?",
-      a: "Trent defined Catholic teaching on Scripture and tradition, justification, sacraments, and authority—formalizing divides Protestants had protested.",
+      a: "The council set down Catholic positions on Scripture and tradition, justification, the sacraments, and church authority, which made the points Protestants had contested into formal lines of division.",
     },
     {
-      q: "Did the Counter-Reformation stop Protestant growth?",
-      a: "It recovered Catholic discipline in some regions but did not undo Bible translation, Reformed confessions, or global Protestant mission.",
+      q: "Did the Counter-Reformation halt Protestant growth?",
+      a: "It restored Catholic discipline and regained ground in certain regions, but it could not reverse vernacular Bibles, the Reformed confessions, or the global reach of Protestant missions.",
     },
   ],
 };

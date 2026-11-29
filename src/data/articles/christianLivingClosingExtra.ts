@@ -5,301 +5,301 @@ export const CHRISTIAN_LIVING_CLOSING_EXTRA: Record<string, ContentBlock[]> = {
   "christian-family-life-biblical-guide": [
     {
       type: "h2",
-      text: "Your zip code and your covenant",
+      text: "Covenant faithfulness in any neighborhood",
     },
     {
       type: "p",
-      text: "Suburban garages host youth groups; rural pickups haul hay before dawn prayers; city apartments squeeze highchairs beside treadmills. Protestant family theology does not require homestead aesthetics. It requires parents who fear God more than youth travel coaches. Negotiate calendars in January before autumn declares war on Sunday evenings. Deacons sometimes fund meals when medical bills devour grocery budgets—receive help without pretending middle-class comfort equals holiness.",
+      text: "A farm family may pray in the truck before feeding cattle at dawn; a city household wedges the high chair next to the exercise bike; a suburban garage doubles as the youth group’s hangout. Protestant teaching on the home does not demand a rustic look. What it asks is that parents revere God more than they revere the club coach. Sit down with the calendar in January, before fall leagues start claiming Sunday nights. And when hospital bills swallow the grocery money, let the deacons bring meals—accepting help is not a failure, and comfort was never the measure of godliness.",
     },
     {
       type: "h2",
-      text: "Documents worth printing once",
+      text: "Paperwork to print one time",
     },
     {
       type: "p",
-      text: "House rules signed by teens, emergency contacts for grandparents picking up kids, and abuse reporting numbers on fridge beside Bible memory charts. Legal preparedness loves neighbor children too. When foster placements arrive overnight, church meals and spare toothbrushes preach faster than speeches.",
+      text: "Tape a few sheets to the refrigerator next to the memory-verse chart: the house rules your teenagers signed, contact numbers for the grandparents who handle school pickup, and the hotline for reporting abuse. Being legally prepared is one more way of loving the neighborhood’s children. If a foster placement shows up at midnight, a casserole from church and an extra toothbrush speak louder than any sermon.",
     },
     {
       type: "h2",
-      text: "Final word for household leaders",
+      text: "A closing charge to parents who lead",
     },
     {
       type: "p",
-      text: "You will fail family worship some weeks. Repent, resume, refuse shame spiral. Schedule one meal monthly with another family whose children know your kids' names.",
+      text: "Some weeks family worship will simply not happen. Confess it, start again the next night, and do not let guilt drag you into a spiral. Once a month, share a meal with another household whose children can call yours by name.",
     },
     {
       type: "p",
-      text: "Continue with [Teaching kids the Bible](/christian-living/teaching-kids-the-bible-at-home) when children outgrow your first devotional plan.",
+      text: "When your children have outgrown the first devotional you tried, move on to [Teaching kids the Bible](/christian-living/teaching-kids-the-bible-at-home).",
     },
   ],
   "growing-faith-in-hard-seasons": [
     {
       type: "h2",
-      text: "When worship feels like playacting",
+      text: "When singing in church feels fake",
     },
     {
       type: "p",
-      text: "Stand through hymns while numb. Objectively, Christ gathers His church; subjectively, you stare at bulletin doodles. Both are true. Historic liturgy anchors saints who doubted in body while confessing truth in posture. Stay until benediction unless safety demands exit.",
+      text: "You may stand for the hymns feeling nothing and spend the sermon tracing shapes on the bulletin. Christ is still gathering His people, even while your heart sits flat; both realities hold at once. The old liturgies have carried doubting saints whose bodies kept confessing what their emotions could not. Unless your safety is at risk, remain until the benediction.",
     },
     {
       type: "h2",
-      text: "Tell your pastor one sentence",
+      text: "Give your pastor a single sentence",
     },
     {
       type: "p",
-      text: "Leaders cannot carry burdens they never hear. Email: \"I am in a dry season and need prayer, not fixes.\" Trusted congregations answer with presence, not platitudes.",
+      text: "No shepherd can help carry a load nobody mentions. A short note is enough: \"I’m in a dry stretch and would value prayer, not solutions.\" A healthy church responds by showing up, not by handing out slogans.",
     },
     {
       type: "h2",
-      text: "Final word when the fog lingers",
+      text: "Last word for a lingering fog",
     },
     {
       type: "p",
-      text: "Seasons end; promises do not. Bank one phrase from this article on phone notes. When despair spikes at 3 a.m., read it aloud.",
+      text: "God’s promises outlast every season, and seasons do pass. Copy one line from this page into the notes app on your phone. If hopelessness wakes you at three in the morning, say it out loud.",
     },
     {
       type: "p",
-      text: "If sorrow includes death, sit with [Bible verses for grief](/christian-living/bible-verses-for-grief) without rushing tone.",
+      text: "If your sorrow involves a death, take your time with [Bible verses for grief](/christian-living/bible-verses-for-grief) and do not hurry the mood.",
     },
   ],
   "biblical-wisdom-for-relationships": [
     {
       type: "h2",
-      text: "Unequal yoke in friendships, not only marriage",
+      text: "Being yoked in friendship, not just in marriage",
     },
     {
       type: "p",
-      text: "Paul warns believers about partnerships dragging toward idols. A best friend mocking church attendance slowly molds conscience. Love them; limit late-night venting that poisons marriage. Iron sharpens iron when both submit to Scripture.",
+      text: "Paul cautions believers against partnerships that pull them toward idols. A close friend who sneers at your churchgoing will reshape your conscience a little at a time. Keep loving that friend, but cut back on the midnight complaint sessions that sour your marriage. Iron sharpens iron only when both pieces bend to Scripture.",
     },
     {
       type: "h2",
-      text: "Annual friendship inventory",
+      text: "A yearly check on your friendships",
     },
     {
       type: "p",
-      text: "List five people you contacted face-to-face last year. Pray for three. Schedule coffee with one you neglected.",
+      text: "Write down five people you actually saw in person over the past twelve months. Commit to praying for three of them, and book a coffee with the one you let drift.",
     },
     {
       type: "h2",
-      text: "Final word on speed of reconciliation",
+      text: "Last word on how fast to reconcile",
     },
     {
       type: "p",
-      text: "Speed matters when Holy Spirit convicts; slowness matters when safety is uncertain. Discern which moment you face.",
+      text: "When the Spirit is convicting you, moving quickly matters; when safety is still in question, moving slowly matters. Ask God which of those moments you are in.",
     },
     {
       type: "p",
-      text: "Study [forgiveness Scriptures](/christian-living/bible-verses-about-forgiveness) before the next family reunion.",
+      text: "Before the next family gathering, work through these [forgiveness Scriptures](/christian-living/bible-verses-about-forgiveness).",
     },
   ],
   "everyday-discipleship-christian-life": [
     {
       type: "h2",
-      text: "Union jobs and cubicle confession",
+      text: "Honesty on the shop floor and in the cubicle",
     },
     {
       type: "p",
-      text: "Whistleblowers pay prices; integrity still pleases Christ. File reports honestly; refuse gossip disguised as prayer request. Lunch-break evangelism listens to coworker divorce before quoting John 3:16.",
+      text: "People who report wrongdoing often pay for it, yet integrity still delights Christ. Fill out your reports truthfully, and decline the gossip that arrives dressed up as a prayer request. Sharing faith over lunch begins with hearing a coworker talk about a divorce, long before you reach for John 3:16.",
     },
     {
       type: "h2",
-      text: "Garage giveaway as liturgy",
+      text: "Giving things away as worship",
     },
     {
       type: "p",
-      text: "Declutter each spring; donate usable goods with church list. Hoarding preaches scarcity; open-handedness rehearses kingdom economics.",
+      text: "Each spring, clear out the closets and pass along whatever still works, using a list from your church of who needs what. Clutching possessions announces scarcity; an open hand practices the economy of the kingdom.",
     },
     {
       type: "h2",
-      text: "Final word on ordinary Wednesdays",
+      text: "Last word on unremarkable Wednesdays",
     },
     {
       type: "p",
-      text: "Most discipleship is boring holiness. God's glory shines in accurate tax returns and diaper changes.",
+      text: "Much of following Jesus is plain, unglamorous holiness. God is glorified in an honest tax return and a changed diaper alike.",
     },
     {
       type: "p",
-      text: "Anchor a weekday habit with [one-year Bible reading](/devotionals/one-year-bible-reading-plan), even two chapters.",
+      text: "Tie one weekday routine to a [one-year Bible reading](/devotionals/one-year-bible-reading-plan) plan, even if it is only two chapters.",
     },
   ],
   "christian-marriage-biblical-principles": [
     {
       type: "h2",
-      text: "Counseling is not defeat",
+      text: "Getting counsel is not giving up",
     },
     {
       type: "p",
-      text: "Licensed marriage therapists and biblical elders complement each other when coordinated. Waiting until separation papers circulate wastes years. Invest eight sessions before buying new truck.",
+      text: "A licensed marriage therapist and faithful elders can work hand in hand when they communicate. Couples who wait until divorce papers are drafted lose years they could have spent healing. Spend the money on eight counseling sessions before you spend it on a new truck.",
     },
     {
       type: "h2",
-      text: "Displaying Christ to children watching",
+      text: "Showing Christ to the children who watch",
     },
     {
       type: "p",
-      text: "Kids learn reconciliation when parents apologize at kitchen table. They learn fear when rage goes unaddressed. Covenant is catechism in tone of voice.",
+      text: "Children learn what reconciliation looks like when a parent says sorry across the dinner table, and they learn fear when outbursts are never addressed. The tone of your voice is a catechism of its own.",
     },
     {
       type: "h2",
-      text: "Final word on covenant before culture",
+      text: "Last word: covenant over culture",
     },
     {
       type: "p",
-      text: "Netflix romance resets weekly; covenant vows outlast trending podcasts. Re-read vows this month aloud together.",
+      text: "Streaming romances reboot every week, but your vows outlive whatever podcast is popular. Sometime this month, read your vows aloud to each other again.",
     },
     {
       type: "p",
-      text: "Keep [marriage Scriptures](/christian-living/bible-verses-about-marriage-and-love) bookmarked for anniversaries.",
+      text: "Save these [marriage Scriptures](/christian-living/bible-verses-about-marriage-and-love) for your anniversaries.",
     },
   ],
   "faith-and-mental-health": [
     {
       type: "h2",
-      text: "Hospital discharge and church meals",
+      text: "Meals and rides after a hospital stay",
     },
     {
       type: "p",
-      text: "Psychiatric admissions terrify families. Frozen meals and escorted rides to appointments preach incarnation. Elders continue visits month six when novelty faded.",
+      text: "A psychiatric hospitalization frightens the whole family. A freezer full of dinners and someone to drive to follow-up appointments make the incarnation visible. Good elders are still visiting in month six, long after the casseroles stopped.",
     },
     {
       type: "h2",
-      text: "Scripture memory during CBT homework",
+      text: "Memorizing Scripture alongside CBT assignments",
     },
     {
       type: "p",
-      text: "Therapists assign thought records; you assign Psalm 42. Both retrain mind toward truth.",
+      text: "Your therapist may hand you thought logs; you can add Psalm 42 to the stack. Each one trains the mind back toward what is true.",
     },
     {
       type: "h2",
-      text: "Final word on integrated care",
+      text: "Last word on whole-person care",
     },
     {
       type: "p",
-      text: "Brain, soul, and community intertwine. Use every gift God provides this week.",
+      text: "Body, soul, and church family are woven together. This week, make use of every good gift God puts in reach.",
     },
     {
       type: "p",
-      text: "Pair [prayer for anxiety](/prayers/prayer-for-anxiety-and-peace) with your counselor's homework.",
+      text: "Combine [prayer for anxiety](/prayers/prayer-for-anxiety-and-peace) with the exercises your counselor assigns.",
     },
   ],
   "teaching-kids-the-bible-at-home": [
     {
       type: "h2",
-      text: "Co-parents and custody schedules",
+      text: "Shared custody and two households",
     },
     {
       type: "p",
-      text: "Divorced parents align on one weekly catechism question across households when possible. Kids need unified gospel more than winning arguments.",
+      text: "Where it is possible, divorced parents can agree on the same catechism question each week in both homes. Children need one consistent gospel far more than they need either parent to win.",
     },
     {
       type: "h2",
-      text: "Church confirmation and home alignment",
+      text: "Matching what church teaches with what home reinforces",
     },
     {
       type: "p",
-      text: "Lutheran confirmation, Baptist membership class, or PCA communicants—all need parents echoing lessons at home or youth dismiss church as temporary homework.",
+      text: "Whether it is Lutheran confirmation, a Baptist membership class, or preparing PCA communicants, teens will treat church as passing homework unless parents repeat the lessons at home.",
     },
     {
       type: "h2",
-      text: "Final word for weary parents",
+      text: "Last word for tired parents",
     },
     {
       type: "p",
-      text: "Ten minutes beats guilt over zero heroic plans.",
+      text: "Ten honest minutes are better than feeling guilty about grand plans you never start.",
     },
     {
       type: "p",
-      text: "Read [How to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners) if you restart your own habit with your child.",
+      text: "If you are restarting your own reading alongside your child, see [How to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners).",
     },
   ],
   "bible-verses-about-forgiveness": [
     {
       type: "h2",
-      text: "Preaching forgiveness to yourself",
+      text: "Receiving forgiveness for yourself",
     },
     {
       type: "p",
-      text: "Believers often forgive others while refusing 1 John 1:9 for their own shame. Accept God's verdict over past bankruptcy, affair, or cowardice. Then extend what you received.",
+      text: "Many Christians extend forgiveness to others yet will not let 1 John 1:9 cover their own shame. Whether the past holds a bankruptcy, an affair, or an act of cowardice, take God’s verdict over your own. Then pass on the mercy you have been given.",
     },
     {
       type: "h2",
-      text: "Communion after years of silence",
+      text: "Coming to the Table after a long estrangement",
     },
     {
       type: "p",
-      text: "Some families share bread and cup together only after mediated conversation. Elders bless slow reconciliation.",
+      text: "For some relatives, sharing the bread and the cup again comes only after a mediated conversation. Elders can bless reconciliation that moves slowly.",
     },
     {
       type: "h2",
-      text: "Final word on cross-shaped release",
+      text: "Last word on letting go at the cross",
     },
     {
       type: "p",
-      text: "Forgiveness flows downhill from Calvary; boundaries still protect the vulnerable.",
+      text: "Mercy runs downhill from Calvary, and healthy boundaries still shield those who are vulnerable.",
     },
     {
       type: "p",
-      text: "Apply wisdom from [Biblical relationships](/christian-living/biblical-wisdom-for-relationships) when you reconcile.",
+      text: "As you work toward reconciliation, draw on [Biblical relationships](/christian-living/biblical-wisdom-for-relationships).",
     },
   ],
   "bible-verses-for-grief": [
     {
       type: "h2",
-      text: "Cemetery politics and Protestant hope",
+      text: "Family conflict at the graveside and gospel hope",
     },
     {
       type: "p",
-      text: "Families fight over ashes and headstones; pause for prayer before lawyers. Resurrection promises real bodies, not vague spirituality.",
+      text: "Relatives sometimes quarrel over ashes and grave markers; pray together before anyone calls an attorney. The resurrection promises real, raised bodies, not some hazy spiritual afterglow.",
     },
     {
       type: "h2",
-      text: "Recording stories before memory fades",
+      text: "Capturing stories while you still can",
     },
     {
       type: "p",
-      text: "Interview widowed parent on phone; save audio for grandchildren. Grief stewardship preserves legacy.",
+      text: "Call a widowed parent and record them telling the old stories, then keep the audio for the grandchildren. Stewarding grief includes guarding a family’s memory.",
     },
     {
       type: "h2",
-      text: "Final word beside the grave",
+      text: "Last word at the graveside",
     },
     {
       type: "p",
-      text: "Hope wears black for a season; Christ wore burial cloth before dawn.",
+      text: "Hope may dress in mourning for a time; Christ Himself lay in grave clothes until the morning came.",
     },
     {
       type: "p",
-      text: "Meditate on [Psalm 23 study](/bible-study/psalm-23-meaning) when funeral texts feel too familiar.",
+      text: "When the usual funeral passages start to feel worn, spend time in our [Psalm 23 study](/bible-study/psalm-23-meaning).",
     },
   ],
   "bible-verses-about-marriage-and-love": [
     {
       type: "h2",
-      text: "Love languages and love as fruit",
+      text: "Love languages versus the fruit of the Spirit",
     },
     {
       type: "p",
-      text: "Popular books describe preferences; Galatians describes Spirit fruit. Patience is not mere personality—it is Spirit muscle trained in conflict.",
+      text: "Bestselling books map out preferences; Galatians maps out what the Spirit grows. Patience is not just a temperament some people have—it is a muscle the Spirit builds through conflict.",
     },
     {
       type: "h2",
-      text: "Public witness at office parties",
+      text: "Quiet witness at the company dinner",
     },
     {
       type: "p",
-      text: "Spouses who honor each other at company dinners preach quietly. Belittling jokes wound gospel credibility.",
+      text: "A husband and wife who speak well of each other at a work function bear witness without a word. Jokes that belittle a spouse chip away at the gospel’s credibility.",
     },
     {
       type: "h2",
-      text: "Final word after the reception ends",
+      text: "Last word once the reception is over",
     },
     {
       type: "p",
-      text: "Love labors daily; weddings only introduce the labor. Revisit 1 Corinthians 13 on your anniversary, not only on Pinterest boards.",
+      text: "A wedding merely opens the door to love’s everyday work. Return to 1 Corinthians 13 each anniversary, not just when it shows up on a Pinterest board.",
     },
     {
       type: "p",
-      text: "Memorize one wedding text this month with your spouse from our [marriage principles guide](/christian-living/christian-marriage-biblical-principles).",
+      text: "This month, learn one wedding passage by heart together, using our [marriage principles guide](/christian-living/christian-marriage-biblical-principles).",
     },
   ],
 };

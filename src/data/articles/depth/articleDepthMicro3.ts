@@ -5,139 +5,139 @@ export const ARTICLE_DEPTH_MICRO3: Record<string, ContentBlock[]> = {
   "prayer-of-gratitude-and-thanksgiving": [
     {
       type: "p",
-      text: "Mission teams debrief gratitude orally after hard trips; naming local partners prevents savior narratives and honors God who worked through hosts, translators, and donors back home.",
+      text: "After a difficult mission trip, have the team share out loud what they are thankful for; naming local hosts, interpreters, and supporters back home keeps the story about God’s work and stops anyone from casting themselves as the rescuer.",
     },
   ],
   "prayers-to-strengthen-faith": [
     {
       type: "p",
-      text: "Campus ministers stock this prayer guide for finals week carts—students equate performance with worth unless elders proclaim justification afresh at pizza nights.",
+      text: "College ministries can hand out copies of these prayers during exam week, since students easily confuse their grades with their worth unless someone reminds them, over late-night pizza, that they are justified by grace.",
     },
   ],
   "prayer-for-anxiety-and-peace": [
     {
       type: "p",
-      text: "Emergency dispatch chaplains pray Philippians peace over responders after violent calls; first responders need shalom theology, not only civilians.",
+      text: "Chaplains who serve emergency dispatchers and crews can pray the peace of Philippians 4 over them after violent calls; those who run toward danger need God’s shalom as much as anyone.",
     },
   ],
   "morning-prayer-to-start-the-day": [
     {
       type: "p",
-      text: "Truckers pray at weigh stations before long hauls; vocational prayer defeats myth that saints pray only at kitchen tables in suburbia.",
+      text: "Long-haul drivers who pray at a truck stop before setting out are a reminder that morning prayer is not confined to a quiet suburban kitchen; every vocation can begin with God.",
     },
   ],
   "daily-reflection-messages-scripture": [
     {
       type: "p",
-      text: "College roommates rotate reflection leader nightly; dorm becomes monastery-lite when fraternity noise yields to ten-minute gospel check-ins.",
+      text: "Roommates can take turns leading a ten-minute reflection each night; even a noisy dorm hall becomes a place of quiet devotion when friends pause to look at the gospel together.",
     },
   ],
   "weekly-biblical-messages-for-life": [
     {
       type: "p",
-      text: "Prison chaplains adapt weekly themes for pod devotion; incarcerated readers need same dignity of prepared messages as suburban small groups, not leftover tracts.",
+      text: "Prison chaplains can tailor these weekly themes for devotions on a cell block; inmates deserve the same thoughtfully prepared messages a suburban small group receives, not a stack of leftover tracts.",
     },
   ],
   "90-day-new-testament-devotional": [
     {
       type: "p",
-      text: "Church planters on support raising complete ninety days before launch Sunday; New Testament saturation fuels bold gospel invitation at first public meeting.",
+      text: "A church planter raising support can aim to finish the ninety days before the first public service, so that soaking in the New Testament gives boldness when inviting people to Christ at launch.",
     },
   ],
   "daily-bible-verse-habit": [
     {
       type: "p",
-      text: "Factory break rooms post verses union reps agree on; Protestant witness enters shift work when management and labor both welcome Scripture pauses.",
+      text: "In some workplaces, a verse posted in the break room with the agreement of both supervisors and employee representatives brings a quiet Christian witness into the rhythm of shift work.",
     },
   ],
   "one-year-bible-reading-plan": [
     {
       type: "p",
-      text: "Widows pair with teens reading same plan; intergenerational texts encourage consistency when motivation dips in March slumps.",
+      text: "Match an older widow with a teenager following the same plan; checking in across generations helps both keep going when enthusiasm sags around March.",
     },
   ],
   "evening-devotional-reflection": [
     {
       type: "p",
-      text: "Firefighters between calls journal one gratitude line; unpredictable shifts need portable examen more than nine p.m. legalism.",
+      text: "A firefighter on an unpredictable shift might jot down one line of thanks between calls; irregular schedules need a flexible evening review, not a rigid rule about praying at exactly nine o’clock.",
     },
   ],
   "how-to-study-bible-by-book": [
     {
       type: "p",
-      text: "Vocational Bible institutes assign one public domain commentary per book; poor pastors globally depend on free tools—depth supplements must stay accessible.",
+      text: "Bible institutes training bivocational pastors can assign a free public-domain commentary for each book; many church leaders around the world rely on no-cost resources, so study helps should remain accessible.",
     },
   ],
   "chapter-by-chapter-bible-study-method": [
     {
       type: "p",
-      text: "Podcast hosts release chapter-by-chapter companions; listeners pause episodes to read text first, defeating passive consumption without open Bible.",
+      text: "Some podcasts now offer a companion episode for every chapter; listeners who pause to read the passage first avoid the trap of absorbing commentary without ever opening the Bible.",
     },
   ],
   "major-bible-characters-study-guide": [
     {
       type: "p",
-      text: "Seminary wives study characters while spouses parse Greek; lay track prevents clergy families from splitting into expert and bored camp.",
+      text: "A character study track for seminary spouses while their partners take Greek keeps ministry households from dividing into one trained expert and one person left on the sidelines.",
     },
   ],
   "how-to-study-a-bible-passage": [
     {
       type: "p",
-      text: "Immigration attorneys study justice passages to inform advocacy; Protestant exegesis serves neighbor love in courtrooms, not only sermons.",
+      text: "Christian lawyers who work on immigration cases can study biblical passages on justice to shape their advocacy; careful interpretation serves love of neighbor in the courtroom as well as the pulpit.",
     },
   ],
   "topical-bible-study-themes": [
     {
       type: "p",
-      text: "Disability ministry curates suffering-hope themes with pastoral care oversight; topical lists can wound if deployed without trauma training.",
+      text: "A disability ministry assembling themes on suffering and hope should do so under pastoral oversight; topical verse lists can hurt people when used by someone without trauma awareness.",
     },
   ],
   "book-of-john-study-guide": [
     {
       type: "p",
-      text: "Evangelism teams memorize John 20:31 purpose statement before door canvassing; clarity on belief goal prevents bait-and-switch programs.",
+      text: "Before going door to door, outreach teams can memorize John 20:31, where the Gospel states its own purpose; knowing the goal is belief in Jesus keeps their invitations honest and free of hidden agendas.",
     },
   ],
   "what-is-sola-scriptura": [
     {
       type: "p",
-      text: "Library kiosks in church foyers display Scripture readings against Catholic track brochures charitably; Protestant hospitality answers questions without shouting matches.",
+      text: "A small resource table in the church lobby can set Scripture readings beside a fair summary of Catholic teaching; gracious Protestant hospitality answers honest questions without turning them into arguments.",
     },
   ],
   "fruit-of-the-spirit-study": [
     {
       type: "p",
-      text: "Elder nominations include fruit interview questions; character outweighs charisma when guarding flock from polished wolves.",
+      text: "When a church considers candidates for elder, interview questions about the fruit of the Spirit help ensure that godly character counts for more than charm, protecting the flock from skilled pretenders.",
     },
   ],
   "core-protestant-doctrines": [
     {
       type: "p",
-      text: "Podcast listeners submit doctrine questions monthly; pastors record ten-minute answers tying each to Heidelberg or Baptist proofs for accessible catechesis.",
+      text: "A church podcast can collect doctrine questions from listeners each month and answer them in ten-minute episodes, linking every reply to the proof texts of the Heidelberg Catechism or a Baptist confession.",
     },
   ],
   "key-reformation-leaders-beyond-luther": [
     {
       type: "p",
-      text: "Homeschool co-ops stage reformer monologue day; teenagers research primary quotes, defeating TikTok caricatures of the past.",
+      text: "A homeschool co-op can hold a day of reformer monologues, with teens researching and quoting primary sources, which cuts through the shallow caricatures of church history found on social media.",
     },
   ],
   "psalm-121-meaning": [
     {
       type: "p",
-      text: "Aviation chaplains print 121 for nervous flyers in airport ministry; keeper God meets modern metal birds as He met dusty roads.",
+      text: "Airport chaplains can offer anxious travelers a printed copy of Psalm 121; the God who guarded pilgrims on dusty roads still keeps those who board a jet today.",
     },
   ],
   "bible-verses-about-hope": [
     {
       type: "p",
-      text: "Print hope verses on funeral bookmarks alongside one application line so grieving visitors leave with Scripture, not generic condolences only.",
+      text: "Funeral bookmarks printed with a hope verse and a single line of application let mourners carry home a word from God instead of only a standard sympathy phrase.",
     },
   ],
   "prayer-for-finances": [
     {
       type: "p",
-      text: "Budget coaches in churches pray before spreadsheet sessions; numbers discipleship is worship when offered without shame toward lower incomes.",
+      text: "Church budget coaches can open each session in prayer before the spreadsheets come out; handling money becomes an act of worship when it is done without shaming those who earn less.",
     },
   ],
 };

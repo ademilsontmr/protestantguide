@@ -4,180 +4,216 @@ export const bibleStudyArticles: ProtestantArticle[] = [
   {
     pillar: "bible-study",
     slug: "how-to-study-bible-by-book",
-    title: "How to Study the Bible Book by Book",
+    title: "How to Study the Bible Book by Book: A Practical Method",
     description:
-      "Context, outline, repeated words, and Christ-centered themes when you commit to one whole biblical book. Read free on Protestant Guide.",
-    keywords: "Bible study by book, how to study a book of the Bible, inductive Bible study book",
+      "Pick one book of Scripture and stay with it: background, outline, key words, genre, and how it points to Christ. A free step-by-step guide.",
+    keywords: "Bible study by book, book-by-book Bible study method, studying one book of the Bible inductively",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 19,
     faq: [
       {
-        q: "How long should a book study take?",
-        a: "Small epistles may take weeks; prophets and Gospels often take months. Depth matters more than speed.",
+        q: "How long does it take to study one book of the Bible?",
+        a: "It depends on size. A short letter like Philippians can be covered in a few weeks, while a Gospel or a major prophet may occupy you for several months. Go as slowly as understanding requires.",
       },
       {
-        q: "Which book should beginners start with?",
-        a: "Mark, John, Philippians, or Ephesians are common starting points before tackling Leviticus or Revelation.",
+        q: "What book of the Bible should a beginner study first?",
+        a: "Many people begin with Mark, John, Ephesians, or Philippians. Save more demanding books such as Leviticus or Revelation until you have some practice reading whole books.",
       },
       {
-        q: "Do I need commentaries?",
-        a: "Scripture interprets Scripture first. One reliable commentary helps on historical and language issues without replacing your own reading.",
+        q: "Do I need a commentary to study a book?",
+        a: "Start with the text itself and let other passages shed light on it. A single trustworthy commentary is useful for background, history, and language questions, but it should support your reading rather than do it for you.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Philippians 2 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Philippians+2&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Luke 24 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Luke+24&version=WEB",
+      },
+      {
+        label: "Westminster Confession of Faith, chapter 1 (Of the Holy Scripture) — OPC",
+        url: "https://www.opc.org/wcf.html",
+      },
+      {
+        label: "Augustine, On Christian Doctrine — CCEL",
+        url: "https://ccel.org/ccel/augustine/doctrine",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Book-level study trains you to hear each author's voice. Romans sounds different from Proverbs because God inspired diverse genres for His church. Beginners often start with our [Book of John study guide](/bible-study/book-of-john-study-guide); for daily rhythm see [chapter-by-chapter Bible study](/bible-study/chapter-by-chapter-bible-study-method).",
+        text: "When you stay inside one biblical book from start to finish, you begin to recognize its author’s particular voice. Proverbs does not read like Romans, and that variety is deliberate: God gave His people Scripture in many genres. If you are new to this, our [Book of John study guide](/bible-study/book-of-john-study-guide) is a good first project, and the [chapter-by-chapter Bible study](/bible-study/chapter-by-chapter-bible-study-method) method gives you a daily routine.",
       },
       {
         type: "h2",
-        text: "Why Protestants study whole books",
+        text: "Why Protestants read Scripture one book at a time",
       },
       {
         type: "p",
-        text: "Expository preaching—sermon series through books—rose with the Reformation's return to context. Studying books at home mirrors the pulpit and guards against verse pulling.",
+        text: "The Reformers pushed the church back toward reading texts in their setting, and expository preaching, working through a book sermon by sermon, grew out of that recovery. Doing the same thing at your kitchen table follows the pattern of the pulpit and protects you from yanking single verses out of place.",
       },
       {
         type: "h2",
-        text: "Five steps per book",
+        text: "Five steps for any book",
       },
       {
         type: "ul",
         items: [
-          "Read the whole book once quickly for storyline.",
-          "Research author, audience, and date (study Bible intro).",
-          "Make a chapter outline in your own words.",
-          "Trace key words (e.g., covenant, flesh, Spirit).",
-          "Ask how the book points to Christ and shapes obedience.",
+          "Get the storyline first: read the entire book in one quick pass.",
+          "Look up who wrote it, who received it, and when (a study Bible introduction is enough).",
+          "Write your own outline, one line per chapter.",
+          "Follow the key terms the author keeps returning to, such as covenant, flesh, or Spirit.",
+          "Ask how the book leads you to Christ and what obedience it calls for.",
         ],
       },
       {
         type: "h3",
-        text: "Genre awareness",
+        text: "Know the genre",
       },
       {
         type: "p",
-        text: "Law, narrative, poetry, prophecy, Gospel, epistle, and apocalypse each follow different rules. Ask what kind of book you hold before asking what one verse demands.",
+        text: "A psalm is not read like a legal code, and an apocalypse is not read like a letter. Narrative, law, poetry, prophecy, Gospel, epistle, and apocalyptic writing each work by their own conventions, so settle what sort of book you are holding before you press any one verse for meaning.",
       },
       {
         type: "h2",
-        text: "Sample: studying Philippians",
+        text: "Worked example: Philippians",
       },
       {
         type: "p",
-        text: "Trace joy and partnership vocabulary. Note Paul in prison yet rejoicing. See Christ's humiliation in chapter 2 as the model for unity. Application flows from Christ's example, not guilt alone.",
+        text: "Paul writes from prison, yet the letter keeps sounding notes of joy, so mark every use of joy and of partnership in the gospel. In chapter 2, notice how the self-humbling of Christ becomes the pattern for a united church. The obedience Paul asks for grows out of Christ’s example and grace, not out of guilt alone.",
       },
       {
         type: "h2",
-        text: "Christ in the Old Testament",
+        text: "Finding Christ in Old Testament books",
       },
       {
         type: "p",
-        text: "Jesus opened the Scriptures on the Emmaus road (Luke 24:27). Ask how each Old Testament book advances promise toward Messiah without forcing allegory on every detail.",
+        text: "On the road to Emmaus, Jesus explained to two disciples how all the Scriptures spoke of Him (Luke 24:27). As you work through an Old Testament book, ask how it moves God’s promise forward toward the Messiah, but resist turning every small detail into an allegory.",
       },
       {
         type: "h2",
-        text: "Group book studies",
+        text: "Studying a book as a group",
       },
       {
         type: "ul",
         items: [
-          "Assign one chapter per week with homework questions.",
-          "Rotate facilitators to build teaching gifts.",
-          "Pray for non-Christians visiting the group.",
+          "Cover a chapter a week and send home a few questions to prepare.",
+          "Let different members lead so teaching gifts can develop.",
+          "Pray specifically for any unbelieving friends who visit.",
         ],
       },
       {
         type: "h2",
-        text: "Tools",
+        text: "Helpful tools",
       },
       {
         type: "ul",
         items: [
-          "Protestant Guide reader for quick re-reads.",
-          "Cross-reference column in your Bible.",
-          "One themed study Bible (Reformation Study Bible, ESV Study Bible, etc.).",
+          "The Protestant Guide reader for fast re-reading of whole chapters.",
+          "The cross-references printed in your Bible’s margin or center column.",
+          "A single good study Bible, such as the ESV Study Bible or the Reformation Study Bible.",
         ],
       },
       {
         type: "h2",
-        text: "When you disagree with others",
+        text: "Handling disagreement",
       },
       {
         type: "p",
-        text: "Charitable debate sharpens thinking. Hold convictions on clear gospel doctrine; show patience on secondary issues where Protestants differ.",
+        text: "Friendly argument over a text often makes everyone read more carefully. Stand firm where the gospel itself is plainly at stake, and be patient on the secondary matters on which faithful Protestants have long landed in different places.",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "chapter-by-chapter-bible-study-method",
-    title: "Chapter-by-Chapter Bible Study Method",
+    title: "Chapter-by-Chapter Bible Study Method (OIA Explained)",
     description:
-      "Observation, interpretation, application (OIA) for one chapter a day—ideal for small groups and solo readers. Read free on Protestant Guide.",
-    keywords: "chapter by chapter Bible study, OIA Bible study method, Protestant study guide",
+      "Study one Bible chapter a day with observation, interpretation, and application (OIA). A simple method for personal devotions or small groups.",
+    keywords: "chapter by chapter Bible study, observation interpretation application method, daily chapter Bible study for small groups",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 17,
     faq: [
       {
-        q: "What is the OIA method?",
-        a: "Observation (what the text says), Interpretation (what it meant then), Application (how the gospel empowers today's obedience).",
+        q: "What does OIA stand for in Bible study?",
+        a: "Three steps in order: Observation asks what the passage actually says; Interpretation asks what it meant to its first readers; Application asks how the gospel equips you to obey it today.",
       },
       {
-        q: "Can I study half a chapter?",
-        a: "Yes when chapters are long (Psalm 119, Romans 8). Honor natural paragraphs over arbitrary cuts.",
+        q: "Is it okay to study only part of a chapter?",
+        a: "Yes, especially in very long chapters like Psalm 119 or Romans 8. Break at the natural paragraph divisions of the text rather than at random stopping points.",
       },
       {
-        q: "How is OIA Protestant?",
-        a: "It privileges grammatical-historical reading and lay accessibility, hallmarks of Reformation Bible study.",
+        q: "What makes the OIA method Protestant?",
+        a: "It reads the Bible according to its grammar and history and assumes ordinary believers can understand it, two convictions that marked Bible study after the Reformation.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Psalm 119 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+119&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Romans 1 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Romans+1&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Romans 8 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Romans+8&version=WEB",
+      },
+      {
+        label: "Augustine, On Christian Doctrine — CCEL",
+        url: "https://ccel.org/ccel/augustine/doctrine",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Chapter studies slow the heart. Use Protestant Guide's reader, highlight repeated phrases, and write one application before closing the tab.",
+        text: "Spending a whole session on one chapter forces you to slow down. Open the chapter in the Protestant Guide reader, mark any phrase that keeps coming back, and do not close it until you have written down one concrete step of obedience.",
       },
       {
         type: "h2",
-        text: "Observation: see what is there",
+        text: "Observation: notice what is actually written",
       },
       {
         type: "ul",
         items: [
-          "Who speaks, to whom, and when?",
-          "Repeated words and contrasts.",
-          "Therefores, buts, and therefore chains.",
-          "Quotes from earlier Scripture.",
+          "Identify the speaker, the audience, and the setting in time.",
+          "Spot words that repeat and ideas set in contrast.",
+          "Watch the connectors: “therefore,” “but,” and chains of reasoning.",
+          "Note any place the chapter quotes or echoes older Scripture.",
         ],
       },
       {
         type: "h2",
-        text: "Interpretation: hear in context",
+        text: "Interpretation: understand it in its setting",
       },
       {
         type: "p",
-        text: "Ask what the original audience would have understood before importing modern debates. Use clearer passages to explain harder ones (Scripture interprets Scripture).",
+        text: "Before bringing today’s controversies to the text, ask how its first hearers would have taken it. Where a passage is difficult, let plainer passages on the same subject explain it, since Scripture is its own best interpreter.",
       },
       {
         type: "h2",
-        text: "Application: gospel-powered change",
+        text: "Application: change that flows from the gospel",
       },
       {
         type: "p",
-        text: "Application is not \"try harder\" but \"believe Christ and walk by the Spirit.\" Imperatives rest on indicatives—who God is and what He has done in Jesus.",
+        text: "Good application rarely sounds like “do better.” It sounds like “trust Christ and keep in step with the Spirit.” Every command in Scripture stands on a statement of fact about who God is and what He has already accomplished in Jesus.",
       },
       {
         type: "h2",
-        text: "OIA in practice",
+        text: "The three steps at a glance",
       },
       {
         type: "ul",
         items: [
-          "Observe: who, what, when, contrasts, therefores.",
-          "Interpret: what did it mean then, in the book's argument?",
-          "Apply: how does the gospel empower today's step?",
+          "Observe: speakers, events, timing, contrasts, and every “therefore.”",
+          "Interpret: what did this mean originally, within the flow of the book?",
+          "Apply: what next step does the good news make possible today?",
         ],
       },
       {
@@ -186,437 +222,498 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Observe: gospel, power, righteousness, faith. Interpret: Paul defines his mission before arguing about sin. Apply: stop hiding the gospel out of shame; boast in Christ this week.",
+        text: "Observation turns up four key words: gospel, power, righteousness, and faith. Interpretation shows Paul stating his mission up front, before he builds his case about sin. Application might be this: drop the embarrassment that keeps you quiet about the gospel, and speak gladly of Christ to someone this week.",
       },
       {
         type: "h2",
-        text: "Marking your Bible",
+        text: "Marking up your Bible",
       },
       {
         type: "p",
-        text: "Color-code observations if helpful. Puritans marked margins extensively. Digital highlighters work too—export notes monthly.",
+        text: "If colors help you see patterns, use them. The Puritans filled their margins with notes, and digital highlighting serves the same purpose today, as long as you export or back up your notes about once a month.",
       },
       {
         type: "h2",
-        text: "Small group format",
+        text: "Using OIA in a small group",
       },
       {
         type: "ul",
         items: [
-          "Share one observation each to avoid one dominate teacher.",
-          "Ask what puzzled members—research together.",
-          "Close in prayer tied to application.",
+          "Ask everyone to share one observation so no single voice takes over.",
+          "Collect the questions that puzzled people and look into them together.",
+          "End by praying about the application you identified.",
         ],
       },
       {
         type: "h2",
-        text: "Pitfalls to avoid",
+        text: "Common mistakes",
       },
       {
         type: "p",
-        text: "Skipping observation breeds eisegesis—reading ideas into the text. Rushing application without interpretation turns Bible study into self-help.",
+        text: "If you skip observation, you will end up reading your own ideas into the passage, which is called eisegesis. If you jump to application without interpreting, Bible study slides into self-improvement advice with verses attached.",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "major-bible-characters-study-guide",
-    title: "Major Bible Characters: Study Guide",
+    title: "Major Bible Characters Study Guide: Faith and Failure",
     description:
-      "Abraham, Moses, David, Esther, Paul, Mary, Peter—faith, failure, and pointing to Christ across Scripture. Read free on Protestant Guide.",
-    keywords: "Bible character study, famous Bible characters Protestant, biography Bible study",
+      "Study Abraham, Moses, David, Esther, Mary, Peter, and Paul: their faith, their sins, and how each life points to Jesus. A free character study guide.",
+    keywords: "Bible character study, studying people in the Bible, Old and New Testament figures study guide",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 20,
     faq: [
       {
-        q: "Are Bible characters examples to imitate?",
-        a: "They are both examples and warnings, always read in light of Christ who perfectly obeyed.",
+        q: "Should we imitate the people of the Bible?",
+        a: "Sometimes, and sometimes we should be warned by them. Their lives teach both lessons, and each one is best read alongside Jesus, the only person who obeyed God completely.",
       },
       {
-        q: "Should we study Mary?",
-        a: "Protestants honor Mary as Christ's mother and faithful servant (Luke 1:38) without doctrines of co-mediatrix; her Magnificat is rich devotional material.",
+        q: "Do Protestants study Mary?",
+        a: "Yes. Protestants honor Mary as the mother of Jesus and a model of faithful surrender (Luke 1:38), and her song, the Magnificat, is rich for devotion. They do not, however, accept teachings that make her a co-mediatrix alongside Christ.",
       },
       {
-        q: "How do I avoid hero worship?",
-        a: "Note each character's sins and limits. Only Jesus is without sin.",
+        q: "How can a character study avoid turning people into heroes?",
+        a: "Write down each figure’s failures and limitations as carefully as their strengths. Jesus alone is sinless.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Genesis 12 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Genesis+12&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Hebrews 11 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Hebrews+11&version=WEB",
+      },
+      {
+        label: "Bible Gateway — John 21 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=John+21&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Character studies are not hero worship. They display God's patience with sinners who become examples for believers.",
+        text: "Studying the people of Scripture is not about building a gallery of heroes. Their stories mainly show how patient God is with flawed men and women, and how He turns them into examples for the rest of His people.",
       },
       {
         type: "h2",
-        text: "Redemptive history lens",
+        text: "Reading lives through redemptive history",
       },
       {
         type: "p",
-        text: "Characters fit God's promise to Abraham: blessing to nations through his offspring. Each story advances that line toward Jesus.",
+        text: "God promised Abraham that through his offspring all nations would be blessed, and the biblical figures belong to the unfolding of that promise. Each life moves the line one step closer to Jesus.",
       },
       {
         type: "h2",
-        text: "Characters to study together",
+        text: "Figures worth studying side by side",
       },
       {
         type: "ul",
         items: [
-          "Abraham — faith and failed shortcuts (Genesis 12–22)",
-          "Moses — prophet, lawgiver, meek leader (Exodus–Deuteronomy)",
-          "David — man after God's heart, yet repentant adulterer",
-          "Esther — courage for such a time",
-          "Paul — from persecutor to apostle",
-          "Mary — humility and prophecy in Luke 1–2",
-          "Peter — confession and restoration",
+          "Abraham — trusting God, yet trying shortcuts (Genesis 12–22)",
+          "Moses — prophet, giver of the law, and humble leader (Exodus–Deuteronomy)",
+          "David — a man after God’s heart who also committed adultery and repented",
+          "Esther — brave in the moment she was placed for",
+          "Paul — a persecutor turned apostle",
+          "Mary — humble faith and prophetic song in Luke 1–2",
+          "Peter — bold confession, denial, and restoration",
         ],
       },
       {
         type: "h2",
-        text: "Questions for any character",
+        text: "Questions to ask of any biblical figure",
       },
       {
         type: "ul",
         items: [
-          "How does this person's story fit the promise to Abraham?",
-          "Where do you see Christ or need for Christ?",
-          "What virtue and what warning do you carry away?",
-          "How does the New Testament interpret this life?",
+          "Where does this life fit in God’s promise to Abraham?",
+          "Where does Christ appear, or where does the need for Him show?",
+          "What strength should I copy, and what warning should I heed?",
+          "How do New Testament writers read this person’s story?",
         ],
       },
       {
         type: "h3",
-        text: "Women in the narrative",
+        text: "The women of Scripture",
       },
       {
         type: "p",
-        text: "Sarah, Rahab, Ruth, Hannah, and Priscilla show faith across eras. Study them with equal care; the priesthood of all believers includes women's decisive witnesses.",
+        text: "Sarah, Rahab, Ruth, Hannah, and Priscilla display faith in very different periods. Give them the same attention you give the men; the priesthood of all believers has always included women whose witness changed the story.",
       },
       {
         type: "h2",
-        text: "Method week by week",
+        text: "A four-week rhythm",
       },
       {
         type: "p",
-        text: "Week one read chronologically. Week two map strengths and sins. Week three find New Testament references. Week four apply to your church vocation.",
+        text: "In the first week, read the person’s story in order, using the [observe–interpret–apply method](/bible-study/chapter-by-chapter-bible-study-method). In the second, list what they did well and where they sinned. In the third, track down every New Testament reference to them. In the fourth, ask what their life teaches about your own calling in the church.",
       },
       {
         type: "h2",
-        text: "Creative responses",
+        text: "Hands-on ways to respond",
       },
       {
         type: "ul",
         items: [
-          "Draw a timeline on one page.",
-          "Act a short scene with children.",
-          "Write a prayer in the character's situation.",
+          "Sketch the person’s life as a one-page timeline.",
+          "Act out a brief scene with your kids.",
+          "Write a prayer as if you stood where that person stood.",
         ],
       },
       {
         type: "h2",
-        text: "Comparing Catholic and Protestant reading",
+        text: "Catholic and Protestant approaches",
       },
       {
         type: "p",
-        text: "Catholic tradition may highlight saints' intercession; Protestant study emphasizes their God-dependent faith narrated to instruct one church under Christ alone.",
+        text: "Catholic devotion often stresses the intercession of the saints, one of the [key Protestant–Catholic differences](/protestantism/protestant-vs-catholic-key-differences). Protestant study instead focuses on how these believers depended on God, their stories recorded to teach the one church that rests on [Christ alone](/protestantism/five-solas-explained).",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "how-to-study-a-bible-passage",
-    title: "How to Study a Single Bible Passage",
+    title: "How to Study a Bible Passage in Context",
     description:
-      "Dig into one paragraph: context, structure, cross-references, and gospel application without misusing verses. Read free on Protestant Guide.",
-    keywords: "how to study a Bible passage, verse in context Protestant, expository study",
+      "Work through one paragraph of Scripture: surrounding context, structure, cross-references, and gospel application, without twisting verses.",
+    keywords: "how to study a Bible passage, reading Bible verses in context, expository passage study method",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 16,
     faq: [
       {
-        q: "How long should passage study take?",
-        a: "Thirty minutes for a paragraph is reasonable; dense passages may take multiple sessions.",
+        q: "How much time does a passage study need?",
+        a: "Around half an hour is a sensible amount for one paragraph. Packed passages may need two or three sittings.",
       },
       {
-        q: "What is the difference between proof-texting and study?",
-        a: "Proof-texting lifts verses to win arguments; study asks the author's flow and the Bible's unified witness.",
+        q: "How is proof-texting different from real study?",
+        a: "Proof-texting grabs a verse to win a debate. Real study follows the author’s line of thought and listens to what the whole Bible says on the matter.",
       },
       {
-        q: "Can I use Greek or Hebrew tools?",
-        a: "Interlinears and lexicons help, but English readers can study deeply with context and cross-references alone.",
+        q: "Should I use Greek and Hebrew resources?",
+        a: "Lexicons and interlinears can add insight, but a reader who knows only English can still study very deeply using context and cross-references.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Deuteronomy 6 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Deuteronomy+6&version=WEB",
+      },
+      {
+        label: "Augustine, On Christian Doctrine — CCEL",
+        url: "https://ccel.org/ccel/augustine/doctrine",
+      },
+      {
+        label: "Westminster Confession of Faith 1.9 (Scripture interprets Scripture) — OPC",
+        url: "https://www.opc.org/wcf.html",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Memes misuse Scripture because context is missing. Passage study asks what comes before and after, what genre rules apply, and how the whole Bible interprets the part.",
+        text: "Most misuses of Scripture, from social media graphics to sloppy sermons, happen because the surrounding text has been cut away. Studying a passage means asking what comes before it and after it, what kind of writing it is, and how the rest of the Bible sheds light on it.",
       },
       {
         type: "h2",
-        text: "Start with big picture",
+        text: "Begin with the wide view",
       },
       {
         type: "p",
-        text: "Identify the book's purpose, the chapter's role, and the paragraph's main verb. A single verse rarely carries the author's full intent alone.",
+        text: "Work out why the book was written, what this chapter contributes, and what the main action of the paragraph is. On its own, a single verse seldom expresses everything the author intended.",
       },
       {
         type: "h2",
-        text: "Checklist",
+        text: "Passage checklist",
       },
       {
         type: "ul",
         items: [
-          "Read paragraph before and after.",
-          "Define unfamiliar words.",
-          "Find parallel passages.",
-          "Summarize in one sentence.",
-          "Preach the gospel to yourself from the text.",
+          "Read the paragraphs on either side.",
+          "Look up any word you cannot define.",
+          "Locate parallel texts elsewhere in Scripture.",
+          "State the main point in a single sentence.",
+          "Let the passage remind you of the gospel.",
         ],
       },
       {
         type: "h2",
-        text: "Structure and logic",
+        text: "Following the argument",
       },
       {
         type: "p",
-        text: "Look for if-then, because, and therefore. Paul's letters often argue in tight chains; Jesus' parables hinge on one surprising turn.",
+        text: "Underline every “because,” “if… then,” and “therefore.” Paul tends to reason in tightly linked steps, while a parable of Jesus usually turns on a single unexpected twist.",
       },
       {
         type: "h3",
-        text: "Literary context within Scripture",
+        text: "Context inside the Bible itself",
       },
       {
         type: "p",
-        text: "When Jesus quotes Deuteronomy in temptation, the full chapter of Deuteronomy 6–8 informs His obedience. Follow citations to their source.",
+        text: "When Jesus answers the tempter with lines from Deuteronomy, the surrounding chapters, Deuteronomy 6–8, help explain the obedience He is showing. Whenever a passage quotes another, go back and read the original setting.",
       },
       {
         type: "h2",
-        text: "Application with humility",
+        text: "Applying with care",
       },
       {
         type: "p",
-        text: "Some texts apply directly (love neighbor); others describe unique events (Jericho march). Ask whether you are reading command, promise, history, or vision.",
+        text: "Some passages speak to every believer directly, like the call to love your neighbor. Others record one-time events, like the march around Jericho. Decide whether you are reading a command, a promise, a historical report, or a vision before deciding what it asks of you.",
       },
       {
         type: "h2",
-        text: "Group discussion tips",
+        text: "Leading a group through a passage",
       },
       {
         type: "ul",
         items: [
-          "Read the passage aloud twice.",
-          "Silence for observation before interpretation.",
-          "Assign one member to summarize consensus.",
+          "Have the text read aloud two times.",
+          "Give quiet time to observe before anyone interprets.",
+          "Ask one person to sum up where the group agrees.",
         ],
       },
       {
         type: "h2",
-        text: "Digital study habits",
+        text: "Studying on screens",
       },
       {
         type: "p",
-        text: "Copying verses into notes apps is fine; link back to chapter context weekly so fragments reunite with their home.",
+        text: "Saving verses in a notes app is perfectly fine. Just make a weekly habit of returning to the full chapter, so isolated snippets are read again in the place they came from.",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "topical-bible-study-themes",
-    title: "Topical Bible Study Themes",
+    title: "Topical Bible Study Themes: How to Trace a Subject",
     description:
-      "Trace prayer, justice, money, holiness, and the Spirit across the Protestant canon with discipline. Read free on Protestant Guide.",
-    keywords: "topical Bible study, Bible themes list Protestant, thematic Scripture study",
+      "Follow prayer, money, justice, holiness, and the Holy Spirit through the whole Protestant canon, reading every verse in its context. A free guide.",
+    keywords: "topical Bible study, Bible study themes for groups, tracing a theme through Scripture",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 18,
     faq: [
       {
-        q: "Is topical study less faithful than book study?",
-        a: "It is useful when Scripture collects the texts and you read each in context. Alone it risks imbalance; pair it with whole-book reading.",
+        q: "Is a topical study less reliable than studying a book?",
+        a: "Not when each passage is read in its own setting and Scripture is allowed to gather its own witnesses. Used by itself it can tilt your understanding, so combine it with reading entire books.",
       },
       {
-        q: "Where do I find verse lists?",
-        a: "Nave's Topical Bible and concordances help start lists; verify each verse in context before teaching others.",
+        q: "Where can I find lists of verses on a topic?",
+        a: "A concordance or Nave’s Topical Bible gives you a starting list. Check each verse in its context before you teach from it.",
       },
       {
-        q: "What themes best suit new believers?",
-        a: "Salvation, prayer, church, and Holy Spirit themes ground discipleship before niche debates.",
+        q: "What topics are best for new Christians?",
+        a: "Start with foundational subjects such as salvation, prayer, the church, and the Holy Spirit before moving on to narrower debates.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Micah 6 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Micah+6&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Leviticus 19 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Leviticus+19&version=WEB",
+      },
+      {
+        label: "Bible Gateway — 1 Peter 1 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=1+Peter+1&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Matthew 28 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Matthew+28&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Topical studies are powerful when Scripture interprets Scripture. Start with a clear question, gather texts in canonical order, and let clearer passages guide obscure ones.",
+        text: "A topical study can be one of the richest ways to read the Bible, provided Scripture is allowed to explain itself. Begin with one clear question, collect the relevant passages in the order they appear in the canon, and let the plainer texts shed light on the harder ones.",
       },
       {
         type: "h2",
-        text: "Protestant caution",
+        text: "A word of Protestant caution",
       },
       {
         type: "p",
-        text: "Reformers worried about doctrines built on a few verses. Topical studies should thicken, not replace, systematic reading of whole books and catechisms.",
+        text: "The Reformers were wary of teachings propped up by a handful of isolated verses. A topical series should deepen your regular reading of whole books and your catechism, never stand in for them.",
       },
       {
         type: "h2",
-        text: "Sample themes",
+        text: "Themes to try",
       },
       {
         type: "ul",
         items: [
           "Prayer in the Psalms and Gospels",
           "Money and contentment (Proverbs, Luke, 1 Timothy)",
-          "Holiness and Spirit (Leviticus 19, Romans 8, 1 Peter 1)",
+          "Holiness and the Spirit (Leviticus 19, Romans 8, 1 Peter 1)",
           "Justice and mercy (Amos, James, Micah 6:8)",
-          "Mission and nations (Psalm 67, Matthew 28, Acts)",
+          "Mission to the nations (Psalm 67, Matthew 28, Acts)",
         ],
       },
       {
         type: "h2",
-        text: "Build a theme over four weeks",
+        text: "A four-week plan for one theme",
       },
       {
         type: "p",
-        text: "Week one: Old Testament foundations. Week two: Gospels. Week three: Epistles. Week four: synthesis and church application.",
+        text: "Spend the first week laying Old Testament groundwork and the second in the Gospels. Give the third week to the letters of the New Testament, and use the fourth to pull everything together and ask what it means for your congregation.",
       },
       {
         type: "h3",
-        text: "Writing a theme paper",
+        text: "Writing up what you found",
       },
       {
         type: "p",
-        text: "Summarize each text in one line, then write two pages on what the whole Bible says. Share with your elder or small group for feedback.",
+        text: "Write a one-line summary for every passage, then draft about two pages on the Bible’s overall teaching. Ask an elder or your small group to read it and push back where needed.",
       },
       {
         type: "h2",
-        text: "Justice theme example",
+        text: "Example: the theme of justice",
       },
       {
         type: "p",
-        text: "Micah demands justice, mercy, and humility. Amos confronts oppression. James links faith to care for widows. Jesus announces good news to the poor. Application may involve local generosity and advocacy without partisan sloganeering.",
+        text: "Amos rebukes those who crush the poor, and Micah calls for justice, kindness, and a humble walk with God. Jesus proclaims good news to the poor, and James ties genuine faith to caring for widows. Putting this into practice may mean generosity and advocacy in your own town, without reducing it to party-political slogans.",
       },
       {
         type: "h2",
-        text: "Avoid thematic errors",
+        text: "Pitfalls in topical study",
       },
       {
         type: "ul",
         items: [
-          "Ignoring progressive revelation.",
-          "Flattening Old and New covenant distinctions.",
-          "Proof-texting for pre-set opinions.",
+          "Forgetting that revelation unfolds progressively.",
+          "Blurring the differences between old and new covenants.",
+          "Hunting for verses to back an opinion you already hold.",
         ],
       },
       {
         type: "h2",
-        text: "Teach others responsibly",
+        text: "Teaching a topic responsibly",
       },
       {
         type: "p",
-        text: "Sunday school topical series should list passages on handouts so members verify context. Transparency builds trust in Sola Scriptura.",
+        text: "When you lead a topical Sunday school series, print every passage reference on the handout so people can check the context for themselves. That openness builds confidence that the teaching truly rests on Scripture alone.",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "book-of-john-study-guide",
-    title: "Gospel of John Study Guide",
+    title: "Gospel of John Study Guide: Signs, Outline, Questions",
     description:
-      "Key themes, outline, and discussion questions for the Gospel of John—ideal for small groups and new believers. Read free on Protestant Guide.",
-    keywords: "Gospel of John study guide, John Bible study, I am statements John",
+      "An outline of the Gospel of John with its seven signs, the “I am” sayings, and discussion questions for small groups and new Christians.",
+    keywords: "Gospel of John study guide, John small group Bible study, seven signs and I am sayings in John",
     published: "2026-02-02",
     updated: "2026-11-09",
     readMinutes: 19,
     faq: [
       {
-        q: "How is John different from the Synoptic Gospels?",
-        a: "John emphasizes signs, \"I am\" sayings, and lengthy teaching discourses, with a high Christology from the opening Logos hymn.",
+        q: "How does John differ from Matthew, Mark, and Luke?",
+        a: "John is built around signs, Jesus’ “I am” statements, and long teaching sections, and from its opening hymn to the Word it presents a strikingly high view of who Jesus is.",
       },
       {
-        q: "Is John historical?",
-        a: "Protestant scholars affirm historicity of Jesus' life and signs while appreciating John's theological arrangement.",
+        q: "Is the Gospel of John historically reliable?",
+        a: "Protestant scholars hold that John records real events and genuine signs from Jesus’ life, while recognizing that John arranges his material with clear theological purpose.",
       },
       {
-        q: "What is the best pace for a group?",
-        a: "One to two chapters per week allows discussion of signs and responses of belief or rejection.",
+        q: "How fast should a small group move through John?",
+        a: "A pace of one or two chapters a week leaves room to discuss each sign and the way people respond, whether by believing or turning away.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — John 1 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=John+1&version=WEB",
+      },
+      {
+        label: "Bible Gateway — John 20 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=John+20&version=WEB",
+      },
+      {
+        label: "Matthew Henry, Commentary on John 1 — CCEL",
+        url: "https://ccel.org/ccel/henry/mhc5.John.i.html",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "John wrote so readers would believe Jesus is the Christ, the Son of God, and have life in His name (John 20:31). Watch for seven signs and seven \"I am\" statements that reveal His deity.",
+        text: "John tells us exactly why he wrote: so that readers would believe that Jesus is the Christ, the Son of God, and by believing have life in His name (John 20:31). Along the way, keep an eye out for the signs and the seven “I am” sayings that reveal who Jesus truly is.",
       },
       {
         type: "h2",
-        text: "Purpose statement drives study",
+        text: "Let the purpose statement guide you",
       },
       {
         type: "p",
-        text: "Every chapter serves evangelistic and discipleship aims. Ask who believes, who rejects, and what \"life\" Jesus gives.",
+        text: "Each chapter serves both to win unbelievers and to build up disciples. As you read, note who comes to faith, who refuses, and what kind of “life” Jesus offers.",
       },
       {
         type: "h2",
-        text: "Suggested outline",
+        text: "Outline of John",
       },
       {
         type: "ul",
         items: [
-          "Chapters 1–4: Revelation to the world (signs begin)",
-          "Chapters 5–12: Conflict with unbelief",
-          "Chapters 13–17: Farewell discourse and prayer",
-          "Chapters 18–21: Passion and resurrection",
+          "Chapters 1–4: Jesus revealed to the world as the signs begin",
+          "Chapters 5–12: Growing conflict with unbelief",
+          "Chapters 13–17: The farewell teaching and Jesus’ prayer",
+          "Chapters 18–21: Arrest, crucifixion, and resurrection",
         ],
       },
       {
         type: "h2",
-        text: "Seven signs",
+        text: "The seven signs",
       },
       {
         type: "ul",
         items: [
-          "Water to wine (ch. 2)",
-          "Official's son healed (ch. 4)",
-          "Pool of Bethesda (ch. 5)",
-          "Feeding five thousand, walking on water (ch. 6)",
-          "Blind man (ch. 9)",
-          "Lazarus raised (ch. 11)",
+          "Turning water into wine (ch. 2)",
+          "Healing the official’s son (ch. 4)",
+          "Healing the man at the pool of Bethesda (ch. 5)",
+          "Feeding the five thousand (ch. 6)",
+          "Walking on the water (ch. 6)",
+          "Giving sight to the man born blind (ch. 9)",
+          "Raising Lazarus (ch. 11)",
         ],
       },
       {
         type: "h3",
-        text: "Seven \"I am\" sayings",
+        text: "The seven “I am” sayings",
       },
       {
         type: "p",
-        text: "Bread, Light, Door, Good Shepherd, Resurrection, Way-Truth-Life, True Vine—each ties to Old Testament imagery and Jesus' unique authority.",
+        text: "Jesus calls Himself the Bread of Life, the Light of the World, the Door, the Good Shepherd, the Resurrection and the Life, the Way, the Truth, and the Life, and the True Vine. Each image draws on Old Testament language and claims an authority that belongs to Him alone.",
       },
       {
         type: "h2",
-        text: "Discussion questions per section",
+        text: "Questions for each section",
       },
       {
         type: "ul",
         items: [
-          "Who witnesses to Jesus in this passage?",
-          "What misunderstanding do characters display?",
-          "How does belief or rejection appear?",
-          "Where does Moses, Isaiah, or festival background appear?",
+          "Who testifies about Jesus here?",
+          "What do people in the scene misunderstand?",
+          "Where do you see belief, and where rejection?",
+          "Does the passage draw on Moses, Isaiah, or one of Israel’s feasts?",
         ],
       },
       {
         type: "h2",
-        text: "John and Reformation themes",
+        text: "John and the Reformation",
       },
       {
         type: "p",
-        text: "Luther loved John's gospel for grace and Spirit. Justification by faith echoes in believing Jesus receives eternal life now (John 5:24).",
+        text: "Luther treasured this Gospel for its emphasis on grace and the Spirit. The doctrine of justification by faith rings through John 5:24, where whoever believes already has eternal life.",
       },
       {
         type: "h2",
-        text: "Application for today",
+        text: "Putting John to work today",
       },
       {
         type: "p",
-        text: "Invite skeptics to study John 1–4. Challenge mature believers with John 13–17 on love and unity. Mission flows from \"as the Father sent me, so I send you\" (John 20:21).",
+        text: "Chapters 1–4 make a natural study to share with skeptical friends, while chapters 13–17 stretch mature believers on love and unity. The church’s mission grows out of Jesus’ words, “as the Father sent me, so I send you” (John 20:21).",
       },
       {
         type: "h2",
@@ -624,207 +721,239 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Americans search \"gospel of john study guide\" for evangelism and new believers. Month one: chapters 1–7 (signs). Month two: 8–12 (conflict). Month three: 13–21 (passion and commission). Read each chapter on Protestant Guide before group discussion.",
+        text: "Plenty of readers look up a “gospel of john study guide” when they want to share their faith or disciple a new believer. Here is a three-month pace: spend the first month on chapters 1–7 and the signs, the second on chapters 8–12 and the mounting conflict, and the third on chapters 13–21, from the passion to the final commission. Have everyone read the chapter on Protestant Guide before the group meets.",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "what-is-sola-scriptura",
-    title: "What Is Sola Scriptura? Scripture Alone Explained",
+    title: "What Is Sola Scriptura? The Bible’s Supreme Authority",
     description:
-      "A Protestant Bible study on why Scripture is the supreme authority for faith and practice—and how tradition and reason serve it.",
+      "Sola Scriptura explained: why Protestants hold the Bible as the final authority for faith and life, and how creeds, tradition, and reason serve under it.",
     keywords:
-      "Sola Scriptura definition, Scripture alone Protestant, Bible supreme authority Trent",
+      "Sola Scriptura definition, Scripture alone meaning, Reformation doctrine of biblical authority",
     published: "2026-02-05",
     updated: "2026-11-09",
     readMinutes: 20,
     faq: [
       {
-        q: "Does Sola Scriptura reject church tradition?",
-        a: "No. It rejects traditions that contradict or eclipse Scripture, while welcoming historic creeds and councils that submit to the Bible.",
+        q: "Does Sola Scriptura mean throwing out church tradition?",
+        a: "No. What it rejects are traditions that override or contradict the Bible. Historic creeds and councils are gladly received to the extent that they agree with Scripture.",
       },
       {
-        q: "How is this different from solo Scriptura?",
-        a: "Solo Scriptura ignores the church; Sola Scriptura honors teachers, confessions, and consensus when normed by God's Word.",
+        q: "What is the difference between Sola Scriptura and “solo” Scriptura?",
+        a: "“Solo” Scriptura is a lone reader dismissing the church altogether. Sola Scriptura values pastors, confessions, and the church’s shared wisdom, while measuring all of them by God’s Word.",
       },
       {
-        q: "What do Catholics say about authority?",
-        a: "Roman Catholic teaching places Scripture and Tradition in one deposit interpreted by the Magisterium. Protestants appeal final disputes to Scripture, respecting disagreement charitably.",
+        q: "How does the Catholic view of authority differ?",
+        a: "Roman Catholic teaching holds that Scripture and Tradition form a single deposit of faith, authoritatively interpreted by the Magisterium. Protestants take final disputes to Scripture, and they can disagree with Catholics on this point charitably.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — 2 Timothy 3 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=2+Timothy+3&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Acts 17 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Acts+17&version=WEB",
+      },
+      {
+        label: "Westminster Confession of Faith, chapter 1 (Of the Holy Scripture) — OPC",
+        url: "https://www.opc.org/wcf.html",
+      },
+      {
+        label: "Formula of Concord, Epitome (Scripture as rule and norm) — BookOfConcord.org",
+        url: "https://bookofconcord.org/epitome/",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Sola Scriptura does not reject helpful tradition; it insists that only the Bible is infallible rule for doctrine. All preaching, councils, and conscience are judged by the written Word.",
+        text: "Sola Scriptura is not a rejection of every tradition that helps us. It is the claim that the Bible alone is the infallible rule for what the church teaches, so that sermons, councils, and even our own consciences must all be tested by the written Word.",
       },
       {
         type: "h2",
-        text: "Biblical foundations",
+        text: "Where Scripture teaches it",
       },
       {
         type: "ul",
         items: [
-          "2 Timothy 3:16–17 — Scripture equips for every good work.",
-          "Galatians 1:8 — no other gospel.",
-          "Acts 17:11 — Bereans tested teaching by Scripture.",
-          "Deuteronomy 13 — even signs must match revealed truth.",
-          "Isaiah 8:20 — consult God's law and testimony.",
+          "2 Timothy 3:16–17 — Scripture fully equips God’s people for good works.",
+          "Galatians 1:8 — no other gospel may be accepted, whoever preaches it.",
+          "Acts 17:11 — the Bereans checked even Paul’s teaching against the Scriptures.",
+          "Deuteronomy 13 — miraculous signs must still agree with what God has revealed.",
+          "Isaiah 8:20 — turn to God’s law and testimony.",
         ],
       },
       {
         type: "h2",
-        text: "Reformation context",
+        text: "The Reformation setting",
       },
       {
         type: "p",
-        text: "Luther at Worms placed conscience under Scripture, not councils alone. Tyndale translated so plowboys could know the Bible. The slogan recovered what the early church practiced: apostles' writings as standard.",
+        text: "At the Diet of Worms, Luther insisted that his conscience was bound by Scripture rather than by councils alone. Tyndale translated the Bible so that even a plowboy could know it. The Reformers saw their watchword as a return to the early church’s own practice of treating the apostolic writings as the standard.",
       },
       {
         type: "h2",
-        text: "Role of tradition and reason",
+        text: "What tradition and reason are for",
       },
       {
         type: "p",
-        text: "Creeds summarize Scripture; reason organizes doctrine. Both are servants. When tradition and text appear to clash, Protestants re-examine interpretation before adding new revelation.",
+        text: "Reason helps us arrange doctrine, and the creeds give us faithful summaries of the Bible; both have a serving role. If a tradition seems to conflict with the text, Protestants go back and test their interpretation rather than treat the tradition as further revelation.",
       },
       {
         type: "h3",
-        text: "The Westminster wording",
+        text: "How the Westminster Confession puts it",
       },
       {
         type: "p",
-        text: "The confession says the supreme judge is the Holy Spirit speaking in Scripture. Personal impressions must yield to the text.",
+        text: "According to the Westminster Confession, the supreme judge in religious controversies is the Holy Spirit speaking in Scripture. Feelings and personal impressions, then, must give way to what the text says.",
       },
       {
         type: "h2",
-        text: "Practical habits",
+        text: "Living it out",
       },
       {
         type: "ul",
         items: [
-          "Bring Bible to sermons and check preaching.",
-          "Use confessions as maps, not masters.",
-          "Read broadly across genres yearly.",
+          "Take your Bible to church and test what you hear.",
+          "Treat confessions as reliable maps, not as masters.",
+          "Read across every genre of Scripture each year.",
         ],
       },
       {
         type: "h2",
-        text: "Common misunderstandings",
+        text: "What it does not mean",
       },
       {
         type: "p",
-        text: "Sola Scriptura is not anti-intellectual nor anti-church. It opposes binding conscience with commands God did not speak. It empowers every believer to hear God in the vernacular.",
+        text: "This doctrine is neither hostile to scholarship nor opposed to the church. Its target is the binding of consciences with rules God never gave, and it frees every believer to hear God speak in their own language.",
       },
       {
         type: "h2",
-        text: "Study assignment",
+        text: "Assignment for this week",
       },
       {
         type: "p",
-        text: "Read Acts 17:1–15 and Matthew 15:1–9. Journal how Jesus and Paul critique tradition that nullifies God's Word. Pray for humility to reform when Scripture convicts us.",
+        text: "Read Matthew 15:1–9 and Acts 17:1–15. In a journal, note how Jesus and Paul challenge traditions that cancel out God’s Word, then ask God for the humility to change wherever Scripture exposes us.",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "fruit-of-the-spirit-study",
-    title: "Fruit of the Spirit Bible Study (Galatians 5)",
+    title: "Fruit of the Spirit Bible Study (Galatians 5:22–23)",
     description:
-      "A topical study on love, joy, peace, and the other fruit produced by the Holy Spirit in believers. Read free on Protestant Guide.",
-    keywords: "fruit of the Spirit study, Galatians 5 Bible study, Holy Spirit fruit",
+      "A nine-week study of love, joy, peace, patience, and the rest of the fruit the Holy Spirit grows in Christians, from Galatians 5. Free on Protestant Guide.",
+    keywords: "fruit of the Spirit study, Galatians 5 small group study, nine fruits of the Holy Spirit",
     published: "2026-02-07",
     updated: "2026-11-09",
     readMinutes: 18,
     faq: [
       {
-        q: "Are the fruit works we manufacture?",
-        a: "No. Paul contrasts fleshly works with fruit the Spirit grows as believers abide in Christ and walk by the Spirit (Galatians 5:16–25).",
+        q: "Do we produce the fruit of the Spirit by our own effort?",
+        a: "No. Paul sets the fruit the Spirit grows over against the works of the flesh. The fruit appears as believers remain in Christ and walk by the Spirit (Galatians 5:16–25).",
       },
       {
-        q: "How long should each fruit take in study?",
-        a: "One week per fruit allows definitions, Gospel examples in Christ, and personal prayer.",
+        q: "How much time should I spend on each fruit?",
+        a: "A week for each one works well, giving time to define it from Scripture, see it in Christ’s life in the Gospels, and pray about it personally.",
       },
       {
-        q: "Do Protestants agree on Spirit baptism?",
-        a: "Views differ between cessationists and charismatics, but all affirm the Spirit's sanctifying work producing Christlike character.",
+        q: "Do all Protestants agree about the Holy Spirit?",
+        a: "Cessationists and charismatics disagree about Spirit baptism and spiritual gifts, yet both affirm that the Spirit sanctifies believers and forms the character of Christ in them.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Galatians 5 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Galatians+5&version=WEB",
+      },
+      {
+        label: "Martin Luther, Commentary on Galatians — CCEL",
+        url: "https://ccel.org/ccel/luther/galatians",
+      },
+      {
+        label: "Bible Gateway — John 13 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=John+13&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Paul contrasts fleshly works with Spirit-grown character. Sanctification is God's work in us as we keep in step with the Spirit (Galatians 5:22–25).",
+        text: "In Galatians 5 Paul places the works of the flesh beside the character the Spirit grows. Growing in holiness is God’s work within us as we keep in step with the Spirit (Galatians 5:22–25).",
       },
       {
         type: "h2",
-        text: "Context in Galatians",
+        text: "The setting in Galatians",
       },
       {
         type: "p",
-        text: "Paul defends justification by faith against legalism. Holiness is not earning salvation but the Spirit's fruit in those already free in Christ.",
+        text: "The whole letter defends justification by faith against those who wanted to add the law as a requirement. Holy living, then, is not a way to earn salvation; it is what the Spirit produces in people who are already free in Christ.",
       },
       {
         type: "h2",
-        text: "Study each fruit",
+        text: "One fruit at a time",
       },
       {
         type: "p",
-        text: "Spend one week per fruit: define it biblically, find one Gospel example in Christ, and pray for growth in areas where the flesh still dominates.",
+        text: "Give each fruit a week. Define it from Scripture, find a scene in the Gospels where Jesus displays it, and pray about the places in your life where the flesh still has the upper hand.",
       },
       {
         type: "h2",
-        text: "Nine fruits overview",
+        text: "The nine fruits",
       },
       {
         type: "ul",
         items: [
-          "Love — self-giving as Christ loved (John 13).",
-          "Joy — deeper than circumstance (Philippians 4).",
-          "Peace — reconciliation with God and others (Romans 5).",
-          "Patience — long-suffering like God (2 Peter 3).",
-          "Kindness — God's kindness leading to repentance.",
-          "Goodness — active benevolence.",
-          "Faithfulness — loyalty to promises.",
-          "Gentleness — strength under control.",
-          "Self-control — mastered desires.",
+          "Love — giving yourself for others as Christ did (John 13).",
+          "Joy — gladness that runs deeper than circumstances (Philippians 4).",
+          "Peace — being reconciled to God and to one another (Romans 5).",
+          "Patience — bearing long with others, as God does (2 Peter 3).",
+          "Kindness — reflecting the kindness of God that leads to repentance.",
+          "Goodness — doing good actively and generously.",
+          "Faithfulness — keeping your word and staying loyal.",
+          "Gentleness — strength held under control.",
+          "Self-control — desires brought under mastery.",
         ],
       },
       {
         type: "h3",
-        text: "Contrast with works of the flesh",
+        text: "Set against the works of the flesh",
       },
       {
         type: "p",
-        text: "Study Galatians 5:19–21 alongside fruit. Confess specific flesh patterns and ask the Spirit for replacement fruit.",
+        text: "Read Galatians 5:19–21 next to the list of fruit. Name the particular sins of the flesh you struggle with, confess them, and ask the Spirit to grow the opposite fruit in their place.",
       },
       {
         type: "h2",
-        text: "Means of growth",
+        text: "How the fruit grows",
       },
       {
         type: "ul",
         items: [
-          "Word meditation.",
-          "Prayer for specific fruit daily.",
-          "Accountability in church.",
-          "Serving people who irritate you.",
+          "Meditating on God’s Word.",
+          "Praying each day for one particular fruit.",
+          "Honest accountability within your church.",
+          "Serving the very people who get on your nerves.",
         ],
       },
       {
         type: "h2",
-        text: "Luther and Calvin on the Spirit",
+        text: "What Luther and Calvin taught",
       },
       {
         type: "p",
-        text: "Reformers tied Spirit to Word and faith. Mysticism without Scripture was suspect; fruit validated Spirit-wrought transformation.",
+        text: "The Reformers held the Spirit and the Word together and connected both to faith. They distrusted spiritual experiences cut loose from Scripture, and they saw the fruit as evidence of real transformation by the Spirit.",
       },
       {
         type: "h2",
-        text: "Group study format",
+        text: "Running it as a group",
       },
       {
         type: "p",
-        text: "Each week one member presents biblical definition, group discusses struggle, all pray aloud for that fruit in each other's lives.",
+        text: "Each week, one person brings a biblical definition of that week’s fruit. The group then talks honestly about where they struggle, and everyone prays aloud for that fruit to grow in one another.",
       },
       {
         type: "h2",
@@ -832,7 +961,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Galatians 5:22–23 is top U.S. topical study. Pair each fruit with an Epistle paragraph and a Gospel scene from Jesus. End week nine reviewing works of the flesh list—honest confession beats moralism.",
+        text: "Galatians 5:22–23 ranks among the most popular topical studies in the United States. For a full series, match every fruit with a paragraph from the Epistles and a scene from Jesus’ life. In the ninth week, revisit the list of the works of the flesh, because honest confession does more good than moralism.",
       },
     ],
   },

@@ -5,135 +5,153 @@ export const seoUsaRemaining15: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "protestant-vs-catholic-key-differences",
-    title: "Protestant vs Catholic: Key Differences Explained",
+    title: "Protestant vs Catholic: The Key Differences, Explained",
     description:
-      "Scripture, tradition, salvation, Mary, and the church—clear Protestant answers to America's most searched faith comparison.",
+      "Authority, justification, Mary, sacraments, and the papacy: a fair Protestant look at how Catholic and Protestant Christians differ, and where they agree.",
     keywords:
-      "protestant vs catholic, catholicism and protestantism, protestantism vs catholicism, catholic vs christian",
+      "protestant vs catholic, differences between catholics and protestants, catholic and protestant beliefs compared, sola scriptura vs tradition",
     published: "2026-11-09",
     updated: "2026-11-10",
     updateNote:
-      "Added a closing paragraph pointing readers to Guide Catholic and Catholic Bible Online for the Catholic account of these questions.",
+      "A final paragraph now directs readers to Guide Catholic and Catholic Bible Online, where Catholics explain these questions in their own words.",
     readMinutes: 22,
     faq: [
       {
         q: "Do Protestants and Catholics worship the same God?",
-        a: "Both confess the Trinity and Jesus Christ. Differences concern authority, salvation, and church mediation—not monotheism.",
+        a: "Yes, both confess one God in three persons and the full deity of Jesus Christ. The disagreements lie elsewhere: where final authority rests, how a sinner is justified, and whether the church mediates grace. They are not disputes about monotheism.",
       },
       {
         q: "Can a Protestant marry a Catholic?",
-        a: "Many do. Couples should discuss worship, children, and gospel clarity early with pastors on both sides.",
+        a: "It happens often. The wise path is to talk early, and with a pastor and a priest, about where you will worship, how children will be raised, and how each of you understands the gospel.",
       },
       {
-        q: "Is the Catholic Bible longer?",
-        a: "Catholic Bibles include deuterocanonical books Protestants read as helpful but not canonical for doctrine.",
+        q: "Why is the Catholic Bible longer?",
+        a: "Its Old Testament contains the deuterocanonical books, such as Tobit and Sirach. Protestants value these writings for history and devotion but do not treat them as Scripture for establishing doctrine.",
       },
       {
         q: "Do Catholics still believe in purgatory?",
-        a: "Yes, in Catholic magisterial teaching. Protestants hold Christ's sacrifice fully satisfies God's justice for believers (Hebrews 10:14; Romans 8:1).",
+        a: "Official Catholic teaching still affirms it. Protestants answer that Christ’s once-for-all sacrifice completely satisfies God’s justice for those who believe, leaving no condemnation to be worked off (Hebrews 10:14; Romans 8:1).",
       },
       {
         q: "What changed after Vatican II?",
-        a: "Catholic liturgy in vernacular, ecumenical outreach, and dialogue with Protestants increased. Core dogmas on papacy and sacraments remain; Lutherans and Catholics still debate justification papers.",
+        a: "The Mass moved into local languages, and Rome opened formal ecumenical conversations, including with Protestants. Teaching on the papacy and the sacraments did not change, and Lutheran and Catholic theologians continue to discuss their joint documents on justification.",
+      },
+    ],
+    sources: [
+      {
+        label: "Augsburg Confession, Article IV (Of Justification) — BookOfConcord.org",
+        url: "https://bookofconcord.org/augsburg-confession/of-justification/",
+      },
+      {
+        label: "Council of Trent, Sixth Session (Decree on Justification) — Papal Encyclicals",
+        url: "https://www.papalencyclicals.net/councils/trent/sixth-session.htm",
+      },
+      {
+        label: "Catechism of the Catholic Church — Vatican",
+        url: "https://www.vatican.va/archive/ENG0015/_INDEX.HTM",
+      },
+      {
+        label: "Pew Research Center — U.S. Protestants are not defined by Reformation-era controversies (2017)",
+        url: "https://www.pewresearch.org/religion/2017/08/31/u-s-protestants-are-not-defined-by-reformation-era-controversies-500-years-later/",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "\"Protestant vs Catholic\" is searched millions of times yearly in the United States—by converts, engaged couples, college students in world religions courses, and church shoppers after a move. Protestants answer with charity and clarity: we share creedal faith in the Triune God and Jesus' death and resurrection, yet the [Protestant Reformation](/protestantism/protestant-reformation-history-guide) surfaced enduring disagreements on where final authority rests, how sinners are justified, and how Christ mediates grace. New to the topic? Begin with [What Is Protestantism?](/protestantism/what-is-protestantism).",
+        text: "Few religious comparisons are typed into American search bars more often than “Protestant vs Catholic.” The people asking include engaged couples from different traditions, students in a world religions class, new converts, and families looking for a church after a move. A Protestant answer should be both kind and clear. We hold the creeds in common, confessing the Triune God and the death and resurrection of Jesus, yet the [Protestant Reformation](/protestantism/protestant-reformation-history-guide) exposed lasting disagreements over three things: where final authority lies, how guilty people are justified, and how Christ’s grace reaches us. If the subject is new to you, start with [What Is Protestantism?](/protestantism/what-is-protestantism).",
       },
       {
         type: "h2",
-        text: "Authority: Sola Scriptura and Tradition",
+        text: "Authority: Scripture Alone or Scripture and Tradition",
       },
       {
         type: "p",
-        text: "Roman Catholic teaching holds Scripture and Tradition as one deposit of faith, interpreted authoritatively by the Magisterium under the Pope. Protestant churches confess sola Scriptura: the sixty-six books are God-breathed and the supreme rule for faith and practice (2 Timothy 3:16–17). Protestants learn from creeds, councils, and teachers—but appeal finally to the Bible when disputes arise.",
+        text: "In Roman Catholic teaching, Scripture and Tradition together form a single deposit of faith, and the Magisterium, the teaching office led by the Pope, interprets it with authority. Protestant churches confess sola Scriptura instead. The sixty-six books are breathed out by God and stand as the highest rule for belief and practice (2 Timothy 3:16–17). That does not mean Protestants ignore history; we read the creeds, weigh the councils, and learn from great teachers. But when Christians disagree, the Bible gets the last word.",
       },
       {
         type: "h2",
-        text: "Salvation: grace, faith, and works",
+        text: "Salvation: how grace, faith, and works fit together",
       },
       {
         type: "p",
-        text: "Protestants teach justification by grace alone through faith alone in Christ alone (Ephesians 2:8–9; Romans 3–5). Good works are fruit of new life, not the ground of acceptance before God. Catholic teaching ties justification to cooperative transformation and sacramental life. Both reject salvation by raw human merit apart from Christ—yet define faith, merit, and final assurance differently. Read [What Is the Gospel?](/protestantism/what-is-the-gospel) for Protestant preaching language.",
+        text: "The Protestant confession is that God declares sinners righteous by grace alone, through faith alone, on account of Christ alone (Ephesians 2:8–9; Romans 3–5). Obedience follows as the fruit of a new life; it is never the basis on which God accepts us. Catholic teaching connects justification with an inner transformation in which the believer cooperates, nourished through the sacraments. Neither side teaches that bare human effort saves anyone apart from Christ. The divide concerns how faith, merit, and assurance are defined. For the way Protestants preach this, see [What Is the Gospel?](/protestantism/what-is-the-gospel).",
       },
       {
         type: "h2",
-        text: "Mary, saints, and prayer",
+        text: "Mary, the saints, and who we pray to",
       },
       {
         type: "p",
-        text: "Catholic devotion often asks Mary and the saints to intercede. Protestants honor Mary as Jesus' mother (Luke 1) but pray through Christ the one Mediator (1 Timothy 2:5). We do not dismiss Catholic love for holiness; we redirect prayer to the risen Son.",
+        text: "Many Catholics ask Mary and the saints to pray for them. Protestants gladly honor Mary as the mother of our Lord, the woman Luke 1 calls blessed, yet we bring our prayers through Christ, the one Mediator between God and humanity (1 Timothy 2:5). The point is not to belittle the Catholic longing for holy examples. It is to turn every request toward the risen Son, who intercedes for us himself.",
       },
       {
         type: "h2",
-        text: "Sacraments: baptism and communion",
+        text: "Sacraments: baptism and the Lord’s Supper",
       },
       {
         type: "p",
-        text: "Catholics typically baptize infants and confess real presence of Christ in the Eucharist. Protestants range from Lutheran sacramental convictions to Baptist memorialist communion and believer's baptism. All proclaim Christ's death until He comes—language and practice diverge.",
+        text: "Catholic practice is to baptize infants and to confess that Christ is truly present in the Eucharist. Protestants are more varied. Lutherans hold strong sacramental convictions, Reformed churches speak of a spiritual feeding on Christ, and Baptists practice believer’s baptism and treat communion as a memorial. Across that range, every table proclaims the Lord’s death until he returns, even where the explanation and the practice differ.",
       },
       {
         type: "h2",
-        text: "The Papacy and church structure",
+        text: "The Pope and how the church is governed",
       },
       {
         type: "p",
-        text: "Catholics see the Pope as Peter's successor with universal jurisdiction. Protestants uphold the church under Christ as Head (Ephesians 5:23) with local elders or bishops without papal infallibility claims.",
+        text: "For Catholics, the Pope succeeds Peter and holds jurisdiction over the whole church. Protestants confess Christ alone as Head of the church (Ephesians 5:23) and are governed by local elders, bishops, or congregations, none of whom claims infallibility.",
       },
       {
         type: "h2",
-        text: "Can Protestants and Catholics cooperate?",
+        text: "Can Protestants and Catholics work together?",
       },
       {
         type: "p",
-        text: "Many American cities see joint relief work, pregnancy centers, and pro-life coalitions across lines. Cooperation in mercy does not erase doctrinal calls to preach the gospel faithfully. Ecumenical friendship without pretending differences are trivial honors both conscience and love.",
+        text: "In many American towns they already do, staffing disaster relief, pregnancy resource centers, and pro-life efforts side by side. Shared acts of mercy do not cancel the duty to preach the gospel faithfully. Friendship across the line is best when neither side pretends the differences are small; honesty and love can sit at the same table.",
       },
       {
         type: "h2",
-        text: "Questions to ask if you are exploring",
+        text: "Questions worth asking if you are exploring",
       },
       {
         type: "ul",
         items: [
-          "Where does this church say authority lives when Christians disagree?",
-          "How would a leader here explain Romans 3:23–24 to a teenager?",
-          "What role do Mary and the saints play in weekly worship?",
-          "Who may take communion, and what is believed about the bread and cup?",
+          "When members of this church disagree, what does it treat as the final authority?",
+          "How would a pastor or priest here explain Romans 3:23–24 to a high schooler?",
+          "What place do Mary and the saints have in ordinary Sunday worship?",
+          "Who is welcome at communion, and what does this church say the bread and cup are?",
         ],
       },
       {
         type: "h2",
-        text: "Prayer for wisdom",
+        text: "A prayer for wisdom",
       },
       {
         type: "p",
-        text: "Lord Jesus, You prayed that Your people would be one as You and the Father are one. Lead me to truth, not trivia. If I converse with Catholic friends or family, give me humility, clarity, and love. Anchor me in Your Word. Amen.",
+        text: "Lord Jesus, on the night before your death you asked the Father to make your people one. Keep me focused on what is true rather than on side arguments. When I talk with Catholic relatives or friends, make me humble, clear, and loving. Hold me fast to your Word. Amen.",
       },
       {
         type: "h2",
-        text: "Purgatory, indulgences, and Protestant conscience",
+        text: "Purgatory, indulgences, and a clear conscience",
       },
       {
         type: "p",
-        text: "Medieval Christians feared years of cleansing after death. Luther's protest targeted indulgence sales tied to that fear. Protestants teach that to be absent from the body is to be present with the Lord for those in Christ (2 Corinthians 5:8; Philippians 1:23). Prayers for the dead and treasury of merit remain Catholic teaching; Protestants direct intercession to Christ alone.",
+        text: "Christians in the late Middle Ages dreaded long years of purification after death, and the sale of indulgences traded on that dread; it was this practice that first provoked Luther’s protest. Protestants teach that believers who die go straight into the Lord’s presence: to be away from the body is to be at home with him (2 Corinthians 5:8; Philippians 1:23). Catholic teaching still includes prayer for the dead and the treasury of merit, while Protestants place all hope for the departed in Christ’s finished work.",
       },
       {
         type: "h2",
-        text: "Veneration versus worship",
+        text: "Honor or worship?",
       },
       {
         type: "p",
-        text: "Catholic theology distinguishes latria (worship due God alone) and dulia/hyperdulia (honor to saints and Mary). Protestants worry practices blur the line in popular piety. Both agree only God receives worship; they disagree whether asking saints to pray is biblical.",
+        text: "Catholic theologians separate latria, the worship owed to God alone, from dulia and hyperdulia, the honor given to the saints and to Mary. Protestants worry that everyday devotion does not always keep that line sharp. Both traditions agree that worship belongs to God only. The real dispute is whether Scripture supports asking departed saints for their prayers.",
       },
       {
         type: "h2",
-        text: "Canon of Scripture",
+        text: "Which books belong in the Bible",
       },
       {
         type: "p",
-        text: "Protestant Old Testament follows the Hebrew Masoretic tradition (39 books). Catholic Old Testament includes Tobit, Wisdom, Sirach, and others received at Trent. Protestants cite Jerome and Jewish councils; Catholics cite church tradition. When debating doctrine, each side appeals to its recognized canon—a key reason sola Scriptura conversations need shared definitions.",
+        text: "The Protestant Old Testament has thirty-nine books and follows the Hebrew canon preserved in the Masoretic tradition. The Catholic Old Testament adds Tobit, Judith, Wisdom, Sirach, Baruch, and 1–2 Maccabees, along with additions to Esther and Daniel, a list formally defined at the Council of Trent. Protestants point to Jerome’s caution about these books and to the Jewish canon; Catholics point to the church’s long liturgical use. Because each side argues from its own canon, conversations about sola Scriptura go better when both agree first on what counts as Scripture.",
       },
       {
         type: "h2",
@@ -141,27 +159,27 @@ export const seoUsaRemaining15: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Catholic Mass teaches Christ's sacrifice made present without repeating Golgotha. Protestant Lord's Supper proclaims Christ's one offering finished (Hebrews 9:26) and spiritually nourishes believers by faith. Both reverence the table; metaphysics and authority claims differ.",
+        text: "Catholic teaching describes the Mass as making Christ’s one sacrifice present, not as a fresh repetition of Calvary. Protestants celebrate the Lord’s Supper as a proclamation that his single offering is complete (Hebrews 9:26), and as a meal in which believers are fed spiritually by faith. Both approach the table with reverence. They part ways over what happens to the elements and over who has authority to preside.",
       },
       {
         type: "h2",
-        text: "Dialogue without diluting the gospel",
+        text: "Talking honestly without watering down the gospel",
       },
       {
         type: "p",
-        text: "1999 Joint Declaration on justification sparked hope and criticism. Evangelicals and Catholics Together (1990s–2000s) produced statements American pastors still discuss. Protestants can share meals, serve neighbors, and study history with Catholics while preaching faith alone in pulpits—not negotiable for faithful Reformers.",
+        text: "The 1999 Joint Declaration on the Doctrine of Justification, signed by Lutheran and Catholic bodies, drew both praise and sharp criticism. A decade earlier, Evangelicals and Catholics Together began issuing statements in the 1990s that American pastors still argue about. Protestants are free to eat with Catholic neighbors, serve the poor alongside them, and study church history together. What faithful heirs of the Reformation cannot trade away is the pulpit’s message that sinners are justified through faith alone.",
       },
       {
         type: "h2",
-        text: "Table talk with Catholic family",
+        text: "Conversations with Catholic family",
       },
       {
         type: "ul",
         items: [
-          "Affirm shared love for Jesus and the creeds.",
-          "Ask where each person finds ultimate authority in a dispute.",
-          "Avoid \"gotcha\" moments at Thanksgiving; schedule a calm coffee for hard questions.",
-          "Read one gospel chapter together before debating councils.",
+          "Begin with what you share: love for Jesus and the historic creeds.",
+          "Ask each other what settles a question when you cannot agree.",
+          "Skip the debate over holiday dinner; set up an unhurried coffee for the hard topics.",
+          "Read a chapter of one of the Gospels together before arguing about councils.",
         ],
       },
     ],
@@ -169,128 +187,146 @@ export const seoUsaRemaining15: ProtestantArticle[] = [
   {
     pillar: "christian-living",
     slug: "bible-verses-about-marriage-and-love",
-    title: "Marriage and Love Bible Verses (1 Cor 13)",
+    title: "Bible Verses About Marriage and Love (1 Corinthians 13)",
     description:
-      "Wedding favorites, covenant texts, and Ephesians 5—Protestant marriage Scripture Americans search before engagement and anniversaries.",
+      "Covenant passages, 1 Corinthians 13, Ephesians 5, and verses for hard seasons: the marriage Scriptures couples look up for vows, weddings, and anniversaries.",
     keywords:
-      "bible verses about marriage, 1 corinthians 13 wedding, scriptures for married couples",
+      "bible verses about marriage, 1 corinthians 13 love verses for weddings, scripture for husbands and wives, wedding vow bible verses",
     published: "2026-11-09",
     updated: "2026-11-09",
     readMinutes: 17,
     faq: [
       {
-        q: "Is 1 Corinthians 13 only for weddings?",
-        a: "Paul describes love for the whole church. It applies beautifully to marriage but is not a marriage-only chapter.",
+        q: "Was 1 Corinthians 13 written for weddings?",
+        a: "Not originally. Paul wrote it to a divided congregation about how believers should love one another. It fits marriage wonderfully, but its first audience was the whole church.",
       },
       {
-        q: "What verses do Protestant pastors use in weddings?",
-        a: "Ephesians 5:22–33, Genesis 2:24, Mark 10:6–9, and 1 Corinthians 13 are most common in the U.S.",
+        q: "Which Bible verses do Protestant pastors read at weddings?",
+        a: "In American ceremonies the usual choices are Genesis 2:24, Mark 10:6–9, Ephesians 5:22–33, and 1 Corinthians 13.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — 1 Corinthians 13 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=1+Corinthians+13&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Genesis 2 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Genesis+2&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Ephesians 5 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Ephesians+5&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Colossians 3 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Colossians+3&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Pinterest boards and wedding planners default to 1 Corinthians 13—love is patient, kind, not envious or boastful. Americans search \"Bible verses about marriage\" while drafting vows, reconciling after arguments, or celebrating decades together. Protestant weddings anchor love in covenant before God, not romantic sentiment alone.",
+        text: "Wedding planners and Pinterest boards almost always land on the same passage: love is patient and kind, it does not envy or boast. Couples search for Bible verses about marriage when they write vows, when they need to make up after a fight, and when they mark twenty or forty years together. Protestant weddings root that love in a covenant made before God, which is something sturdier than romantic feeling by itself.",
       },
       {
         type: "h2",
-        text: "Covenant foundations",
+        text: "Where marriage begins: covenant texts",
       },
       {
         type: "ul",
         items: [
-          "Genesis 2:24 — leave, cleave, one flesh.",
-          "Malachi 2:14 — marriage as covenant witness.",
-          "Matthew 19:4–6 — what God joined.",
-          "Mark 10:9 — let man not separate.",
+          "Genesis 2:24 — a man leaves his parents, holds fast to his wife, and the two become one flesh.",
+          "Malachi 2:14 — the Lord stands as witness to the marriage covenant.",
+          "Matthew 19:4–6 — Jesus points back to creation and to what God has joined.",
+          "Mark 10:9 — no human being should separate what God has joined.",
         ],
       },
       {
         type: "h2",
-        text: "1 Corinthians 13 for daily marriage",
+        text: "Living 1 Corinthians 13 on ordinary days",
       },
       {
         type: "p",
-        text: "Read all thirteen verses slowly at anniversaries, not only verse 4. Love bears, believes, hopes, endures—past the honeymoon. Protestant couples memorize one verse per month to counter contempt patterns marriage counselors warn about.",
+        text: "On an anniversary, read the whole chapter slowly instead of stopping at verse 4. Paul says love bears, believes, hopes, and endures all things, and those verbs matter most long after the honeymoon. Some Protestant couples learn one verse a month together as a deliberate defense against the contempt that marriage counselors call one of the clearest danger signs.",
       },
       {
         type: "h2",
-        text: "Ephesians 5 and mutual submission",
+        text: "Ephesians 5 and submitting to one another",
       },
       {
         type: "p",
-        text: "American culture debates Ephesians 5 hotly. Protestants preach Christ's sacrificial headship and respectful partnership—mutual submission in verse 21 frames both spouses under Lordship. Pair with [Christian Marriage: Biblical Principles](/christian-living/christian-marriage-biblical-principles) for pastoral depth.",
+        text: "Few passages stir more argument in American culture than Ephesians 5. Protestant preaching stresses that a husband’s headship is modeled on Christ, who gave himself up, and that the wife’s respect belongs to a real partnership. Verse 21 sets the frame for both: each spouse submits to the other out of reverence for Christ. For a fuller pastoral treatment, read [Christian Marriage: Biblical Principles](/christian-living/christian-marriage-biblical-principles).",
       },
       {
         type: "h2",
-        text: "Verses for hard marriage seasons",
+        text: "Scripture for difficult seasons in marriage",
       },
       {
         type: "ul",
         items: [
-          "Colossians 3:12–14 — compassionate, forgiving love.",
+          "Colossians 3:12–14 — put on compassion, bear with each other, forgive, and bind it all with love.",
           "1 Peter 4:8 — love covers a multitude of sins.",
-          "Ecclesiastes 4:9–12 — two are better than one.",
-          "Song of Solomon 8:6–7 — love strong as death.",
+          "Ecclesiastes 4:9–12 — two are better than one, and a threefold cord is not quickly broken.",
+          "Song of Solomon 8:6–7 — love is as strong as death, and many waters cannot quench it.",
         ],
       },
       {
         type: "h2",
-        text: "Prayer for couples",
+        text: "A prayer for husbands and wives",
       },
       {
         type: "p",
-        text: "Father, knit us in covenant love that displays Christ and the church. When we wound each other, teach us Ephesians 4:32 forgiveness. Renew patience like 1 Corinthians 13. Guard our home from idols of career and screens. Amen.",
+        text: "Father, bind us together in a covenant love that shows the world how Christ loves his church. When we hurt each other, give us the tender, forgiving hearts of Ephesians 4:32. Renew in us the patience and kindness of 1 Corinthians 13. Keep work, ambition, and screens from becoming idols in our home. Amen.",
       },
       {
         type: "h2",
-        text: "Verses for engagement and wedding programs",
+        text: "Verses for engagements and wedding programs",
       },
       {
         type: "ul",
         items: [
-          "Ruth 1:16 — covenant loyalty wording.",
-          "Song of Solomon 2:16 — belonging language.",
-          "1 John 4:19 — we love because He first loved us.",
-          "Hebrews 13:4 — marriage bed honored.",
-          "Proverbs 31:10–11 — noble character trust.",
+          "Ruth 1:16 — words of loyal, lifelong commitment.",
+          "Song of Solomon 2:16 — the joy of belonging to each other.",
+          "1 John 4:19 — our love answers the love God showed first.",
+          "Hebrews 13:4 — marriage held in honor and the marriage bed kept pure.",
+          "Proverbs 31:10–11 — a spouse of noble character, trusted fully.",
         ],
       },
       {
         type: "h2",
-        text: "Love is not ONLY romance",
+        text: "Love is more than romance",
       },
       {
         type: "p",
-        text: "1 Corinthians 13 lists patience, truth, and endurance—kitchen virtues more than candlelight. Protestant marriage catechisms teach young couples to expect sanctification friction. Romance fuels beginnings; covenant fuels decades.",
+        text: "Look at what 1 Corinthians 13 actually lists: patience, rejoicing in truth, endurance. These are virtues of the dish rack and the budget meeting more than of candlelit dinners. Protestant premarital teaching warns couples to expect friction, because God uses marriage to make two sinners holy. Romance may light the fire at the start; covenant keeps it burning for decades.",
       },
       {
         type: "h2",
-        text: "Interfaith and cultural weddings in the U.S.",
+        text: "Interfaith and cross-cultural weddings in America",
       },
       {
         type: "p",
-        text: "Pastors clarify whether both spouses confess Christ before performing ceremony. Mixed-faith homes need extra premarital hours on children and worship. Honor families without diluting vows before God.",
+        text: "Before agreeing to officiate, many pastors ask whether both bride and groom confess Christ. Couples from different faiths should expect extra premarital sessions on how they will raise children and where they will worship. Families and cultural customs can be honored warmly without weakening the vows spoken before God.",
       },
       {
         type: "h2",
-        text: "When verses feel distant in conflict",
+        text: "When Scripture feels far away in the middle of conflict",
       },
       {
         type: "p",
-        text: "Read Colossians 3:12–14 aloud together after cooling off. Schedule counsel before scripture becomes ammunition. See [prayer for family unity](/prayers/prayer-for-family-unity) when home tension peaks.",
+        text: "Once tempers have cooled, sit down and read Colossians 3:12–14 out loud to each other. If verses start being used as weapons, that is the moment to book time with a counselor or pastor. When the tension in the house runs high, our [prayer for family unity](/prayers/prayer-for-family-unity) may help.",
       },
       {
         type: "h2",
-        text: "Anniversary tradition ideas",
+        text: "Ideas for an anniversary tradition",
       },
       {
         type: "ul",
         items: [
-          "Re-read wedding vows and original guest list.",
-          "Interview each other: where did God prove faithful?",
-          "Serve another couple in harder season.",
-          "Give secretly to missions in spouse's name.",
+          "Read your wedding vows again and look back over who attended.",
+          "Ask each other where God showed himself faithful this past year.",
+          "Help a couple who is going through a harder season than yours.",
+          "Make a quiet gift to missions in your spouse’s name.",
         ],
       },
     ],

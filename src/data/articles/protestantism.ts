@@ -7,47 +7,53 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "protestant-reformation-history-guide",
     title: "Protestant Reformation History: A Complete Guide",
     description:
-      "From indulgences to Bible translation—why the 16th century still shapes evangelical faith, church, and mission. Read free on Protestant Guide.",
+      "Indulgences, printing presses, and vernacular Bibles: how the 16th-century Reformation unfolded and why it still shapes evangelical church life and mission.",
     keywords:
-      "Protestant Reformation history, reformation definition, indulgences definition, printing press Reformation",
+      "Protestant Reformation history, reformation definition, what were indulgences, Gutenberg press and the Reformation",
     published: "2026-11-08",
     updated: "2026-11-10",
-    updateNote: "Added indulgences, printing press, and Reformation-definition sections for search intent.",
+    updateNote: "New sections cover the definition of the Reformation, indulgences, and the role of the printing press.",
     readMinutes: 21,
     faq: [
       {
-        q: "Did Protestants invent a new church?",
-        a: "Reformers sought to reform the Western church according to Scripture. They recovered justification teaching and widespread Bible access while grieving schism.",
+        q: "Did Protestants set out to start a new church?",
+        a: "Their aim was to correct the Western church by the standard of Scripture, not to found a rival religion. Along the way they recovered the teaching of justification by faith and put the Bible into ordinary hands, even as they mourned the division that followed.",
       },
       {
         q: "Was the Reformation only about Luther?",
-        a: "No. Parallel movements in Switzerland, England, Scotland, France, and later the Global South expanded Protestant faith.",
+        a: "Not at all. Reform movements arose in Switzerland, England, Scotland, and France, each with its own leaders, and centuries of mission later carried Protestant faith across the Global South.",
       },
       {
         q: "How should Protestants view Catholics today?",
-        a: "Many affirm shared creedal truths while discussing authority and salvation honestly. Cooperation in social witness and dialogue continues in many regions.",
+        a: "Many Protestants gladly confess the creeds alongside Catholics while speaking candidly about disagreements on authority and salvation. In many places the two work together in social service and ongoing theological conversation.",
       },
+    ],
+    sources: [
+      { label: "CCEL — Schaff, History of the Christian Church, Vol. VII (German Reformation)", url: "https://www.ccel.org/ccel/schaff/hcc7.html" },
+      { label: "CCEL — Schaff, History of the Christian Church, Vol. VIII (Swiss Reformation)", url: "https://www.ccel.org/ccel/schaff/hcc8.html" },
+      { label: "CCEL — Luther, Ninety-five Theses and the Three Primary Works", url: "https://www.ccel.org/ccel/luther/first_prin.html" },
+      { label: "Pew Research — U.S. Protestants and Reformation-era controversies (2017)", url: "https://www.pewresearch.org/religion/2017/08/31/u-s-protestants-are-not-defined-by-reformation-era-controversies-500-years-later/" },
     ],
     blocks: [
       {
         type: "p",
-        text: "The Protestant Reformation was a Spirit-led recovery of the gospel in Western Christianity. When Martin Luther questioned the sale of indulgences, he triggered examination of authority, salvation, and worship that reshaped Europe and the global church.",
+        text: "Western Christianity experienced a recovery of the gospel in the sixteenth century that Protestants trace to the work of the Holy Spirit. It began when Martin Luther objected to the selling of indulgences, and his objection forced a wider reckoning over who holds authority, how sinners are saved, and how God should be worshiped. Europe and the worldwide church were never the same afterward.",
       },
       {
         type: "h2",
-        text: "Crisis of authority",
+        text: "A question of authority",
       },
       {
         type: "p",
-        text: "Late medieval Christians feared purgatory and relied on priests for assurance. Reformers asked: Where does God speak finally? Their answer—Scripture alone—reopened the Bible to common languages and common people.",
+        text: "Ordinary believers at the end of the Middle Ages lived with dread of purgatory and looked to the priesthood for any certainty of forgiveness. The Reformers pressed a basic question: where does God have the last word? They answered “Scripture alone,” and that answer put the Bible back into the languages, and the hands, of everyday people.",
       },
       {
         type: "h2",
-        text: "The gospel crisis",
+        text: "When the gospel was at stake",
       },
       {
         type: "p",
-        text: "Luther's terrors of conscience drove him to Romans: the righteous live by faith. Justification by grace apart from works became the article by which the church stands or falls, not a side debate.",
+        text: "A tormented conscience sent Luther into the letter to the Romans, where he found that the righteous shall live by faith. From then on, being justified by grace without works was not a peripheral argument for him; it was the doctrine on which the whole church stands or falls.",
       },
       {
         type: "h2",
@@ -56,21 +62,21 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "1517 — Luther's 95 Theses in Wittenberg.",
-          "1521 — Diet of Worms; Luther's \"Here I stand.\"",
-          "1536 — Calvin's Institutes; Tyndale's English Bible influence.",
-          "1559 — Elizabethan settlement; Presbyterian growth in Scotland.",
-          "1618–1619 — Synod of Dort clarifies Reformed salvation doctrines.",
-          "1646 — Westminster Assembly standards for British Protestantism.",
+          "1517 — In Wittenberg, Luther issues his 95 Theses.",
+          "1521 — At the Diet of Worms Luther refuses to recant (“Here I stand”).",
+          "1536 — Calvin publishes the Institutes; Tyndale’s English Bible work keeps spreading after his execution.",
+          "1559 — The Elizabethan settlement takes hold in England while Presbyterianism advances in Scotland.",
+          "1618–1619 — The Synod of Dort sets out Reformed teaching on salvation.",
+          "1646 — The Westminster Assembly completes its confession for British Protestants.",
         ],
       },
       {
         type: "h3",
-        text: "Printing press and plowboys",
+        text: "Printing presses and plowboys",
       },
       {
         type: "p",
-        text: "Gutenberg technology spread pamphlets and Bibles. Tyndale's dream that a plowboy could know Scripture more than clergy began to materialize.",
+        text: "Movable type, inherited from Gutenberg, turned out pamphlets and Bibles by the thousands. William Tyndale had hoped the boy behind a plow would one day know Scripture better than the clergy, and that hope started to come true.",
       },
       {
         type: "h2",
@@ -78,7 +84,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Congregational singing, vernacular liturgy, married pastors in many traditions, and preaching in the center of worship reshaped Sunday gatherings.",
+        text: "Sunday looked different once the Reformation took hold: the whole congregation sang, the service was spoken in the local language, the sermon moved to the center, and in many traditions pastors were free to marry.",
       },
       {
         type: "h2",
@@ -86,7 +92,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Modern Protestants still benefit: vernacular Bibles, global missions, confessions that keep preaching accountable to text, and lay Bible study worldwide.",
+        text: "Protestants today still live off that inheritance: Bibles in their own tongue, a worldwide missionary movement, confessions that hold preachers to the text, and small-group Bible study among lay people on every continent.",
       },
       {
         type: "h2",
@@ -94,7 +100,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Council of Trent clarified Catholic teaching on Scripture, tradition, and merit. Protestants regard Trent as formalizing differences while noting moral reforms within Catholicism too.",
+        text: "Rome answered at the Council of Trent, which spelled out Catholic doctrine on Scripture, tradition, and merit. Protestants see Trent as fixing the lines of disagreement in place, while also acknowledging that it launched genuine moral reform inside Catholicism.",
       },
       {
         type: "h2",
@@ -103,10 +109,10 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Read Scripture in your language daily.",
-          "Sing gospel truths with your church.",
-          "Support Bible translation for unreached peoples.",
-          "Repent when tradition drifts from the Word.",
+          "Open the Bible in your own language every day.",
+          "Join your congregation in singing the truths of the gospel.",
+          "Give to translation work among peoples still without Scripture.",
+          "Turn back whenever custom pulls away from the Word.",
         ],
       },
       {
@@ -115,7 +121,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Historians like Oberman and Ozment show \"forerunners\" before Luther: John Wycliffe and Jan Hus questioned papal absolutism; devotio moderna stressed inner piety; Renaissance humanists (Erasmus) sharpened Greek New Testament tools. Luther did not invent the crisis—he named it when indulgence marketing collided with his conscience seized by Paul's gospel.",
+        text: "Scholars such as Heiko Oberman and Steven Ozment point to “forerunners” who prepared the ground. John Wycliffe and Jan Hus challenged unchecked papal power, the devotio moderna cultivated personal piety, and Renaissance humanists like Erasmus produced better tools for reading the Greek New Testament. The crisis already existed; Luther gave it a name when aggressive indulgence sales ran into a conscience gripped by Paul’s gospel.",
       },
       {
         type: "h2",
@@ -124,14 +130,14 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Lutheran — Saxony, Scandinavia; Augsburg Confession (1530).",
-          "Reformed — Zurich, Geneva, Netherlands, Scotland; Heidelberg & Westminster.",
-          "Anglican — English Reformation via crown and prayer book.",
+          "Lutheran — rooted in Saxony and Scandinavia; defined by the Augsburg Confession (1530).",
+          "Reformed — centered in Zurich, Geneva, the Netherlands, and Scotland; shaped by the Heidelberg Catechism and Westminster Standards.",
+          "Anglican — the English Reformation, driven by the crown and the Book of Common Prayer.",
         ],
       },
       {
         type: "p",
-        text: "Radical reformers (Anabaptists) stressed believer's baptism and sometimes pacifism; magisterial Protestants disagreed sharply yet shared Scripture supremacy. Today's Baptists inherit parts of both stories.",
+        text: "Alongside these ran the Radical Reformation. Anabaptists insisted on baptizing believers and often refused the sword, and the magisterial Reformers opposed them fiercely, even though both camps held Scripture supreme. Modern Baptists draw on pieces of both histories.",
       },
       {
         type: "h2",
@@ -139,7 +145,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Peace of Augsburg (1555) and Westphalia (1648) legalized territorial religion (cuius regio, eius religio). Dogmatic precision followed: Luther's Book of Concord, Calvin's Institutes, Anglican Articles, Baptist confession of 1689. Protestants learned to write what they believe so preaching stays accountable—still our homework in every generation.",
+        text: "The Peace of Augsburg (1555) and later the Peace of Westphalia (1648) gave religion a legal territorial basis under the rule cuius regio, eius religio. Careful doctrinal statements came next: Calvin’s Institutes, the Anglican Articles, the Lutheran Book of Concord (1580), and eventually the Baptist confession of 1689. Writing beliefs down kept pulpits answerable, and every generation of Protestants still has to do that work.",
       },
       {
         type: "h2",
@@ -147,7 +153,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Whitefield and Edwards preached justification to New England conscience; the First Great Awakening crossed denominational lines. African-American church history under slavery forged resilient gospel communities that became backbone of Black Protestantism. Global missions exploded in 19th century, carrying Reformation faith to Korea, Nigeria, and Brazil—today's Protestant majority often worships outside Europe.",
+        text: "In the First Great Awakening, George Whitefield and Jonathan Edwards pressed justification on the consciences of colonial New England, and the revival ignored denominational boundaries. Under slavery, African-American Christians built resilient gospel communities that became the backbone of Black Protestantism. Nineteenth-century missions then carried Reformation faith to places like Korea, Nigeria, and Brazil, which is why most Protestants today worship outside Europe.",
       },
       {
         type: "h2",
@@ -156,10 +162,10 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Roland Bainton, Here I Stand (Luther biography for beginners).",
-          "Diarmaid MacCulloch, The Reformation (panoramic academic narrative).",
+          "Roland Bainton, Here I Stand — an accessible Luther biography.",
+          "Diarmaid MacCulloch, The Reformation — a sweeping scholarly account.",
           "Mark Noll, Protestantism: A Very Short Introduction.",
-          "Primary sources: Augsburg Confession, 39 Articles, Westminster Standards.",
+          "Primary documents: the Augsburg Confession, the Thirty-Nine Articles, the Westminster Standards.",
         ],
       },
     ],
@@ -169,12 +175,12 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "main-protestant-denominations-explained",
     title: "Main Protestant Denominations Explained",
     description:
-      "Pew-style hub: 13 historical families, 4 renewal movements, Historically Black Protestant tradition, and independent churches—19 full guides for U.S. searchers.",
+      "A Pew-style map of Protestant families: 13 historical traditions, 4 renewal movements, the Black Protestant tradition, and independent churches in 19 guides.",
     keywords:
-      "types of Protestantism, Protestant denominations hub, Pew Protestant classification, main Protestant denominations explained",
+      "types of Protestantism, Protestant denomination families, Pew religious tradition categories, main Protestant denominations explained",
     published: "2026-11-08",
     updated: "2026-11-10",
-    updateNote: "Four-section hub: historical (incl. Pietist), movements, Black Protestant, independent; Pew-aligned examples.",
+    updateNote: "Reorganized into four sections (historical families including Pietist, renewal movements, Black Protestant, independent) with Pew-aligned examples.",
     sources: [
       { label: "Pew Research — Protestant classification", url: "https://www.pewresearch.org/religion/" },
       { label: "Pew Research — Global Christianity", url: "https://www.pewresearch.org/religion/feature/global-christianity/" },
@@ -184,29 +190,29 @@ export const protestantismArticles: ProtestantArticle[] = [
     faq: [
       {
         q: "What do Protestants agree on?",
-        a: "The triune God, Christ's deity and resurrection, salvation by grace through faith, authority of Scripture, and the global mission of the church.",
+        a: "Across denominations Protestants confess one God in three persons, the divinity and bodily resurrection of Jesus, salvation by grace received through faith, the authority of the Bible, and the church’s calling to take the gospel to the world.",
       },
       {
-        q: "Why so many denominations?",
-        a: "Geography, disputes on baptism and church government, missions history, and revival movements created families that still share one gospel.",
+        q: "Why are there so many denominations?",
+        a: "Different regions, arguments over baptism and church governance, the paths of missionary work, and successive revivals all produced distinct families, yet they still proclaim the same gospel.",
       },
       {
         q: "How should I use this denominations hub?",
-        a: "Pick a family card above, read the full guide, then compare baptism and polity across families before visiting a local church.",
+        a: "Choose a family from the cards, read its complete guide, and then weigh how the families differ on baptism and church government before you visit a congregation near you.",
       },
       {
         q: "Are Pentecostal and charismatic separate denominations?",
-        a: "Classical Pentecostalism is both a movement and a denominational family; charismatic renewal is transdenominational—see Section II guides.",
+        a: "Classical Pentecostalism works both as a movement and as a family of denominations, while charismatic renewal runs across many denominations. The Section II guides explain the distinction.",
       },
       {
         q: "What is the Historically Black Protestant tradition?",
-        a: "Pew's U.S. grouping for AME, National Baptist, COGIC, and related bodies—a cross-cutting tradition, not one denomination.",
+        a: "It is Pew’s label for U.S. bodies such as the AME Church, the National Baptist Convention, and COGIC. It describes a tradition that cuts across families rather than a single denomination.",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Protestant Christianity is not one brand—it is a river of families united on the gospel yet divided on baptism, church government, and worship details. This hub follows Pew-style taxonomy: Section I (thirteen historical families, including Pietist), Section II (four renewal movements), Section III (Historically Black Protestant tradition in the United States), and Section IV (independent and nondenominational churches). None of the nineteen guides are mutually exclusive boxes—Presbyterians are Reformed; COGIC is Baptist-Methodist-Pentecostal heritage.",
+        text: "Think of Protestantism less as a single brand and more as a river system: many families share the gospel while parting ways over baptism, church structure, and the shape of worship. This hub borrows Pew’s categories. Section I covers thirteen historical families, Pietism among them; Section II covers four renewal movements; Section III covers the Historically Black Protestant tradition in the U.S.; Section IV covers independent and nondenominational churches. The nineteen guides overlap rather than seal off—Presbyterians belong to the Reformed family, and COGIC carries Baptist, Methodist, and Pentecostal heritage at once.",
       },
       {
         type: "h2",
@@ -214,7 +220,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Apostles' Creed crosses Protestant lines. Partnership in relief work, evangelism, and Bible translation shows shared Christ-centered mission despite distinct histories.",
+        text: "Protestants of every stripe can recite the Apostles’ Creed together. When they partner in disaster relief, evangelism, and Bible translation, they show a common mission centered on Christ even though their histories differ.",
       },
       {
         type: "h2",
@@ -222,7 +228,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Thirteen historical families include Pietist roots of evangelical piety. Four renewal entries clarify Pentecostal (family plus movement), historical holiness, transdenominational charismatic renewal, and contemporary neo-Pentecostal networks. Section III treats African-American Protestant institutions as one U.S. tradition spanning families. Section IV covers Bible churches and Plymouth Brethren. Read each full article before stereotyping a local congregation.",
+        text: "Among the thirteen historical families you will find the Pietist roots of evangelical devotion. The four renewal guides sort out Pentecostalism (both family and movement), the historic holiness tradition, cross-denominational charismatic renewal, and newer neo-Pentecostal networks. Section III treats African-American Protestant institutions as a single U.S. tradition that spans several families, and Section IV deals with Bible churches and the Plymouth Brethren. Read the full article before you pigeonhole a congregation down the street.",
       },
       {
         type: "h2",
@@ -230,7 +236,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "New to Protestantism? Pair this hub with [Who Founded Protestantism?](/protestantism/who-founded-protestantism), [What Is Protestantism?](/protestantism/what-is-protestantism), and [Core Protestant Doctrines](/protestantism/core-protestant-doctrines). Then return here to compare families.",
+        text: "If Protestantism is new to you, read [Who Founded Protestantism?](/protestantism/who-founded-protestantism), [What Is Protestantism?](/protestantism/what-is-protestantism), and [Core Protestant Doctrines](/protestantism/core-protestant-doctrines) first. Come back afterward and the comparisons between families will make more sense.",
       },
       {
         type: "h2",
@@ -239,10 +245,10 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Does preaching expound Scripture faithfully?",
-          "Is the gospel of grace clear in worship and membership?",
-          "Is there discipline, mercy, and mission?",
-          "Do secondary differences remain charitable?",
+          "Is the sermon a faithful explanation of the biblical text?",
+          "Does grace come through plainly in worship and in membership?",
+          "Do you see accountability, compassion, and outreach?",
+          "Are secondary disagreements handled with charity?",
         ],
       },
       {
@@ -251,7 +257,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Protestants and Catholics may cooperate locally while discussing Mary, the saints, sacraments, and papal authority. Respect without pretending differences are invisible honors Christ as Truth.",
+        text: "In a given town Protestants and Catholics can work side by side while still talking through Mary, the saints, the sacraments, and the papacy. Honoring Christ, who is the Truth, means showing respect without acting as if the differences were not there.",
       },
       {
         type: "h2",
@@ -260,12 +266,12 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Lutheran — infant baptism; Christ present sacramentally (union language).",
-          "Reformed — infant baptism; spiritual presence or memorial spectrum.",
-          "Baptist — believer's baptism; communion memorialist (majority).",
-          "Anglican — infant baptism; real presence understood diversely.",
-          "Methodist — infant/believer; means of grace.",
-          "Pentecostal — believer's baptism common; Spirit emphasis in communion.",
+          "Lutheran — baptizes infants; teaches Christ’s sacramental presence in, with, and under the elements.",
+          "Reformed — baptizes infants; views range from spiritual presence to memorial.",
+          "Baptist — baptizes believers only; most hold a memorial view of the Supper.",
+          "Anglican — baptizes infants; affirms real presence while explaining it in varied ways.",
+          "Methodist — baptizes infants and believers; treats the sacraments as means of grace.",
+          "Pentecostal — usually baptizes believers; stresses the Spirit’s work at the Table.",
         ],
       },
       {
@@ -275,10 +281,10 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Episcopal — bishops appoint/supervise.",
-          "Presbyterian — elders and presbyteries.",
-          "Congregational — local church autonomy.",
-          "Connectional Methodist — bishops and conferences.",
+          "Episcopal — bishops oversee and appoint clergy.",
+          "Presbyterian — elders govern through sessions and presbyteries.",
+          "Congregational — each local church governs itself.",
+          "Methodist connectional — bishops and conferences link congregations.",
         ],
       },
       {
@@ -287,7 +293,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Pew and Lifeway surveys map millions across SBC, UMC, ELCA, PCA, nondenominational evangelicals, and historic Black denominations (AME, National Baptist). \"Nondenominational\" often means Baptist polity with contemporary worship. For Baptist, Methodist, and Lutheran specifics in the U.S., read [Baptist vs Methodist vs Lutheran](/protestantism/baptist-methodist-lutheran-differences). Ask any church: What gospel? What Bible? How serve the poor?",
+        text: "Surveys by Pew and Lifeway count millions in the SBC, UMC, ELCA, and PCA, among nondenominational evangelicals, and in historic Black denominations like the AME Church and the National Baptists. A church calling itself “nondenominational” frequently runs on Baptist-style polity with contemporary music. To see Baptist, Methodist, and Lutheran distinctives side by side, read [Baptist vs Methodist vs Lutheran](/protestantism/baptist-methodist-lutheran-differences). Whatever the sign out front says, ask three things: which gospel, which Bible, and how do you care for the poor?",
       },
       {
         type: "h2",
@@ -295,7 +301,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "More Protestants worship in Africa and Latin America than in Europe. Nigerian Anglicans, Brazilian Pentecostals, and Korean Presbyterians export missionaries to the West—Reformation doctrine with vibrant praise and prayer.",
+        text: "Africa and Latin America now hold more Protestant worshipers than Europe does. Anglicans in Nigeria, Pentecostals in Brazil, and Presbyterians in Korea send missionaries back to the West, pairing Reformation teaching with exuberant praise and fervent prayer.",
       },
     ],
   },
@@ -304,29 +310,35 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "core-protestant-doctrines",
     title: "Core Protestant Doctrines to Know",
     description:
-      "Scripture, Trinity, sin, grace, justification, sanctification, church, and eschatology—in plain English. Read free on Protestant Guide.",
-    keywords: "Protestant doctrines, evangelical beliefs list, Protestant theology basics",
+      "A plain-English tour of what Protestants believe about Scripture, the Trinity, sin, grace, justification, sanctification, the church, and the end of history.",
+    keywords: "Protestant doctrines, what evangelicals believe, basics of Reformation theology",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 19,
     faq: [
       {
-        q: "Why memorize doctrine?",
-        a: "Doctrine guards worship and comforts the conscience. Knowing what you believe helps detect false teaching quickly.",
+        q: "Why should I learn doctrine?",
+        a: "Sound teaching protects worship and steadies a troubled conscience. When you know what you believe, error becomes far easier to spot.",
       },
       {
-        q: "Where can I learn a summary?",
-        a: "Apostles' Creed, Nicene Creed, and denominational catechisms (Westminster, Heidelberg, Lutheran Small Catechism).",
+        q: "Where can I find a short summary?",
+        a: "Begin with the Apostles’ and Nicene Creeds, then try a catechism such as the Westminster Shorter, the Heidelberg, or Luther’s Small Catechism.",
       },
       {
         q: "Do Catholics reject these doctrines?",
-        a: "Many core truths are shared. Justification, authority, and role of tradition remain major discussion points.",
+        a: "Catholics hold many of the same central truths. The biggest open questions concern justification, final authority, and how tradition functions.",
       },
+    ],
+    sources: [
+      { label: "Bible Gateway — Romans 3:21–28 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=Romans+3%3A21-28&version=WEB" },
+      { label: "CCEL — Westminster Confession of Faith", url: "https://www.ccel.org/ccel/anonymous/westminster3.html" },
+      { label: "CCEL — Heidelberg Catechism", url: "https://www.ccel.org/ccel/anonymous/heidelberg.html" },
+      { label: "CCEL — Schaff, Creeds of the Evangelical Protestant Churches", url: "https://www.ccel.org/ccel/schaff/creeds3.html" },
     ],
     blocks: [
       {
         type: "p",
-        text: "Doctrines are not trivia—they are anchors. Protestant churches confess the Apostles' Creed and often longer statements (Westminster, Baptist Faith & Message) to guard preaching.",
+        text: "Doctrine is less like trivia and more like an anchor that holds a church steady. Protestant congregations confess the Apostles’ Creed and frequently add fuller statements, such as the Westminster Confession or the Baptist Faith & Message, to keep their preaching on course.",
       },
       {
         type: "h2",
@@ -334,7 +346,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "One God in three persons—Father, Son, and Holy Spirit—eternally coequal. Christ is fully God and fully man; salvation depends on His real incarnation and atonement.",
+        text: "There is one God who exists eternally as Father, Son, and Holy Spirit, each fully and equally divine. Jesus Christ is truly God and truly human, and our salvation rests on the reality of His becoming flesh and dying for sin.",
       },
       {
         type: "h2",
@@ -343,10 +355,10 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Total depravity — sin affects every faculty; we need regeneration.",
-          "Justification — declared righteous by faith apart from works (Romans 3–5).",
-          "Sanctification — progressive holiness by the Spirit.",
-          "Perseverance — Christ keeps those the Father gives Him.",
+          "Total depravity — sin touches every part of us, so we must be born again.",
+          "Justification — God declares us righteous through faith, not by works (Romans 3–5).",
+          "Sanctification — the Spirit makes us holy over a lifetime.",
+          "Perseverance — Christ holds fast everyone the Father has given Him.",
         ],
       },
       {
@@ -355,7 +367,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Word, prayer, baptism, and the Lord's Supper strengthen faith. Protestants debate sacramental details but agree God uses means, not fate nor bare intellectual assent alone.",
+        text: "God builds up faith through the Word, prayer, baptism, and the Lord’s Supper. Protestants disagree about sacramental specifics, yet they agree that God works through appointed means rather than through blind fate or mere mental agreement.",
       },
       {
         type: "h2",
@@ -363,7 +375,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The church is the body of Christ, called to preach, sacraments/ordinances, discipline, and mission. Protestants hope in bodily resurrection and Jesus' return to judge and renew creation.",
+        text: "As Christ’s body, the church is charged with preaching, administering sacraments or ordinances, exercising discipline, and carrying out mission. Its hope is the resurrection of the body and the return of Jesus to judge the world and make creation new.",
       },
       {
         type: "h2",
@@ -372,8 +384,8 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Historic premillennial, amillennial, and postmillennial views.",
-          "Shared hope: Christ returns visibly; final judgment is just.",
+          "Views include historic premillennialism, amillennialism, and postmillennialism.",
+          "All share the hope of Christ’s visible return and a righteous final judgment.",
         ],
       },
       {
@@ -382,7 +394,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Work through a catechism one question weekly. Match answers to Bible verses cited in footnotes. Discuss with elders where phrases puzzle you.",
+        text: "Take one catechism question a week. Look up the Bible references in the footnotes and check each answer against them. When a phrase confuses you, bring it to your pastor or elders.",
       },
       {
         type: "h2",
@@ -390,7 +402,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Paul urges knowledge that builds up in love (1 Corinthians 8:1). Orthodoxy serves orthopraxy—right belief fuels neighbor love.",
+        text: "In 1 Corinthians 8:1 Paul contrasts knowledge that puffs up with love that builds up. True belief is meant to produce true living, so sound doctrine should make us better at loving our neighbors.",
       },
       {
         type: "h2",
@@ -398,7 +410,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Protestants confess the 66-book canon as God-breathed (2 Timothy 3:16). Confessional documents (Westminster, Heidelberg, Three Forms of Unity) summarize doctrine but submit to Scripture—see our [Sola Scriptura study](/bible-study/what-is-sola-scriptura) for nuance versus tradition.",
+        text: "Protestants receive the 66 books of the Bible as breathed out by God (2 Timothy 3:16). Their confessions, whether Westminster, Heidelberg, or the Three Forms of Unity, condense biblical teaching but remain answerable to Scripture. Our [Sola Scriptura study](/bible-study/what-is-sola-scriptura) explores how this differs from reliance on tradition.",
       },
       {
         type: "h2",
@@ -406,7 +418,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Humans bear God's image yet are fallen (Genesis 3; Romans 5). Total depravity does not mean everyone is as wicked as possible—it means sin infects mind, will, and body so we cannot save ourselves.",
+        text: "Every person carries God’s image, and every person is fallen (Genesis 3; Romans 5). “Total depravity” does not claim people are as evil as they could be; it claims sin has corrupted the mind, the will, and the body so thoroughly that no one can rescue himself.",
       },
       {
         type: "h2",
@@ -414,7 +426,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Historic Protestant preaching proclaims penal substitution: Christ bore God's wrath against sin (Isaiah 53; Romans 3:25). Other images complement—Christus Victor, exemplary love—but evangelical churches center substitution for assurance.",
+        text: "Classic Protestant preaching announces penal substitution, the teaching that Christ took on Himself the wrath of God against sin (Isaiah 53; Romans 3:25). Other biblical pictures, like Christ the victor over evil powers or Christ the example of love, add depth, but evangelical churches keep substitution at the center because it grounds assurance.",
       },
       {
         type: "h2",
@@ -422,7 +434,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Justification is a once-for-all declaration (Romans 5:1). Sanctification is lifelong transformation (Romans 6–8). Confusing them breeds either legalism or antinomianism; Protestant catechisms keep both in order.",
+        text: "God justifies once and for all by a legal declaration (Romans 5:1); He sanctifies through a lifetime of change (Romans 6–8). Blur the two and you drift toward legalism on one side or lawlessness on the other, which is why Protestant catechisms carefully keep them distinct and in sequence.",
       },
       {
         type: "h2",
@@ -431,9 +443,9 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Pure preaching of the gospel.",
-          "Pure administration of sacraments.",
-          "Church discipline exercised.",
+          "The gospel preached purely.",
+          "The sacraments administered as Christ instituted them.",
+          "Discipline practiced to correct sin.",
         ],
       },
       {
@@ -442,7 +454,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Christ returns bodily; resurrection renews creation; hell is real judgment; eternal life is communion with God. Debates over millennium details matter less than shared hope in 1 Thessalonians 4:16–17.",
+        text: "Christ will come back in the body, the dead will rise and creation be renewed, judgment and hell are real, and eternal life means unbroken fellowship with God. Arguments about the millennium count for less than the hope believers share from 1 Thessalonians 4:16–17.",
       },
     ],
   },
@@ -451,29 +463,35 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "key-reformation-leaders-beyond-luther",
     title: "Key Reformation Leaders Beyond Martin Luther",
     description:
-      "Calvin, Zwingli, Knox, Cranmer, and lesser-known women and printers who spread Protestant faith. Read free on Protestant Guide.",
-    keywords: "Reformation leaders, John Calvin, Ulrich Zwingli, John Knox, Protestant reformers list",
+      "Meet Calvin, Zwingli, Knox, Cranmer, and the lesser-known women and printers whose courage carried Protestant faith across Europe and beyond in the 1500s.",
+    keywords: "Reformation leaders, John Calvin, Ulrich Zwingli, John Knox, Thomas Cranmer reformer, women of the Reformation",
     published: "2026-11-08",
     updated: "2026-11-09",
     readMinutes: 21,
     faq: [
       {
-        q: "Were all Reformers perfect?",
-        a: "No. They sinned, held blind spots, and sometimes clashed fiercely. We learn from their Scripture courage and repent where they abused power.",
+        q: "Were the Reformers flawless?",
+        a: "Far from it. They had sins and blind spots and often quarreled bitterly. We can admire their boldness for Scripture while repenting of the ways some of them misused power.",
       },
       {
-        q: "Who helped women participate?",
-        a: "Argula von Grumbach, Katherine Zell, and others wrote and taught. Pilgrim mothers carried faith to the Americas.",
+        q: "Which women took part in the Reformation?",
+        a: "Writers and teachers such as Argula von Grumbach and Katharina Zell defended reform publicly, and generations of mothers later carried that faith across the Atlantic.",
       },
       {
-        q: "Why mention printers?",
-        a: "Scripture spread through technology. Printers risked fines to publish vernacular Bibles.",
+        q: "Why do printers matter in this story?",
+        a: "The Bible spread because of new technology, and printers faced fines and worse to put Scripture in ordinary languages.",
       },
+    ],
+    sources: [
+      { label: "CCEL — Calvin, Institutes of the Christian Religion", url: "https://www.ccel.org/ccel/calvin/institutes.html" },
+      { label: "CCEL — Schaff, History of the Christian Church, Vol. VIII (Swiss Reformation)", url: "https://www.ccel.org/ccel/schaff/hcc8.html" },
+      { label: "CCEL — Foxe’s Book of Martyrs", url: "https://www.ccel.org/ccel/foxe/martyrs.html" },
+      { label: "CCEL — Schaff, History of the Christian Church, Vol. VII (German Reformation)", url: "https://www.ccel.org/ccel/schaff/hcc7.html" },
     ],
     blocks: [
       {
         type: "p",
-        text: "Luther opened the door; many others built the house. Geneva, Zurich, Edinburgh, and London became cities of biblical preaching.",
+        text: "If Luther unlocked the door, a crowd of other reformers did the building. Under their influence Geneva, Zurich, Edinburgh, and London turned into centers of Bible preaching.",
       },
       {
         type: "h2",
@@ -482,12 +500,12 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "John Calvin — systematic teaching, Geneva academy, missions to France.",
-          "Ulrich Zwingli — Zurich reforms, Scripture in city council decisions.",
-          "John Knox — Scottish Reformation, passion for Christ's kingship.",
-          "Thomas Cranmer — Book of Common Prayer for English worship.",
-          "Katherine Zell, Argula von Grumbach — women defending reform in print.",
-          "William Tyndale — English New Testament translator, martyred.",
+          "John Calvin — organized doctrine, founded the Geneva Academy, and sent pastors into France.",
+          "Ulrich Zwingli — led reform in Zurich and brought Scripture into city council decisions.",
+          "John Knox — drove the Scottish Reformation, zealous for the kingship of Christ.",
+          "Thomas Cranmer — gave English worship the Book of Common Prayer.",
+          "Katharina Zell and Argula von Grumbach — women who defended reform in print.",
+          "[William Tyndale](/protestantism/william-tyndale-biography) — translated the New Testament into English and died a martyr.",
         ],
       },
       {
@@ -496,7 +514,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Calvin's Institutes trained pastors across Europe. Genevan church order influenced Presbyterian polity and global missions training.",
+        text: "Pastors all over Europe were trained on [John Calvin’s](/protestantism/john-calvin-biography) Institutes. The way Geneva ordered its church went on to shape Presbyterian government and the preparation of missionaries worldwide.",
       },
       {
         type: "h2",
@@ -504,7 +522,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Zwingli preached through books of the Bible, removed idols from churches, and debated Luther on the Lord's Supper—showing Protestant diversity.",
+        text: "In Zurich, [Ulrich Zwingli](/protestantism/ulrich-zwingli-biography) preached straight through biblical books, had images cleared from the churches, and argued with Luther over the Lord’s Supper, a reminder that Protestants were never uniform.",
       },
       {
         type: "h2",
@@ -512,7 +530,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Knox partnered with nobles to establish Reformed worship. Knox's prayer \"Give me Scotland or I die\" reflects fiery intercession tied to preaching.",
+        text: "Working with sympathetic nobles, [John Knox](/protestantism/john-knox-biography) established Reformed worship in Scotland. The plea traditionally attributed to him, “Give me Scotland or I die,” captures how his preaching was bound up with intense prayer.",
       },
       {
         type: "h2",
@@ -520,7 +538,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Cranmer's prayer book wove Scripture into daily and Sunday rhythms for English speakers. Anglicanism still breathes that language.",
+        text: "Through his prayer book Cranmer threaded Scripture into the daily offices and Sunday services of English-speaking Christians. That cadence still shapes Anglican worship.",
       },
       {
         type: "h2",
@@ -528,7 +546,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Missionaries carried Reformation faith to Korea, Nigeria, and Brazil. Leaders there adapted confessions while holding Sola Scriptura and gospel grace.",
+        text: "Missionaries later took Reformation faith to lands such as Korea, Nigeria, and Brazil. Local leaders there adapted the confessions to their settings while holding on to Scripture alone and salvation by grace.",
       },
       {
         type: "h2",
@@ -537,9 +555,9 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Biographies of Luther and Calvin with primary quotes.",
-          "Letters of Lady Jane Grey and Argula von Grumbach.",
-          "Church history surveys with African and Asian chapters.",
+          "Lives of Luther and Calvin that quote their own writings, along with forerunners such as [John Wycliffe](/protestantism/john-wycliffe-biography).",
+          "The letters of Lady Jane Grey and Argula von Grumbach.",
+          "Church history surveys that include Africa and Asia.",
         ],
       },
       {
@@ -548,7 +566,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther's \"preceptor Germaniae\" penned the Augsburg Confession and shaped Lutheran education. Wittenberg became a university sending pastors across Germany—proof Reformation was schools, not only pulpits.",
+        text: "Remembered as the “Praeceptor Germaniae,” the teacher of Germany, Melanchthon drafted the Augsburg Confession and designed Lutheran schooling. Wittenberg’s university sent pastors throughout the German lands, showing that the Reformation advanced through classrooms as much as pulpits.",
       },
       {
         type: "h2",
@@ -556,7 +574,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Strasbourg reformer Bucer labored for Protestant unity and influenced Calvin and Cranmer. His failure to merge Lutherans and Reformed on communion warns: gospel unity tolerates secondary disagreement but not indifference to truth.",
+        text: "From Strasbourg, Martin Bucer worked tirelessly for Protestant unity and left his mark on both Calvin and Cranmer. He never managed to bring Lutherans and Reformed together over communion, and that failure teaches a lesson: gospel unity can bear disagreement on lesser matters, but it cannot shrug at truth.",
       },
       {
         type: "h2",
@@ -564,7 +582,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Argula von Grumbach's 1523 open letter defended Reformed students with Scripture citations—one of first female Protestant authors. Katherine Luther managed household, beer, and hospitality for Wittenberg guests; Katie von Bora shows Reformation in kitchens.",
+        text: "In 1523 Argula von Grumbach published an open letter, packed with Bible citations, defending a young student at Ingolstadt accused of Lutheran views, making her one of the first Protestant women in print. Katharina von Bora, Luther’s wife, ran the household, brewed beer, and hosted a constant stream of Wittenberg guests, proof that the Reformation lived in kitchens too.",
       },
       {
         type: "h2",
@@ -572,7 +590,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Huguenots in France, Puritans in England, and Moravians in Herrnhut carried faith under pressure. Foxe's Book of Martyrs once sat beside family Bibles, reminding Protestants that confessing Christ costs.",
+        text: "Like [Jan Hus](/protestantism/jan-hus-biography) a century earlier, French Huguenots, English Puritans, and the Moravians who found refuge at Herrnhut all kept the faith under pressure. For generations Foxe’s Book of Martyrs sat next to the family Bible, a reminder to Protestants that confessing Christ can be costly.",
       },
     ],
   },
@@ -581,30 +599,36 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "what-is-protestantism",
     title: "What Is Protestantism? Beliefs and History",
     description:
-      "An introduction to Protestant Christianity: the Reformation, core beliefs, and how it differs from Roman Catholic teaching on authority and salvation.",
+      "A beginner’s guide to Protestant Christianity: where it came from, what it teaches, and how it differs from Roman Catholicism on authority and salvation.",
     keywords:
-      "what is Protestantism, protestantism meaning, how did Protestantism start, when was Protestantism founded",
+      "what is Protestantism, protestantism meaning, origins of Protestantism, when was Protestantism founded",
     published: "2026-02-01",
     updated: "2026-11-09",
     readMinutes: 20,
     faq: [
       {
         q: "Are evangelicals the same as Protestants?",
-        a: "Most evangelicals are Protestants stressing personal conversion, Bible authority, and mission. Some traditions use evangelical as a renewal emphasis within older denominations.",
+        a: "Most evangelicals are Protestants who emphasize personal conversion, the authority of the Bible, and mission. In some older denominations, though, “evangelical” names a renewal current rather than a separate group.",
       },
       {
         q: "Do Protestants have priests?",
-        a: "Most use terms pastor or minister, teaching the priesthood of all believers while ordaining leaders for preaching and sacraments.",
+        a: "Most Protestant churches call their clergy pastors or ministers. They teach that every believer is a priest before God, while still ordaining leaders to preach and administer the sacraments.",
       },
       {
         q: "Can Protestants pray with Catholics?",
-        a: "Many do in families and civic settings, joining on shared Trinitarian prayers while respecting differences.",
+        a: "Yes, many do so at family gatherings and public events, uniting around shared prayers to the triune God while respecting what still divides them.",
       },
+    ],
+    sources: [
+      { label: "Pew Research — 5 facts about Protestants around the world", url: "https://www.pewresearch.org/short-reads/2017/10/27/500-years-after-the-reformation-5-facts-about-protestants-around-the-world/" },
+      { label: "Pew Research — Global Christianity (2011)", url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/" },
+      { label: "Bible Gateway — 1 Peter 2:9–10 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=1+Peter+2%3A9-10&version=WEB" },
+      { label: "Britannica — Protestantism", url: "https://www.britannica.com/topic/Protestantism" },
     ],
     blocks: [
       {
         type: "p",
-        text: "Protestantism traces to the 16th-century Reformation call to reform the church according to Scripture. Millions worldwide confess salvation by grace alone through faith alone in Christ alone, to God's glory alone.",
+        text: "Protestantism goes back to the sixteenth-century demand that the church be reformed by the standard of Scripture. Today millions around the world confess that salvation comes by grace alone, through faith alone, in Christ alone, for the glory of God alone.",
       },
       {
         type: "h2",
@@ -612,7 +636,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The label arose from German princes protesting imperial decisions at Speyer (1529). It now describes churches rooted in Reformation principles across continents.",
+        text: "The name comes from the formal protest that a group of German princes lodged against imperial decisions at the Diet of Speyer in 1529. It has since become the label for churches on every continent that grow out of Reformation principles.",
       },
       {
         type: "h2",
@@ -621,11 +645,11 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "The Trinity and deity of Christ",
-          "Bodily resurrection and return of Jesus",
-          "Justification by faith apart from works of the law",
-          "Priesthood of all believers and preaching of the Word",
-          "Bible translated and taught for every member",
+          "God is Trinity, and Jesus Christ is divine",
+          "Jesus rose bodily and will return",
+          "Sinners are justified by faith, not by works of the law",
+          "Every believer is a priest, and the Word is preached",
+          "The Bible is translated and taught to every member",
         ],
       },
       {
@@ -634,7 +658,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Protestants appeal finally to Scripture for doctrine; Catholic teaching unites Scripture and Tradition under church interpretation. Protestants teach justification by faith alone through Christ's merits alone, not infused merit we cooperate to complete for final justification—though both affirm good works as fruit of grace. See [Protestant vs Catholic: Key Differences](/protestantism/protestant-vs-catholic-key-differences) for a fair comparison.",
+        text: "For doctrine, Protestants make Scripture the final court of appeal, whereas Catholic teaching holds Scripture and Tradition together as interpreted by the church’s teaching office. Protestants also hold that we are justified by faith alone on the basis of Christ’s merits alone, not by an infused righteousness we cooperate with until final justification, though both sides affirm that good works flow from grace. [Protestant vs Catholic: Key Differences](/protestantism/protestant-vs-catholic-key-differences) lays the comparison out fairly.",
       },
       {
         type: "h3",
@@ -642,7 +666,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Protestants honor Mary as mother of Jesus and example of faith. They typically pray through Christ alone, not asking saints to intercede, while respecting Catholic devotion as sincere if misdirected in their view.",
+        text: "Mary is honored by Protestants as the mother of Jesus and a model of faith. Most Protestants, however, direct their prayers through Christ alone and do not ask the saints to intercede, regarding Catholic devotion as sincere though, in their view, misdirected.",
       },
       {
         type: "h2",
@@ -650,7 +674,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Sunday centers on preaching, congregational song, baptism and Lord's Supper, and prayer in the vernacular.",
+        text: "A typical Sunday revolves around the sermon, singing by the whole congregation, baptism and the Lord’s Supper, and prayer offered in the people’s own language.",
       },
       {
         type: "h2",
@@ -658,7 +682,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Growth in the Global South reshapes Christianity. African and Asian Protestants often blend Reformation doctrine with vibrant praise and rigorous mission.",
+        text: "Rapid growth across the Global South is changing the face of Christianity. Protestants in Africa and Asia frequently combine Reformation theology with lively worship and serious commitment to mission.",
       },
       {
         type: "h2",
@@ -667,9 +691,9 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Read [Romans](/bible/romans) and [Galatians](/bible/galatians).",
-          "Visit a church that explains the gospel clearly.",
-          "Ask how they handle baptism and membership.",
+          "Begin with [Romans](/bible/romans) and [Galatians](/bible/galatians).",
+          "Find a church that explains the gospel plainly.",
+          "Ask how the church approaches baptism and membership.",
         ],
       },
       {
@@ -678,7 +702,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "American labels overlap. \"Evangelical\" (NAE, Bebbington quadrilateral) stresses conversion, Bible, cross, activism. \"Mainline\" often names historic Protestant denominations with liturgy and social engagement. Fundamentalism historically defended inerrancy against modernism. Ask local churches which story they tell with their mouths and budgets.",
+        text: "In the United States these labels blur together. “Evangelical,” as used by the NAE and described by David Bebbington’s quadrilateral, emphasizes conversion, the Bible, the cross, and activism. “Mainline” usually refers to the older Protestant denominations known for liturgy and social engagement. Fundamentalism arose to defend biblical inerrancy against theological modernism. To learn which story a church really tells, listen to its sermons and look at its budget.",
       },
       {
         type: "h2",
@@ -686,7 +710,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "1 Peter 2:9 and Revelation 5:10 mean every Christian approaches God through Christ, studies Scripture, and ministers to neighbors. Ordained pastors equip saints (Ephesians 4:11–12), not replace them.",
+        text: "Passages like 1 Peter 2:9 and Revelation 5:10 teach that every Christian draws near to God through Christ, reads Scripture, and serves others. Ordained pastors exist to equip God’s people for ministry (Ephesians 4:11–12), not to do it in their place.",
       },
       {
         type: "h2",
@@ -694,7 +718,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Nicene and Apostles' Creeds predate the split with Rome and still unite Protestants worldwide. Later councils divide; Protestant churches return disputed points to Scripture.",
+        text: "Because the Apostles’ and Nicene Creeds were written long before the break with Rome, they still bind Protestants together across the globe. Where later councils became divisive, Protestant churches take the contested questions back to Scripture.",
       },
       {
         type: "h2",
@@ -702,7 +726,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The word protest described political and theological objections to specific teachings and abuses, not hatred of neighbors. Modern Protestants work beside Catholics in hospitals, schools, and crisis relief while teaching justification by faith in their congregations.",
+        text: "The original “protest” targeted particular doctrines, abuses, and political rulings; it was never a call to despise one’s neighbors. Protestants today serve alongside Catholics in hospitals, classrooms, and disaster response, even as their own churches go on teaching justification by faith.",
       },
       {
         type: "h2",
@@ -710,7 +734,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther taught God rules spiritual matters through gospel and worldly matters through lawful government (Romans 13). Protestant citizens vote, serve, and protest injustice without confusing nation with church.",
+        text: "According to Luther, God governs the spiritual realm by the gospel and the earthly realm through legitimate government (Romans 13). That is why Protestant citizens can vote, hold office, and oppose injustice without mistaking their nation for the church.",
       },
     ],
   },
@@ -719,30 +743,36 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "five-solas-explained",
     title: "The Five Solas Explained for Today",
     description:
-      "Scripture, faith, grace, Christ, and God's glory—the five Reformation slogans that still define Protestant faith. Read free on Protestant Guide.",
+      "Scripture alone, faith alone, grace alone, Christ alone, and the glory of God alone: what the five Reformation slogans mean and why Protestants still hold them.",
     keywords:
-      "Five Solas explained, sola scriptura meaning, Sola Fide Sola Gratia, Reformation slogans",
+      "Five Solas explained, sola scriptura meaning, sola fide and sola gratia, five Reformation principles",
     published: "2026-02-04",
     updated: "2026-11-09",
     readMinutes: 22,
     faq: [
       {
-        q: "Were the Five Solas used in the 16th century exactly?",
-        a: "The list is a later summary, but the ideas appear in Luther, Calvin, and confessional documents.",
+        q: "Did the Reformers actually use the Five Solas as a list?",
+        a: "The tidy fivefold list came later, but each idea is plainly present in Luther, Calvin, and the Reformation confessions.",
       },
       {
         q: "Do the Solas reject good works?",
-        a: "No. They reject works as basis for justification while insisting faith produces love and obedience.",
+        a: "No. They deny that works are the ground of our justification, yet they insist that genuine faith always produces love and obedience.",
       },
       {
         q: "How do Catholics view the Solas?",
-        a: "Catholic teaching affirms grace and Christ yet places final interpretive authority with church teaching and ties justification to cooperative transformation. Dialogue clarifies terms like faith and merit.",
+        a: "Catholic teaching affirms grace and the centrality of Christ but gives the church’s magisterium final interpretive authority and links justification to a cooperative process of transformation. Careful dialogue helps clarify what each side means by faith and merit.",
       },
+    ],
+    sources: [
+      { label: "Bible Gateway — 2 Timothy 3:14–17 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=2+Timothy+3%3A14-17&version=WEB" },
+      { label: "Bible Gateway — Romans 1:16–17 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=Romans+1%3A16-17&version=WEB" },
+      { label: "Bible Gateway — Ephesians 2:8–10 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=Ephesians+2%3A8-10&version=WEB" },
+      { label: "CCEL — Calvin, Institutes III.11 (justification by faith)", url: "https://www.ccel.org/ccel/calvin/institutes.iii.xi.html" },
     ],
     blocks: [
       {
         type: "p",
-        text: "The Solas are shorthand for the gospel: we know God through Scripture alone; we are saved by grace alone through faith alone because of Christ alone; all for the glory of God alone.",
+        text: "The five Solas compress the gospel into a few words. Scripture alone tells us who God is. Grace alone saves us, received through faith alone, on account of Christ alone. And all of it serves the glory of God alone.",
       },
       {
         type: "h2",
@@ -750,7 +780,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "God's Word is the supreme judge of faith and life. Creeds and councils serve Scripture, never replace it.",
+        text: "The Word of God has the final say over what we believe and how we live. Creeds and councils are servants of Scripture and can never take its place.",
       },
       {
         type: "h2",
@@ -758,7 +788,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Romans and Galatians teach that God counts sinners righteous through faith in Christ, not law-keeping as ground of acceptance.",
+        text: "According to Romans and Galatians, God reckons sinners righteous through trusting Christ, not by making their obedience to the law the basis of His acceptance.",
       },
       {
         type: "h2",
@@ -766,7 +796,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Salvation from election to glorification is gift. Boasting is excluded (Ephesians 2:8–9).",
+        text: "Every step of salvation, from God’s choosing to our final glory, is a free gift, which leaves no room for boasting (Ephesians 2:8–9).",
       },
       {
         type: "h2",
@@ -774,7 +804,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "One Mediator (1 Timothy 2:5). Offices, sacraments, and pastors point to Christ; they do not replace Him.",
+        text: "There is a single Mediator (1 Timothy 2:5). Church offices, sacraments, and ministers exist to point people to Christ, never to stand in for Him.",
       },
       {
         type: "h2",
@@ -782,7 +812,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Everything—worship, work, suffering—aims at God's glory, not human applause.",
+        text: "Worship, daily work, and even suffering are meant to magnify God rather than win human praise.",
       },
       {
         type: "h3",
@@ -790,7 +820,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Remove one pillar and assurance collapses into either self-trust or despair.",
+        text: "Pull out any one of the five and assurance gives way, either to confidence in ourselves or to hopelessness.",
       },
       {
         type: "h2",
@@ -799,10 +829,10 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Read the Bible before influencers.",
-          "Share the gospel with grace vocabulary.",
-          "Serve anonymously to avoid stealing God's glory.",
-          "Worship with songs rich in Christ's work.",
+          "Go to Scripture before you go to online personalities.",
+          "Talk about the gospel in the language of grace.",
+          "Serve quietly so God, not you, gets the credit.",
+          "Sing songs full of what Christ has done.",
         ],
       },
       {
@@ -811,7 +841,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Catechisms pair each Sola with questions and verses. Sing them; draw them; rehearse at meals.",
+        text: "A good catechism links every Sola to a question and a Bible verse. Kids learn them best by singing them, sketching them, and repeating them around the dinner table.",
       },
       {
         type: "h2",
@@ -819,7 +849,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "One sentence each for Google snippets: Scripture alone is final authority; Christ alone saves; grace alone is the basis; faith alone receives; God's glory alone is the goal. Pair with [What Is the Gospel?](/protestantism/what-is-the-gospel) for evangelism context.",
+        text: "Here is the quick version, one line apiece: Scripture alone holds final authority; Christ alone is the Savior; grace alone is the foundation; faith alone is how we receive it; and God’s glory alone is the purpose. For how this shapes evangelism, read [What Is the Gospel?](/protestantism/what-is-the-gospel) next.",
       },
       {
         type: "h2",
@@ -827,7 +857,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther at Worms placed conscience under Scripture and clear reason. Protestants bring every sermon, podcast, and TikTok theology to the written Word. Tradition helps—liturgy, hymns, councils—but cannot veto Paul when plainly read.",
+        text: "At Worms, Luther bound his conscience to Scripture and plain reason. Protestants likewise test every sermon, podcast, and viral short-form theology clip against the written Word. Liturgies, hymns, and councils are genuine aids, but tradition has no veto over what Paul clearly says.",
       },
       {
         type: "h2",
@@ -835,7 +865,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther called James an \"epistle of straw\" privately yet never removed it from canon. Protestants read James 2:24 as works vindicating faith before people, not earning God's verdict (Romans 3–4). Faith alone justifies; faith is never alone.",
+        text: "In the preface to his 1522 New Testament, Luther dismissed James as “an epistle of straw,” a remark later editions dropped, yet he never removed the letter from the Bible. Protestants understand James 2:24 to mean that works show faith to be real before others, not that works earn God’s verdict (Romans 3–4). We are justified by faith alone, but the faith that justifies never stays alone.",
       },
       {
         type: "h2",
@@ -843,7 +873,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Medieval merit systems haunted peasants. Grace alone means from election to glorification God initiates (Ephesians 1; Romans 8). Arminians and Calvinists debate extent of grace yet agree salvation is not salary; see [Calvinism vs Arminianism](/protestantism/calvinism-vs-arminianism) for the five points side by side.",
+        text: "Systems of merit weighed heavily on medieval peasants. Grace alone teaches that God takes the initiative at every stage, from election to glorification (Ephesians 1; Romans 8). Calvinists and Arminians argue over how grace operates, yet both deny that salvation is a wage; [Calvinism vs Arminianism](/protestantism/calvinism-vs-arminianism) compares their five points directly.",
       },
       {
         type: "h2",
@@ -851,7 +881,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Hebrews 7–10 and 1 Timothy 2:5 exclude rival mediators. Protestant pastoral care points to Christ's finished work, not parish store of excess merit.",
+        text: "Hebrews 7–10, together with 1 Timothy 2:5, leaves no space for competing mediators. Protestant pastoral care therefore directs troubled souls to the finished work of Christ rather than to a treasury of surplus merit held by the church.",
       },
       {
         type: "h2",
@@ -859,7 +889,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther's \"mask of God\" in ordinary labor—milking cows, diaper changing—can worship when done for Christ. Glory to God alone resists celebrity pastor culture.",
+        text: "Luther described ordinary work as a “mask of God,” so that milking a cow or changing a diaper becomes worship when offered to Christ. Insisting on glory to God alone also pushes back against the cult of the celebrity pastor.",
       },
       {
         type: "h2",
@@ -867,7 +897,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Dialogue claimed common understanding of justification by grace through faith—debated by conservative Protestants and Catholics alike. Read it with Trent canons and Augsburg Confession side by side; our [Protestant vs Catholic guide](/protestantism/protestant-vs-catholic-key-differences) helps.",
+        text: "This dialogue document announced a shared understanding of justification by grace through faith, a claim that traditional Protestants and Catholics have both questioned. Read it next to the canons of Trent and the Augsburg Confession; our [Protestant vs Catholic guide](/protestantism/protestant-vs-catholic-key-differences) can help with the comparison.",
       },
     ],
   },
@@ -876,30 +906,36 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "martin-luther-reformation-timeline",
     title: "Martin Luther and the Reformation Timeline",
     description:
-      "From the 95 Theses to the Bible in the common language—key dates in Luther's work and Protestant history. Read free on Protestant Guide.",
+      "Key dates in Luther’s life and work, from the 95 Theses of 1517 to the German Bible, catechisms, and hymns that put the Reformation into ordinary hands.",
     keywords:
-      "Martin Luther Reformation, 95 theses definition, indulgences definition, Reformation timeline 1517",
+      "Martin Luther Reformation, 95 theses definition, Luther indulgences protest, Reformation timeline 1517",
     published: "2026-02-06",
     updated: "2026-11-09",
     readMinutes: 22,
     faq: [
       {
         q: "Did Luther intend to leave the Catholic Church?",
-        a: "Initially he sought reform. Excommunication and political pressures hardened separation.",
+        a: "At first he wanted reform from within. His excommunication and the politics surrounding his case made the break permanent.",
       },
       {
-        q: "What is Luther's chief legacy?",
-        a: "Justification by faith, German Bible translation, congregational hymnody, and parish catechesis.",
+        q: "What is Luther's most important legacy?",
+        a: "Most historians point to his teaching on justification by faith, his German Bible, the hymns he gave congregations, and the catechisms he wrote for parishes and homes.",
       },
       {
         q: "How should we view Luther's harsh writings?",
-        a: "Historians critique antisemitic tracts especially; Protestants repudiate hatred while learning from his gospel insights.",
+        a: "Scholars especially condemn his antisemitic pamphlets. Protestants reject that hatred outright while still learning from his grasp of the gospel.",
       },
+    ],
+    sources: [
+      { label: "CCEL — Luther, Ninety-five Theses and the Three Primary Works", url: "https://www.ccel.org/ccel/luther/first_prin.html" },
+      { label: "Christian History Magazine — Issue 34: Luther’s early years", url: "https://christianhistoryinstitute.org/magazine/issue/martin-luther-the-reformers-early-years" },
+      { label: "Book of Concord — Luther’s Small Catechism", url: "https://bookofconcord.org/small-catechism/" },
+      { label: "CCEL — Schaff, History of the Christian Church, Vol. VII (German Reformation)", url: "https://www.ccel.org/ccel/schaff/hcc7.html" },
     ],
     blocks: [
       {
         type: "p",
-        text: "On October 31, 1517, Luther's protest sparked recovery of justification teaching and Bible translation for ordinary Christians. His legacy is Scripture in the vernacular and congregational singing.",
+        text: "Luther’s protest of October 31, 1517, set off a rediscovery of justification by faith and a push to translate the Bible for ordinary believers. What he left behind is a church that reads Scripture in its own tongue and sings together.",
       },
       {
         type: "h2",
@@ -907,7 +943,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Born 1483, trained as lawyer then monk. Tormented by God's justice until Romans 1:17 unlocked grace.",
+        text: "Luther was born in 1483 and studied law before entering a monastery. For years the justice of God terrified him, until Romans 1:17 opened his eyes to grace.",
       },
       {
         type: "h2",
@@ -916,14 +952,14 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "1510 — Rome pilgrimage deepens crisis.",
-          "1517 — 95 Theses on indulgences.",
-          "1520 — Babylonian Captivity, Freedom of a Christian.",
-          "1521 — Diet of Worms; hiding at Wartburg.",
-          "1522 — New Testament in German from Wartburg work.",
-          "1529 — Small and Large Catechisms for families.",
-          "1534 — Complete German Bible.",
-          "1546 — Death at Eisleben after preaching trip.",
+          "1510 — A journey to Rome intensifies his spiritual crisis.",
+          "1517 — The 95 Theses challenge indulgence preaching.",
+          "1520 — He publishes The Babylonian Captivity of the Church and The Freedom of a Christian.",
+          "1521 — He stands before the Diet of Worms, then hides in the Wartburg.",
+          "1522 — His German New Testament, translated at the Wartburg, appears.",
+          "1529 — The Small and Large Catechisms are written for households.",
+          "1534 — The full German Bible is published.",
+          "1546 — He dies at Eisleben after a preaching journey.",
         ],
       },
       {
@@ -932,7 +968,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Indulgence preaching implied paying could help souls. Luther argued repentance and Christ's merit suffice. Printing spread his argument across Germany within weeks.",
+        text: "The way indulgences were preached suggested that money could benefit souls after death. Luther countered that genuine repentance and the merit of Christ are enough. Thanks to the printing press, his case reached every corner of Germany in a matter of weeks.",
       },
       {
         type: "h2",
@@ -940,7 +976,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "\"Unless I am convinced by Scripture and plain reason—I cannot recant.\" That conviction defines Protestant conscience under God.",
+        text: "\"Unless I am convinced by Scripture and plain reason—I cannot recant.\" With those words Luther modeled what Protestants mean by a conscience held captive to God’s Word.",
       },
       {
         type: "h2",
@@ -948,7 +984,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther's translation shaped German language. Hymns like \"A Mighty Fortress\" put gospel in mouths of laborers.",
+        text: "His translation helped form the modern German language. Hymns such as “A Mighty Fortress” gave farmers and craftsmen the gospel in words they could sing.",
       },
       {
         type: "h2",
@@ -956,7 +992,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther sided with order against revolt, a contested chapter. Modern readers distinguish gospel liberty from violent rebellion.",
+        text: "During the Peasants’ War Luther backed the authorities against the uprising, a stance still debated today. Readers now separate the freedom the gospel brings from the call to armed revolt.",
       },
       {
         type: "h2",
@@ -964,7 +1000,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "If you are exploring Protestant faith, read Romans and Galatians next to Luther's concern: how can a guilty sinner stand righteous before God? Answer: Christ's righteousness received by faith.",
+        text: "Anyone looking into Protestant faith can read Romans and Galatians with Luther’s burning question in mind: how can a guilty person be counted righteous before God? His answer was that Christ’s righteousness is received as a gift through faith.",
       },
       {
         type: "h2",
@@ -972,7 +1008,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther's ninety-five theses challenged indulgence abuse—not every Catholic believer. Americans search \"95 theses summary\" around Reformation Day: central claim is true repentance and Christ's merit, not payments, secure forgiveness. Read the full [Protestant Reformation history guide](/protestantism/protestant-reformation-history-guide) for wider Europe context.",
+        text: "The ninety-five theses attacked the abuse of indulgences, not the faith of ordinary Catholics. Every year around Reformation Day, Americans search for a “95 theses summary”; the core point is that forgiveness rests on true repentance and the merit of Christ, not on payment. For the broader European picture, see the [Protestant Reformation history guide](/protestantism/protestant-reformation-history-guide).",
       },
       {
         type: "h2",
@@ -981,9 +1017,9 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Thesis 1 — true repentance is a lifelong stance, not a box checked.",
-          "Thesis 36 — every Christian buying an indulgence is dead wrong if he neglects his neighbor.",
-          "Thesis 62 — gospel treasure is the glory of God, not money chests.",
+          "Thesis 1 — repentance is the whole life of a believer, not a single act.",
+          "Thesis 45 — whoever passes by a needy neighbor to buy an indulgence earns God’s anger, not His pardon.",
+          "Thesis 62 — the church’s true treasure is the holy gospel of God’s glory and grace.",
         ],
       },
       {
@@ -992,7 +1028,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "At Wartburg he translated using Erasmus's Greek New Testament, shaped German idiom in living rooms, and restored \"Repent\" beyond mere penalty. Protestant vernacular Bibles followed in English (Tyndale), French (Olivétan), and beyond.",
+        text: "Working at the Wartburg from Erasmus’s Greek New Testament, Luther listened to how ordinary Germans talked at home and rendered “repent” as a turning of the heart rather than a mere penance. Vernacular Bibles in other languages soon followed, including Tyndale’s English and Olivétan’s French.",
       },
       {
         type: "h2",
@@ -1000,7 +1036,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Small Catechism questions (What does this mean?) trained children; bar tunes carried theology into taverns. \"A Mighty Fortress\" remains Reformation anthem worldwide.",
+        text: "The Small Catechism’s recurring question, “What does this mean?”, taught children the faith, and popular tunes carried doctrine into everyday life. “A Mighty Fortress” is still sung as the Reformation’s anthem around the world.",
       },
       {
         type: "h2",
@@ -1008,7 +1044,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luther's late antisemitic tracts scandalize modern readers; Protestant churches condemn them. Peasants' War advice to princes shows tension between spiritual liberty and political order. Heroism and warts belong in honest preaching.",
+        text: "Modern readers are rightly appalled by Luther’s antisemitic writings from his final years, and Protestant churches have formally repudiated them. His counsel to the princes during the Peasants’ War exposes the strain between spiritual freedom and civil order. Honest preaching makes room for both his courage and his faults.",
       },
       {
         type: "h2",
@@ -1016,7 +1052,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Many Lutheran and Reformed churches mark last Sunday in October. Preach gospel, not partisan nostalgia. Thank God for Scripture access; repent schism's pride; pray for united witness to Christ.",
+        text: "Lutheran and Reformed congregations often observe the final Sunday of October. Use the day to proclaim the gospel rather than to indulge tribal nostalgia: give thanks for open Bibles, confess the pride that fuels division, and pray for a common witness to Christ.",
       },
     ],
   },
@@ -1025,26 +1061,31 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "counter-reformation-council-of-trent",
     title: "Counter-Reformation & Council of Trent",
     description:
-      "What the Counter-Reformation was, what happened at the Council of Trent (1545–1563), and how Protestant Christians understand Catholic reform today.",
+      "What the Counter-Reformation was, what the Council of Trent decided between 1545 and 1563, and how Protestants assess Catholic reform and its legacy today.",
     keywords:
-      "counter reformation definition, Council of Trent Protestant, Catholic Reformation 1545, Trent justification",
+      "counter reformation definition, Council of Trent Protestant view, Catholic Reformation 1545–1563, Trent on justification",
     published: "2026-11-09",
     updated: "2026-11-09",
     readMinutes: 19,
     faq: [
       {
-        q: "Is Counter-Reformation the same as Catholic Reformation?",
-        a: "Historians use both: internal moral and intellectual renewal plus organized response to Protestant expansion.",
+        q: "Is the Counter-Reformation the same as the Catholic Reformation?",
+        a: "Historians use both terms. One stresses Rome’s own moral and intellectual renewal; the other stresses its organized answer to Protestant growth. Both describe the same era.",
       },
       {
         q: "Why does Trent matter for Protestants?",
-        a: "Trent defined Catholic doctrine on authority and justification in ways that still shape ecumenical dialogue.",
+        a: "Trent’s definitions on authority and justification remain the reference point for Catholic doctrine, so they still frame every serious Protestant–Catholic conversation.",
       },
+    ],
+    sources: [
+      { label: "Papal Encyclicals — Canons and decrees of the Council of Trent", url: "https://www.papalencyclicals.net/councils/trent.htm" },
+      { label: "Bible Gateway — Galatians 2:16–21 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=Galatians+2%3A16-21&version=WEB" },
+      { label: "Pew Research — U.S. Protestants and Reformation-era controversies (2017)", url: "https://www.pewresearch.org/religion/2017/08/31/u-s-protestants-are-not-defined-by-reformation-era-controversies-500-years-later/" },
     ],
     blocks: [
       {
         type: "p",
-        text: "Searches for \"counter reformation\" exploded on Google Trends as students wrestle 16th-century worksheets. Protestants need a fair summary: Rome did not only condemn Luther—it reformed discipline, trained pastors, sent missionaries, and defined dogma at the Council of Trent. Understanding that response clarifies why [Protestant vs Catholic differences](/protestantism/protestant-vs-catholic-key-differences) still matter and why the [Five Solas](/protestantism/five-solas-explained) were written as answers, not slogans.",
+        text: "Interest in the “counter reformation” surges on Google Trends whenever students hit their sixteenth-century history assignments. Protestants deserve a balanced account: Rome did more than condemn Luther. It tightened discipline, educated its clergy, sent out missionaries, and defined its doctrine at the Council of Trent. Seeing that response explains why [Protestant vs Catholic differences](/protestantism/protestant-vs-catholic-key-differences) still matter and why the [Five Solas](/protestantism/five-solas-explained) functioned as answers rather than mere slogans.",
       },
       {
         type: "h2",
@@ -1052,7 +1093,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Counter-Reformation (often alongside \"Catholic Reformation\") names Catholic recovery between roughly 1540 and 1640: new religious orders, seminary training, global mission, and political pushback where Protestant princes had gained ground. It was not one program—it included saints' renewed prayer, inquisitorial censorship in some regions, and brilliant art that catechized peasants who could not read.",
+        text: "The term Counter-Reformation, frequently paired with “Catholic Reformation,” describes Catholicism’s recovery from about 1540 to 1640. It brought new religious orders, seminaries, worldwide missions, and political resistance wherever Protestant rulers had advanced. There was no single plan: the period included renewed prayer among saints, inquisitorial censorship in certain lands, and magnificent art that taught the faith to peasants who could not read.",
       },
       {
         type: "h2",
@@ -1060,7 +1101,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Protestant Bibles, pamphlets, and city councils threatened papal revenue and imperial unity. Catholic reformers such as Gasparo Contarini had urged evangelical humility years before Luther's excommunication. Paul III called the council knowing Protestant alliances were solidifying in Germany, Scandinavia, and parts of France.",
+        text: "Protestant Bibles, pamphlets, and reforming city councils endangered both papal income and the unity of the empire. Some Catholic reformers, Gasparo Contarini among them, had been calling for evangelical humility since before Luther was excommunicated. When Pope Paul III summoned the council, he knew Protestant alliances were hardening in Germany, Scandinavia, and parts of France.",
       },
       {
         type: "h2",
@@ -1069,12 +1110,12 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "1545–1563 — intermittent sessions in Trent (northern Italy), under papal leadership.",
-          "Scripture and tradition — tradition received as one source of revelation, interpreted by the church.",
-          "Canon — affirming deuterocanonical books alongside Hebrew Old Testament.",
-          "Justification — rejecting faith alone; cooperative righteousness in sanctification.",
-          "Sacraments — seven sacraments, Eucharistic presence, merit and indulgences reaffirmed.",
-          "Seminary reform — bishops must preach and ordain educated priests.",
+          "1545–1563 — sessions met on and off in Trent, in northern Italy, under papal direction.",
+          "Scripture and tradition — tradition was affirmed as a channel of revelation, with the church as its interpreter.",
+          "Canon — the deuterocanonical books were confirmed along with the Hebrew Old Testament.",
+          "Justification — faith alone was rejected in favor of righteousness that grows through cooperation in sanctification.",
+          "Sacraments — the seven sacraments, Christ’s Eucharistic presence, merit, and indulgences were reaffirmed.",
+          "Seminary reform — bishops were required to preach and to ordain properly trained priests.",
         ],
       },
       {
@@ -1083,7 +1124,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Reformed and Lutheran fathers regarded Trent as formalizing the gospel divide Paul had faced in Galatians—adding conditions to Christ's finished work. They did not deny Catholic moral reforms or missionary courage. They insisted final authority belongs to Scripture and assurance rests on Christ's imputed righteousness (Romans 3–5). Read [core Protestant doctrines](/protestantism/core-protestant-doctrines) for the positive confession.",
+        text: "Lutheran and Reformed theologians saw Trent as making official the very division Paul confronted in Galatians, attaching conditions to the finished work of Christ. They did not dismiss Catholic moral reform or the bravery of Catholic missionaries. They did insist that Scripture holds final authority and that assurance rests on the righteousness of Christ credited to the believer (Romans 3–5). For the positive statement of that faith, see [core Protestant doctrines](/protestantism/core-protestant-doctrines).",
       },
       {
         type: "h2",
@@ -1091,7 +1132,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Jesuits (Society of Jesus) educated elites, planted schools worldwide, and argued theology with Protestants on their own scholarly turf. The Capuchins preached repentance in city squares. Baroque art in Rome and Spain preached Catholic mysteries visually—while Protestant hymnody carried gospel into northern homes.",
+        text: "The Society of Jesus trained elites, founded schools around the globe, and engaged Protestant theologians on their own academic ground. Capuchin friars called crowds to repentance in public squares. In Rome and Spain, Baroque art proclaimed Catholic mysteries in paint and stone, while in the north Protestant hymns carried the gospel into family homes.",
       },
       {
         type: "h2",
@@ -1099,7 +1140,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Religious war punctuated the era: Schmalkaldic War, French Wars of Religion, Thirty Years' War. Treaties such as Augsburg (1555) and Westphalia (1648) drew confessional maps across Europe. Puritans later carried Reformed politics to New England while Catholic France and Spain contested empires—history homework loves these dates.",
+        text: "War broke out repeatedly along religious lines: the Schmalkaldic War, France’s Wars of Religion, and the Thirty Years’ War. The settlements of Augsburg (1555) and Westphalia (1648) sketched a confessional map of Europe. Later the Puritans took Reformed political ideas to New England, while Catholic France and Spain competed for empire—dates that history exams love to test.",
       },
       {
         type: "h2",
@@ -1107,7 +1148,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Catholicism held Southern Europe, Ireland, and Polish loyalty; Protestantism grew in the North Atlantic and exploded through modern mission. Trent stabilized Catholic teaching but could not reunite Western Christendom. Evangelicals today still quote Trent canons when explaining why gospel partnership must discuss justification plainly.",
+        text: "Catholicism kept southern Europe, Ireland, and Poland, while Protestantism took root around the North Atlantic and later multiplied through modern missions. Trent gave Catholic teaching stability but could not restore a united Western church. Evangelicals still cite its canons to explain why any gospel partnership has to address justification openly.",
       },
       {
         type: "h2",
@@ -1116,11 +1157,11 @@ export const protestantismArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Start: [What is Protestantism?](/protestantism/what-is-protestantism)",
-          "Causes: [Reformation history guide](/protestantism/protestant-reformation-history-guide)",
-          "Spark: [Martin Luther timeline](/protestantism/martin-luther-reformation-timeline)",
+          "Begin: [What is Protestantism?](/protestantism/what-is-protestantism)",
+          "Background: [Reformation history guide](/protestantism/protestant-reformation-history-guide)",
+          "The spark: [Martin Luther timeline](/protestantism/martin-luther-reformation-timeline)",
           "Authority: [Sola Scriptura study](/bible-study/what-is-sola-scriptura)",
-          "Compare: [Protestant vs Catholic](/protestantism/protestant-vs-catholic-key-differences)",
+          "Side by side: [Protestant vs Catholic](/protestantism/protestant-vs-catholic-key-differences)",
         ],
       },
       {
@@ -1129,7 +1170,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Thank God for any moral renewal; grieve violence done in Christ's name; hold firm to Scripture; speak truth in love to Catholic neighbors. Counter-Reformation history is not a scoreboard—it is a mirror showing why clarity about the gospel still serves the world.",
+        text: "Give thanks for every genuine moral renewal, mourn the violence committed in Christ’s name, stand firm on Scripture, and speak the truth lovingly to Catholic friends. The history of the Counter-Reformation is not a scoreboard; it is a mirror reminding us why a clear gospel still matters for the world.",
       },
     ],
   },

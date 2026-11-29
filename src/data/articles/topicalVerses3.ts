@@ -9,32 +9,32 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
   {
     pillar: "bible",
     slug: "bible-verses-about-friendship",
-    title: "Bible Verses About Friendship and Loyal Friends",
+    title: "Bible Verses About Friendship: Loyal and True Friends",
     description:
-      "Bible verses about friendship—Proverbs 17:17, Ecclesiastes 4, Jonathan and David, and Jesus calling us friends—quoted from the WEB with plain Protestant context.",
+      "Scripture on friendship from Proverbs 17:17, Ecclesiastes 4, David and Jonathan, and Jesus calling us friends, quoted from the WEB with clear Protestant notes.",
     keywords:
-      "bible verses about friendship, scripture about friends, verses about true friends, bible verses about loyal friends, friendship in the bible",
+      "bible verses about friendship, what the bible says about friends, scripture on loyal friendship, biblical examples of friendship, Jesus as our friend",
     published: "2026-11-24",
     updated: "2026-11-24",
     updateNote:
-      "New guide: Scripture on loyal friends, wise companions, and Jesus as friend, quoted from the public-domain World English Bible.",
+      "New guide gathering Scripture on faithful friends, wise company, and friendship with Jesus, all quoted from the public-domain World English Bible.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is the best Bible verse about friendship?",
-        a: "Proverbs 17:17 is the most quoted: \"A friend loves at all times; and a brother is born for adversity.\" It describes friendship as steady love that shows up most clearly when life turns hard.",
+        q: "What is the best-known Bible verse about friendship?",
+        a: "The verse people quote most is Proverbs 17:17: \"A friend loves at all times; and a brother is born for adversity.\" It pictures friendship as dependable love that proves itself most when circumstances become difficult.",
       },
       {
-        q: "Who are examples of friendship in the Bible?",
-        a: "Jonathan and David (1 Samuel 18 and 23), Ruth and Naomi (Ruth 1), Paul and his co-workers such as Luke and Timothy, and Jesus with Lazarus, Mary, and Martha (John 11) are the clearest examples.",
+        q: "What are some examples of friendship in the Bible?",
+        a: "The clearest pictures are David and Jonathan (1 Samuel 18 and 23), Ruth’s devotion to Naomi (Ruth 1), Paul alongside companions like Luke and Timothy, and Jesus with Lazarus and his sisters Mary and Martha (John 11).",
       },
       {
-        q: "What does the Bible say about choosing friends?",
-        a: "Proverbs 13:20 says, \"One who walks with wise men grows wise, but a companion of fools suffers harm,\" and 1 Corinthians 15:33 warns that bad company corrupts good morals. Friends shape us, so choose people who draw you toward God.",
+        q: "What does Scripture teach about picking friends?",
+        a: "According to Proverbs 13:20, \"One who walks with wise men grows wise, but a companion of fools suffers harm,\" and Paul cautions in 1 Corinthians 15:33 that bad company ruins good character. Because the people near us shape who we become, look for friends who pull you closer to God.",
       },
       {
-        q: "Does Jesus really call Christians his friends?",
-        a: "Yes. In John 15:15 Jesus tells his disciples, \"I have called you friends,\" because he has shared with them what he heard from the Father. That friendship rests on his sacrifice, described two verses earlier in John 15:13.",
+        q: "Does Jesus actually call believers his friends?",
+        a: "He does. In John 15:15 he tells the disciples, \"I have called you friends,\" explaining that he has passed on to them what the Father told him. Just two verses before, in John 15:13, he grounds that friendship in laying down his life.",
       },
     ],
     sources: [
@@ -47,23 +47,23 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Friendship rarely gets a sermon series, yet the Bible talks about it constantly. Proverbs collects sharp one-line observations about loyal and fickle companions. The historical books tell of Jonathan risking his inheritance for David and of Ruth refusing to leave Naomi. In the Gospels, Jesus weeps at the tomb of a friend and then tells his disciples he no longer calls them servants but friends. This guide gathers the most helpful Bible verses about friendship, quoted from the public-domain World English Bible (WEB), with short explanations so you can pray them, share them, and practice them.",
+        text: "Churches seldom preach a series on friendship, but Scripture returns to the subject over and over. Proverbs is packed with pointed sayings about faithful and unreliable companions. The narrative books show Jonathan giving up his claim to the throne for David’s sake and Ruth insisting on staying with Naomi. In the Gospels, Jesus cries at his friend’s grave and later tells his followers that they are no longer servants but friends. Below you will find the most useful Bible verses about friendship from the public-domain World English Bible (WEB), each with a brief comment to help you pray it, pass it on, and live it out.",
       },
       {
         type: "h2",
-        text: "Why friendship matters to God",
+        text: "Why God cares about friendship",
       },
       {
         type: "p",
-        text: "The very first thing in creation that God called \"not good\" was solitude: it was not good for the man to be alone (Genesis 2:18). Marriage is one answer to that need, but not the only one. Scripture assumes that every believer, single or married, young or old, needs companions who share burdens and speak truth. Friendship is not a luxury for people with spare time; it is one of the ordinary ways God carries his people through life.",
+        text: "In the creation account, the first thing God declared \"not good\" was isolation: the man should not be alone (Genesis 2:18). Marriage meets part of that need, yet it is not the whole answer. The Bible takes for granted that every Christian, whether single or married, young or elderly, needs people who help carry the load and tell the truth. Friendship is not an extra for those with free evenings; it is one of the everyday means God uses to sustain his people.",
       },
       {
         type: "p",
-        text: "Protestant Christians often stress the personal relationship between a believer and God, and rightly so. But the New Testament never pictures a Christian walking alone. Its dozens of \"one another\" commands assume people close enough to notice when someone is struggling. A friend is often the person through whom those commands become concrete.",
+        text: "Protestants rightly emphasize each believer’s personal trust in God. Still, the New Testament never imagines a Christian making the journey solo. Its many \"one another\" instructions presume relationships close enough to see when someone is hurting, and very often it is a friend who turns those instructions into real phone calls, meals, and prayers.",
       },
       {
         type: "h2",
-        text: "Proverbs on true and loyal friends",
+        text: "Proverbs on faithful and true friends",
       },
       {
         type: "ul",
@@ -79,27 +79,27 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Proverbs 17:17 — love that shows up in hard seasons",
+        text: "Proverbs 17:17: love that stays when life gets hard",
       },
       {
         type: "p",
-        text: "The two halves of this proverb work together. A true friend loves \"at all times,\" not only when it is convenient or fun. The second line adds that a brother is \"born for adversity\"—hardship is exactly the moment family-like loyalty was made for. Many friendships are built around shared hobbies, school, or work, and they fade when the setting changes. The friend Proverbs praises is the one who keeps calling after the diagnosis, the layoff, or the move across the country.",
+        text: "Each line of this proverb strengthens the other. The first says real friendship loves \"at all times,\" including the inconvenient and joyless ones. The second explains that a brother is \"born for adversity,\" meaning trouble is precisely the occasion that family-style loyalty exists for. Plenty of friendships grow out of a team, a classroom, or an office and quietly dissolve once that setting ends. The friend this verse celebrates is the one who still checks in after the hospital visit, the job loss, or the move to another state.",
       },
       {
         type: "h3",
-        text: "Proverbs 27:6 and 27:17 — friends who sharpen",
+        text: "Proverbs 27:6 and 27:17: friends who make us sharper",
       },
       {
         type: "p",
-        text: "Not every kind word is a loving one, and not every hard word is an attack. Proverbs 27:6 calls a friend's wounds \"faithful\": honest correction from someone who loves you is worth more than flattery. Verse 17 pictures two blades rubbing against each other until both are sharper. Healthy Christian friendship includes permission to ask difficult questions—about a dating relationship, a spending habit, or a growing bitterness—because both people want the other to look more like Christ. That sharpening works best when it is mutual and gentle, not one-sided and harsh.",
+        text: "Flattery can feel kind while doing harm, and a painful word can be an act of love. Proverbs 27:6 describes a friend’s wounds as \"faithful,\" because truthful correction from someone on your side beats compliments from someone who is not. Verse 17 uses the picture of two iron edges grinding until each is keener. Good Christian friends give each other freedom to raise awkward questions about a relationship, money, or a hardening resentment, since each wants the other to become more like Jesus. This works best when both sides do it, and do it gently rather than harshly.",
       },
       {
         type: "h2",
-        text: "Friendship stories in Scripture",
+        text: "Stories of friendship in the Bible",
       },
       {
         type: "p",
-        text: "The Bible teaches friendship as much by story as by command. Watching how these friends acted gives flesh to the proverbs.",
+        text: "Scripture shows friendship in action as often as it describes it. Seeing how these people treated one another puts skin on the proverbs above.",
       },
       {
         type: "ul",
@@ -114,15 +114,15 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jonathan had every worldly reason to see David as a rival for the throne, yet he chose covenant loyalty over self-interest. Notice what he did in the woods: he \"strengthened his hand in God.\" The best friends do not only cheer us up; they point us back to the Lord. Job's friends offer a mixed lesson. Their first week of silent presence was wise and kind. Their later speeches, which blamed Job for his suffering, were not. Sometimes the most faithful thing a friend can do is sit down and stay quiet.",
+        text: "By any worldly measure, Jonathan should have treated David as a threat to his own succession. Instead he kept covenant faithfulness ahead of personal ambition. Look closely at his visit in the wilderness: he \"strengthened his hand in God.\" A truly good friend does more than lift our mood; he turns us back toward the Lord. Job’s companions teach both what to do and what to avoid. Seven days of sitting with him in silence was wise and compassionate. The long speeches that followed, insisting his suffering was his own fault, were not. Often the most loyal thing we can offer is our presence and our silence.",
       },
       {
         type: "p",
-        text: "Paul's last letter is full of names. He had been deserted by some, but Luke stayed, and he asked for Mark—the same young man he had once refused to take on a journey (Acts 15:37–39). Friendships can break and be restored. That small line in 2 Timothy is a quiet testimony that the gospel heals relationships as well as souls.",
+        text: "Paul’s final letter reads like a roll call. Some had abandoned him, yet Luke remained, and Paul asked for Mark, the very companion he had once declined to take along (Acts 15:37–39). Broken friendships can be mended. That brief request in 2 Timothy quietly shows that the gospel repairs relationships, not only individual hearts.",
       },
       {
         type: "h2",
-        text: "Jesus, the friend who lays down his life",
+        text: "Jesus, the friend who gives his life",
       },
       {
         type: "ul",
@@ -135,15 +135,15 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "John 15:13–15 — friendship founded on the cross",
+        text: "John 15:13–15: a friendship built on the cross",
       },
       {
         type: "p",
-        text: "Jesus spoke these words on the night before he died, so \"lay down his life\" was not a figure of speech. Friendship with God is not something we achieve by being pleasant company; it is a gift purchased by Christ's death. Verse 14 is sometimes misread as a condition for earning his friendship. In context, obedience is the evidence of a friendship already given, just as Abraham's faith was counted as righteousness before he had done anything to deserve it. Verse 15 adds a beautiful detail: friends are people you confide in. Through his Word, Jesus has told us what the Father is doing.",
+        text: "These words came on the eve of the crucifixion, so when Jesus spoke of laying down his life he meant it literally. We do not earn God’s friendship by being agreeable; Christ bought it for us by dying. Some read verse 14 as though obedience were the price of admission. In context it is the sign of a friendship already granted, much as Abraham’s trust was credited as righteousness before he had accomplished anything. Verse 15 adds something tender: friends are the people you share your plans with, and through Scripture Jesus has let us in on what the Father is doing.",
       },
       {
         type: "h2",
-        text: "Being a good friend: one another verses",
+        text: "Being a good friend: the one another verses",
       },
       {
         type: "ul",
@@ -160,11 +160,11 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Romans 12:15 is harder than it looks. Weeping with a grieving friend takes time and courage, but rejoicing with a friend who just got the job, the baby, or the engagement you wanted can be even harder. Envy quietly kills many friendships. Colossians 3:13 assumes friends will offend each other, and it gives the remedy: forgive as Christ forgave you. For deeper help with that, see our guide to [Bible verses about forgiveness](/christian-living/bible-verses-about-forgiveness).",
+        text: "Romans 12:15 asks more of us than it first appears. Crying alongside a grieving friend costs time and nerve, yet celebrating a friend who landed the job, the pregnancy, or the engagement you longed for can be harder still, and envy has ended more friendships than anyone admits. Colossians 3:13 expects friends to hurt one another and supplies the cure: forgive the way Christ forgave you. Our guide to [Bible verses about forgiveness](/christian-living/bible-verses-about-forgiveness) goes further on that subject.",
       },
       {
         type: "h2",
-        text: "Choosing friends wisely",
+        text: "Choosing your friends with wisdom",
       },
       {
         type: "ul",
@@ -177,66 +177,66 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "These verses do not tell Christians to avoid everyone who does not share their faith; Jesus himself was called a friend of tax collectors and sinners. They warn against letting the people closest to us steer us away from God. A good test is direction: after time with this person, am I more inclined to pray, to be honest, and to love others, or less? Hebrews 10 points to the local church as the natural place to find friends who will spur you on. For guidance on dating, marriage, and family bonds, read [Biblical Wisdom for Relationships](/christian-living/biblical-wisdom-for-relationships).",
+        text: "None of this means Christians should steer clear of anyone outside the faith; Jesus was mocked as a friend of tax collectors and sinners. The warning is about letting our closest circle pull us away from God. Ask which way a friendship moves you: after an evening together, are you more ready to pray, tell the truth, and love people, or less? Hebrews 10 names the local congregation as the obvious place to find friends who will push you forward. For help with dating, marriage, and family ties, see [Biblical Wisdom for Relationships](/christian-living/biblical-wisdom-for-relationships).",
       },
       {
         type: "h2",
-        text: "How to use these verses this week",
+        text: "Putting these verses to work this week",
       },
       {
         type: "ul",
         items: [
-          "Memorize Proverbs 17:17 and John 15:13, one about human friendship and one about Christ's.",
-          "Read 1 Samuel 18–20 in one sitting to watch Jonathan's loyalty unfold.",
-          "Text one friend Philippians 1:3 along with a specific reason you are thankful for them.",
-          "Pray Romans 12:15 before you next meet a friend who is celebrating or grieving.",
-          "Ask a trusted friend to sharpen you in one area, following Proverbs 27:17.",
-          "Read the whole of [John 15](/bible/john/15) to see how friendship with Jesus connects to abiding in him.",
+          "Learn two verses by heart: Proverbs 17:17 on human friendship and John 15:13 on the friendship of Christ.",
+          "Sit down with 1 Samuel 18–20 and read it straight through to see Jonathan’s loyalty develop.",
+          "Send a friend Philippians 1:3 with one specific thing about them you are grateful for.",
+          "Before your next coffee with a friend who is celebrating or hurting, pray through Romans 12:15.",
+          "Invite someone you trust to sharpen you in a particular area, as Proverbs 27:17 describes.",
+          "Read all of [John 15](/bible/john/15) and notice how friendship with Jesus ties into abiding in him.",
         ],
       },
       {
         type: "p",
-        text: "If you feel friendless right now, these verses are not a rebuke. Loneliness is real, and many faithful believers go through long seasons of it. Start with the friend who \"sticks closer than a brother,\" and ask him to lead you to one or two companions. Join a small group, serve alongside others, and be the kind of friend you are hoping to find.",
+        text: "If you have no close friends at the moment, please do not hear these verses as a scolding. Loneliness is painful, and many devoted Christians walk through long stretches of it. Begin with the friend who \"sticks closer than a brother,\" and ask him to bring one or two companions into your life. Join a small group, volunteer beside other believers, and become the sort of friend you wish you had.",
       },
       {
         type: "h2",
-        text: "A prayer based on Bible verses about friendship",
+        text: "A prayer drawn from Bible verses about friendship",
       },
       {
         type: "p",
-        text: "Lord Jesus, thank you for calling me your friend and for laying down your life to make it so. Thank you for the friends you have given me; help me to love them at all times, to weep and rejoice with them, and to speak truth in love. Where I am lonely, bring faithful companions. Where I have wounded a friend, give me humility to seek forgiveness. Make me a friend who strengthens others in God. Amen.",
+        text: "Lord Jesus, you call me your friend, and you gave your life so that it could be true. Thank you for every friend you have placed around me. Teach me to love them in good times and bad, to share their tears and their joys, and to speak the truth with kindness. Where I feel alone, send faithful companions. Where I have hurt someone, make me humble enough to ask forgiveness. Make me the kind of friend who strengthens others in you. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "bible-verses-about-death-and-heaven",
-    title: "Bible Verses About Death and Heaven for Comfort",
+    title: "Bible Verses About Death and Heaven: Comfort and Hope",
     description:
-      "Bible verses about death and heaven for funerals and grief—John 14, 1 Thessalonians 4, Revelation 21—quoted from the WEB with gentle Protestant context.",
+      "Comforting Bible verses about death and heaven for funerals and grief, including John 14, 1 Thessalonians 4, and Revelation 21, quoted from the WEB with notes.",
     keywords:
-      "bible verses about death, bible verses about heaven, funeral bible verses, scripture about death and eternal life, bible verses about resurrection hope",
+      "bible verses about death, bible verses about heaven, scripture readings for a funeral, what the bible says about life after death, resurrection hope verses",
     published: "2026-11-24",
     updated: "2026-11-24",
     updateNote:
-      "New guide: funeral Scripture, resurrection hope, and what the Bible says about the new creation, quoted from the public-domain World English Bible.",
+      "New guide with funeral readings, promises of resurrection, and Scripture on the new creation, all quoted from the public-domain World English Bible.",
     readMinutes: 10,
     faq: [
       {
-        q: "What Bible verses are read at Christian funerals?",
-        a: "The most common are Psalm 23, John 14:1–3, John 11:25–26, Romans 8:38–39, 1 Thessalonians 4:13–18, 1 Corinthians 15:54–57, and Revelation 21:1–5. Many families choose one Old Testament psalm, one Gospel promise, and one passage about the resurrection.",
+        q: "Which Bible verses are commonly read at a Christian funeral?",
+        a: "Families most often choose from Psalm 23, John 14:1–3, John 11:25–26, Romans 8:38–39, 1 Thessalonians 4:13–18, 1 Corinthians 15:54–57, and Revelation 21:1–5. A common pattern is one psalm, one promise from Jesus, and one resurrection passage.",
       },
       {
-        q: "Where do Christians go when they die?",
-        a: "Scripture teaches that believers who die are \"at home with the Lord\" (2 Corinthians 5:8) and \"with Christ, which is far better\" (Philippians 1:23). That conscious rest with Christ waits for the final resurrection of the body when he returns.",
+        q: "What happens to Christians when they die?",
+        a: "The Bible says a believer who dies is \"at home with the Lord\" (2 Corinthians 5:8) and \"with Christ, which is far better\" (Philippians 1:23). This conscious rest in Christ’s presence lasts until the body is raised at his return.",
       },
       {
-        q: "What does the Bible say heaven will be like?",
-        a: "Revelation 21–22 describes a new heaven and new earth where God dwells with his people, wipes away every tear, and removes death, mourning, crying, and pain. Believers will see his face and serve him with joy.",
+        q: "What will heaven be like according to the Bible?",
+        a: "Revelation 21–22 pictures a new heaven and new earth in which God lives among his people, dries every tear, and abolishes death, mourning, crying, and pain. His people will see his face and serve him gladly.",
       },
       {
-        q: "Is it wrong for Christians to grieve when someone dies?",
-        a: "No. Jesus wept at Lazarus's tomb (John 11:35), and Paul says believers grieve, but not \"like the rest, who have no hope\" (1 Thessalonians 4:13). Christian grief is real sorrow held inside real hope.",
+        q: "Should Christians grieve when a loved one dies?",
+        a: "Yes, grief is fitting. Jesus himself wept at the grave of Lazarus (John 11:35), and Paul expects believers to mourn, only not \"like the rest, who have no hope\" (1 Thessalonians 4:13). Christian sorrow is genuine, and it is held within genuine hope.",
       },
     ],
     sources: [
@@ -249,15 +249,15 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Most people look for Bible verses about death at the worst possible moment: a phone call in the night, a hospice room, a funeral to plan by Friday. If that is where you are, we are sorry, and we hope these words bring some steadiness. Scripture does not pretend death is small. It calls death an enemy. But it also announces that Jesus has walked through death and come out the other side, and that everyone who belongs to him will follow. This guide gathers comforting Bible verses about death and heaven, quoted from the public-domain World English Bible (WEB), arranged so you can find funeral readings, words for grief, and a clear picture of the Christian hope.",
+        text: "People usually go looking for Bible verses about death when life has just fallen apart: a late-night call, a hospice bedside, a service that has to be arranged within days. If that describes you, we are so sorry, and we pray these pages offer some footing. The Bible never treats death as minor; it names it an enemy. Yet it also declares that Jesus went through death and came out alive, and that all who belong to him will share that victory. Here you will find comforting Bible verses about death and heaven from the public-domain World English Bible (WEB), organized so you can locate funeral readings, words for mourning, and a clear account of Christian hope.",
       },
       {
         type: "h2",
-        text: "Comfort when death is near",
+        text: "Comfort as death draws near",
       },
       {
         type: "p",
-        text: "Before Scripture explains what happens after death, it meets us in the valley itself. These verses are short enough to read aloud at a bedside or to hold onto when you cannot pray in full sentences.",
+        text: "Scripture meets us in the dark valley before it ever describes what lies beyond. The verses below are brief enough to read beside a hospital bed or to cling to when full sentences of prayer will not come.",
       },
       {
         type: "ul",
@@ -273,11 +273,11 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Psalm 116:15 surprises people. How can death be precious? The point is not that God enjoys loss, but that he does not overlook a single one of his children when they die. No believer slips away unnoticed. Romans 14:8 says the same thing in another way: whether in life or in death, we belong to him. Ownership does not change at the last breath.",
+        text: "Many readers are startled by Psalm 116:15. In what sense could death be precious? The psalm is not saying God takes pleasure in loss; it is saying that the passing of each of his children matters to him, so that none of them dies unseen. Romans 14:8 makes a similar point from another angle: alive or dead, we are his. Who we belong to does not change with our final breath.",
       },
       {
         type: "h2",
-        text: "Jesus's promises about death and life",
+        text: "What Jesus promised about death and life",
       },
       {
         type: "ul",
@@ -291,27 +291,27 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "John 14:1–3 — a place prepared",
+        text: "John 14:1–3: a home made ready",
       },
       {
         type: "p",
-        text: "Jesus spoke these words to frightened disciples who had just learned he was leaving them. He does not tell them to stop feeling; he tells them where to put their trust. The image is of a family home with room for everyone, and of a Savior who personally goes ahead to get it ready. Notice the heart of the promise in verse 3: \"where I am, you may be there also.\" Heaven is wonderful first because Jesus is there. This is why John 14 is read at so many funerals—it turns the focus from the empty chair to the One who has made a place.",
+        text: "Jesus said this to anxious disciples who had just heard that he would be leaving. Rather than ordering them to stop feeling troubled, he directs their trust toward himself. He describes a family house with space for all, and a Savior who goes ahead in person to prepare it. The core of the promise sits in verse 3: \"where I am, you may be there also.\" What makes heaven good, above everything else, is that Jesus is there. That is why this passage is read at so many services; it lifts our eyes from the empty seat to the One who has prepared a place.",
       },
       {
         type: "h3",
-        text: "John 11:25–26 — spoken at a graveside",
+        text: "John 11:25–26: words spoken at a tomb",
       },
       {
         type: "p",
-        text: "Jesus said \"I am the resurrection and the life\" to Martha, four days after her brother Lazarus had been buried. She was not in a classroom; she was at a funeral. Within the hour Jesus would weep with her sister and then call Lazarus out of the tomb. The promise has two layers: believers who die will still live, and believers who live will never truly die. Physical death is real, but for those joined to Christ it is not the end of the story or the final word about them.",
+        text: "Jesus told Martha \"I am the resurrection and the life\" four days after Lazarus had been laid in the grave. This was not a seminar; it was a funeral. Shortly afterward he would weep alongside Mary and then call Lazarus out of the tomb. The promise works on two levels: believers who die will live again, and believers who are alive will never die in the ultimate sense. Bodily death is real, but for those united to Christ it is neither the end of the story nor the last word spoken over them.",
       },
       {
         type: "h2",
-        text: "Resurrection hope: funeral Bible verses",
+        text: "Funeral Bible verses on resurrection hope",
       },
       {
         type: "p",
-        text: "The Christian hope is not only that the soul goes to be with God, but that the body itself will be raised and made new. That is why the early church buried its dead with such care and spoke of them as \"asleep.\" These are the passages most often read at Protestant graveside services.",
+        text: "Christians hope for more than a soul going to God. They expect the body to be raised and renewed. That conviction is why the early believers laid their dead to rest so carefully and described them as \"asleep.\" The following passages are the ones read most often at Protestant graveside services.",
       },
       {
         type: "ul",
@@ -327,11 +327,11 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "1 Thessalonians 4:13 — grief with hope",
+        text: "1 Thessalonians 4:13: mourning that has hope",
       },
       {
         type: "p",
-        text: "Paul does not tell the Thessalonians not to grieve. He tells them not to grieve \"like the rest, who have no hope.\" Tears at a Christian funeral are not a failure of faith. They are love with nowhere to go for now. What changes is the horizon. Christ's resurrection is the \"first fruits\" (1 Corinthians 15:20), the first sheaf of a harvest that guarantees the rest. If you are walking through fresh loss, our longer guide to [Bible verses for grief](/christian-living/bible-verses-for-grief) offers psalms of lament and help for the weeks after the service.",
+        text: "Paul never forbids the Thessalonians to mourn. What he rules out is mourning \"like the rest, who have no hope.\" Crying at a Christian funeral does not signal weak faith; it is love that has temporarily lost its object. The difference lies in what we see on the horizon. Christ’s rising is the \"first fruits\" (1 Corinthians 15:20), the opening sheaf that promises the full harvest. If your loss is recent, our fuller guide to [Bible verses for grief](/christian-living/bible-verses-for-grief) includes psalms of lament and help for the weeks after the funeral.",
       },
       {
         type: "h2",
@@ -339,7 +339,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Popular pictures of heaven—clouds, harps, floating spirits—owe more to cartoons than to Scripture. The Bible speaks in two stages. First, believers who die go to be with Christ, conscious and at rest. Then, when Jesus returns, God raises the dead and renews the whole creation. The Westminster Shorter Catechism summarizes it this way: the souls of believers pass immediately into glory, and their bodies rest in their graves until the resurrection.",
+        text: "The familiar images of heaven, with clouds, harps, and drifting spirits, come more from cartoons than from the Bible. Scripture describes two stages. When believers die, they go to be with Christ, aware and at rest. Later, at Jesus’s return, God raises the dead and makes the whole creation new. As the Westminster Shorter Catechism puts it, believers’ souls pass at once into glory while their bodies rest in the grave until the resurrection.",
       },
       {
         type: "ul",
@@ -356,15 +356,15 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Revelation 21:1–5 — God makes all things new",
+        text: "Revelation 21:1–5: everything made new",
       },
       {
         type: "p",
-        text: "John's vision ends not with believers escaping earth, but with the holy city coming down to a renewed earth, and with a loud voice announcing that God's dwelling is with people. The list of what is gone is deeply personal: tears, death, mourning, crying, pain. Then the One on the throne says, \"Behold, I am making all things new.\" Not all new things—all things new. The world, our bodies, and our relationships will be restored rather than discarded. Isaiah saw the same promise centuries earlier, when he heard God say he would swallow up death forever.",
+        text: "The closing vision in Revelation does not show believers fleeing the earth. It shows the holy city descending to a renewed earth while a great voice proclaims that God now lives among his people. What disappears is listed in intimate terms: tears, death, mourning, crying, pain. Then the One seated on the throne declares, \"Behold, I am making all things new.\" He is not replacing the old with an entirely different set of things; he is renewing everything. Creation, our bodies, and our relationships will be restored, not thrown away. Long before John, Isaiah had heard the same promise that God would swallow up death forever.",
       },
       {
         type: "h2",
-        text: "Facing our own death with faith",
+        text: "Facing our own death in faith",
       },
       {
         type: "ul",
@@ -378,62 +378,62 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Hebrews 9:27 is sobering: death and judgment are certain for everyone. Romans 6:23 explains why death exists at all and how God answers it. Eternal life is not a wage for good behavior; it is a free gift received by trusting Christ. If you are unsure whether you have that hope, please read [What Is the Gospel?](/protestantism/what-is-the-gospel) and talk with a pastor. Counting our days, as Psalm 90 asks, is not morbid. It frees us to forgive quickly, say what matters, and live for what lasts.",
+        text: "Hebrews 9:27 is a sober reminder that every person faces both death and judgment. Romans 6:23 tells us why death entered the world and how God responds to it: eternal life cannot be earned as payment for good conduct but is a free gift received through faith in Christ. If you are not sure that this hope is yours, read [What Is the Gospel?](/protestantism/what-is-the-gospel) and speak with a pastor. Numbering our days, as Psalm 90 prays, is not gloomy. It sets us free to forgive sooner, say the important things, and invest in what endures.",
       },
       {
         type: "h2",
-        text: "How to use these verses this week",
+        text: "Ways to use these verses this week",
       },
       {
         type: "ul",
         items: [
-          "If you are planning a funeral, pick one reading from each group above: a psalm, a promise of Jesus, and a resurrection passage.",
-          "Read all of [1 Corinthians 15](/bible/1-corinthians/15), Paul's longest chapter on the resurrection, in one sitting.",
-          "Write John 14:1–3 in a sympathy card instead of a general saying, and add one memory of the person who died.",
-          "Sit with a grieving friend the way Romans 12:15 asks—weep with those who weep—without rushing to explain.",
-          "Read [Revelation 21](/bible/revelation/21) slowly and note every sorrow that God promises to end.",
-          "Memorize Romans 8:38–39 so you have it ready for your own last days and for others'.",
+          "Planning a service? Choose one reading from each section above: a psalm, a promise from Jesus, and a passage on the resurrection.",
+          "Set aside time to read all of [1 Corinthians 15](/bible/1-corinthians/15), Paul’s fullest teaching on the resurrection, in a single sitting.",
+          "In a sympathy card, write out John 14:1–3 in place of a generic phrase and add a memory of the one who died.",
+          "Be with a grieving friend as Romans 12:15 asks, weeping with those who weep, without hurrying to explain anything.",
+          "Read [Revelation 21](/bible/revelation/21) slowly and list each sorrow God promises to bring to an end.",
+          "Commit Romans 8:38–39 to memory so it is ready for your own final days and for those you love.",
         ],
       },
       {
         type: "h2",
-        text: "A prayer of comfort based on these verses",
+        text: "A prayer for comfort from these verses",
       },
       {
         type: "p",
-        text: "Lord Jesus, you are the resurrection and the life. You wept at your friend's grave, and you know the weight of our sorrow. Be near to the brokenhearted today. Thank you for going ahead of us to prepare a place, and for promising that nothing, not even death, can separate us from your love. Hold those who have died in you, and hold us who remain until the day you wipe away every tear and make all things new. Amen.",
+        text: "Lord Jesus, you are the resurrection and the life. You cried at the grave of your friend, and you understand how heavy our grief is. Stay close to everyone whose heart is broken today. Thank you for going ahead to prepare a place for us, and for your promise that nothing, death included, can cut us off from your love. Keep those who have died trusting you, and keep us who are still here, until the day you dry every tear and make all things new. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "bible-verses-for-kids",
-    title: "Bible Verses for Kids: Easy Memory Verses",
+    title: "Bible Verses for Kids: Short, Easy Memory Verses",
     description:
-      "Easy Bible verses for kids grouped by theme—God's love, courage, kindness, prayer—quoted from the WEB, with simple tips to help children memorize them.",
+      "Short Bible verses for kids sorted by theme, from God’s love and courage to kindness and prayer, quoted from the WEB with practical tips for memorizing them.",
     keywords:
-      "bible verses for kids, easy bible verses for children, memory verses for kids, short bible verses for kids, kids scripture memory",
+      "bible verses for kids, simple scripture for children, kids memory verses by theme, short verses for children to memorize, teaching children Bible memory",
     published: "2026-11-24",
     updated: "2026-11-24",
     updateNote:
-      "New guide: short, memorizable verses for children by theme, with practical tips for parents, quoted from the public-domain World English Bible.",
+      "New guide offering short themed verses children can memorize, plus practical help for parents, all quoted from the public-domain World English Bible.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is a good first Bible verse for a child to memorize?",
-        a: "Short verses with clear ideas work best. Genesis 1:1, 1 John 4:19 (\"We love him, because he first loved us\"), and Psalm 56:3 (\"When I am afraid, I will put my trust in you\") are favorites for preschoolers.",
+        q: "Which Bible verse should a child memorize first?",
+        a: "Brief verses with one clear idea are ideal. Preschool favorites include Genesis 1:1, 1 John 4:19 (\"We love him, because he first loved us\"), and Psalm 56:3 (\"When I am afraid, I will put my trust in you\").",
       },
       {
-        q: "How many memory verses should kids learn?",
-        a: "There is no set number. Many families aim for one verse a week or one every two weeks, and spend time reviewing old verses so they stick. Steady repetition matters more than speed.",
+        q: "How many memory verses should children learn?",
+        a: "No fixed number is required. Plenty of families learn one new verse each week or every other week and keep cycling back to earlier ones so they last. Regular review counts for more than speed.",
       },
       {
-        q: "At what age can children start memorizing Scripture?",
-        a: "Toddlers can repeat short phrases like \"God is love\" (1 John 4:8). By preschool most children can learn a full short verse with motions or a tune, and older children can handle longer passages like Psalm 23 or Psalm 100.",
+        q: "How young can children begin memorizing Scripture?",
+        a: "Even toddlers can echo a phrase like \"God is love\" (1 John 4:8). Most preschoolers can master a short verse when it comes with hand motions or a melody, and older kids can take on longer passages such as Psalm 23 or Psalm 100.",
       },
       {
-        q: "Which Bible translation is best for kids' memory verses?",
-        a: "Choose a faithful translation your church uses and stick with it so children are not confused by different wordings. This guide uses the public-domain World English Bible, which is free to print and share.",
+        q: "What Bible translation works best for kids’ memory verses?",
+        a: "Pick a faithful translation that your church uses and stay with it, so kids are not tripped up by competing wordings. This page quotes the public-domain World English Bible, which you may print and share freely.",
       },
     ],
     sources: [
@@ -446,23 +446,23 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Children are wonderful memorizers. They can recite whole movie scenes and song lyrics after hearing them a few times, which means they can store up God's Word just as easily. The goal is not to win a sticker chart, but to give kids true words about God that will come back to them when they are scared at night, tempted at school, or wondering whether God loves them. This guide collects easy Bible verses for kids, grouped by theme and quoted from the public-domain World English Bible (WEB), followed by practical tips parents and teachers can use this week.",
+        text: "Kids soak up words with ease. After a few listens they can quote favorite cartoons and sing whole songs, so storing up Scripture is well within their reach. The point is not a full sticker chart. It is giving children true words about God that resurface when they are frightened at bedtime, pressured on the playground, or unsure whether God really loves them. Below are easy Bible verses for kids, sorted by theme and quoted from the public-domain World English Bible (WEB), along with hands-on ideas parents and teachers can try right away.",
       },
       {
         type: "h2",
-        text: "Why kids should memorize Bible verses",
+        text: "Why memorizing Scripture matters for children",
       },
       {
         type: "p",
-        text: "God told Israel's parents to keep his words on their hearts and to \"teach them diligently to your children\" at home, on the road, at bedtime, and in the morning (Deuteronomy 6:6–7). Scripture memory was meant to be part of ordinary family life, not a special event. Paul reminded Timothy that from infancy he had known the holy Scriptures, which were able to make him \"wise for salvation through faith, which is in Christ Jesus\" (2 Timothy 3:15). Timothy's mother and grandmother planted those words early, and they bore fruit for a lifetime.",
+        text: "God instructed Israelite parents to keep his words on their own hearts and to \"teach them diligently to your children,\" talking of them at home, while traveling, at bedtime, and on waking (Deuteronomy 6:6–7). Learning Scripture was supposed to be woven into everyday family rhythms rather than saved for special occasions. Paul told Timothy that since childhood he had known the sacred writings that could make him \"wise for salvation through faith, which is in Christ Jesus\" (2 Timothy 3:15). His grandmother and mother sowed that Word when he was small, and it shaped him for life.",
       },
       {
         type: "p",
-        text: "Memory verses also help children fight their own battles. The psalmist says, \"I have hidden your word in my heart, that I might not sin against you\" (Psalm 119:11). When a child can remember \"be kind to one another\" in the middle of a fight with a sibling, the verse is doing its work.",
+        text: "Verses kids know by heart also equip them for their own struggles. As the psalmist writes, \"I have hidden your word in my heart, that I might not sin against you\" (Psalm 119:11). When a child recalls \"be kind to one another\" halfway through an argument with a brother or sister, Scripture is accomplishing exactly what it was meant to.",
       },
       {
         type: "h2",
-        text: "Easy verses about God and his love",
+        text: "Simple verses about God and his love",
       },
       {
         type: "ul",
@@ -478,15 +478,15 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "1 John 4:19 — the perfect first verse",
+        text: "1 John 4:19: an ideal first memory verse",
       },
       {
         type: "p",
-        text: "Eight short words carry the whole gospel in miniature: God loved first, and our love is a response. Kids can learn it in a day, and adults never outgrow it. When you teach it, ask simple questions. Who loved first? How do we know God loves us? Then point them to Jesus on the cross as the answer. A verse like this gives children a foundation that does not depend on how good they were that day.",
+        text: "In just eight words this verse holds the gospel in small form: God’s love comes first, and ours answers it. A child can learn it in an afternoon, and grown-ups never move past it. As you teach it, ask easy questions such as \"Who loved first?\" and \"How can we tell God loves us?\" and then show them Jesus on the cross as the answer. A verse like this gives kids solid ground that does not shift with how well they behaved that day.",
       },
       {
         type: "h2",
-        text: "Verses about Jesus",
+        text: "Verses about Jesus for kids",
       },
       {
         type: "ul",
@@ -501,11 +501,11 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The \"I am\" sayings in John's Gospel are ideal for kids because each one comes with a picture: a light, a shepherd, a road. Draw them together, or act out a shepherd finding a lost sheep. Mark 10:14 is a gift to children who wonder if Jesus has time for them. He was indignant when his disciples tried to send kids away.",
+        text: "Jesus’s \"I am\" statements in John suit children well, since each one comes with an image they can picture: a lamp, a shepherd, a path. Sketch them together, or play out a shepherd searching for a missing lamb. Mark 10:14 reassures kids who wonder whether Jesus is too busy for them; he was actually angry when his disciples tried to turn children away.",
       },
       {
         type: "h2",
-        text: "Verses for when kids feel afraid",
+        text: "Verses for when children are scared",
       },
       {
         type: "ul",
@@ -520,15 +520,15 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Psalm 56:3 — a verse for the dark",
+        text: "Psalm 56:3: a verse for nighttime",
       },
       {
         type: "p",
-        text: "David wrote this psalm when he was captured by enemies, so he knew real fear. Notice he does not say \"I will never be afraid.\" He says \"when.\" That honesty helps children, who may feel guilty for being scared. Teach them that fear is a signal to turn toward God, not proof that they lack faith. Psalm 4:8 pairs well with it at bedtime; say both together as the lights go off. For more bedtime ideas, see our [prayer for peace and sleep](/prayers/prayer-for-peace-and-sleep).",
+        text: "David wrote this psalm after being seized by the Philistines, so his fear was genuine. He does not claim he will never feel afraid; he says \"when.\" That honesty frees children who feel ashamed of being frightened. Help them see fear as a cue to run to God rather than evidence of weak faith. Psalm 4:8 makes a natural partner at bedtime, so say the two together as you turn out the light. Our [prayer for peace and sleep](/prayers/prayer-for-peace-and-sleep) has more ideas for the end of the day.",
       },
       {
         type: "h2",
-        text: "Verses about kindness, obedience, and friends",
+        text: "Verses about kindness, obeying, and friendship",
       },
       {
         type: "ul",
@@ -545,11 +545,11 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Be careful not to use these only as weapons when kids misbehave. If Ephesians 6:1 only appears during discipline, children may hear it as nagging. Teach Ephesians 4:32 alongside it, and model it yourself by asking your child's forgiveness when you are harsh. Notice that Ephesians 4:32 ends with the gospel: we forgive because God in Christ forgave us. Even a kindness verse points to Jesus. For an older child, 1 Timothy 4:12 is a reminder that God can use young people right now.",
+        text: "Avoid pulling out these verses only when a child is in trouble. If Ephesians 6:1 shows up exclusively during correction, kids will hear it as a lecture. Teach Ephesians 4:32 along with it, and live it out by asking your child to forgive you when you speak sharply. That kindness verse finishes with the gospel itself: we forgive because God forgave us in Christ, so even a lesson on manners leads back to Jesus. Older children can take 1 Timothy 4:12 as encouragement that God uses young people today, not someday.",
       },
       {
         type: "h2",
-        text: "Verses about praise, thanks, and prayer",
+        text: "Verses about praise, gratitude, and prayer",
       },
       {
         type: "ul",
@@ -564,36 +564,36 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "1 Thessalonians 5:16–17 are among the shortest verses in the Bible, which kids find delightful. Psalm 118:24 makes a cheerful breakfast verse. Once children are ready for a longer passage, try all five verses of [Psalm 100](/bible/psalms/100), a song of thanksgiving short enough to learn in a month.",
+        text: "Kids love discovering that 1 Thessalonians 5:16–17 are two of the shortest verses in all of Scripture. Psalm 118:24 makes a bright verse to say over breakfast. When your child is ready for something longer, try the five verses of [Psalm 100](/bible/psalms/100), a thanksgiving song that can be learned in about a month.",
       },
       {
         type: "h2",
-        text: "Tips for parents: how to teach memory verses",
+        text: "How parents can teach memory verses",
       },
       {
         type: "ul",
         items: [
-          "Keep it short. Start with half a verse for little ones, then add the rest once the first part is solid.",
-          "Add motions. Hand signs for key words help young children remember and keep wiggly bodies engaged.",
-          "Sing it. Put the verse to a simple tune you already know; melody is one of the strongest memory aids.",
-          "Repeat at the same time daily: breakfast, car rides, or bedtime. Five minutes a day beats an hour once a week.",
-          "Say the reference before and after the verse so kids can find it in their own Bible later.",
-          "Explain one word. Ask what \"courageous\" or \"refuge\" means and connect it to a real situation in their week.",
-          "Review old verses. Keep a jar of cards and pull one out each day so earlier verses are not forgotten.",
-          "Memorize alongside them. Children notice when parents treat Scripture as worth learning too.",
+          "Start small. Give young children half a verse, and add the second half only once the first is secure.",
+          "Use motions. Simple hand signs for the main words aid memory and give restless kids something to do.",
+          "Make it a song. Set the words to a familiar tune, since melody is among the most powerful memory helps.",
+          "Pick a regular moment such as breakfast, the drive to school, or bedtime. A few minutes daily works better than one long weekly session.",
+          "Say the reference at the start and the end so children can look the verse up in their own Bible.",
+          "Unpack a word. Ask what \"refuge\" or \"courageous\" means and link it to something that happened in their week.",
+          "Keep reviewing. Fill a jar with verse cards and draw one daily so older verses stay fresh.",
+          "Learn with them. Kids pay attention when they see adults treating Scripture as worth memorizing.",
         ],
       },
       {
         type: "p",
-        text: "Above all, keep the tone warm. Scripture memory should feel like a gift, not a test. Praise effort more than accuracy, and celebrate when a verse shows up in real life—when a child remembers Psalm 56:3 during a storm or chooses a gentle answer with a sibling. For a broader plan for family devotions, Bible reading, and discipleship at home, read our guide on [teaching kids the Bible at home](/christian-living/teaching-kids-the-bible-at-home).",
+        text: "Most of all, keep the mood warm. Learning verses should feel like receiving a present, not sitting an exam. Praise the effort more than the precision, and celebrate when a verse comes alive, such as when a child whispers Psalm 56:3 during a thunderstorm or chooses a soft answer with a sibling. For a fuller approach to family devotions, Bible reading, and discipleship at home, see our guide on [teaching kids the Bible at home](/christian-living/teaching-kids-the-bible-at-home).",
       },
       {
         type: "h2",
-        text: "A prayer for children learning God's Word",
+        text: "A prayer for kids learning God’s Word",
       },
       {
         type: "p",
-        text: "Heavenly Father, thank you for loving our children before they could love you. Plant your Word deep in their hearts. When they are afraid, remind them that you are with them. When they are tempted to be unkind, bring your words to mind. Help them know Jesus as their good shepherd and the light of their path, and give us patience and joy as we teach them. In Jesus's name, Amen.",
+        text: "Father in heaven, you loved our children long before they could love you back. Root your Word deeply in their hearts. When fear creeps in, remind them that you are near. When they want to be unkind, bring your words to their minds. Help them know Jesus as their good shepherd and the light for their path, and fill us with patience and gladness as we teach them. In Jesus’s name, Amen.",
       },
     ],
   },

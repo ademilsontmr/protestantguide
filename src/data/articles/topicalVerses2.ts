@@ -9,32 +9,32 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
   {
     pillar: "bible",
     slug: "bible-verses-for-encouragement",
-    title: "Bible Verses for Encouragement When You're Weary",
+    title: "Bible Verses for Encouragement When You Feel Weary",
     description:
-      "Bible verses for encouragement when you feel worn down, plus verses for encouraging others, quoted from the WEB with plain Protestant context and a prayer.",
+      "Encouraging Bible verses for tired, discouraged Christians and for lifting up others, quoted from the World English Bible with Protestant notes and a prayer.",
     keywords:
-      "bible verses for encouragement, encouraging scripture, verses to encourage a friend, scripture for discouragement, encourage one another bible",
+      "bible verses for encouragement, scripture when you feel discouraged, verses to send a struggling friend, bible verses for weariness, building one another up scripture",
     published: "2026-11-24",
     updated: "2026-11-24",
     updateNote:
-      "New guide: Scripture for discouraged hearts and for building others up, quoted from the public-domain World English Bible.",
+      "First published: verses for the discouraged and for encouraging fellow believers, all quoted from the public-domain World English Bible.",
     readMinutes: 9,
     faq: [
       {
         q: "What is a good Bible verse for encouragement?",
-        a: "Deuteronomy 31:8 is a strong place to start: \"Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don't be afraid. Don't be discouraged.\" It grounds courage in God's presence rather than in your own mood.",
+        a: "Try beginning with Deuteronomy 31:8: \"Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don't be afraid. Don't be discouraged.\" Its courage rests on the fact that God is present, not on how you happen to feel that day.",
       },
       {
-        q: "What Bible verse can I send to encourage a friend?",
-        a: "Psalm 34:18 fits someone who is hurting, Galatians 6:9 fits someone tired of serving, and 2 Corinthians 4:8–9 fits someone under pressure. Add one sentence of your own so the verse reads as care, not a slogan.",
+        q: "Which Bible verse should I send to encourage a friend?",
+        a: "Match the verse to the situation: Psalm 34:18 for a friend who is grieving, Galatians 6:9 for one worn out by serving, and 2 Corinthians 4:8–9 for one under heavy pressure. A line of your own alongside it keeps the verse from feeling like a slogan.",
       },
       {
         q: "Does the Bible tell Christians to encourage each other?",
-        a: "Yes. 1 Thessalonians 5:11 says, \"exhort one another, and build each other up,\" and Hebrews 3:13 asks believers to do it \"day by day.\" Encouragement is a normal duty of church life, not an optional extra.",
+        a: "It does, repeatedly. 1 Thessalonians 5:11 tells believers to \"exhort one another, and build each other up,\" and Hebrews 3:13 says to do so \"day by day.\" Building one another up is an ordinary part of belonging to a church.",
       },
       {
         q: "Is it wrong for a Christian to feel discouraged?",
-        a: "No. David, Elijah, and Paul all describe seasons of deep discouragement. Psalm 42 even records the psalmist questioning his own despair. Feeling low is not sin; Scripture invites you to bring it honestly to God and to other believers.",
+        a: "Not at all. Elijah asked to die, David cried out to God from a cave (Psalm 142), and Paul wrote of despairing even of life. In Psalm 42 the writer openly questions his own sorrow. Discouragement is not a sin; it is something Scripture invites you to bring honestly to God and to fellow believers.",
       },
     ],
     sources: [
@@ -47,15 +47,15 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Discouragement rarely arrives with a single dramatic blow. More often it builds slowly: a project that keeps stalling, a prayer that seems unanswered, a ministry nobody notices, a body that tires faster than it used to. People search for Bible verses for encouragement because they want something firmer than a pep talk. Scripture offers exactly that. It does not tell weary people to try harder; it points them to a God who goes ahead of them and to a church family meant to lift them up. This guide collects encouraging verses from the public-domain World English Bible (WEB), grouped by the kind of weariness they meet, with short explanations you can read on your own or pass along to someone else.",
+        text: "Most discouragement does not hit all at once. It accumulates: the work that never seems to move forward, the prayer that goes unanswered for another month, the ministry no one thanks you for, the body that runs out of energy sooner each year. When people look up Bible verses for encouragement, they are usually after something more solid than a motivational quote, and the Bible delivers. Instead of telling tired people to push harder, it directs them to a God who walks ahead of them and to a church family meant to hold them up. Below you will find encouraging passages from the public-domain World English Bible (WEB), sorted by the kind of weariness each one addresses, with brief notes you can use yourself or share with a friend.",
       },
       {
         type: "p",
-        text: "If your struggle is mainly fear or worry, our collection of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) goes deeper there, and if you need courage for a hard task, see [Bible verses about strength](/bible/bible-verses-about-strength). This page focuses on the slow grind of discouragement and on the biblical habit of encouraging one another.",
+        text: "Is fear or worry the main burden? Our list of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) covers that ground in more depth, and [Bible verses about strength](/bible/bible-verses-about-strength) is the better fit when you need courage for a specific challenge. Here the focus is the long, slow wearing-down of discouragement, together with the scriptural call to encourage each other.",
       },
       {
         type: "h2",
-        text: "Verses for when you feel like giving up",
+        text: "Verses for the moments you want to quit",
       },
       {
         type: "ul",
@@ -71,35 +71,35 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Deuteronomy 31:8 — encouragement that walks ahead of you",
+        text: "Deuteronomy 31:8 — God is already on the road ahead",
       },
       {
         type: "p",
-        text: "Moses spoke these words near the end of his life, as leadership was passing to Joshua and the people stood at the edge of a land full of fortified cities. Notice the order. First comes a fact about God: he goes before you, he will be with you, he will not fail you. Only then come the two commands: do not be afraid, do not be discouraged. Biblical encouragement is never a demand to manufacture courage from nothing. It is an invitation to look at who is already on the road ahead of you and to take the next step because he is there.",
+        text: "These were among Moses’ last words. Joshua was about to take over, and Israel faced a land of walled cities. Pay attention to the sequence. The verse opens with what God does: he goes ahead, he stays with you, he will not let you down. The commands not to fear and not to be discouraged arrive only afterward. Scripture never asks you to conjure bravery out of thin air. It asks you to notice who has gone before you, and then to take one more step because he is there.",
       },
       {
         type: "h3",
-        text: "Galatians 6:9 — the farmer's patience",
+        text: "Galatians 6:9 — waiting like a farmer",
       },
       {
         type: "p",
-        text: "Paul borrows a picture every first-century reader understood. Seed goes into the ground, and for weeks nothing seems to happen. A farmer who digs up the field to check on progress ruins the harvest. Paul applies that to ordinary faithfulness: caring for a sick relative, teaching a Sunday school class of restless children, staying honest at work when shortcuts pay better. The promise is not that results come quickly, but that they come \"in due season\" for those who keep going. The verse gently names the real danger, which is not failure but quitting too soon.",
+        text: "Paul draws on an image his first readers knew well. Once seed is sown, the field looks bare for weeks, and a farmer who kept digging it up to check would destroy the crop. Paul applies the picture to quiet, daily faithfulness: teaching a room of fidgety kids on Sunday, nursing an aging parent, refusing the dishonest shortcut that would pay off at work. He does not promise quick results. He promises a harvest “in due season” for those who stay the course, and he identifies the real threat, which is not failing but giving up early.",
       },
       {
         type: "h3",
-        text: "2 Corinthians 4:8–9 — honest about pressure",
+        text: "2 Corinthians 4:8–9 — no pretending",
       },
       {
         type: "p",
-        text: "Paul does not pretend things are fine. He admits he is pressed, perplexed, pursued, and struck down. Yet each line turns on the word \"yet.\" The pressure is real, but it does not have the final say. A few verses later he explains why: he is looking at things that are not seen, which are eternal. Read the whole of [2 Corinthians 4](/bible/2-corinthians/4) and you will find that his encouragement is rooted in the resurrection of Jesus, not in a sunny temperament.",
+        text: "Paul makes no attempt to sound fine. Pressed, perplexed, pursued, struck down: he owns every one. Yet each phrase pivots on “yet,” so the hardship is real without being final. A little further on he gives his reason, that he fixes his eyes on what is unseen and eternal. Read [2 Corinthians 4](/bible/2-corinthians/4) from start to finish and it becomes clear that his hope rests on Jesus’ resurrection, not on a naturally cheerful personality.",
       },
       {
         type: "h2",
-        text: "Verses for a heavy or broken heart",
+        text: "Verses for a heart that is heavy or broken",
       },
       {
         type: "p",
-        text: "Some discouragement is tiredness; some is grief or disappointment that sits on the chest for months. The Psalms give words for this kind of heaviness, and they do it without hurrying the reader toward a cheerful ending. Psalm 42 records a believer arguing with his own soul. That is permission for you to do the same.",
+        text: "Not all discouragement is fatigue. Sometimes it is grief or a deep disappointment that presses down for months. The Psalms supply language for that weight, and they never rush you toward a tidy happy ending. In Psalm 42 the writer actually argues with his own soul, which means you are allowed to do the same.",
       },
       {
         type: "ul",
@@ -114,19 +114,19 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The scene behind 1 Samuel 30:6 is one of the lowest points in David's life. Raiders had burned his town and carried off the families of his men, and his own followers were talking about stoning him. No one was left to encourage David, so he strengthened himself in the Lord. Many Christians have taken that line as a model for the nights when friends are asleep and the phone is silent: remember what God has done, rehearse his promises aloud, and pray until your heart catches up with what your mind knows. Read [1 Samuel 30](/bible/1-samuel/30) to see how the story turns.",
+        text: "1 Samuel 30:6 comes from one of David’s darkest days. Raiders had torched Ziklag and taken the wives and children of his men, and those same men were now muttering about stoning him. With nobody left to cheer him on, David strengthened himself in the Lord. Believers have leaned on that sentence for the late nights when friends are asleep and no message comes: recall what God has already done, speak his promises out loud, and keep praying until the heart catches up with what the head believes. [1 Samuel 30](/bible/1-samuel/30) shows how the story turns around.",
       },
       {
         type: "p",
-        text: "If your heaviness has lasted a long time, or comes with thoughts of self-harm, please also talk with a pastor, a doctor, or a counselor. Scripture and good care work together; see our article on [faith and mental health](/christian-living/faith-and-mental-health) for a Protestant perspective.",
+        text: "When heaviness lingers for a long season, or if you are having thoughts of hurting yourself, please reach out to a pastor, a physician, or a counselor as well. God’s Word and good care are allies, not rivals; our article on [faith and mental health](/christian-living/faith-and-mental-health) explains a Protestant approach.",
       },
       {
         type: "h2",
-        text: "Verses about encouraging one another",
+        text: "Verses on encouraging one another",
       },
       {
         type: "p",
-        text: "The New Testament assumes that encouragement flows sideways through the church, not only downward from God to the individual. The early believers nicknamed one man Barnabas, \"Son of Encouragement\" (Acts 4:36), because building others up was so characteristic of him. Even the apostle Paul, writing to Rome, said he hoped to be encouraged by the faith of the believers there, \"each of us by the other's faith.\" Nobody is too mature to need it.",
+        text: "In the New Testament, encouragement does not only come down from God to each believer; it also moves across the congregation from one person to the next. The church gave one man the nickname Barnabas, “Son of Encouragement” (Acts 4:36), because lifting people up was what he was known for. Paul himself, writing to Christians in Rome he had never met, said he expected to be strengthened by their faith as they were by his. No one outgrows the need.",
       },
       {
         type: "ul",
@@ -141,38 +141,38 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Hebrews 3:13 adds urgency: encourage each other \"day by day.\" The writer saw that discouragement left alone can slide into hardness of heart. A short message, a meal dropped off, a word of thanks after a sermon, or an invitation to pray together can interrupt that slide. Romans 15:4 also reminds us that the Scriptures themselves are a source of encouragement, which is why sharing a verse with a personal note often lands more deeply than a generic compliment.",
+        text: "Hebrews 3:13 brings a sense of urgency with its “day by day.” The author understood that untreated discouragement can harden into a cold heart. A quick text, a casserole on the doorstep, thanks after a sermon, an offer to pray together: small acts like these can stop that drift. Romans 15:4 adds that Scripture itself encourages, which explains why a verse sent with a personal note usually means more than a general compliment.",
       },
       {
         type: "h2",
-        text: "Looking to Jesus when you are weary",
+        text: "Fixing your eyes on Jesus when you are tired",
       },
       {
         type: "p",
-        text: "Hebrews 12 pictures the Christian life as a long-distance race watched by a great cloud of faithful witnesses. The runner's secret is not grit alone but a fixed gaze: \"looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross.\" Verse 3 makes the application explicit: \"consider him... that you don't grow weary, fainting in your souls.\" When you feel you cannot go on, the answer Hebrews gives is to consider Christ, who carried far more and finished the course for you.",
+        text: "Hebrews 12 describes faith as a marathon run in front of a vast crowd of faithful witnesses. What keeps the runner going is less raw determination than where he looks: \"looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross.\" Verse 3 spells out why: \"consider him... that you don't grow weary, fainting in your souls.\" When you feel you have nothing left, Hebrews tells you to think about Christ, who bore far more than you and ran the whole course on your behalf.",
       },
       {
         type: "p",
-        text: "Jesus himself spoke encouragement to disciples who were about to scatter in fear. In John 16:33 he said, \"In the world you have trouble; but cheer up! I have overcome the world.\" He did not promise a trouble-free life. He promised that trouble would not be the last word, because he had already won.",
+        text: "On the eve of his arrest, with his followers about to scatter, Jesus encouraged them in John 16:33: \"In the world you have trouble; but cheer up! I have overcome the world.\" He did not offer them an easy life. He offered something better, the assurance that trouble would not have the final word because his victory was already secured.",
       },
       {
         type: "h2",
-        text: "How to use these verses this week",
+        text: "Putting these verses to work this week",
       },
       {
         type: "ul",
         items: [
-          "Pick one verse from the first list and say it aloud each morning before checking your phone.",
-          "Read [Hebrews 12](/bible/hebrews/12) slowly and underline every reason it gives for not giving up.",
-          "Send one encouraging verse to a different person each day, adding a sentence about why you thought of them.",
-          "On a hard evening, follow David's pattern in 1 Samuel 30:6: write down three things God has done for you before you ask for anything.",
-          "Ask your small group or a friend to pray Romans 15:5 over one another by name.",
-          "Pair this list with our guide to [Bible verses about hope](/bible/bible-verses-about-hope) when you want to look ahead to God's future.",
+          "Choose a verse from the first list and read it aloud every morning before you look at your phone.",
+          "Work through [Hebrews 12](/bible/hebrews/12) at a slow pace, marking each reason it offers to keep going.",
+          "Each day, text one encouraging verse to someone new, with a sentence explaining why they came to mind.",
+          "On a rough night, copy David in 1 Samuel 30:6 by listing three things God has done for you before making any request.",
+          "Invite a friend or your small group to pray Romans 15:5 for each other by name.",
+          "When you are ready to look toward God’s future, read this alongside our [Bible verses about hope](/bible/bible-verses-about-hope).",
         ],
       },
       {
         type: "p",
-        text: "Encouragement in Scripture is not flattery or positive thinking. It is the steady reminder that God has not left you, that your labor in the Lord is not wasted, and that other believers are meant to stand with you. If you are weary today, you are in good company with Moses, David, and Paul, and you are held by the same faithful God.",
+        text: "Biblical encouragement is neither flattery nor positive thinking. It is the repeated reminder that God has not abandoned you, that nothing done for the Lord is wasted, and that other believers are called to stand beside you. If you are worn out today, you share that experience with Moses, David, and Paul, and the same faithful God who carried them is holding you.",
       },
       {
         type: "h2",
@@ -180,39 +180,39 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Lord God, you go before me and you will not fail me or forsake me. I am tired, and some days I want to quit. Strengthen my weak hands and steady my feeble knees. Help me look to Jesus, who endured the cross and finished his race, so that I do not grow weary in my soul. Give me friends who build me up, and make me the kind of friend who encourages others day by day. Renew my inner self, and let me reap in due season. In Jesus's name, Amen.",
+        text: "Father, you go ahead of me and you will never fail or abandon me. I am weary, and there are days I want to give up. Strengthen these weak hands and steady these shaking knees. Turn my eyes to Jesus, who endured the cross and finished his race, so that my soul does not faint. Surround me with people who build me up, and make me someone who encourages others every day. Renew me on the inside, and let me see a harvest in its proper season. In Jesus’s name, Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "bible-verses-about-peace",
-    title: "Bible Verses About Peace: With God and Others",
+    title: "Bible Verses About Peace: With God and With Others",
     description:
-      "Bible verses about peace with God, the peace Christ gives, peace for sleepless nights, and making peace with others—quoted from the WEB with Protestant context.",
+      "Scripture on peace with God, the peace Jesus gives, peace for restless nights, and peacemaking with others, quoted from the WEB with brief Protestant comment.",
     keywords:
-      "bible verses about peace, scripture on peace, peace of God verses, verses about peace of mind, peacemakers bible verses",
+      "bible verses about peace, scripture about the peace of God, peace with god verses, bible verses for peace of mind, blessed are the peacemakers verses",
     published: "2026-11-24",
     updated: "2026-11-24",
     updateNote:
-      "New guide: peace with God, the peace of Christ, and peacemaking, quoted from the public-domain World English Bible.",
+      "First published: verses on reconciliation with God, Christ’s peace, and making peace, all quoted from the public-domain World English Bible.",
     readMinutes: 9,
     faq: [
       {
         q: "What is the best Bible verse about peace?",
-        a: "John 14:27 is the most loved: \"Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don't let your heart be troubled, neither let it be fearful.\" Jesus spoke it the night before the cross.",
+        a: "Many believers would choose John 14:27: \"Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don't let your heart be troubled, neither let it be fearful.\" Jesus said it on the night before he was crucified.",
       },
       {
-        q: "What is the difference between peace with God and the peace of God?",
-        a: "Peace with God is a settled status: through faith in Christ we are reconciled and no longer under condemnation (Romans 5:1). The peace of God is the inner calm the Spirit gives as we trust him day by day (Colossians 3:15). The first is the foundation for the second.",
+        q: "How is peace with God different from the peace of God?",
+        a: "Peace with God describes where you stand: trusting Christ, you have been reconciled and are no longer condemned (Romans 5:1). The peace of God is the calm the Spirit produces inside you as you keep trusting him (Colossians 3:15). The second grows out of the first.",
       },
       {
         q: "What does shalom mean in the Bible?",
-        a: "The Hebrew word shalom means more than the absence of conflict. It describes wholeness, well-being, and right relationships with God, others, and creation. Biblical peace is something full, not just something quiet.",
+        a: "Shalom, the Hebrew word for peace, is much bigger than an absence of fighting. It carries the sense of wholeness, flourishing, and relationships set right with God, with people, and with the created world. Biblical peace is full, not merely silent.",
       },
       {
-        q: "Does Romans 12:18 mean I must reconcile with everyone?",
-        a: "Romans 12:18 says, \"If it is possible, as much as it is up to you, be at peace with all men.\" Paul admits peace is not always possible and does not depend on you alone. You are responsible to seek it honestly, not to stay in an abusive or unsafe situation.",
+        q: "Does Romans 12:18 mean I have to reconcile with everyone?",
+        a: "The verse reads, \"If it is possible, as much as it is up to you, be at peace with all men.\" Paul concedes that peace is sometimes impossible and never rests on you alone. Your part is to pursue it sincerely; it does not require remaining in an abusive or dangerous situation.",
       },
     ],
     sources: [
@@ -225,19 +225,19 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Peace is one of the most quietly searched themes in Scripture. People look for Bible verses about peace after an argument, during a family crisis, at three in the morning when sleep will not come, or simply when the news cycle feels unbearable. The Bible's vocabulary of peace is richer than most of us expect. The Hebrew word shalom describes wholeness and well-being, and the New Testament presents peace first as a restored relationship with God through Jesus Christ, then as an inner calm the Holy Spirit gives, and finally as a calling to make peace with others. This guide gathers key verses in each of those areas, quoted from the public-domain World English Bible (WEB).",
+        text: "Peace is a theme people tend to search for quietly. They look up Bible verses about peace after a painful argument, in the middle of a family emergency, at 3 a.m. when sleep refuses to come, or when the headlines become too much. Scripture’s language for peace turns out to be deeper than many expect. The Hebrew shalom speaks of wholeness and flourishing. The New Testament then unfolds peace in three directions: first a repaired relationship with God through Jesus Christ, next an inner steadiness given by the Holy Spirit, and finally a call to pursue peace with other people. The verses below, drawn from the public-domain World English Bible (WEB), are organized around each of those.",
       },
       {
         type: "p",
-        text: "Peace and anxiety are closely related, but they are not the same topic. If your main need is help with worry, Philippians 4:6–7 and many related passages are covered in our list of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry). Here we look at peace itself: where it comes from, what it looks like, and how believers pursue it.",
+        text: "Anxiety and peace overlap, yet they are distinct subjects. When worry is your main struggle, you will find Philippians 4:6–7 and similar passages in our collection of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry). This page looks at peace in its own right: its source, its shape, and how Christians go after it.",
       },
       {
         type: "h2",
-        text: "Peace with God: the foundation",
+        text: "Peace with God comes first",
       },
       {
         type: "p",
-        text: "The deepest problem the Bible names is not stress but estrangement. Sin put humanity at odds with a holy God. That is why the first and most important kind of peace in Scripture is reconciliation, and it is a gift won by Christ rather than a feeling we produce. Protestant churches have always stressed that this peace is received by faith alone; the Westminster Shorter Catechism lists \"peace of conscience\" among the benefits that flow from justification.",
+        text: "The Bible’s most serious diagnosis of the human condition is not stress; it is alienation. Sin set people against a holy God. So the primary peace Scripture talks about is reconciliation, a gift Christ secured for us rather than an emotion we generate. Protestant teaching has consistently said this peace is received through faith alone, and the Westminster Shorter Catechism names \"peace of conscience\" as one of the benefits that accompany justification.",
       },
       {
         type: "ul",
@@ -252,27 +252,27 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Romans 5:1 — a status, not a mood",
+        text: "Romans 5:1 — where you stand, not how you feel",
       },
       {
         type: "p",
-        text: "Paul writes \"we have peace with God,\" in the present tense, as a settled fact for everyone justified by faith. It does not rise and fall with circumstances. On a day when you feel anything but calm, this verse still stands: if you are trusting in Christ, the war between you and God is over. That is why many pastors encourage anxious believers to start here before reaching for verses about feelings. Read [Romans 5](/bible/romans/5) to see how Paul moves from this peace to hope, endurance, and the love of God poured into our hearts.",
+        text: "Paul uses the present tense: “we have peace with God.” For everyone justified by faith, it is an established fact that does not shift with circumstances. Even on a day when you feel anything but tranquil, the verse holds; if your trust is in Christ, hostilities between you and God have ended. Many pastors therefore point anxious Christians here before turning to passages about emotions. In [Romans 5](/bible/romans/5) Paul goes on from this peace to hope, perseverance, and God’s love poured into our hearts.",
       },
       {
         type: "h3",
-        text: "Isaiah 53:5 — the price of peace",
+        text: "Isaiah 53:5 — what peace cost",
       },
       {
         type: "p",
-        text: "Seven centuries before the cross, Isaiah described a suffering servant who would take on himself \"the punishment that brought our peace.\" The New Testament applies this chapter to Jesus. Our peace is costly because someone else paid for it. That truth guards against treating peace as a technique for relaxation; at its root it is the fruit of substitution and grace.",
+        text: "Roughly seven hundred years before Calvary, Isaiah wrote of a servant who would suffer and bear “the punishment that brought our peace.” The apostles read this chapter as a portrait of Jesus. Our peace is expensive precisely because another paid for it. Remembering that keeps us from reducing peace to a relaxation method; at bottom it is the result of substitution and grace.",
       },
       {
         type: "h2",
-        text: "The peace Christ gives",
+        text: "The peace Jesus gives",
       },
       {
         type: "p",
-        text: "On the night he was betrayed, Jesus did not leave his disciples money or a plan. He left them peace. After his resurrection, his first word to the frightened group behind locked doors was the same: \"Peace be to you\" (John 20:19). The verses below describe a peace that is personal, given by Christ himself, and able to rule a believer's heart even when outward conditions are stormy.",
+        text: "Jesus left his disciples no money and no strategy on the night of his betrayal; he left them his peace. And when he appeared after rising from the dead to the frightened disciples behind locked doors, his opening words repeated the gift: \"Peace be to you\" (John 20:19). The passages below speak of a peace that is personal, handed over by Christ himself, and strong enough to govern a believer’s heart while storms continue outside.",
       },
       {
         type: "ul",
@@ -289,23 +289,23 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "John 14:27 — not as the world gives",
+        text: "John 14:27 — unlike the world’s peace",
       },
       {
         type: "p",
-        text: "The world offers peace by removing problems: a better job, a quieter house, a vacation, a resolved conflict. Those are good gifts, but they are fragile. Jesus offers peace that does not wait for the problems to leave. He spoke these words hours before his arrest, to men who would soon see him crucified. His peace was meant to hold them through the worst night of their lives, and it is offered to believers in the same way today. You can read the setting in [John 14](/bible/john/14).",
+        text: "The peace the world sells works by subtraction: a new job, a calmer home, time off, an argument settled. Those things are real blessings, but they break easily. Jesus gives a peace that does not depend on the problems going away first. He said this only hours before soldiers came for him, to friends who would shortly watch him die. His peace was designed to carry them through the worst night they would ever face, and he extends it to his people on the same terms now. [John 14](/bible/john/14) gives the full setting.",
       },
       {
         type: "h3",
-        text: "Isaiah 26:3 — where the mind rests",
+        text: "Isaiah 26:3 — a mind that rests on God",
       },
       {
         type: "p",
-        text: "Isaiah links \"perfect peace\" (in Hebrew, literally \"peace, peace\") to a mind that is steadfast because it trusts in the Lord. The point is not mental discipline as an end in itself but the object of trust. A mind that keeps returning to God's character, again and again through the day, finds a stability that anxious rumination cannot supply. Colossians 3:15 adds a practical note: let the peace of God \"rule,\" like an umpire settling disputes in the heart, and be thankful.",
+        text: "The phrase translated “perfect peace” is literally “peace, peace” in Hebrew, and Isaiah connects it to a mind kept steady by trust in the Lord. The emphasis falls less on mental effort and more on what the mind is fixed on. Returning to God’s character over and over through the day produces a steadiness that anxious looping thoughts never can. Colossians 3:15 offers a practical companion: allow the peace of God to “rule,” the way an umpire makes the call, in the disputes of your heart, and give thanks.",
       },
       {
         type: "h2",
-        text: "Verses about peace for rest and sleep",
+        text: "Verses on peace for rest and sleep",
       },
       {
         type: "ul",
@@ -319,15 +319,15 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Psalm 4 is an evening psalm. David begins in distress, surrounded by people who doubt and slander him, and ends by lying down in peace. Nothing in his situation had changed except where he placed his trust. Numbers 6:24–26, the blessing Aaron's priests spoke over Israel, is still used at the close of many Protestant services and works well as a bedtime prayer over children. For a fuller set of nighttime prayers, see our [prayer for peace and sleep](/prayers/prayer-for-peace-and-sleep).",
+        text: "Psalm 4 is a prayer for nightfall. It opens with David under pressure, hemmed in by critics who question and malign him, and it closes with him lying down to sleep in peace. His circumstances had not changed; only the object of his trust had come into focus. The priestly blessing of Numbers 6:24–26, which Aaron and his sons pronounced over Israel, still ends many Protestant worship services and makes a lovely prayer to speak over children at bedtime. Our [prayer for peace and sleep](/prayers/prayer-for-peace-and-sleep) offers more for the evening hours.",
       },
       {
         type: "h2",
-        text: "Making peace with others",
+        text: "Pursuing peace with other people",
       },
       {
         type: "p",
-        text: "Peace with God does not stay private. Jesus called peacemakers blessed, and the apostles repeatedly urged churches to pursue peace with one another. This is active work: apologizing first, refusing gossip, seeking out a brother or sister after a quarrel, and speaking truth without contempt. It is also realistic. Paul's qualifier in Romans 12:18, \"as much as it is up to you,\" admits that some people will refuse peace, and that reconciliation does not require tolerating abuse.",
+        text: "Peace with God was never meant to stay locked inside one heart. Jesus pronounced a blessing on peacemakers, and the apostles kept urging congregations to pursue peace among themselves. That takes effort: being the first to apologize, declining to pass on gossip, going after a fellow believer after a falling-out, and telling the truth without scorn. It is also honest about limits. The phrase “as much as it is up to you” in Romans 12:18 recognizes that some will reject peace, and reconciliation never means putting up with abuse.",
       },
       {
         type: "ul",
@@ -343,26 +343,26 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Notice the verbs: seek, pursue, follow after, sow. Peace in relationships is rarely stumbled into; it is chased. Psalm 34:14 pairs seeking peace with turning from evil, and Isaiah 32:17 ties lasting quietness to righteousness. Peace that ignores wrongdoing is not biblical shalom. Peace that tells the truth, repents, and forgives is.",
+        text: "Look at the action words: seek, pursue, follow after, sow. People seldom wander into peaceful relationships by accident; they have to go after them. Psalm 34:14 links the pursuit of peace with turning away from evil, and Isaiah 32:17 roots lasting quiet in righteousness. A peace that sweeps wrongdoing under the rug falls short of shalom. A peace that speaks honestly, repents, and forgives is the real thing.",
       },
       {
         type: "h2",
-        text: "How to use these verses this week",
+        text: "Putting these verses into practice this week",
       },
       {
         type: "ul",
         items: [
-          "Begin each day by reading Romans 5:1 and thanking God for peace with him before you list your worries.",
-          "Memorize John 14:27 and repeat it when you notice tension rising in your body.",
-          "Speak Numbers 6:24–26 over your family at dinner or bedtime.",
-          "Think of one strained relationship and take a single step toward peace, guided by Romans 12:18.",
-          "Read all of Psalm 4 before bed each night this week.",
-          "Study peace as part of the fruit of the Spirit in our [fruit of the Spirit study](/bible-study/fruit-of-the-spirit-study).",
+          "Open each morning with Romans 5:1, thanking God that you are at peace with him before you name any worry.",
+          "Learn John 14:27 by heart and recite it whenever you feel tension building in your shoulders or chest.",
+          "Pray Numbers 6:24–26 aloud over your household at the dinner table or at bedtime.",
+          "Pick one relationship that feels strained and, with Romans 12:18 in mind, take one concrete step toward peace.",
+          "Read Psalm 4 in full every night this week before you turn out the light.",
+          "Explore peace as one of the Spirit’s fruits in our [fruit of the Spirit study](/bible-study/fruit-of-the-spirit-study).",
         ],
       },
       {
         type: "p",
-        text: "Biblical peace begins at the cross, settles into the heart through the Spirit, and moves outward into homes and churches. If you are unsure whether you have peace with God, read [what the gospel is](/protestantism/what-is-the-gospel) and bring your questions honestly to him. The Lord of peace is still willing to give peace at all times and in all ways.",
+        text: "Peace in the Bible starts at the cross, takes root in the heart by the Spirit, and spreads out into families and congregations. If you are not sure you have peace with God, read our explanation of [what the gospel is](/protestantism/what-is-the-gospel) and bring your honest questions to him. The Lord of peace still gives peace at all times and in every way.",
       },
       {
         type: "h2",
@@ -370,39 +370,39 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Lord Jesus, you made peace through the blood of your cross, and because of you I have peace with God. Thank you. Let your peace rule in my heart today, not as the world gives, but as you give. Keep my mind steadfast on you when I am tempted to fear. Give me rest tonight, for you alone make me live in safety. Make me a peacemaker at home, at work, and in my church, quick to seek peace and slow to take offense. In your name I pray, Amen.",
+        text: "Lord Jesus, by the blood of your cross you made peace, and through you I am at peace with God. I thank you for that gift. Let your peace, not the world’s fragile version, govern my heart today. When fear pulls at me, keep my mind fixed on you. Grant me sleep tonight, because you alone keep me safe. Make me someone who brings peace at home, at work, and in my church, eager to reconcile and slow to be offended. I ask in your name, Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "bible-verses-about-faith",
-    title: "Bible Verses About Faith: Trusting God Fully",
+    title: "Bible Verses About Faith: Learning to Trust God Fully",
     description:
-      "Bible verses about faith—what faith is, saving faith, faith in doubt, and faith that works—quoted from the WEB with clear Protestant explanation and a prayer.",
+      "Bible verses about faith: what it is, how it saves, faith amid doubt, and faith that acts. Quoted from the WEB with a plain Protestant explanation and prayer.",
     keywords:
-      "bible verses about faith, scripture about faith, faith verses, verses about trusting God, faith in hard times bible verses",
+      "bible verses about faith, what the bible says about faith, saving faith scripture, bible verses for doubting believers, faith and works verses",
     published: "2026-11-24",
     updated: "2026-11-24",
     updateNote:
-      "New guide: the meaning of faith, saving faith, faith in doubt, and living faith, quoted from the public-domain World English Bible.",
+      "First published: what faith means, faith that saves, faith in seasons of doubt, and faith in action, quoted from the public-domain World English Bible.",
     readMinutes: 10,
     faq: [
       {
-        q: "What is the definition of faith in the Bible?",
-        a: "Hebrews 11:1 gives the classic description: \"Now faith is assurance of things hoped for, proof of things not seen.\" Faith is confident trust in God and his promises, especially regarding what we cannot yet see.",
+        q: "How does the Bible define faith?",
+        a: "The best-known description is Hebrews 11:1: \"Now faith is assurance of things hoped for, proof of things not seen.\" Faith is a confident reliance on God and on what he has promised, particularly the things not yet visible.",
       },
       {
         q: "Are we saved by faith or by works?",
-        a: "Protestants confess that we are justified by grace through faith alone, not by works (Ephesians 2:8–9; Romans 3:28). Good works do not earn salvation, but they are the natural fruit of genuine faith (James 2:17).",
+        a: "Protestant churches teach that God justifies sinners by grace through faith alone, apart from works (Ephesians 2:8–9; Romans 3:28). Works never earn salvation, yet a genuine faith will always bear them as fruit (James 2:17).",
       },
       {
-        q: "How do I get more faith?",
-        a: "Romans 10:17 says \"faith comes by hearing, and hearing by the word of God.\" Faith grows as you read and hear Scripture, pray honestly, take part in the Lord's Supper and church fellowship, and ask, as the apostles did, \"Increase our faith\" (Luke 17:5).",
+        q: "How can my faith grow?",
+        a: "According to Romans 10:17, \"faith comes by hearing, and hearing by the word of God.\" It deepens as you take in Scripture, pray candidly, share in the Lord’s Supper and in church life, and pray the apostles’ request, \"Increase our faith\" (Luke 17:5).",
       },
       {
         q: "Is it a sin to have doubts?",
-        a: "Doubt is a common part of the Christian life. The father in Mark 9:24 cried, \"I believe. Help my unbelief!\" and Jesus helped him. Bring doubts to God and to mature believers rather than hiding them; faith is measured by its object, Christ, not by its strength.",
+        a: "Doubt shows up in the lives of many faithful believers. In Mark 9:24 a father cried, \"I believe. Help my unbelief!\" and Jesus answered his plea. Instead of hiding your doubts, take them to God and to mature Christians; what matters most is not how strong your faith is but that it rests on Christ.",
       },
     ],
     sources: [
@@ -415,11 +415,11 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Faith is one of the most important words in the Bible and one of the most misunderstood words in everyday speech. People use it to mean optimism, blind leaps, or a vague sense that things will work out. Scripture means something sturdier: confident trust in a God who has spoken and acted. Christians search for Bible verses about faith when they are wrestling with doubt, preparing for baptism, teaching children, or facing a decision with no clear path. This guide gathers key passages from the public-domain World English Bible (WEB), arranged around four questions: what faith is, how faith saves, what to do when faith feels weak, and how real faith shows itself in life.",
+        text: "Few biblical words matter more than faith, and few are more garbled in ordinary conversation. In everyday speech it can mean wishful thinking, a blind jump, or a hazy feeling that things will turn out fine. The Bible means something far more solid: confident trust in a God who has spoken and who has acted in history. Believers look up Bible verses about faith while preparing for baptism, wrestling with doubt, explaining the gospel to their kids, or standing at a crossroads with no obvious way forward. The passages gathered here come from the public-domain World English Bible (WEB) and are grouped under four questions: what faith is, how faith saves, what to do when faith feels fragile, and how genuine faith shows up in daily life.",
       },
       {
         type: "p",
-        text: "Faith, hope, and courage often travel together in Scripture. For forward-looking promises see [Bible verses about hope](/bible/bible-verses-about-hope), and for specific commitments God has made, see [Bible verses about God's promises](/bible/bible-verses-about-gods-promises). This page concentrates on the act and life of trusting God.",
+        text: "In Scripture faith rarely travels alone; hope and courage go with it. For promises about the future, turn to [Bible verses about hope](/bible/bible-verses-about-hope), and for the specific pledges God has made, read [Bible verses about God's promises](/bible/bible-verses-about-gods-promises). The focus of this page is the act of trusting God and the life that grows from it.",
       },
       {
         type: "h2",
@@ -439,27 +439,27 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Hebrews 11:1 — assurance, not guesswork",
+        text: "Hebrews 11:1 — confidence rather than a guess",
       },
       {
         type: "p",
-        text: "The words \"assurance\" and \"proof\" push against the idea that faith is a shot in the dark. For the writer of Hebrews, faith is the settled conviction that what God has promised is real even though it is not yet visible. The rest of [Hebrews 11](/bible/hebrews/11) illustrates this with a parade of ordinary, flawed people: Abel, Noah, Abraham, Sarah, Moses, Rahab. Abraham \"went out, not knowing where he went\" (Hebrews 11:8). He did not know the destination, but he knew the One who called him. That is the shape of biblical faith.",
+        text: "“Assurance” and “proof” are strong words, and they cut against the notion of faith as a gamble. Hebrews presents faith as a firm conviction that God’s promises are real while they remain out of sight. The rest of [Hebrews 11](/bible/hebrews/11) makes the point through a line of imperfect, ordinary people such as Noah, Sarah, Moses, and Rahab. Of Abraham it says he \"went out, not knowing where he went\" (Hebrews 11:8). He had no map of the destination, yet he knew the God who was calling him, and that is what biblical faith looks like.",
       },
       {
         type: "h3",
-        text: "Romans 10:17 — where faith comes from",
+        text: "Romans 10:17 — the source of faith",
       },
       {
         type: "p",
-        text: "Faith is not self-generated. Paul says it comes by hearing the word of God, and especially the message about Christ. That is why the Reformers placed preaching and Scripture reading at the center of worship. If your faith feels thin, the biblical remedy is not to stare at your faith and try to inflate it, but to put yourself where God's word is heard: in personal reading, in a faithful church, and in conversations with believers who know the Bible well.",
+        text: "We do not manufacture faith ourselves. Paul says it arises from hearing God’s word, above all the message about Christ, which is why the Reformers put Scripture reading and preaching at the heart of Sunday worship. When your faith seems thin, the answer is not to examine it anxiously and try to pump it up. It is to place yourself where God’s word is spoken: in your own reading, in a faithful congregation, and in conversation with Christians who know their Bibles.",
       },
       {
         type: "h2",
-        text: "Saving faith: justified by faith alone",
+        text: "Saving faith: justified through faith alone",
       },
       {
         type: "p",
-        text: "At the heart of the Protestant Reformation was a rediscovery of what the Bible teaches about how sinners are made right with God. Martin Luther wrestled with Romans 1:17 for years before he saw that the righteousness of God revealed in the gospel is a gift received by faith, not a standard achieved by effort. This conviction, summarized as sola fide, is explained further in our article on the [five solas](/protestantism/five-solas-explained).",
+        text: "The Protestant Reformation turned on a recovered understanding of how guilty people are put right with God. For years Martin Luther struggled over Romans 1:17, until he grasped that the righteousness of God revealed in the gospel is a gift received through faith rather than a standard reached by effort. That insight, known as sola fide, is unpacked further in our guide to the [five solas](/protestantism/five-solas-explained).",
       },
       {
         type: "ul",
@@ -476,23 +476,23 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Ephesians 2:8–9 — even faith is a gift",
+        text: "Ephesians 2:8–9 — faith itself is given",
       },
       {
         type: "p",
-        text: "Paul piles up phrases to make one point: salvation is entirely God's doing. It is by grace, through faith, not of yourselves, the gift of God, not of works. Faith is not a good work that earns God's favor; it is the empty hand that receives what Christ has done. That removes boasting and also removes despair. Your salvation does not rest on the size or quality of your faith but on the Savior your faith holds on to.",
+        text: "Paul stacks phrase on phrase to drive home a single truth, that salvation is wholly God’s work: by grace, through faith, not from yourselves, God’s gift, not by works. Faith is not a meritorious deed that wins God over; it is an open, empty hand taking what Christ has accomplished. This leaves no room for boasting, and it also leaves no room for despair. Your rescue does not depend on how large or polished your faith is, but on the Savior it clings to.",
       },
       {
         type: "p",
-        text: "Genesis 15:6 shows that this was always God's way. Abraham believed the Lord, and it was credited to him as righteousness long before the law was given. Paul builds his argument in [Romans 4](/bible/romans/4) on that single sentence, showing that the gospel of grace runs through the whole Bible.",
+        text: "Genesis 15:6 shows that God has always worked this way. Centuries before Sinai and the law, Abraham believed the Lord and was counted righteous. In [Romans 4](/bible/romans/4) Paul rests his whole case on that one verse, demonstrating that the gospel of grace threads through both Testaments.",
       },
       {
         type: "h2",
-        text: "Faith when you are struggling or doubting",
+        text: "Faith in seasons of struggle and doubt",
       },
       {
         type: "p",
-        text: "Many believers quietly fear that their doubts disqualify them. Scripture is far more honest and gentle than that fear suggests. The disciples asked for more faith. A desperate father confessed his unbelief in the same breath as his belief. Peter warns that faith will be tested by trials, and James describes the danger of a wavering mind while still urging people to ask God for help.",
+        text: "Plenty of Christians secretly worry that their doubts rule them out. The Bible is much more candid, and much kinder, than that worry assumes. The apostles begged for more faith. A frantic father admitted unbelief in the same sentence in which he declared belief. Peter says trials will put faith to the test, and James, while warning about a double-minded heart, still urges people to ask God for what they lack.",
       },
       {
         type: "ul",
@@ -507,15 +507,15 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Mark 9:24 may be the most comforting faith verse in the Gospels. The father did not pretend to have strong faith; he brought weak faith to Jesus and asked for help. Jesus healed his son anyway. In Matthew 17:20 the emphasis is the same: a mustard seed is tiny, yet even tiny faith matters because of the great God it trusts. Hebrews 12:2 reminds us that Jesus is both the author and the perfecter of faith. He began it, and he will finish it. Our article on [growing faith in hard seasons](/christian-living/growing-faith-in-hard-seasons) offers practical next steps for dry stretches.",
+        text: "Of all the Gospel sayings about faith, Mark 9:24 may offer the most comfort. The father made no claim to strong faith; he carried his weak faith to Jesus and asked for help, and Jesus healed the boy. Matthew 17:20 strikes the same note: a mustard seed is minute, yet a tiny faith counts because of the mighty God it relies on. And Hebrews 12:2 calls Jesus the author and the perfecter of faith, the one who started it in you and will bring it to completion. For practical help through dry stretches, see our article on [growing faith in hard seasons](/christian-living/growing-faith-in-hard-seasons).",
       },
       {
         type: "h2",
-        text: "Faith that works and overcomes",
+        text: "Faith that acts and overcomes",
       },
       {
         type: "p",
-        text: "Protestants insist that we are justified by faith alone, but the Reformers were equally clear that saving faith is never alone. It always produces fruit. James is not contradicting Paul when he says faith without works is dead; he is describing what living faith looks like. Paul attacks works as a way to earn salvation, while James attacks a hollow profession that never changes how a person lives.",
+        text: "Protestants hold firmly that justification is by faith alone, and the Reformers were just as firm that the faith which saves never stays alone; it always bears fruit. When James says faith without works is dead, he is not at odds with Paul. Paul is opposing works offered as a way to earn salvation, while James is opposing an empty claim to believe that never touches how someone actually lives.",
       },
       {
         type: "ul",
@@ -530,26 +530,26 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Faith in these verses is active. It lifts a shield against accusation and temptation, overcomes the pull of the world, and keeps going to the end of the race. Paul's words in 2 Timothy 4:7, written near his execution, are the testimony of a man who had trusted Christ through shipwrecks, prisons, and betrayals. Kept faith is not flawless faith; it is faith that kept turning back to Christ.",
+        text: "Faith here is never passive. It raises a shield against temptation and accusation, it overcomes the world’s pull, and it presses on to the finish line. When Paul wrote 2 Timothy 4:7, he was awaiting execution after years of shipwrecks, imprisonments, and betrayals, all endured while trusting Christ. Keeping the faith does not mean faith without flaws. It means a faith that kept coming back to Christ.",
       },
       {
         type: "h2",
-        text: "How to use these verses this week",
+        text: "Ways to use these verses this week",
       },
       {
         type: "ul",
         items: [
-          "Read all of Hebrews 11 in one sitting and note one person whose story speaks to your situation.",
-          "Memorize Ephesians 2:8–9 so you can explain salvation by grace through faith in your own words.",
-          "When doubts surface, pray Mark 9:24 honestly instead of hiding them.",
-          "Choose one practical act of obedience this week as a way of living out James 2:17.",
-          "Spend ten minutes a day hearing God's word, following Romans 10:17, before reading anything else.",
-          "Use our [prayers to strengthen faith](/prayers/prayers-to-strengthen-faith) alongside these verses.",
+          "Read Hebrews 11 straight through in one sitting and note the person whose story best fits your circumstances.",
+          "Commit Ephesians 2:8–9 to memory so you can describe salvation by grace through faith in your own words.",
+          "When doubt rises, pray Mark 9:24 out loud rather than burying it.",
+          "Pick one practical step of obedience this week as a way to put James 2:17 into practice.",
+          "In keeping with Romans 10:17, give ten minutes each day to God’s word before you read anything else.",
+          "Pair these verses with our [prayers to strengthen faith](/prayers/prayers-to-strengthen-faith).",
         ],
       },
       {
         type: "p",
-        text: "Faith is not a feeling you must keep at full strength; it is trust in a faithful God who speaks, saves, and keeps his people. If you have never put your trust in Christ, John 11:26 asks the question directly: \"Do you believe this?\" Start there, read the Gospel of John, and talk with a pastor or a trusted Christian friend about what it means to follow Jesus.",
+        text: "Faith is not an emotion you have to keep turned up to maximum. It is reliance on a faithful God who speaks, rescues, and holds on to his people. If you have not yet trusted Christ, John 11:26 puts the question plainly: \"Do you believe this?\" Begin there, read through the Gospel of John, and talk with a pastor or a believing friend about what following Jesus involves.",
       },
       {
         type: "h2",
@@ -557,7 +557,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Father, thank you that I am saved by grace through faith, and that even my faith is your gift. I believe; help my unbelief. Increase my faith through your word, and teach me to walk by faith and not by sight. When trials test me, refine my trust like gold. Let my faith show itself in love and good works, and keep me looking to Jesus, the author and perfecter of my faith, until I finish the course. In his name, Amen.",
+        text: "Father, thank you for saving me by grace through faith, and for giving me even the faith I have. I believe; help me where I do not. Grow my trust through your word, and teach me to live by faith rather than by what I can see. When hard times test me, purify my faith like gold in the fire. Let it show itself in love and in good works, and keep my eyes on Jesus, who began my faith and will complete it, until I reach the end of the race. In his name, Amen.",
       },
     ],
   },

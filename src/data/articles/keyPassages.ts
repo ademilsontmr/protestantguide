@@ -16,31 +16,31 @@ export const keyPassageArticles: ProtestantArticle[] = [
   {
     pillar: "bible",
     slug: "matthew-6-33-meaning",
-    title: "Matthew 6:33 Meaning: Seek First God's Kingdom",
+    title: "Matthew 6:33 Meaning: Seeking God's Kingdom First",
     description:
-      "What Matthew 6:33 means: seeking God's Kingdom and righteousness first, the worry passage around it, and what \"all these things\" really promises believers.",
+      "Matthew 6:33 read in context: Jesus's answer to worry, what seeking the Kingdom and righteousness first looks like, and what \"all these things\" actually covers.",
     keywords:
-      "matthew 6:33 meaning, seek first the kingdom of god, seek ye first, matthew 6 33 explained, seek first his kingdom and his righteousness",
+      "matthew 6:33 meaning, seek first the kingdom of god, seek ye first the kingdom, matthew 6 33 commentary, seek first his kingdom and righteousness explained",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide reading Matthew 6:33 inside Jesus's teaching on worry.",
+    updateNote: "New verse study that reads Matthew 6:33 as part of Jesus's words on anxiety.",
     readMinutes: 8,
     faq: [
       {
         q: "What does Matthew 6:33 say?",
-        a: "In the World English Bible: \"But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well.\"",
+        a: "The World English Bible renders it this way: \"But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well.\"",
       },
       {
-        q: "What are \"all these things\" in Matthew 6:33?",
-        a: "The phrase points back to verses 31–32: food, drink, and clothing. Jesus promises that the Father who knows his children need daily provision will supply what they truly need.",
+        q: "What does \"all these things\" refer to in Matthew 6:33?",
+        a: "It looks back to verses 31–32, where Jesus lists eating, drinking, and having clothes to wear. The Father already knows his children need these daily provisions, and he promises to give what is genuinely needed.",
       },
       {
-        q: "Does Matthew 6:33 promise wealth?",
-        a: "No. The context is basic needs, not luxury, and the same sermon warns against storing up treasure on earth. The promise is the Father's care, not a rising bank balance.",
+        q: "Is Matthew 6:33 a promise of riches?",
+        a: "It is not. Jesus is talking about necessities, and only a few verses earlier he tells his hearers not to pile up treasure on earth. What the verse guarantees is the Father's attentive care, not financial growth.",
       },
       {
-        q: "How do you seek God's Kingdom first in practice?",
-        a: "By letting Christ's rule shape your priorities: trusting him in prayer, obeying his teaching, worshiping with his people, and using money and time for his purposes before your own comfort.",
+        q: "What does seeking God's Kingdom first look like day to day?",
+        a: "It means allowing Jesus's reign to set your priorities: bringing needs to him in prayer, doing what he teaches, gathering with his church, and putting your time and money toward his aims ahead of personal ease.",
       },
     ],
     sources: [
@@ -57,27 +57,27 @@ export const keyPassageArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Matthew 6:33 is one of those verses people learn as children and then spend a lifetime trying to live. It is short enough for a sticky note on the bathroom mirror, yet it quietly rearranges everything: money, ambition, calendars, and fears. Many Christians know it from the old wording \"seek ye first the kingdom of God.\" Fewer realize it is Jesus's answer to anxiety, spoken to ordinary people who were worried about lunch and the rent. This guide reads the verse where Jesus placed it and asks what it actually promises.",
+        text: "Plenty of believers memorized Matthew 6:33 in Sunday school and have been working out what it means ever since. You could fit it on an index card taped to the fridge, but its reach is enormous, touching how we handle paychecks, goals, schedules, and fears. Older readers may recall the King James phrasing, \"seek ye first the kingdom of God.\" What often gets missed is that Jesus said it to calm anxious people, folks fretting over their next meal and how to pay their landlord. This article puts the verse back in its original place and asks what it really pledges.",
       },
       {
         type: "p",
-        text: "In the World English Bible the verse reads: \"But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well.\"",
+        text: "Here is the verse in the World English Bible: \"But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well.\"",
       },
       {
         type: "h2",
-        text: "Where the verse sits in the Sermon on the Mount",
+        text: "The verse's place in the Sermon on the Mount",
       },
       {
         type: "p",
-        text: "Matthew 5–7 records the Sermon on the Mount, Jesus's longest block of teaching in the Gospels. By chapter 6 he has turned from public religion to private loyalties. He warns against praying and giving for applause, teaches the Lord's Prayer, and then says no one can serve two masters. You cannot serve God and wealth. Right after that warning comes a long paragraph on worry, verses 25–34, and Matthew 6:33 is its turning point.",
+        text: "The Sermon on the Mount fills Matthew 5–7 and is the longest stretch of Jesus's teaching found in any Gospel. In chapter 6 the focus shifts from religion performed for others to the allegiances of the heart. Jesus cautions against prayer and generosity done to impress, gives his disciples the Lord's Prayer, and insists that no one can be loyal to two masters, so a person cannot serve both God and money. Immediately afterward he speaks at length about worry in verses 25–34, and verse 33 is the hinge on which that section turns.",
       },
       {
         type: "p",
-        text: "Jesus begins with a command: \"don't be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear.\" He points to birds that never plant a field and to wildflowers that never weave cloth, yet the Father feeds and dresses them. Then he names the heart of the problem: the nations chase after these things, \"for your heavenly Father knows that you need all these things.\" Verse 33 answers the question that remains: if not worry, then what?",
+        text: "The section opens with an instruction: \"don't be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear.\" Jesus then directs attention to birds that sow no crops and lilies that spin no thread, and still the Father provides food and beauty for them. He diagnoses the real issue by noting that pagans pursue all these things, \"for your heavenly Father knows that you need all these things.\" The obvious follow-up is left hanging until verse 33: if anxiety is ruled out, what should take its place?",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Reading it one phrase at a time",
       },
       {
         type: "h3",
@@ -85,7 +85,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The verb describes ongoing pursuit, not a one-time decision. Everyone seeks something. Jesus does not ask his followers to stop wanting things; he reorders the wanting. \"First\" is a ranking word. Food and clothing still matter, but they move from the top of the list to their proper place beneath the King.",
+        text: "This is a verb of continual pursuit rather than a single choice made once. Every human heart is chasing after something. Jesus is not telling disciples to stop desiring; he is putting their desires in the right order. The word \"first\" assigns rank. Meals and clothing remain important, yet they step down from first place and take their rightful position under the rule of the King.",
       },
       {
         type: "h3",
@@ -93,7 +93,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Kingdom is God's saving rule, arriving in the person of Jesus. It is not first a territory or a political program. It is the reality the disciples pray for a few verses earlier: \"Let your Kingdom come. Let your will be done on earth as it is in heaven.\" To seek the Kingdom is to want God's reign over your own life and to long for it to spread to others.",
+        text: "In the Gospels the Kingdom is God's reign to save, breaking into history through Jesus himself. It is not primarily a piece of land or a political agenda. Disciples have just been taught to pray for it a few verses before: \"Let your Kingdom come. Let your will be done on earth as it is in heaven.\" Seeking that Kingdom means desiring God's rule in your own heart and hoping to see it reach your neighbors.",
       },
       {
         type: "h3",
@@ -101,7 +101,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In Matthew, righteousness usually means a life that matches God's will, the kind Jesus has been describing since chapter 5. Protestants also rightly connect this to the gift of righteousness that comes through faith in Christ, which the apostle Paul explains at length. The two belong together. We receive a righteous standing as a gift, and the King then forms a righteous life in those he has received. Seeking his righteousness means wanting to be the kind of person his Kingdom produces.",
+        text: "Matthew generally uses righteousness for a way of living that lines up with God's will, the very life Jesus has been sketching since chapter 5. Protestants are also right to link the word with the righteousness credited to us by faith in Christ, which Paul unpacks in his letters. These two senses are partners, not rivals. God first grants a righteous standing as a free gift, and then the King shapes a righteous character in the people he has welcomed. To seek his righteousness is to long to become the sort of person his reign creates.",
       },
       {
         type: "h3",
@@ -109,79 +109,79 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "\"These things\" are the food, drink, and clothing of verse 31. The passive \"will be given\" points to God as the giver. The promise is not that Kingdom seekers will never be hungry or never face hardship; Jesus himself had nowhere to lay his head. It is that the Father will not forget his children, and that what they need to do his will, he will supply. Luke's parallel, in Luke 12:31, puts it even more simply: seek his Kingdom, and these things will be added.",
+        text: "The phrase \"these things\" refers back to the food, drink, and clothes of verse 31. Because the verb is passive, \"will be given,\" God is understood to be the one doing the giving. Jesus is not saying that those who seek his Kingdom will never go hungry or meet trouble; he himself had no place to rest his head. He is saying that the Father will never overlook his children and will provide what they need to carry out his will. Luke 12:31 records the same teaching in even plainer form: seek his Kingdom, and these things will be added.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Misreadings worth avoiding",
       },
       {
         type: "ul",
         items: [
-          "Turning it into a transaction: put God first and he owes you a raise. The verse describes a Father's care, not a vending machine.",
-          "Reading \"first\" as \"first thing in the morning, then ignore him.\" A morning devotion is good, but the verse is about which loyalty governs all the others.",
-          "Assuming responsible planning is unspiritual. Scripture praises the ant that stores food; Jesus forbids anxious striving, not wise work.",
-          "Using the verse to shame people who are poor, as though their lack proves they did not seek God enough.",
+          "Making it a deal in which honoring God obligates him to boost your income. This is a picture of a caring Father, not a coin-operated machine.",
+          "Taking \"first\" to mean a quick prayer at dawn and then forgetting God until tomorrow. Morning devotions are valuable, but the verse concerns which allegiance rules over all the rest.",
+          "Concluding that careful planning is a lack of faith. Proverbs commends the ant for storing up food; what Jesus prohibits is fretful grasping, not diligent labor.",
+          "Wielding the verse against the poor, as if their hardship showed a failure to seek God hard enough.",
         ],
       },
       {
         type: "h2",
-        text: "Why verse 34 completes the thought",
+        text: "How verse 34 finishes the teaching",
       },
       {
         type: "p",
-        text: "Jesus ends the paragraph with a line that sounds almost humorous: \"Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient.\" Seeking the Kingdom first frees you to live one day at a time. Tomorrow has its own troubles, and the same Father will be there for them. For more on carrying worry to God, see our guide to [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) and the companion study of [Philippians 4:6–7](/bible/philippians-4-6-7-meaning).",
+        text: "Jesus closes the section with a saying that carries a touch of wry humor: \"Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient.\" Putting the Kingdom first releases you to take life a day at a time. Tomorrow will bring its own difficulties, and the same faithful Father will meet you in them. To go further in bringing worries to God, explore our collection of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) along with the related study on [Philippians 4:6–7](/bible/philippians-4-6-7-meaning).",
       },
       {
         type: "h2",
-        text: "Living Matthew 6:33 this week",
+        text: "Putting Matthew 6:33 into practice this week",
       },
       {
         type: "p",
-        text: "Start by naming the thing you most often worry about. Write it down. Then ask a Kingdom question about it: how could this area of my life reflect the rule of Jesus? A job becomes a place to serve. A budget becomes a way to give. A health scare becomes a reason to pray with others instead of hiding. Read all of [Matthew 6](/bible/matthew/6) slowly, praying the Lord's Prayer between sections, and notice how often Jesus calls God \"your Father.\" Worry shrinks when you remember whose child you are.",
+        text: "Begin by identifying the worry that visits you most. Put it on paper. Next, ask a Kingdom-shaped question about it: what would it look like for Jesus to reign over this part of my life? Work turns into an arena for service. Finances turn into a means of generosity. A frightening diagnosis becomes an occasion to invite others to pray rather than keeping it secret. Work slowly through all of [Matthew 6](/bible/matthew/6), praying the Lord's Prayer as you pause between paragraphs, and count how frequently Jesus speaks of God as \"your Father.\" Anxiety loses its grip when you recall whose family you belong to.",
       },
       {
         type: "p",
-        text: "It can also help to look at your calendar and bank statement as honest witnesses. They reveal what you are actually seeking. Without guilt, pick one small change that moves God's Kingdom up the list: a regular gift to your church, an hour freed for serving a neighbor, a phone left in another room during prayer.",
+        text: "Your schedule and your bank records can serve as truthful witnesses too, since they show what you are really pursuing. Without heaping on guilt, choose one modest adjustment that lifts God's Kingdom higher on your list, such as a recurring gift to your congregation, an hour set aside to help a neighbor, or leaving your phone in another room while you pray.",
       },
       {
         type: "h2",
-        text: "A short prayer from Matthew 6:33",
+        text: "A brief prayer based on Matthew 6:33",
       },
       {
         type: "p",
-        text: "Heavenly Father, you know what I need before I ask. Forgive me for chasing food, money, and comfort as if you were not watching over me. Make your Kingdom my first desire and your righteousness my daily aim. Give me today what I need, and teach me to leave tomorrow in your hands. Through Jesus Christ, my King, amen.",
+        text: "Father in heaven, you understand my needs before I put them into words. Forgive me for running after money, meals, and security as though you had stopped caring for me. Let your Kingdom be what I want most and your righteousness what I pursue each day. Supply what I need for today, and help me trust you with tomorrow. I pray through Jesus Christ, my King. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "psalm-46-10-meaning",
-    title: "Psalm 46:10 Meaning: Be Still and Know I Am God",
+    title: "Psalm 46:10 Meaning: Be Still and Know That I Am God",
     description:
-      "Psalm 46:10 explained: why \"be still\" is a command to stop fighting, the war setting of the psalm, and how to rest in God's rule when life feels like it is shaking.",
+      "Psalm 46:10 in context: why \"be still\" means lay down your weapons, the wartime backdrop of the psalm, and how to trust God's reign when your world is shaking.",
     keywords:
-      "psalm 46:10 meaning, be still and know that i am god, psalm 46 10 explained, be still bible verse meaning",
+      "psalm 46:10 meaning, be still and know that i am god, psalm 46 10 commentary, what does be still mean in the bible",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide reading Psalm 46:10 in the setting of the whole psalm.",
+    updateNote: "New verse study that reads Psalm 46:10 within the full psalm.",
     readMinutes: 8,
     faq: [
       {
         q: "What does Psalm 46:10 say?",
-        a: "In the World English Bible: \"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.\"",
+        a: "The World English Bible translates it: \"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.\"",
       },
       {
-        q: "What does \"be still\" mean in Psalm 46:10?",
-        a: "The Hebrew verb carries the sense of letting go, dropping your hands, or ceasing. In a psalm full of war imagery it means stop striving and stop fighting, and acknowledge that God rules.",
+        q: "What is the meaning of \"be still\" in Psalm 46:10?",
+        a: "The underlying Hebrew word suggests releasing your grip, letting your hands fall, or stopping. Set within a psalm about war, it calls people to quit their struggling and fighting and to recognize that God is the one who reigns.",
       },
       {
-        q: "Who is God speaking to in Psalm 46:10?",
-        a: "Commentators differ. Some hear the words addressed to the raging nations, others to God's anxious people. Most see both: enemies are told to stand down, and believers are told to stop panicking.",
+        q: "To whom is God speaking in Psalm 46:10?",
+        a: "Interpreters are divided. Some think the command targets the hostile nations, while others think it is meant for God's fearful people. Many conclude it does both: the enemies must stand down, and the faithful must stop their panic.",
       },
       {
-        q: "Is Psalm 46:10 about quiet meditation?",
-        a: "Quiet prayer can be a fitting response, but the verse is first about trust in God's power, not a technique. Its stillness is the calm of people who know who is in charge.",
+        q: "Is Psalm 46:10 a call to silent meditation?",
+        a: "Silent prayer can be one good response, yet the verse is mainly about confidence in God's might rather than a spiritual method. The stillness it describes is the composure of people who know who is really in control.",
       },
     ],
     sources: [
@@ -194,47 +194,47 @@ export const keyPassageArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "\"Be still, and know that I am God\" may be the most peaceful-sounding sentence in the Bible. It appears on canvas prints over living-room sofas, often beside a calm lake at sunrise. Yet the psalm it comes from is loud. Mountains collapse into the sea, nations rage, kingdoms totter, and weapons burn. The stillness of Psalm 46:10 is not the quiet of a spa. It is the steadiness of people standing in the middle of chaos who have remembered who holds the world.",
+        text: "Few lines in Scripture sound as serene as \"Be still, and know that I am God.\" You will find it printed on wall art in countless homes, usually over a photo of a glassy lake at dawn. The psalm behind it, though, is anything but quiet. In it mountains tumble into the ocean, peoples rage, empires wobble, and weapons go up in flames. The stillness of Psalm 46:10 is not the hush of a retreat center. It is the firm footing of people surrounded by turmoil who have recalled who is holding everything together.",
       },
       {
         type: "p",
-        text: "In the World English Bible the verse reads: \"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.\"",
+        text: "Here is the verse in the World English Bible: \"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.\"",
       },
       {
         type: "h2",
-        text: "The setting: a song for a city under threat",
+        text: "The backdrop: a hymn for a city in danger",
       },
       {
         type: "p",
-        text: "Psalm 46 is attributed to the sons of Korah, a family of temple musicians. It celebrates God as the protector of Zion, the city where his presence dwelt. Many scholars connect it with a moment of national danger such as the Assyrian siege of Jerusalem in Hezekiah's day, though the psalm itself names no event. Its lines were written to be sung by a community that knew what invasion felt like.",
+        text: "The heading credits Psalm 46 to the sons of Korah, a guild of musicians who served at the temple. The song praises God as the defender of Zion, the city where he made his presence known. A number of scholars link it to a time of national peril, perhaps when Assyria besieged Jerusalem during Hezekiah's reign, although the psalm does not identify any specific event. It was composed for a congregation that understood firsthand the terror of an invading army.",
       },
       {
         type: "p",
-        text: "The psalm moves in three stanzas. Verses 1–3 picture creation coming apart: \"God is our refuge and strength, a very present help in trouble. Therefore we won't be afraid, though the earth changes.\" Verses 4–7 turn to a river that makes the city of God glad, and declare that God is within her, so she will not be moved. Verses 8–11 invite the listener to come and see what the Lord does: he makes wars cease, breaks the bow, shatters the spear, and burns chariots. Verse 10 is God's own voice breaking into that scene. Martin Luther drew on this psalm for his hymn \"A Mighty Fortress Is Our God,\" which became a song of courage for the Reformation churches.",
+        text: "The song unfolds in three movements. In verses 1–3 the created order seems to unravel: \"God is our refuge and strength, a very present help in trouble. Therefore we won't be afraid, though the earth changes.\" Verses 4–7 shift to a river whose streams gladden God's city, announcing that because God is in her midst she will not be shaken. Verses 8–11 call the listener to look at the Lord's works as he puts an end to war, snaps the bow, breaks the spear, and sets chariots ablaze. Verse 10 is where God himself speaks into that picture. Martin Luther based his hymn \"A Mighty Fortress Is Our God\" on this psalm, and it became an anthem of boldness for the churches of the Reformation.",
       },
       {
         type: "h2",
-        text: "What \"be still\" really means",
+        text: "The real force of \"be still\"",
       },
       {
         type: "p",
-        text: "The Hebrew verb behind \"be still\" can mean to slacken, to let drop, or to cease. Some modern versions translate it \"cease striving\" or \"stop fighting.\" In context it sounds less like a whisper and more like a commander's order across a battlefield: put down your weapons. The God who has just broken bows and burned chariots now tells everyone to stop.",
+        text: "The Hebrew term rendered \"be still\" can carry the ideas of loosening, dropping, or stopping. Several recent translations render it \"cease striving\" or \"stop fighting.\" Read in context, it is less a gentle murmur than a general shouting across the field of battle to lay down arms. Having just shattered bows and torched chariots, God now orders all sides to halt.",
       },
       {
         type: "h3",
-        text: "A word to the nations",
+        text: "Addressed to the nations",
       },
       {
         type: "p",
-        text: "Verse 6 says \"the nations raged,\" and verse 10 ends with God being exalted among the nations. Read this way, the command silences the powers that oppose God. Their armies and alliances will not have the last word. He will.",
+        text: "According to verse 6, \"the nations raged,\" and verse 10 closes with God lifted high among those same nations. On this reading the command hushes every power arrayed against him. Military might and political coalitions will not get the final say; God will.",
       },
       {
         type: "h3",
-        text: "A word to God's people",
+        text: "Addressed to God's people",
       },
       {
         type: "p",
-        text: "The same words also reach believers who are frantic with fear. They have been trying to secure their own future, perhaps with alliances, perhaps with panic. God tells them to let go and to know, deeply and personally, that he is God. Exodus 14:14 offers a close parallel on the shore of the Red Sea: \"Yahweh will fight for you, and you shall be still.\"",
+        text: "The words also land on believers gripped by fear. They may have been scrambling to guarantee their own safety through treaties or simply through frantic worry. God tells them to release that grip and to know, in a personal and settled way, that he alone is God. A similar moment happens at the edge of the Red Sea in Exodus 14:14: \"Yahweh will fight for you, and you shall be still.\"",
       },
       {
         type: "h3",
@@ -242,79 +242,79 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Knowing in the Old Testament is more than mental agreement. It involves recognition, trust, and submission. Stillness is not emptiness; it is the posture that makes room for this knowledge. The second half of the verse tells us what we come to know: God will be exalted. History is heading toward his honor, not toward the triumph of whatever frightens us.",
+        text: "In the Old Testament, to know something is more than agreeing with an idea. It includes acknowledgment, reliance, and yielding. Being still does not mean becoming blank; it is the stance that clears space for this kind of knowing. The rest of the verse tells us its content: God will be exalted. The story of the world is moving toward his glory, not toward the victory of whatever we dread.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Misreadings worth avoiding",
       },
       {
         type: "ul",
         items: [
-          "Treating the verse as an instruction to empty the mind. Biblical stillness fills the mind with God's character and works.",
-          "Using it to excuse passivity toward injustice. The psalm forbids self-reliant striving, not faithful action, prayer, or care for the vulnerable.",
-          "Detaching it from the refrain in verses 7 and 11. Stillness rests on the promise that the Lord of Armies is with us.",
-          "Assuming it promises that circumstances will calm down immediately. The mountains may still shake; the believer is steadied by God's presence in the shaking.",
+          "Taking the verse as a call to clear your head of all thought. The stillness of Scripture occupies the mind with who God is and what he has done.",
+          "Citing it as permission to ignore wrongdoing. The psalm rules out striving in our own strength, not faithful obedience, intercession, or protecting the weak.",
+          "Separating it from the repeated line in verses 7 and 11. Our calm depends on the promise that the Lord of Armies stands with us.",
+          "Expecting it to guarantee that troubles will settle at once. The ground may keep trembling, yet God's presence holds his people steady through it.",
         ],
       },
       {
         type: "h2",
-        text: "Psalm 46 and Jesus",
+        text: "Reading Psalm 46 in light of Jesus",
       },
       {
         type: "p",
-        text: "Christians read this psalm in the light of Christ. The God who is \"within\" his city came to dwell among his people in Jesus and now dwells in them by the Spirit. On the Sea of Galilee Jesus spoke to a storm and it became calm, and his frightened disciples asked who this man was that even wind and waves obey him. The final silencing of the nations' rage comes when Christ returns. Until then, his followers can be still because the decisive battle at the cross is already won. If this psalm speaks to you, compare it with [Psalm 91](/bible/psalm-91-meaning) and [Psalm 121](/bible/psalm-121-meaning), two more songs of refuge.",
+        text: "Christians hear this psalm through the story of Christ. The God who lived \"within\" his city came to live among people in Jesus and now lives within believers by his Spirit. On the Sea of Galilee Jesus commanded a storm and it went calm, leaving his terrified disciples wondering who this was that wind and waves obeyed. The nations' fury will be silenced for good when Christ comes again. Meanwhile his people can be still, since the deciding victory was won at the cross. If this psalm resonates with you, read it alongside [Psalm 91](/bible/psalm-91-meaning) and [Psalm 121](/bible/psalm-121-meaning), two other songs about taking refuge in God.",
       },
       {
         type: "h2",
-        text: "Practicing stillness before God",
+        text: "Learning to be still before God",
       },
       {
         type: "p",
-        text: "Read [Psalm 46](/bible/psalms/46) aloud three times this week, once for each stanza, pausing at the refrain. Name the things that feel like shaking mountains in your life right now. Then do something physical that matches the command: open your hands, set the phone face down, sit without fixing anything for five minutes. Tell God plainly what you have been trying to control. Ask him to show you where your striving is really unbelief.",
+        text: "This week, read [Psalm 46](/bible/psalms/46) out loud three separate times, focusing on one stanza each time and lingering over the refrain. List the circumstances in your life that feel like mountains sliding into the sea. Then act out the command with your body: uncurl your fists, turn your phone over, and sit for five minutes without trying to solve anything. Tell God honestly what you have been trying to manage on your own, and ask him to reveal where your striving is actually a lack of trust.",
       },
       {
         type: "p",
-        text: "Stillness also has a communal side. The psalm uses \"we\" and \"us\" throughout. Sing it with your church, pray it with a friend, or read it with your family before bed. The quiet confidence it describes grows best among people who remind each other that God is their refuge.",
+        text: "This stillness is not meant to be practiced alone. From start to finish the psalm speaks of \"we\" and \"us.\" Sing it with your congregation, pray it with a friend, or read it aloud with your household at bedtime. The calm assurance it describes takes root most deeply among believers who keep reminding one another that God is their shelter.",
       },
       {
         type: "h2",
-        text: "A short prayer from Psalm 46:10",
+        text: "A brief prayer based on Psalm 46:10",
       },
       {
         type: "p",
-        text: "Lord of Armies, you are my refuge and strength, present in every trouble. When my world shakes, quiet my restless hands and my racing thoughts. Teach me to stop fighting battles that belong to you, and to know that you are God. Be exalted in my life, in my home, and among the nations. In the name of Jesus, who calms storms, amen.",
+        text: "Lord of Armies, you are my shelter and my strength, near to me in every hardship. When everything around me trembles, calm my anxious hands and slow my spinning mind. Help me lay down the battles that are yours to fight, and to know deep down that you are God. Be lifted high in my life, my household, and every nation. I pray in the name of Jesus, who stills the storm. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "john-14-6-meaning",
-    title: "John 14:6 Meaning: The Way, the Truth, the Life",
+    title: "John 14:6 Meaning: Jesus the Way, the Truth, and the Life",
     description:
-      "John 14:6 explained: Jesus's farewell words to troubled disciples, why he is the way, the truth, and the life, and what \"no one comes to the Father\" means today.",
+      "John 14:6 in context: Jesus's last-night words to anxious disciples, how he is the way, truth, and life, and how to read \"no one comes to the Father.\"",
     keywords:
-      "john 14:6 meaning, i am the way the truth and the life, john 14 6 explained, no one comes to the father except through me",
+      "john 14:6 meaning, i am the way the truth and the life, john 14 6 commentary, jesus the only way to the father",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide placing John 14:6 in the Upper Room discourse.",
+    updateNote: "New verse study that sets John 14:6 within Jesus's Upper Room teaching.",
     readMinutes: 8,
     faq: [
       {
         q: "What does John 14:6 say?",
-        a: "In the World English Bible: \"Jesus said to him, 'I am the way, the truth, and the life. No one comes to the Father, except through me.'\"",
+        a: "The World English Bible renders it: \"Jesus said to him, 'I am the way, the truth, and the life. No one comes to the Father, except through me.'\"",
       },
       {
-        q: "Who was Jesus talking to in John 14:6?",
-        a: "He was answering Thomas, one of the twelve, who had just said the disciples did not know where Jesus was going or how to know the way. It was the night before the crucifixion.",
+        q: "Who was Jesus speaking to in John 14:6?",
+        a: "He was replying to Thomas, a member of the twelve, who had just admitted that the disciples had no idea where Jesus was headed or how they could find the way. This took place on the evening before Jesus was crucified.",
       },
       {
-        q: "Is John 14:6 exclusive?",
-        a: "Yes, it claims that access to the Father comes only through Jesus. Yet it is also an open invitation: the way is a person who welcomes anyone who comes to him, and the passage begins with comfort, not condemnation.",
+        q: "Does John 14:6 teach that Jesus is the only way?",
+        a: "It does: the verse says the Father is reached through Jesus alone. At the same time it is a welcome, because the way is a living person who receives everyone who comes, and the chapter opens with reassurance rather than judgment.",
       },
       {
-        q: "How does John 14:6 relate to other Bible verses?",
-        a: "Acts 4:12 and 1 Timothy 2:5 make the same claim: salvation in no other name and one mediator between God and humanity. John 1:18 explains why: the Son alone has made the Father known.",
+        q: "Which other Bible verses connect to John 14:6?",
+        a: "Acts 4:12 says there is salvation in no other name, and 1 Timothy 2:5 speaks of one mediator between God and people. John 1:18 supplies the reason behind both: only the Son has revealed the Father.",
       },
     ],
     sources: [
@@ -331,31 +331,31 @@ export const keyPassageArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Few sentences Jesus spoke are quoted, debated, and resisted as often as John 14:6. To some it sounds narrow in a world that values many paths. To others it is the most hopeful sentence they have ever heard, because it means God has not left the road to himself unmarked. Before deciding which it is, it helps to notice who first heard it: a few frightened friends at a supper table, about to watch their teacher be arrested.",
+        text: "Among all of Jesus's sayings, John 14:6 may be the one most frequently cited, argued about, and pushed back against. In a culture that prizes many spiritual routes, some hear it as confining. Others find it the most encouraging thing they have ever read, since it tells them God has clearly marked the path to himself. Before settling the question, it is worth remembering the original audience: a handful of scared friends gathered around a dinner table, hours away from seeing their rabbi taken into custody.",
       },
       {
         type: "p",
-        text: "In the World English Bible the verse reads: \"Jesus said to him, 'I am the way, the truth, and the life. No one comes to the Father, except through me.'\"",
+        text: "Here is the verse in the World English Bible: \"Jesus said to him, 'I am the way, the truth, and the life. No one comes to the Father, except through me.'\"",
       },
       {
         type: "h2",
-        text: "The setting: a farewell in the Upper Room",
+        text: "The backdrop: Jesus's goodbye in the Upper Room",
       },
       {
         type: "p",
-        text: "John 13–17 records Jesus's final evening with his disciples. He has washed their feet, predicted Judas's betrayal, and told Peter he will deny him three times. The mood is heavy. Chapter 14 opens with tenderness: \"Don't let your heart be troubled. Believe in God. Believe also in me.\" Jesus speaks of his Father's house with many rooms, promises to prepare a place, and says he will come again to bring them there. Then he adds, \"You know where I go, and you know the way.\"",
+        text: "Chapters 13–17 of John cover the last night Jesus spent with his followers. By this point he has washed their feet, foretold that Judas would betray him, and warned Peter of a threefold denial. A heaviness hangs over the room. Chapter 14 begins gently: \"Don't let your heart be troubled. Believe in God. Believe also in me.\" Jesus describes his Father's house with its many dwelling places, pledges to get a place ready, and promises to return and take them there. Then he tells them, \"You know where I go, and you know the way.\"",
       },
       {
         type: "p",
-        text: "Thomas, honest as usual, objects: \"Lord, we don't know where you are going. How can we know the way?\" John 14:6 is the answer. Thomas asked for directions; Jesus offered himself. A moment later Philip asks Jesus to show them the Father, and Jesus replies, \"He who has seen me has seen the Father.\" The verse belongs to this conversation about knowing God and getting home to him.",
+        text: "Thomas, never one to pretend, pushes back: \"Lord, we don't know where you are going. How can we know the way?\" Verse 6 is Jesus's reply. Thomas wanted a route; Jesus gave him a person. Shortly afterward Philip asks to be shown the Father, and Jesus responds, \"He who has seen me has seen the Father.\" The verse is part of this larger exchange about knowing God and reaching his home.",
       },
       {
         type: "h2",
-        text: "Three claims in one sentence",
+        text: "One sentence, three claims",
       },
       {
         type: "p",
-        text: "John's Gospel contains seven \"I am\" sayings with a description attached: bread of life, light of the world, door, good shepherd, resurrection and life, way-truth-life, and true vine. Each echoes God's self-revelation to Moses as \"I AM\" and points to Jesus's divine identity. This one stacks three nouns together, and each answers a human need.",
+        text: "The Fourth Gospel records seven \"I am\" statements joined to an image: the bread of life, the light of the world, the door, the good shepherd, the resurrection and the life, the way-truth-life, and the true vine. Every one recalls the name God revealed to Moses, \"I AM,\" and hints at Jesus's divine nature. This particular saying combines three nouns, and each meets a deep human longing.",
       },
       {
         type: "h3",
@@ -363,7 +363,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Thomas wanted a map. Jesus says the route to the Father is not a set of instructions but a relationship with him. He does not merely show the way, as a guide might; he is the way, because his death and resurrection open access to God for sinners. Early believers were even called followers of \"the Way\" in the book of Acts.",
+        text: "Thomas was hoping for directions. Jesus tells him the road to the Father is not a list of steps but a relationship with Jesus himself. He is not simply a guide pointing down the path; he is the path, since his death and resurrection give sinners access to God. In Acts the earliest Christians were even known as people belonging to \"the Way.\"",
       },
       {
         type: "h3",
@@ -371,7 +371,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jesus does not only teach true things; he embodies the truth about God. John's prologue says the Word became flesh, \"full of grace and truth,\" and that \"the one and only Son, who is in the bosom of the Father, has declared him.\" If you want to know what God is like, look at Jesus.",
+        text: "Jesus is more than a teacher of accurate ideas; he is the truth about God in human form. The opening of John's Gospel says the Word took on flesh, \"full of grace and truth,\" and that \"the one and only Son, who is in the bosom of the Father, has declared him.\" Anyone who wants to learn what God is like should look closely at Jesus.",
       },
       {
         type: "h3",
@@ -379,7 +379,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Life in John means more than breathing. It is eternal life, defined in John 17:3 as knowing the only true God and Jesus Christ whom he sent. Jesus is its source. Those who come to him receive a life that death cannot end, a theme that also drives [John 10:10](/bible/john-10-10-meaning).",
+        text: "In John's vocabulary, life goes far beyond biological existence. It is eternal life, which John 17:3 describes as knowing the only true God and Jesus Christ, the one he sent. Jesus is where that life comes from. Everyone who comes to him is given a life that death cannot cut short, the same theme at the center of [John 10:10](/bible/john-10-10-meaning).",
       },
       {
         type: "h2",
@@ -387,71 +387,71 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The second half of the verse makes the claim explicit. Jesus is not one helpful teacher among many; he is the single mediator. The apostles repeated this conviction. Peter told the Jerusalem council that \"there is salvation in no one else,\" and Paul wrote that there is \"one mediator between God and men, the man Christ Jesus.\" The Reformers summarized it as solus Christus, Christ alone, one of the [five solas](/protestantism/five-solas-explained).",
+        text: "The verse's second half states the point outright. Jesus is not merely one useful teacher on a long list; he is the only go-between. The apostles proclaimed the same thing. Peter told the Sanhedrin that \"there is salvation in no one else,\" and Paul wrote of \"one mediator between God and men, the man Christ Jesus.\" The Reformers captured this as solus Christus, Christ alone, which is one of the [five solas](/protestantism/five-solas-explained).",
       },
       {
         type: "p",
-        text: "This exclusivity is not arrogance if Jesus is who he says he is. If the eternal Son became human, died for sins, and rose again, then insisting there are many equal paths would actually diminish him. It is also good news. A God who is reached only through human effort would leave every seeker anxious. A God who has come to us in his Son has made the way certain. Mainstream Protestants hold firmly that salvation is through Christ alone, while some differ on questions such as how God deals with those who never heard of him; those discussions should never blunt the plain claim of this verse.",
+        text: "Such an exclusive claim is not proud if Jesus truly is who he claimed to be. Should the eternal Son have taken on humanity, died for sin, and risen from the grave, then calling all paths equal would actually belittle him. The claim is also a relief. If God could be reached only by human striving, every seeker would be left uncertain. Because God has come to us in his Son, the way is sure. Mainline and evangelical Protestants alike affirm that salvation comes through Christ alone, even as some disagree about matters such as God's dealings with people who never heard the gospel; those debates should never soften what the verse plainly says.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Misreadings worth avoiding",
       },
       {
         type: "ul",
         items: [
-          "Using the verse as a weapon to win arguments, forgetting it was spoken to comfort troubled hearts.",
-          "Reducing \"the way\" to a moral code. Jesus calls people to trust him personally, not merely to admire his ethics.",
-          "Assuming the verse means Christians are better than others. It means everyone, Christians included, needs the same Savior.",
-          "Thinking \"the truth\" is opposed to reason. John presents Jesus's claims with eyewitness testimony and invites honest examination.",
+          "Brandishing the verse to score points in debate, losing sight of the fact that Jesus said it to console anxious hearts.",
+          "Shrinking \"the way\" down to a set of moral rules. Jesus invites personal trust in himself, not just appreciation of his ethical teaching.",
+          "Supposing the verse makes Christians superior to everyone else. Its point is that all people, believers included, depend on the very same Savior.",
+          "Imagining that \"the truth\" stands against careful thinking. John supports Jesus's claims with eyewitness accounts and welcomes sincere investigation.",
         ],
       },
       {
         type: "h2",
-        text: "Responding to Jesus the way",
+        text: "How to respond to Jesus as the way",
       },
       {
         type: "p",
-        text: "If you are exploring Christianity, take Jesus's claim seriously enough to test it. Read the Gospel of John from the start, asking who this man is. Our [book of John study guide](/bible-study/book-of-john-study-guide) and the article [Is Jesus God?](/bible-study/is-jesus-god) can help. If you already follow Christ, let this verse steady your faith and soften your witness. Speak of him with the same mix of conviction and compassion he showed Thomas. Read [John 14](/bible/john/14) and notice how many promises surround this one sentence: a prepared home, the Spirit as helper, and peace that the world cannot give.",
+        text: "If you are still weighing the Christian faith, treat Jesus's words seriously enough to examine them. Start at the beginning of John's Gospel and keep asking who this person is. You may find our [book of John study guide](/bible-study/book-of-john-study-guide) and the article [Is Jesus God?](/bible-study/is-jesus-god) useful along the way. If you already trust Christ, let this verse anchor your faith and make your witness gentler. Talk about him with the same blend of firmness and kindness he showed Thomas. As you read [John 14](/bible/john/14), count the promises that cluster around this one line: a home made ready, the Spirit as Helper, and a peace the world cannot supply.",
       },
       {
         type: "h2",
-        text: "A short prayer from John 14:6",
+        text: "A brief prayer based on John 14:6",
       },
       {
         type: "p",
-        text: "Lord Jesus, when I do not know where I am going, you are my way. When I am confused by many voices, you are the truth. When I feel empty or afraid of death, you are my life. Thank you for opening the way to the Father through your cross. Keep my heart from being troubled, and help me to point others to you with love. Amen.",
+        text: "Lord Jesus, when I cannot see where my life is heading, be my way. When competing voices leave me confused, be my truth. When I feel hollow or afraid of dying, be my life. Thank you for opening a road to the Father by your cross. Guard my heart from fear, and help me lovingly direct others to you. Amen.",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "ten-commandments",
-    title: "The Ten Commandments: List, Meaning, and Gospel",
+    title: "The Ten Commandments: The List, Its Meaning, and the Gospel",
     description:
-      "All Ten Commandments from Exodus 20 in order, how traditions number them, the three uses of the law, Jesus's summary, and how the commandments point us to Christ.",
+      "The Ten Commandments of Exodus 20 in order, why churches number them differently, the three uses of the law, Jesus's summary, and how the law leads to Christ.",
     keywords:
-      "ten commandments, 10 commandments list, ten commandments bible verse, exodus 20 ten commandments, ten commandments in order, what are the ten commandments",
+      "ten commandments, 10 commandments list in order, exodus 20 ten commandments, ten commandments numbering differences, three uses of the law, what are the ten commandments",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New study guide to the Ten Commandments with numbering traditions and the three uses of the law.",
+    updateNote: "New study of the Ten Commandments covering how traditions number them and the three uses of the law.",
     readMinutes: 11,
     faq: [
       {
-        q: "Where are the Ten Commandments in the Bible?",
-        a: "They appear twice: Exodus 20:1–17, when God speaks them at Mount Sinai, and Deuteronomy 5:6–21, when Moses repeats them to the next generation before they enter the promised land.",
+        q: "Where are the Ten Commandments found in the Bible?",
+        a: "Scripture records them in two places. Exodus 20:1–17 gives the words God spoke at Mount Sinai, and Deuteronomy 5:6–21 gives Moses's restatement to the following generation just before they crossed into Canaan.",
       },
       {
-        q: "Why do churches number the Ten Commandments differently?",
-        a: "The Bible says there are ten words but does not number them. Reformed and most Protestant churches treat images as the second commandment; Lutherans and Roman Catholics combine it with the first and split the coveting command; Jewish tradition counts the opening declaration as the first word.",
+        q: "Why are the Ten Commandments numbered differently by different churches?",
+        a: "The text calls them ten words without attaching numbers. Reformed and most other Protestant churches count the ban on images as the second commandment. Lutherans and Roman Catholics fold it into the first and divide the command against coveting into two. Jewish tradition treats the opening statement as the first word.",
       },
       {
-        q: "Do Christians still need to keep the Ten Commandments?",
-        a: "Christians are not saved by keeping them, but most Protestant traditions teach that the moral law they express still reveals God's will and guides grateful obedience. Views differ on how the Sabbath command applies under the new covenant.",
+        q: "Are Christians still required to keep the Ten Commandments?",
+        a: "Keeping them does not save anyone, yet most Protestant churches hold that the moral law they summarize still shows God's will and directs thankful obedience. Christians disagree about how the Sabbath command carries over into the new covenant.",
       },
       {
-        q: "How did Jesus summarize the Ten Commandments?",
-        a: "In Matthew 22:37–40 he named two great commandments: love the Lord your God with all your heart, soul, and mind, and love your neighbor as yourself. The whole law hangs on these two.",
+        q: "How did Jesus sum up the Ten Commandments?",
+        a: "In Matthew 22:37–40 he pointed to two great commandments: to love the Lord your God with all your heart, soul, and mind, and to love your neighbor as yourself. He said everything in the law depends on these two.",
       },
     ],
     sources: [
@@ -472,27 +472,27 @@ export const keyPassageArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "The Ten Commandments are the best-known moral code in the world. They have been carved on courthouse walls, memorized in Sunday schools, and argued over in legislatures. Yet many people who could name a few of them have never read them in their biblical setting or asked why God gave them. This study lists all ten in the words of Exodus 20, explains why churches count them differently, and shows how the law fits with the gospel of grace.",
+        text: "No moral code is more widely recognized than the Ten Commandments. People have engraved them on public buildings, recited them in children's classes, and fought over them in courtrooms and parliaments. Even so, many who can list several of them have never read them where they appear in Scripture or wondered why God handed them down. This study presents all ten in the wording of Exodus 20, explains the different ways churches number them, and shows how God's law relates to the good news of grace.",
       },
       {
         type: "h2",
-        text: "Where the Ten Commandments appear",
+        text: "Where Scripture records the Ten Commandments",
       },
       {
         type: "p",
-        text: "Three months after leaving Egypt, Israel camped at the foot of Mount Sinai. God descended on the mountain in fire and cloud and spoke to the whole nation. Exodus 20:1–17 records those words. Later God wrote them on two tablets of stone. Forty years afterward, as a new generation prepared to enter Canaan, Moses repeated them in Deuteronomy 5:6–21 with small differences of wording. In the Hebrew text of Exodus 34:28 and Deuteronomy 4:13 they are literally called \"the ten words,\" which is where the Greek-derived name Decalogue comes from.",
+        text: "In the third month after their departure from Egypt, the Israelites set up camp beneath Mount Sinai. God came down on the summit amid fire and thick cloud and addressed the entire people, and Exodus 20:1–17 preserves what he said. He afterward inscribed these words on two stone tablets. Four decades later, with a new generation about to enter Canaan, Moses restated them in Deuteronomy 5:6–21, with minor variations in wording. The Hebrew of Exodus 34:28 and Deuteronomy 4:13 literally names them \"the ten words,\" and that phrase lies behind the Greek-based term Decalogue.",
       },
       {
         type: "p",
-        text: "Everything begins with grace. Before a single command, God says: \"I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.\" The commandments were not a ladder Israel climbed to become God's people. They were given to people God had already rescued, describing how freed people live with their Redeemer.",
+        text: "Grace comes first. Ahead of any command, God announces: \"I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.\" Israel did not keep these rules in order to become God's people. The law came to a nation God had already delivered, showing liberated people how to live in fellowship with the one who set them free.",
       },
       {
         type: "h2",
-        text: "The Ten Commandments list (Exodus 20)",
+        text: "The Ten Commandments in order (Exodus 20)",
       },
       {
         type: "p",
-        text: "Here are the commandments in the World English Bible, numbered the way Reformed, Presbyterian, Baptist, Anglican, Methodist, and Eastern Orthodox churches usually count them. For brevity, longer commands are quoted at their opening; read the full text in [Exodus 20](/bible/exodus/20).",
+        text: "Below are the commandments from the World English Bible, numbered as Reformed, Presbyterian, Baptist, Anglican, Methodist, and Eastern Orthodox churches generally do. To keep the list short, the longer commands are cited by their opening lines; the complete wording is in [Exodus 20](/bible/exodus/20).",
       },
       {
         type: "ul",
@@ -511,127 +511,127 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The first four concern our relationship with God, and the last six our relationship with other people. Christians have often pictured these as the two tablets, though the text does not say how the words were divided between the stones.",
+        text: "Commandments one through four govern how we relate to God, while five through ten govern how we treat others. Believers have often imagined these two groups as the two stone tablets, though Scripture never explains how the words were split between them.",
       },
       {
         type: "h2",
-        text: "Why the numbering differs between traditions",
+        text: "Why traditions number them differently",
       },
       {
         type: "p",
-        text: "Scripture says there are ten words but never puts numbers beside them, so believers have grouped the verses in different ways. None of these systems adds or removes any content; they simply divide the same text differently.",
+        text: "The Bible tells us there are ten words yet never labels them one through ten, so Christians and Jews have divided the verses in more than one way. No numbering scheme adds to or subtracts from the text; each simply groups the very same words differently.",
       },
       {
         type: "ul",
         items: [
-          "Reformed and most Protestant churches: no other gods is first, no idols is second, and coveting is one command, the tenth. This follows early church writers such as Origen and was adopted by Calvin and the Westminster and Heidelberg catechisms.",
-          "Lutheran and Roman Catholic churches: following Augustine, they treat no other gods and no images as one first commandment, then divide coveting into two, a neighbor's wife and a neighbor's goods. Deuteronomy 5:21 lists those two separately, which supports the split.",
-          "Jewish tradition: the opening declaration, \"I am Yahweh your God,\" is counted as the first word, and no other gods together with no images form the second.",
+          "Reformed churches and most other Protestants: the ban on other gods comes first, the ban on idols second, and all coveting is treated as a single tenth command. This pattern goes back to early writers like Origen and was taken up by Calvin and by the Westminster and Heidelberg catechisms.",
+          "Lutherans and Roman Catholics: following Augustine, they join the bans on other gods and on images into a single first commandment, and then separate coveting into two commands, one about a neighbor's wife and one about his possessions. Deuteronomy 5:21 lists these two apart, which lends support to the division.",
+          "Jewish tradition: the opening statement, \"I am Yahweh your God,\" counts as the first word, while the bans on other gods and on images together make up the second.",
         ],
       },
       {
         type: "p",
-        text: "This is why a Lutheran child may call honoring parents the fourth commandment while a Presbyterian child calls it the fifth. Knowing the difference helps you read Luther's Small Catechism or the Westminster standards without confusion.",
+        text: "That explains why a child raised Lutheran may refer to honoring parents as the fourth commandment while a Presbyterian child calls it the fifth. Being aware of the two schemes lets you read Luther's Small Catechism or the Westminster documents without getting tangled up.",
       },
       {
         type: "h2",
-        text: "What each table teaches",
+        text: "What the two tables teach",
       },
       {
         type: "h3",
-        text: "Loving God (commandments 1–4)",
+        text: "Love for God (commandments 1–4)",
       },
       {
         type: "p",
-        text: "God alone deserves worship. He must not be shrunk into an image of our own making, his name must not be used emptily, and his people should set apart regular time for rest and worship. The Sabbath command roots weekly rest in creation itself. Most Protestants see the Lord's Day, Sunday, as the Christian fulfillment of this pattern, while Seventh-day Adventists and some others keep Saturday. Our article on [the Sabbath in Protestant traditions](/protestantism/sabbath-importance-protestant-traditions-guide) explains these views.",
+        text: "Worship belongs to God and to no one else. He must not be reduced to a likeness we fashion, his name must not be used carelessly, and his people are to reserve regular time for rest and worship. The Sabbath command grounds this weekly rhythm in the pattern of creation. Most Protestants regard Sunday, the Lord's Day, as the Christian fulfillment of that pattern, whereas Seventh-day Adventists and certain other groups observe Saturday. Our article on [the Sabbath in Protestant traditions](/protestantism/sabbath-importance-protestant-traditions-guide) lays out these positions.",
       },
       {
         type: "h3",
-        text: "Loving neighbor (commandments 5–10)",
+        text: "Love for neighbor (commandments 5–10)",
       },
       {
         type: "p",
-        text: "These commands protect family authority, life, marriage, property, reputation, and contentment. The last one is striking: it moves from actions to desires. Paul said this command was the one that exposed his own heart, writing that he would not have known coveting \"unless the law had said, 'You shall not covet.'\" The Ten Commandments are not only about behavior; they reach the inner life.",
+        text: "This group safeguards parental authority, human life, marriage, possessions, good name, and a contented heart. The final command stands out because it shifts from deeds to desires. Paul identified it as the command that laid bare his own heart, saying he would not have recognized coveting \"unless the law had said, 'You shall not covet.'\" The commandments therefore address far more than outward conduct; they search the inner self.",
       },
       {
         type: "h2",
-        text: "Jesus's summary and the three uses of the law",
+        text: "Jesus's summary and the law's three uses",
       },
       {
         type: "p",
-        text: "When a lawyer asked Jesus for the greatest commandment, he answered: \"'You shall love the Lord your God with all your heart, with all your soul, and with all your mind.' This is the first and great commandment. A second likewise is this, 'You shall love your neighbor as yourself.' The whole law and the prophets depend on these two commandments.\" Love is not a replacement for the commandments; it is their heart. As Paul put it, \"love therefore is the fulfillment of the law.\"",
+        text: "Asked by an expert in the law which commandment ranked highest, Jesus replied: \"'You shall love the Lord your God with all your heart, with all your soul, and with all your mind.' This is the first and great commandment. A second likewise is this, 'You shall love your neighbor as yourself.' The whole law and the prophets depend on these two commandments.\" Love does not cancel the commandments; it is what animates them. In Paul's words, \"love therefore is the fulfillment of the law.\"",
       },
       {
         type: "p",
-        text: "Protestant theologians, especially Calvin and the Lutheran Formula of Concord, have described three ways God uses his moral law:",
+        text: "Protestant teachers, notably Calvin and the Lutheran Formula of Concord, have identified three purposes for which God employs his moral law:",
       },
       {
         type: "ul",
         items: [
-          "As a mirror: the law shows us our sin and our need for a Savior. \"Through the law comes the knowledge of sin\" (Romans 3:20).",
-          "As a restraint: in society, the law and its penalties curb evil and protect the common good, even among people who do not believe.",
-          "As a guide: for believers, the law shows the shape of a grateful life. Reformed churches stress this third use strongly; Lutherans affirm it too while warning against letting it overshadow the gospel.",
+          "A mirror: the law exposes our sin and shows we need a rescuer. \"Through the law comes the knowledge of sin\" (Romans 3:20).",
+          "A curb: in public life, laws and their penalties hold back wrongdoing and protect the common good, even among unbelievers.",
+          "A guide: for Christians, the law outlines what a thankful life looks like. Reformed churches give this third use special emphasis; Lutherans also affirm it while cautioning against allowing it to eclipse the gospel.",
         ],
       },
       {
         type: "h2",
-        text: "How the commandments point to the gospel",
+        text: "How the law leads us to the gospel",
       },
       {
         type: "p",
-        text: "No one keeps the Ten Commandments perfectly. Jesus showed in the Sermon on the Mount that anger breaks the sixth and lust breaks the seventh. That is why Paul calls the law \"our tutor to bring us to Christ, that we might be justified by faith.\" Jesus kept the law fully, died under its curse for sinners, and gives his righteousness to all who trust him. Justified by grace, believers then receive the commandments back as a description of the free life the Spirit is creating in them. The Heidelberg Catechism places its treatment of the commandments in its section on gratitude for exactly this reason. For more, read [What Is the Gospel?](/protestantism/what-is-the-gospel) and our guide to [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage).",
+        text: "Nobody obeys the Ten Commandments without fault. In the Sermon on the Mount Jesus taught that anger violates the sixth and lustful looking violates the seventh. This is why Paul describes the law as \"our tutor to bring us to Christ, that we might be justified by faith.\" Christ obeyed the law completely, bore its curse in place of sinners, and credits his righteousness to everyone who believes. Once declared righteous by grace, Christians are handed the commandments again, now as a portrait of the freedom the Spirit is producing in them. That is precisely why the Heidelberg Catechism treats the commandments under the heading of gratitude. To learn more, see [What Is the Gospel?](/protestantism/what-is-the-gospel) and our walkthrough on [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage).",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Misreadings worth avoiding",
       },
       {
         type: "ul",
         items: [
-          "Treating the commandments as a way to earn heaven. They were given to a people already redeemed, and they expose rather than remove guilt.",
-          "Reducing them to outward rules. Jesus and Paul both show that they address motives and desires.",
-          "Dismissing them as merely Old Testament. Every one except the Sabbath command is restated in some form in the New Testament, and the Sabbath principle of rest and worship continues in the Lord's Day for most Protestants.",
-          "Assuming the different numbering systems mean different content. All traditions teach the same ten words.",
+          "Using the commandments as a path to earn salvation. God gave them to people he had already redeemed, and they reveal guilt rather than take it away.",
+          "Shrinking them to external rules alone. Both Jesus and Paul make clear that they reach our motives and longings.",
+          "Brushing them aside as outdated Old Testament material. All but the Sabbath command reappear in some form in the New Testament, and for most Protestants the Sabbath's pattern of rest and worship lives on in the Lord's Day.",
+          "Supposing that different numbering means different commandments. Every tradition teaches the same ten words.",
         ],
       },
       {
         type: "h2",
-        text: "A prayer from the Ten Commandments",
+        text: "A prayer drawn from the Ten Commandments",
       },
       {
         type: "p",
-        text: "Lord God, you brought your people out of slavery before you gave them your law. Thank you for rescuing me through Jesus Christ. Show me my sin when I read your commandments, and lead me to the cross for forgiveness. Then write your law on my heart, so that I love you with all I am and love my neighbor as myself. In Jesus's name, amen.",
+        text: "Lord God, you freed your people from slavery before you gave them your law. Thank you for setting me free through Jesus Christ. When I read your commandments, reveal my sin and send me to the cross for pardon. Then inscribe your law on my heart, so that I love you with everything in me and love my neighbor as I love myself. I ask this in Jesus's name. Amen.",
       },
     ],
   },
   {
     pillar: "bible-study",
     slug: "the-beatitudes",
-    title: "The Beatitudes: Matthew 5:3–12 Explained",
+    title: "The Beatitudes: Matthew 5:3–12 Meaning and Study",
     description:
-      "A study of the Beatitudes in Matthew 5:3–12: each blessing explained, how Luke 6 compares, and why they describe life in Christ's Kingdom rather than a merit ladder.",
+      "A walk through the Beatitudes of Matthew 5:3–12: what each blessing means, how Luke 6 differs, and why they portray Kingdom life, not a ladder to earn favor.",
     keywords:
-      "the beatitudes, beatitudes meaning, matthew 5 3-12, blessed are the poor in spirit, beatitudes list, sermon on the mount beatitudes",
+      "the beatitudes, meaning of the beatitudes, matthew 5 3-12 explained, blessed are the poor in spirit meaning, list of the beatitudes, beatitudes matthew vs luke",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New study guide walking through each Beatitude with a Luke 6 comparison.",
+    updateNote: "New study that explains each Beatitude and compares Matthew with Luke 6.",
     readMinutes: 10,
     faq: [
       {
-        q: "How many Beatitudes are there?",
-        a: "Matthew 5:3–10 contains eight blessings in the third person. Verses 11–12 add a ninth, addressed directly to the disciples, which expands the eighth about persecution. Many count eight; others count nine.",
+        q: "How many Beatitudes are in the Bible?",
+        a: "Matthew 5:3–10 lists eight blessings written in the third person. Verses 11–12 then speak straight to the disciples, extending the eighth blessing on persecution into a ninth. Some readers count eight, while others count nine.",
       },
       {
-        q: "What does \"blessed\" mean in the Beatitudes?",
-        a: "The Greek word makarios describes someone who is favored and well off in God's sight. It is not a passing mood like \"happy,\" but a declaration of God's approval and gift.",
+        q: "What does the word \"blessed\" mean in the Beatitudes?",
+        a: "Behind it stands the Greek term makarios, which describes a person God has favored and who is truly fortunate before him. Rather than a fleeting emotion such as \"happy,\" it is God's own pronouncement of approval and generosity.",
       },
       {
-        q: "What is the difference between the Beatitudes in Matthew and Luke?",
-        a: "Luke 6:20–26 has four blessings followed by four matching woes, and speaks in the second person. Matthew has eight or nine blessings and emphasizes inner dispositions such as \"poor in spirit.\"",
+        q: "How do the Beatitudes in Matthew and Luke differ?",
+        a: "Luke 6:20–26 gives four blessings paired with four corresponding woes, all spoken directly to the audience as \"you.\" Matthew records eight or nine blessings and stresses inward attitudes like being \"poor in spirit.\"",
       },
       {
-        q: "Are the Beatitudes requirements for salvation?",
-        a: "No. They describe the character of people who belong to God's Kingdom, and they begin with spiritual poverty, which is the opposite of earning. Grace produces these qualities; they do not purchase grace.",
+        q: "Do you have to live the Beatitudes to be saved?",
+        a: "No. They portray the character of those who already belong to God's Kingdom, and the list starts with spiritual poverty, the very opposite of earning anything. These qualities are the fruit of grace, not the price of it.",
       },
     ],
     sources: [
@@ -648,15 +648,15 @@ export const keyPassageArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "The Beatitudes open the Sermon on the Mount with a series of surprises. Jesus looks at people the world overlooks, the grieving, the meek, the hungry for justice, the mistreated, and calls them blessed. In a few short lines he turns ordinary ideas of success upside down. Christians have memorized these sayings for centuries, yet they still unsettle anyone who reads them slowly. This study walks through each one, compares Luke's version, and explains why they describe a gift before they describe a goal.",
+        text: "The Sermon on the Mount begins with one surprise after another. Jesus turns to those whom society tends to ignore, the bereaved, the humble, those starving for justice, those treated unfairly, and pronounces them blessed. In just a handful of sentences he overturns the usual definitions of a successful life. Believers have committed these words to memory for generations, and yet anyone who reads them slowly still finds them disturbing. Here we look at each blessing in turn, set Luke's account beside Matthew's, and show why the Beatitudes announce a gift before they set out a goal.",
       },
       {
         type: "h2",
-        text: "The text of Matthew 5:3–12",
+        text: "Matthew 5:3–12 in full",
       },
       {
         type: "p",
-        text: "Here are the Beatitudes in the World English Bible:",
+        text: "The Beatitudes as they appear in the World English Bible:",
       },
       {
         type: "ul",
@@ -674,19 +674,19 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Setting and structure",
+        text: "Context and shape of the passage",
       },
       {
         type: "p",
-        text: "Matthew 4 ends with crowds following Jesus from Galilee, the Decapolis, Jerusalem, and beyond. He goes up a mountain, sits down as a teacher would, and his disciples come to him. The sermon that follows, chapters 5–7, is addressed to disciples while the crowds listen in. The Beatitudes come first, before any command, much as the Ten Commandments begin with a reminder of rescue.",
+        text: "At the close of Matthew 4, great crowds are trailing Jesus from Galilee, the Decapolis, Jerusalem, and further afield. He climbs a mountainside, takes a seat in the manner of a rabbi, and his disciples gather around. The teaching recorded in chapters 5–7 is aimed at the disciples, with the crowds overhearing. Just as the Ten Commandments open by recalling God's rescue, the sermon opens with the Beatitudes before a single command is given.",
       },
       {
         type: "p",
-        text: "Notice that the first and eighth blessings share the same promise, \"theirs is the Kingdom of Heaven.\" This framing tells us the whole list is about the Kingdom. The promises in between, comfort, inheritance, filling, mercy, seeing God, sonship, are different facets of that one reality. Some promises are present (\"theirs is\"), most are future (\"shall\"). Kingdom life has already begun in Jesus, but its fullness is still ahead.",
+        text: "Observe that the first blessing and the eighth carry an identical promise, \"theirs is the Kingdom of Heaven.\" These matching bookends signal that the entire list concerns the Kingdom. The promises sandwiched between them, comfort, an inheritance, satisfaction, mercy, the sight of God, and the title of God's children, are various angles on that single reality. A couple are stated in the present tense (\"theirs is\"), while most look ahead (\"shall\"). The Kingdom has already dawned in Jesus, yet its completion still lies in the future.",
       },
       {
         type: "h2",
-        text: "Each Beatitude explained",
+        text: "Each Beatitude in turn",
       },
       {
         type: "h3",
@@ -694,7 +694,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "This is spiritual bankruptcy acknowledged: people who know they bring nothing to God but their need. Isaiah describes God dwelling with \"him also who is of a contrite and humble spirit.\" Everything else in the list grows from this root. The Kingdom is not for the spiritually impressive but for those who admit they cannot impress.",
+        text: "Here is spiritual bankruptcy honestly confessed: people aware that the only thing they bring to God is their need. Isaiah speaks of God living with \"him also who is of a contrite and humble spirit.\" Every other Beatitude grows out of this one. God's Kingdom does not belong to the religiously accomplished but to those who confess they have nothing to show.",
       },
       {
         type: "h3",
@@ -702,7 +702,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The mourning includes grief over loss, but especially sorrow over sin and over a world bent away from God. Jesus does not promise that tears are avoided, only that they will not be wasted. The God of all comfort will one day wipe them away.",
+        text: "This grief covers personal loss, yet above all it is sorrow over sin and over a world turned away from its Maker. Jesus makes no promise that his people will escape tears, only that their tears will count for something. The God of all comfort will one day dry every eye.",
       },
       {
         type: "h3",
@@ -710,7 +710,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Older translations say \"meek.\" This is strength under God's control, not weakness. Moses was called very humble, and Jesus called himself gentle and lowly in heart. The promise echoes Psalm 37: those who wait for the Lord, rather than grabbing, will inherit the land, now widened to the whole renewed earth.",
+        text: "Many older Bibles use the word \"meek.\" It describes power yielded to God, not feebleness. Scripture calls Moses very humble, and Jesus described himself as gentle and lowly in heart. The promise draws on Psalm 37, where those who wait on the Lord instead of seizing what they want will inherit the land, a promise now enlarged to embrace the entire renewed earth.",
       },
       {
         type: "h3",
@@ -718,7 +718,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "This is desire as intense as physical hunger, both for a right standing with God and for right living and justice in the world. Protestants rejoice that the righteousness we cannot produce is given in Christ, and that the same Lord fills his people with a growing appetite for holiness.",
+        text: "Jesus describes a longing as sharp as bodily hunger, a craving both to be right with God and to see right living and justice prevail in the world. Protestants celebrate that the righteousness we could never manufacture is given to us in Christ, and that this same Lord grows in his people an ever-deeper appetite for holiness.",
       },
       {
         type: "h3",
@@ -726,7 +726,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Those who have received mercy show it, forgiving debts and helping the hurting. Jesus is not saying mercy earns mercy as a wage. He is saying that a heart which refuses all mercy shows it has never truly tasted God's. The parable of the unforgiving servant in Matthew 18 illustrates the point.",
+        text: "People who have been shown mercy pass it on, canceling debts and coming alongside those in pain. Jesus does not mean that showing mercy earns mercy like a paycheck. Rather, a heart that withholds mercy from everyone reveals it has never really experienced God's. Jesus makes the same point in the parable of the unforgiving servant in Matthew 18.",
       },
       {
         type: "h3",
@@ -734,7 +734,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Purity here is singleness of heart: undivided loyalty without hidden motives. Psalm 24 asks who may stand in God's holy place and answers, one with clean hands and a pure heart. The reward is the highest imaginable, to see God, which believers will enjoy fully when Christ returns.",
+        text: "In this Beatitude purity means a heart that is single, loyal without division and free of hidden agendas. Psalm 24 asks who may stand in God's holy place and replies that it is the one with clean hands and a pure heart. The reward could not be greater: to see God, a joy believers will know in full when Christ returns.",
       },
       {
         type: "h3",
@@ -742,7 +742,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Peacemakers do more than avoid conflict; they actively work to reconcile people to God and to each other. In doing so they resemble their Father, the great peacemaker who reconciled the world to himself through the cross. That family likeness is why they are called his children.",
+        text: "A peacemaker does not merely steer clear of conflict but labors to bring people back to God and to one another. In that work they mirror their Father, the supreme peacemaker, who reconciled the world to himself by the cross. Because they bear that family resemblance, they are called his children.",
       },
       {
         type: "h3",
@@ -750,7 +750,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The final blessing is for those who suffer because they belong to Jesus and live his way. Verses 11–12 make it personal, turning from \"those\" to \"you.\" Insult and exclusion for Christ's sake place disciples in the company of the prophets. The reward is not a reason to seek suffering but a reason not to fear it.",
+        text: "The last blessing belongs to those who suffer because they are Christ's and follow his ways. In verses 11–12 Jesus shifts from \"those\" to \"you,\" making it direct. Being mocked or shut out for his sake puts disciples in the line of the prophets. The promised reward does not encourage anyone to go looking for suffering; it frees them from fearing it.",
       },
       {
         type: "h2",
@@ -758,44 +758,44 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luke records a similar sermon delivered on a level place. His version has four blessings, \"Blessed are you who are poor, God's Kingdom is yours,\" along with the hungry, the weeping, and the hated, followed by four woes: \"But woe to you who are rich! For you have received your consolation.\" Luke speaks directly to the listeners and emphasizes material poverty and hunger, while Matthew highlights the inner posture behind them. Many scholars think Jesus taught these themes more than once; others see two evangelists shaping the same teaching for their readers. Either way, the two accounts complement each other. Matthew guards against thinking poverty itself saves, and Luke guards against spiritualizing away real hunger and real wealth.",
+        text: "Luke reports a comparable sermon given on a level place. His account contains four blessings, beginning \"Blessed are you who are poor, God's Kingdom is yours,\" and continuing with the hungry, those who weep, and those who are hated, then adds four woes: \"But woe to you who are rich! For you have received your consolation.\" Luke addresses the hearers directly and highlights literal poverty and hunger, whereas Matthew draws out the heart attitude underneath. Some scholars believe Jesus taught this material on more than one occasion, while others think two Gospel writers adapted one body of teaching for their audiences. In either case the accounts fit together well. Matthew keeps us from assuming poverty saves by itself, and Luke keeps us from turning genuine hunger and genuine wealth into mere metaphors.",
       },
       {
         type: "h2",
-        text: "Kingdom portrait, not a ladder of merit",
+        text: "A portrait of the Kingdom, not a ladder to climb",
       },
       {
         type: "p",
-        text: "A common mistake treats the Beatitudes as eight steps to climb: become meek enough, pure enough, merciful enough, and God will reward you. The order of the list resists that reading. It begins with poverty of spirit, the admission that we have nothing to offer. The blessings are pronounced, not negotiated. Jesus announces God's favor on people who are leaning wholly on him, then describes the character his grace will grow in them. That is why they read like the [fruit of the Spirit](/bible-study/fruit-of-the-spirit-study): one family portrait, not a checklist with separate boxes. Only Jesus lived every Beatitude perfectly, and those united to him by faith are gradually conformed to his image.",
+        text: "People often misread the Beatitudes as eight rungs on a ladder: achieve enough meekness, purity, and mercy, and God will pay you back. The sequence itself pushes against that idea, because it starts with poverty of spirit, the confession that we bring nothing. Jesus declares these blessings; he does not bargain over them. He pronounces God's favor on people who depend entirely on him and then sketches the character his grace will develop in them. This is why they resemble the [fruit of the Spirit](/bible-study/fruit-of-the-spirit-study): a single family likeness rather than a checklist of separate items. Jesus alone embodied every Beatitude without flaw, and all who are joined to him through faith are step by step reshaped into his likeness.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Misreadings worth avoiding",
       },
       {
         type: "ul",
         items: [
-          "Reading \"blessed\" as a promise of constant good feelings rather than a declaration of God's favor.",
-          "Thinking the list describes eight different kinds of Christians. Every disciple is meant to bear all of these marks together.",
-          "Treating gentleness as passivity or peacemaking as avoiding hard truths.",
-          "Assuming all suffering is persecution for righteousness. The blessing is for those reviled \"for my sake,\" not for those suffering the consequences of their own wrongdoing.",
+          "Hearing \"blessed\" as a guarantee of permanently pleasant emotions instead of a statement of God's favor.",
+          "Imagining the list sorts Christians into eight separate types. Each disciple is called to display every one of these traits at once.",
+          "Confusing gentleness with timidity, or peacemaking with dodging uncomfortable truths.",
+          "Treating every hardship as persecution for righteousness. The blessing is promised to those insulted \"for my sake,\" not to people reaping the results of their own misconduct.",
         ],
       },
       {
         type: "h2",
-        text: "Studying the Beatitudes for yourself",
+        text: "Studying the Beatitudes on your own",
       },
       {
         type: "p",
-        text: "Read [Matthew 5](/bible/matthew/5) in one sitting, then return to one Beatitude each day for nine days. Ask three questions of each: what does this reveal about Jesus, where do I see the opposite in my own heart, and what promise can I hold onto today? Keep the salt and light sayings that follow in verses 13–16 in view, because Kingdom character is meant to be seen. Our guide on [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage) offers a simple method you can apply to each blessing.",
+        text: "Read all of [Matthew 5](/bible/matthew/5) at once, and then spend each of the next nine days on a single Beatitude. Bring three questions to every one: what does it show me about Jesus, where does my heart display the reverse, and which promise can I cling to today? Keep the sayings about salt and light in verses 13–16 close at hand, since Kingdom character is meant to be visible. Our article on [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage) outlines an easy method you can use with each blessing.",
       },
       {
         type: "h2",
-        text: "A prayer from the Beatitudes",
+        text: "A prayer drawn from the Beatitudes",
       },
       {
         type: "p",
-        text: "Lord Jesus, I come to you poor in spirit, with nothing in my hands. Comfort me when I mourn, make me gentle, and give me a deep hunger for your righteousness. Make me merciful as you have been merciful to me, purify my heart, and use me as a peacemaker. When I face insult for your sake, help me to rejoice in the reward you have promised. Amen.",
+        text: "Lord Jesus, I bring you nothing but my need. Console me in my grief, shape me into a gentle person, and stir in me a deep longing for your righteousness. Make me merciful as you have shown mercy to me, cleanse my heart, and send me out to make peace. When I am insulted for following you, teach me to rejoice in the reward you have promised. Amen.",
       },
     ],
   },

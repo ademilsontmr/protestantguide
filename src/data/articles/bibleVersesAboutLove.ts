@@ -3,35 +3,35 @@ import type { ProtestantArticle } from "../articleTypes";
 export const bibleVersesAboutLoveArticle: ProtestantArticle = {
   pillar: "bible",
   slug: "bible-verses-about-love",
-  title: "Bible Verses About Love: God's Love and Ours",
+  title: "Bible Verses About Love: How God Loves Us and How We Love",
   description:
-    "The most searched Bible verses about love—John 3:16, 1 John 4, Romans 8, and loving neighbors and enemies—quoted from the WEB with plain Protestant context.",
+    "Key Bible verses about love from the WEB—John 3:16, Romans 8, 1 Corinthians 13, 1 John 4, and enemy love—each explained in clear Protestant terms.",
   keywords:
-    "bible verses about love, scripture about love, God's love Bible verses, love one another verses, verses about loving others",
+    "bible verses about love, verses on God's love for us, love your neighbor scripture, 1 Corinthians 13 love verses, love your enemies bible verses",
   published: "2026-11-16",
   updated: "2026-11-16",
-  updateNote: "New guide: God's love, Christ's commands to love, and enemy love, quoted from the public-domain World English Bible.",
+  updateNote: "Fresh guide covering God's love, Jesus's commands to love, and love for enemies, with quotations from the public-domain World English Bible.",
   readMinutes: 11,
   faq: [
     {
-      q: "What is the most famous Bible verse about love?",
-      a: "John 3:16 is the most searched and most quoted: \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\" It defines love by what God gave, not by a feeling.",
+      q: "Which Bible verse about love is the most famous?",
+      a: "No verse is quoted or searched more than John 3:16: \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\" Notice that it measures love by a gift God gave rather than by an emotion.",
     },
     {
-      q: "What does \"God is love\" mean in 1 John 4:8?",
-      a: "John is not saying love is God, as if any affection were divine. He is saying God's own nature is self-giving love, shown supremely when the Father sent the Son as an atoning sacrifice for our sins (1 John 4:9–10).",
+      q: "What does 1 John 4:8 mean when it says \"God is love\"?",
+      a: "The sentence cannot be flipped to make love itself divine, as though every affection were holy. John means that self-giving love belongs to God's very character, and he points to the clearest proof: the Father sending the Son as the atoning sacrifice for our sins (1 John 4:9–10).",
     },
     {
-      q: "Which Bible verses about love are best for weddings?",
-      a: "1 Corinthians 13:4–7, Colossians 3:14, and 1 John 4:19 are the most common. For a full set of marriage passages, see the Protestant Guide guide to marriage and love verses.",
+      q: "What are good Bible verses about love for a wedding?",
+      a: "Couples most often choose 1 Corinthians 13:4–7, Colossians 3:14, or 1 John 4:19. Protestant Guide also has a separate guide collecting [marriage and love passages](/christian-living/bible-verses-about-marriage-and-love) if you want a longer list to choose from.",
     },
     {
-      q: "Does the Bible command us to love our enemies?",
-      a: "Yes. Jesus says in Matthew 5:44 to love your enemies, bless those who curse you, and pray for those who mistreat you. Enemy love is not approving evil; it is refusing revenge and seeking their good before God.",
+      q: "Does Jesus really tell us to love our enemies?",
+      a: "He does. In Matthew 5:44 Jesus commands his followers to love enemies, bless people who curse them, and pray for those who mistreat them. That is not a stamp of approval on wrongdoing; it means giving up revenge and wanting God's good for the other person.",
     },
     {
-      q: "How can I love others when I don't feel loving?",
-      a: "Scripture treats love mainly as faithful action: \"let's not love in word only, or with the tongue only, but in deed and truth\" (1 John 3:18). Start with one concrete act, pray for the person by name, and let feelings follow obedience.",
+      q: "How do I love people when the feeling isn't there?",
+      a: "The Bible mostly describes love as faithful doing: \"let's not love in word only, or with the tongue only, but in deed and truth\" (1 John 3:18). Pick one practical act, name the person in prayer, and expect your emotions to catch up with your obedience over time.",
     },
   ],
   sources: [
@@ -55,23 +55,23 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
   blocks: [
     {
       type: "p",
-      text: "Love is the word people type into Bible search boxes more than any other, year after year, in English and Spanish alike. Some arrive the week of a wedding, some after a breakup, some on Valentine's Day, and some because a hospital chaplain read 1 Corinthians 13 over a parent. Scripture's answer is surprising: before it tells us how to love, it tells us how we are loved. This guide gathers the most-read Bible verses about love, quoted from the public-domain World English Bible (WEB), and explains each in plain Protestant language so you can pray them, memorize them, or share them with context.",
+      text: "Year after year, in English and in Spanish, “love” tops the list of words people search for in the Bible. The reasons vary: an engagement, a divorce, a February card, or a bedside where a chaplain read 1 Corinthians 13 to a dying father. What Scripture says first may catch you off guard. It does not begin with instructions for loving well; it begins by telling us how thoroughly we are loved. Below you will find the most widely read verses on the subject, quoted from the public-domain World English Bible (WEB), with a short Protestant explanation of each so you can memorize, pray, or pass them along in context.",
     },
     {
       type: "h2",
-      text: "Love starts with God, not with us",
+      text: "God loves first; we answer",
     },
     {
       type: "p",
-      text: "Modern culture usually defines love from the inside out: a feeling that rises, peaks, and sometimes fades. The Bible defines it from the outside in. 1 John 4:10 puts it bluntly: \"In this is love, not that we loved God, but that he loved us, and sent his Son as the atoning sacrifice for our sins.\" Love is first a fact about God's action in history—the cross—before it is a mood in our hearts. That is good news for anyone whose own love feels thin, because the foundation does not rest on your emotional reserves.",
+      text: "Our culture tends to locate love inside us, as an emotion that swells and sometimes fades. Scripture locates it outside us, in what God has done. As 1 John 4:10 says, \"In this is love, not that we loved God, but that he loved us, and sent his Son as the atoning sacrifice for our sins.\" Before love is anything we feel, it is something God accomplished at the cross. For people whose own affection runs dry, that is a relief: the foundation was never built on your emotional supply.",
     },
     {
       type: "p",
-      text: "Protestant teaching has always put this order front and center. Grace comes before obedience; being loved comes before loving. Luther described the Christian as someone who receives God's love by faith and then pours it out to the neighbor, like a cup that overflows rather than a bucket that must be filled by effort. When you read the verses below, notice how often the command to love is grounded in a prior gift.",
+      text: "This sequence has always been central to Protestant faith. Grace precedes obedience, and receiving love precedes giving it. Martin Luther pictured the believer as a vessel that takes in God's love through faith and spills it over onto neighbors, rather than an empty pail we must fill by straining. As you work through the passages that follow, watch how regularly a command to love rests on a gift already given.",
     },
     {
       type: "h2",
-      text: "The most searched verses about God's love",
+      text: "Popular verses on God's love for us",
     },
     {
       type: "ul",
@@ -88,80 +88,80 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
     },
     {
       type: "h3",
-      text: "John 3:16 — love measured by a gift",
+      text: "John 3:16: love you can measure by what was given",
     },
     {
       type: "p",
-      text: "The little word \"so\" in John 3:16 is often heard as \"so much.\" In John's Greek it leans toward \"in this way\": God loved the world by giving. The verse sits inside Jesus's night conversation with Nicodemus, a respected teacher who needed to be born again. Read verse 17 with it—God did not send his Son to condemn the world but to save it—and the famous line becomes an invitation rather than a slogan. Love here is costly, specific, and aimed at people who had not earned it.",
+      text: "English readers usually hear “so loved” as “loved so much.” The Greek word John uses points more toward manner: this is how God loved, namely by giving. The setting matters too. Jesus speaks these words at night to Nicodemus, an honored teacher who still needed new birth. Add verse 17, which says the Son came to save the world rather than condemn it, and the familiar sentence turns from a bumper sticker into an open door. The love described is expensive, personal, and directed at people who had done nothing to earn it.",
     },
     {
       type: "h3",
-      text: "Romans 5:8 — love for the undeserving",
+      text: "Romans 5:8: love aimed at the unworthy",
     },
     {
       type: "p",
-      text: "Paul says God \"commends\" or demonstrates his love by the timing of the cross: while we were still sinners. Human love usually responds to something attractive in the beloved. God's love creates worth where there was rebellion. Earlier in the same chapter, Romans 5:5 adds that this love has been \"poured into our hearts through the Holy Spirit.\" The Spirit does not merely inform us that God loves us; he makes that love felt and known from the inside.",
+      text: "According to Paul, God proves his love by when Christ died: while we were sinners still. People generally love what they find lovely. God's love works the other way, bestowing value on rebels. A few verses earlier, Romans 5:5 says this love is \"poured into our hearts through the Holy Spirit.\" So the Spirit does more than hand us information about divine love; he lets us taste and know it from within.",
     },
     {
       type: "h3",
-      text: "Romans 8:38–39 — love that cannot be lost",
+      text: "Romans 8:38–39: love you cannot lose",
     },
     {
       type: "p",
-      text: "Paul ends Romans 8 with a list meant to cover every threat a believer could imagine: \"neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God's love which is in Christ Jesus our Lord.\" Notice the address of that love—in Christ Jesus. Security does not come from how tightly you hold on, but from whose hands you are in. These are the verses many Christians ask to have read at their funerals, because they speak to the final fear.",
+      text: "Paul closes Romans 8 by naming every danger he can think of, so that nothing is left over: \"neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God's love which is in Christ Jesus our Lord.\" Pay attention to where that love lives: in Christ Jesus. A believer's safety depends not on the strength of their grip but on the hands that hold them. That is why so many Christians request this passage for their funerals; it answers the last and deepest fear.",
     },
     {
       type: "h2",
-      text: "Old Testament verses about God's steadfast love",
+      text: "God's steadfast love in the Old Testament",
     },
     {
       type: "p",
-      text: "Some readers assume love is a New Testament theme and the Old Testament is mostly law and judgment. In fact, the Hebrew word hesed—steadfast love, loyal kindness, covenant mercy—runs through the whole Old Testament. Psalm 136 repeats \"his loving kindness endures forever\" twenty-six times, like a congregation answering a leader. Lamentations 3:22–23, written among the ruins of Jerusalem, confesses that it is because of the Lord's loving kindnesses that we are not consumed, and that his mercies are new every morning.",
+      text: "It is common to hear that love belongs to the New Testament while the Old is mainly rules and wrath. Yet the Hebrew term hesed, meaning steadfast love, covenant loyalty, or faithful kindness, appears from one end of the Old Testament to the other. Psalm 136 uses the refrain \"his loving kindness endures forever\" twenty-six times, like worshipers responding to a song leader. And Lamentations 3:22–23, composed amid Jerusalem's rubble, confesses that the Lord's loving kindnesses are the reason we are not wiped out, and that his mercies arrive fresh every morning.",
     },
     {
       type: "ul",
       items: [
-        "Deuteronomy 7:7–8 — God set his love on Israel not because they were many, but because he loved them and kept his oath.",
-        "Psalm 103:8–11 — the Lord is merciful and gracious, slow to anger, abundant in loving kindness, with love as high as the heavens.",
-        "Jeremiah 31:3 — \"I have loved you with an everlasting love\" spoken to exiles who felt abandoned.",
-        "Hosea 11:4 — God drew his wayward people with cords of a man, with ties of love.",
-        "Isaiah 49:15–16 — even if a nursing mother forgets her child, God will not forget his people; he has engraved them on his palms.",
-        "Lamentations 3:22–23 — the Lord's loving kindnesses keep us from being consumed; they are new every morning.",
+        "Deuteronomy 7:7–8 — Israel was not chosen for its size; God loved the people simply because he loved them and was keeping his sworn promise.",
+        "Psalm 103:8–11 — the Lord is gracious and full of mercy, slow to become angry, rich in loving kindness, his love reaching as high as the heavens.",
+        "Jeremiah 31:3 — \"I have loved you with an everlasting love\" addressed to exiles convinced they had been forgotten.",
+        "Hosea 11:4 — God led his straying people gently, with cords of a man and bands of love.",
+        "Isaiah 49:15–16 — a nursing mother might forget her baby, yet God will not forget his own; their names are carved on his palms.",
+        "Lamentations 3:22–23 — because of the Lord's loving kindnesses we are not consumed, and they are renewed every morning.",
       ],
     },
     {
       type: "p",
-      text: "Hosea is especially striking. God commands the prophet to keep loving an unfaithful wife, turning his marriage into a living sermon about God's patience with an unfaithful nation. Christians read these passages as pointing forward to Jesus, the faithful husband who gives himself for his bride, the church (Ephesians 5:25). The God of the Old Testament and the God revealed in Christ are the same God, and his love has always been loyal.",
+      text: "The book of Hosea is perhaps the most startling example. God tells the prophet to go on loving a wife who keeps betraying him, so that his home becomes an enacted sermon on God's patience with a faithless nation. Christians see in these stories a preview of Jesus, the loyal bridegroom who gives himself up for the church, his bride (Ephesians 5:25). There is one God across both Testaments, and his love has never stopped being faithful.",
     },
     {
       type: "h2",
-      text: "What 1 Corinthians 13 really says about love",
+      text: "Reading 1 Corinthians 13 in context",
     },
     {
       type: "p",
-      text: "1 Corinthians 13 is the passage most often read at weddings, but Paul did not write it for a ceremony. He wrote it to a church in Corinth that was proud of spectacular gifts—tongues, prophecy, knowledge—while its members sued one another and humiliated the poor at the Lord's Supper. The famous description is a mirror held up to quarrelsome believers, which makes it more useful, not less, for married couples, roommates, coworkers, and congregations.",
+      text: "Although it is the chapter heard at most weddings, [1 Corinthians 13](/bible/1-corinthians-13-meaning) was not composed for one. Paul sent it to Corinthian believers who prized dramatic gifts such as tongues, prophecy, and special knowledge, even as they dragged each other into court and shamed poorer members at the Lord's Supper. The beloved portrait of love is really a mirror for a fractious congregation. That setting makes it more practical, not less, for spouses, housemates, colleagues, and churches.",
     },
     {
       type: "ul",
       items: [
-        "1 Corinthians 13:1–3 — eloquent speech, prophecy, mountain-moving faith, and even sacrificial giving amount to nothing without love.",
+        "1 Corinthians 13:1–3 — impressive speech, prophetic insight, faith that moves mountains, even giving everything away: without love, none of it counts.",
         "1 Corinthians 13:4–5 — \"Love is patient and is kind. Love doesn't envy. Love doesn't brag, is not proud, doesn't behave itself inappropriately, doesn't seek its own way, is not provoked, takes no account of evil.\"",
-        "1 Corinthians 13:6–7 — love rejoices with the truth and \"bears all things, believes all things, hopes all things, and endures all things.\"",
+        "1 Corinthians 13:6–7 — love takes joy in the truth and \"bears all things, believes all things, hopes all things, and endures all things.\"",
         "1 Corinthians 13:8 — \"Love never fails.\"",
         "1 Corinthians 13:13 — \"But now faith, hope, and love remain—these three. The greatest of these is love.\"",
       ],
     },
     {
       type: "p",
-      text: "A simple exercise shows how searching this chapter is. Replace the word \"love\" with your own name and read verses 4–7 aloud. Most of us stop at \"is patient.\" Then replace it with \"Jesus,\" and every line fits. The chapter both exposes our lack and describes our Savior, who loved this way perfectly and now forms that same love in his people by the Spirit. Note also that \"takes no account of evil\" does not mean pretending abuse is fine; love rejoices with the truth, and truth names wrongs so they can be repented of and healed.",
+      text: "Try this: read verses 4–7 out loud, putting your own name where the word “love” appears. Most of us falter by the second word. Now read it again with “Jesus” in that place, and each phrase fits perfectly. The passage therefore does two things at once, revealing how far short we fall and portraying the Savior who loved in exactly this way and who, through the Spirit, grows the same love in his followers. One caution: “takes no account of evil” is not a call to treat abuse as acceptable. Love delights in the truth, and truth calls wrongdoing by its name so that repentance and healing can happen.",
     },
     {
       type: "h2",
-      text: "Verses about loving one another",
+      text: "Scripture on loving one another",
     },
     {
       type: "p",
-      text: "Jesus summarized the entire law in two commands. Asked which commandment is greatest, he quoted Deuteronomy 6:5 and Leviticus 19:18: love the Lord your God with all your heart, soul, and mind, and love your neighbor as yourself (Matthew 22:37–40). The Heidelberg Catechism uses these words as its summary of what God's law requires. On the night before his death, Jesus raised the bar even higher with a \"new commandment\": love one another as I have loved you.",
+      text: "When someone asked Jesus to name the greatest commandment, he answered with two texts, Deuteronomy 6:5 and Leviticus 19:18: love the Lord your God with all your heart, soul, and mind, and love your neighbor as yourself (Matthew 22:37–40). The Heidelberg Catechism adopts these very words to sum up what God's law demands. Then, on the evening before the cross, Jesus set the standard higher still, giving a \"new commandment\" to love one another the way he had loved them.",
     },
     {
       type: "ul",
@@ -178,58 +178,58 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
     },
     {
       type: "p",
-      text: "These verses describe love as a debt we never finish paying (Romans 13:8), a badge the watching world can recognize (John 13:35), and a bond that holds every other virtue together (Colossians 3:14). They are addressed to communities, not just individuals. Love in the New Testament looks like sharing meals, forgiving repeat offenders, carrying burdens, speaking truth gently, and staying in fellowship with people who are hard to like.",
+      text: "Taken together, these passages call love an unpayable debt (Romans 13:8), a mark outsiders can spot (John 13:35), and the tie that binds the other virtues into one (Colossians 3:14). Most of them speak to a church, not to a lone believer. In practice, New Testament love means eating together, forgiving the person who wrongs you for the seventh time, helping carry heavy loads, telling the truth kindly, and staying committed to people you would not naturally choose as friends.",
     },
     {
       type: "h2",
-      text: "Loving your enemies: the hardest verses about love",
+      text: "Love for enemies: Scripture's hardest command",
     },
     {
       type: "p",
-      text: "If loving friends is difficult, Jesus's teaching on enemies can feel impossible: \"love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you\" (Matthew 5:44). Luke 6:35 adds the reason: God \"is kind toward the unthankful and evil.\" We love enemies because we were once God's enemies, and he loved us first (Romans 5:10). Enemy love does not mean staying in danger, excusing injustice, or refusing to involve police or courts. It means you give up revenge, refuse to wish harm, and keep praying for that person's repentance and good.",
+      text: "Loving people who like us is hard enough. Jesus goes further: \"love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you\" (Matthew 5:44). Luke 6:35 explains why: God \"is kind toward the unthankful and evil.\" We were God's enemies once, and he loved us before we turned (Romans 5:10); that is the ground of enemy love. It does not require remaining in harm's way, overlooking injustice, or avoiding the police and the courts. It does require surrendering revenge, refusing to wish the person ill, and continuing to pray for their repentance and welfare.",
     },
     {
       type: "p",
-      text: "A practical starting point is prayer by name. Many believers find that it is very hard to keep hating someone you are praying for each morning. Pair this with Romans 12:17–21, which tells Christians to leave vengeance to God and to overcome evil with good. If the hurt is deep, our guide to Bible verses about forgiveness walks through what letting go does and does not require.",
+      text: "Praying for that person by name is a good first step. Christians often discover that hatred struggles to survive a daily habit of interceding for someone. Combine that with Romans 12:17–21, which tells believers to hand vengeance over to God and to defeat evil by doing good. When the wound runs deep, our guide to [Bible verses about forgiveness](/christian-living/bible-verses-about-forgiveness) explains what releasing an offense involves and what it does not.",
     },
     {
       type: "h2",
-      text: "Love that casts out fear",
+      text: "Perfect love and the end of fear",
     },
     {
       type: "p",
-      text: "1 John 4:18 is one of the most comforting verses for anxious Christians: \"There is no fear in love; but perfect love casts out fear, because fear has punishment.\" John is talking about the fear of judgment—the dread that God is waiting to punish us. Because Christ bore that punishment, believers can approach God with confidence instead of terror. That confidence spills over into daily anxieties too. When you know you are held by a love that will not let go, you can face uncertain medical results, job interviews, and family conflict without being ruled by dread.",
+      text: "For anxious believers, few verses comfort like 1 John 4:18: \"There is no fear in love; but perfect love casts out fear, because fear has punishment.\" The fear John has in view is fear of judgment, the sense that God is poised to punish. Since Christ has already carried that penalty, Christians may come to God boldly rather than in dread. The same assurance reaches into ordinary worries. Held by a love that refuses to release you, you can walk into a biopsy result, a hiring interview, or a tense family dinner without fear calling the shots.",
     },
     {
       type: "p",
-      text: "Ephesians 3:17–19 is Paul's prayer that believers would be \"rooted and grounded in love\" and come to know \"Christ's love which surpasses knowledge.\" He prays for strength to grasp its width, length, height, and depth—as if God's love were a country too large to map in one lifetime. Praying this text over yourself, your children, or a friend in crisis is a simple way to turn Scripture into intercession.",
+      text: "In Ephesians 3:17–19 Paul prays that believers would be \"rooted and grounded in love\" and would know \"Christ's love which surpasses knowledge.\" He asks for power to take in its breadth, length, height, and depth, as though that love were a continent no one could survey in a single life. Praying these lines for yourself, for your kids, or for a friend in trouble is an easy way to turn a passage into intercession.",
     },
     {
       type: "h2",
-      text: "How to use these verses this week",
+      text: "Putting these verses to work this week",
     },
     {
       type: "ul",
       items: [
-        "Memorize one verse from each section: John 3:16, Lamentations 3:22–23, 1 Corinthians 13:4, John 13:34, and 1 John 4:18.",
-        "Read all of 1 John 4 in one sitting; it takes about four minutes and holds most of the New Testament's teaching on love.",
-        "Write 1 John 3:18 on a card and plan one concrete act of love for a neighbor, coworker, or family member each day.",
-        "Pray Ephesians 3:17–19 by name for someone who feels unloved.",
-        "Text a friend one verse with a sentence of context, instead of a verse image alone.",
-        "Read the full chapter around any verse you share, using the Holy Bible reader, so the promise is not pulled out of its setting.",
+        "Learn one verse by heart from each part of this guide: 1 John 4:18, John 13:34, 1 Corinthians 13:4, Lamentations 3:22–23, and John 3:16.",
+        "Sit down and read 1 John 4 straight through; in roughly four minutes you will cover much of what the New Testament says about love.",
+        "Copy 1 John 3:18 onto an index card and choose a specific loving action toward a family member, colleague, or neighbor every day.",
+        "Pray Ephesians 3:17–19 aloud for someone you know who feels unloved, using their name.",
+        "When you send a friend a verse, add a line explaining why, rather than forwarding only a graphic.",
+        "Before sharing any promise, open the Holy Bible reader and read its whole chapter so the verse stays in its setting.",
       ],
     },
     {
       type: "p",
-      text: "Love in Scripture is never only sentiment. It is God's decision to save, Christ's willingness to die, and the Spirit's work of reshaping ordinary people into patient, kind, forgiving neighbors. If you are not sure you have ever received this love, start with Romans 5:8 and John 3:16, and talk honestly with God about it today. Then read our explanation of what the gospel is, and look for a local church where these verses are preached and practiced.",
+      text: "Biblical love is always more than sentiment. It is the Father choosing to rescue, the Son choosing to die, and the Spirit steadily remaking ordinary people into neighbors who are patient, kind, and quick to forgive. If you are unsure whether you have ever received that love, start by reading John 3:16 alongside Romans 5:8 and speak openly with God about it today. Next, turn to our [article explaining the gospel](/protestantism/what-is-the-gospel), and find a nearby church where these passages are both taught and lived.",
     },
     {
       type: "h2",
-      text: "A prayer based on Bible verses about love",
+      text: "A prayer drawn from Bible verses about love",
     },
     {
       type: "p",
-      text: "Father, you loved me before I loved you, and you proved it when Christ died for me while I was still a sinner. Pour your love into my heart by your Holy Spirit. Make me patient where I am irritable and kind where I am harsh. Teach me to love my neighbor in deed and truth, to pray for those who hurt me, and to rest in the love that nothing can separate me from. Root me and ground me in your love, through Jesus Christ my Lord. Amen.",
+      text: "Father, your love came first; you proved it by sending Christ to die for me while I was still a sinner. By your Holy Spirit, fill my heart with that love. Where I am short-tempered, make me patient; where I am harsh, make me kind. Help me love my neighbor in deed and truth, pray for the people who wound me, and rest in a love that nothing can pull me away from. Plant me deep in your love, I pray in the name of Jesus Christ my Lord. Amen.",
     },
   ],
 };

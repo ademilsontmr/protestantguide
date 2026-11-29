@@ -18,31 +18,31 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
   {
     pillar: "prayers",
     slug: "serenity-prayer",
-    title: "The Serenity Prayer: Words, History, and Meaning",
+    title: "The Serenity Prayer: Full Text, Origins, and Meaning",
     description:
-      "The Serenity Prayer in full: its short and longer forms, Reinhold Niebuhr's role, how AA adopted it, the Bible verses behind it, and how to pray it well.",
+      "Read the Serenity Prayer in its short and long forms, learn how Reinhold Niebuhr and AA shaped its story, and see the Scripture behind each of its requests.",
     keywords:
-      "serenity prayer, serenity prayer full version, reinhold niebuhr serenity prayer, god grant me the serenity, serenity prayer meaning",
+      "serenity prayer, serenity prayer long version, niebuhr serenity prayer origin, god grant me the serenity to accept, serenity prayer bible verses",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide to the Serenity Prayer's wording, origins, and biblical roots.",
+    updateNote: "Fresh guide covering the Serenity Prayer's text, history, and scriptural background.",
     readMinutes: 8,
     faq: [
       {
-        q: "What are the words of the Serenity Prayer?",
-        a: "The short version most people know reads: \"God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.\"",
+        q: "What are the exact words of the Serenity Prayer?",
+        a: "The familiar short form says: \"God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.\"",
       },
       {
         q: "Who wrote the Serenity Prayer?",
-        a: "It is credited to the American theologian Reinhold Niebuhr, who used a form of it in sermons and prayers in the 1930s and early 1940s. Researchers have debated earlier sources, but Niebuhr remains the most widely accepted author of the core prayer.",
+        a: "Most historians credit Reinhold Niebuhr, the American theologian who prayed a version of it in sermons and services during the 1930s and early 1940s. Some researchers have pointed to possible earlier sources, but Niebuhr is still the author most widely recognized for the core text.",
       },
       {
-        q: "Is the Serenity Prayer in the Bible?",
-        a: "No. It is a modern Christian prayer, not Scripture. Its themes of acceptance, courage, and wisdom echo many biblical passages, such as James 1:5 and Joshua 1:9, but its wording is not a Bible verse.",
+        q: "Is the Serenity Prayer found in the Bible?",
+        a: "No. It is a twentieth-century Christian prayer rather than a passage of Scripture. Its requests for acceptance, courage, and wisdom reflect biblical teaching, including James 1:5 and Joshua 1:9, yet none of its sentences is a Bible verse.",
       },
       {
-        q: "Why does Alcoholics Anonymous use the Serenity Prayer?",
-        a: "Early AA members came across the prayer in the early 1940s and found it captured the heart of recovery: surrendering what you cannot control and taking responsibility for what you can. It has been printed and recited at meetings ever since.",
+        q: "Why do AA meetings recite the Serenity Prayer?",
+        a: "In the early 1940s the first generation of Alcoholics Anonymous members discovered the prayer and saw in it the core of recovery: letting go of what lies beyond your control while owning what does not. It has been printed on cards and said at meetings ever since.",
       },
     ],
     sources: [
@@ -55,15 +55,15 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Few prayers outside the Bible are as widely known as the Serenity Prayer. It hangs on kitchen walls, appears on coins handed out at recovery meetings, and gets whispered in hospital waiting rooms by people who would not call themselves religious. Its power lies in its honesty. In one sentence it names the three things every struggling person needs: peace about what cannot be changed, nerve to change what can, and the discernment to tell those two apart. This guide gives you the words, traces where they came from, connects them to Scripture, and shows how to pray them as a follower of Jesus.",
+        text: "Outside of Scripture itself, hardly any prayer is recognized as widely as the Serenity Prayer. You will find it framed in kitchens, stamped on recovery medallions, and murmured in hospital corridors by people who rarely go to church. What gives it such reach is its candor. A single sentence asks for the three things a person under strain most needs: calm about what cannot be altered, boldness to alter what can, and insight to know which is which. Below you will find the text, the story of its origins, the biblical passages behind it, and guidance for praying it as a disciple of Christ.",
       },
       {
         type: "h2",
-        text: "The words of the Serenity Prayer",
+        text: "The text of the Serenity Prayer",
       },
       {
         type: "p",
-        text: "The short form, the one printed in recovery literature and on countless plaques, reads:",
+        text: "Here is the short version, the wording used in twelve-step materials and printed on plaques around the world:",
       },
       {
         type: "p",
@@ -71,87 +71,87 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Niebuhr's own earliest published wording was a little different and written in the plural. It asked God for grace to accept with serenity the things that cannot be changed, courage to change the things that should be changed, and wisdom to distinguish one from the other. Notice the shift. The popular version speaks of what I \"can\" change; Niebuhr spoke of what \"should\" be changed. His version carries a moral edge: the question is not merely what lies within my power but what is right to pursue.",
+        text: "The oldest wording published under Niebuhr's name differed slightly and used “us” rather than “me.” It sought grace to accept with serenity what cannot be changed, courage to change what ought to be changed, and wisdom to tell the two apart. That small change matters. Today's popular form asks about what I “can” change, while Niebuhr asked about what “should” be changed. His phrasing adds a moral test: the issue is not only whether something is in my power but whether it is right to pursue.",
       },
       {
         type: "p",
-        text: "A longer version also circulates widely. After the familiar opening, it continues with lines about living one day at a time, accepting hardship as a pathway to peace, taking this sinful world as Jesus did rather than as we would like it, trusting that God will make all things right if we surrender to his will, and hoping to be reasonably happy in this life and supremely happy with him in the next. Those added lines are often printed under Niebuhr's name, but their authorship is uncertain, and many historians believe they were attached later by other hands. Because the history is murky, we summarize them here rather than present them as Niebuhr's verified text. Their message, though, is thoroughly Christian: daily dependence, patient endurance, and hope beyond the grave.",
+        text: "You will also see an extended version. It goes on, after the well-known first lines, to speak of living one day at a time, receiving hardship as a road to peace, embracing a fallen world the way Jesus embraced it instead of the way we might prefer it, trusting God to set everything right if we yield to his will, and hoping for reasonable happiness now and supreme happiness with him hereafter. These extra lines frequently carry Niebuhr's name, yet nobody can confirm who wrote them, and many historians think later writers added them. Since their origin is unclear, we describe them in summary instead of quoting them as Niebuhr's documented words. Whoever wrote them, the themes are deeply Christian: dependence on God each day, patience in suffering, and hope that reaches past death.",
       },
       {
         type: "h2",
-        text: "Where the prayer came from",
+        text: "How the prayer began",
       },
       {
         type: "p",
-        text: "Reinhold Niebuhr (1892–1971) was one of the most influential American Protestant thinkers of the twentieth century. He pastored a congregation in Detroit before teaching for decades at Union Theological Seminary in New York, and he wrote about sin, power, justice, and the limits of human pride. The prayer fits his theology well. Niebuhr believed Christians must work hard for justice in a broken world while never imagining they could build heaven on earth by their own effort. Acceptance and courage, held together by wisdom, sum up that outlook.",
+        text: "Reinhold Niebuhr (1892–1971) ranks among the most influential American Protestant theologians of the twentieth century. After serving as pastor of a Detroit congregation, he spent decades on the faculty of Union Theological Seminary in New York, writing about sin, power, justice, and the dangers of human pride. The prayer suits his thought. He taught that believers must labor for justice in a fallen world without ever supposing their own efforts could bring heaven down to earth. Acceptance and courage, joined by wisdom, capture that view in miniature.",
       },
       {
         type: "p",
-        text: "Niebuhr's daughter, Elisabeth Sifton, wrote that her father composed the prayer for a summer church service in Massachusetts in the early 1940s. Other researchers have found Niebuhr-attributed versions in church bulletins and newspapers from the 1930s, which suggests he had been using some form of it for several years before that. A few scholars have argued that similar phrases existed even earlier. The honest summary is that the prayer took shape in Niebuhr's preaching during the 1930s and early 1940s and spread quickly from there, sometimes without his name attached.",
+        text: "According to Niebuhr's daughter, Elisabeth Sifton, he wrote the prayer for a summer service at a church in Massachusetts in the early 1940s. Yet researchers have located versions credited to Niebuhr in newspapers and church bulletins from the 1930s, which indicates he had prayed some form of it for years beforehand. A handful of scholars even argue that comparable wording predates him. The fairest conclusion is that the prayer developed in Niebuhr's preaching through the 1930s and early 1940s and then traveled fast, often with no author named.",
       },
       {
         type: "p",
-        text: "Its most famous journey came through Alcoholics Anonymous. In the early 1940s, AA's co-founder Bill Wilson and other early members encountered the prayer in print and recognized how closely it matched what they were learning in recovery. They began printing it on cards and reciting it in meetings. Through AA and the many twelve-step groups that followed, the prayer reached millions of people who might never have opened a book of theology. During the Second World War, versions were also distributed to American service members.",
+        text: "Alcoholics Anonymous gave the prayer its widest audience. Early in the 1940s, co-founder Bill Wilson and fellow members came across it in print and saw how well it expressed what recovery was teaching them. They had it printed on cards and began saying it together at meetings. By way of AA and the many twelve-step programs modeled on it, the prayer has reached millions who would never pick up a work of theology. Copies were also handed to American troops during World War II.",
       },
       {
         type: "h2",
-        text: "Biblical roots of serenity, courage, and wisdom",
+        text: "The scriptural background of serenity, courage, and wisdom",
       },
       {
         type: "p",
-        text: "The Serenity Prayer is not a Bible verse, and it should never be treated as one. But nearly every phrase draws on themes Scripture teaches plainly. Praying it with those passages in mind keeps it anchored in God's Word rather than in general self-help.",
+        text: "No one should mistake the Serenity Prayer for Scripture. Still, almost every line reflects something the Bible teaches clearly, and praying it alongside those texts keeps it grounded in God's Word instead of in generic self-improvement.",
       },
       {
         type: "ul",
         items: [
-          "Serenity and acceptance: Paul wrote, \"I have learned in whatever state I am, to be content in it\" (Philippians 4:11). Contentment is learned, not instant, and it rests on Christ's strength rather than on circumstances.",
-          "Courage: God told Joshua, \"Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go\" (Joshua 1:9). Biblical courage is grounded in God's presence, not in self-confidence.",
-          "Wisdom: \"If any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him\" (James 1:5). The prayer's final request is exactly the kind God promises to answer.",
-          "One day at a time: Jesus said, \"Don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient\" (Matthew 6:34).",
-          "Peace in a troubled world: \"In the world you have trouble; but cheer up! I have overcome the world\" (John 16:33).",
+          "Contentment and acceptance: in Philippians Paul says, \"I have learned in whatever state I am, to be content in it\" (Philippians 4:11). He describes contentment as something learned over time, resting on the strength of Christ rather than on how life is going.",
+          "Courage: the Lord's charge to Joshua was, \"Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go\" (Joshua 1:9). The courage Scripture commends comes from God being near, not from trusting ourselves.",
+          "Wisdom: James promises, \"If any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him\" (James 1:5). The prayer's last petition is precisely the kind of request God pledges to grant.",
+          "Living one day at a time: in the Sermon on the Mount Jesus taught, \"Don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient\" (Matthew 6:34).",
+          "Peace amid trouble: Jesus told his disciples, \"In the world you have trouble; but cheer up! I have overcome the world\" (John 16:33).",
         ],
       },
       {
         type: "p",
-        text: "Behind all of these stands Jesus in Gethsemane, praying, \"Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done\" (Luke 22:42). That is serenity of the deepest kind: not passive resignation, but active trust in a Father who is good. Read the scene in [Luke 22](/bible/luke/22) and you will see acceptance and courage living in the same heart.",
+        text: "Underneath every one of these is the scene in Gethsemane, where Jesus prayed, \"Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done\" (Luke 22:42). Here serenity reaches its fullest meaning, not as giving up, but as wholehearted trust in a good Father. Spend time with [Luke 22](/bible/luke/22) and you will find acceptance and courage side by side in one heart.",
       },
       {
         type: "h2",
-        text: "How to pray the Serenity Prayer as a Christian",
+        text: "Praying the Serenity Prayer as a follower of Jesus",
       },
       {
         type: "p",
-        text: "Because the words are short, they can be rattled off without thought. Try slowing down and letting each line become its own conversation with God.",
+        text: "A prayer this brief is easy to recite on autopilot. Instead, take it slowly and let each phrase open its own exchange with God.",
       },
       {
         type: "ul",
         items: [
-          "Address God personally. Before saying \"grant me,\" pause to remember who you are talking to: your Father in heaven, revealed in Jesus. That keeps the prayer from becoming a mantra.",
-          "Name what you cannot change. Be specific: a diagnosis, a past mistake, another person's choices, a loss. Hand each one to God out loud.",
-          "Name what you can change. A phone call you have avoided, a habit, an apology, a boundary. Ask for courage for that particular step today.",
-          "Ask for wisdom where the line is blurry. Many situations are part one and part the other. Ask God to show you where your responsibility ends, and invite a trusted friend or pastor into the question.",
-          "End with surrender and thanks. Close in Jesus's name, thanking God that he holds what you have released.",
+          "Speak to God as a person. Before you say “grant me,” stop and recall whom you are addressing: the Father in heaven made known in Jesus. Doing so keeps the words from turning into a chant.",
+          "List what lies beyond your control. Get concrete: an illness, an old regret, someone else's decisions, a death. Give each of them to God aloud.",
+          "List what is within your control. Perhaps a conversation you keep postponing, a habit, an apology owed, or a boundary to set. Pray for courage to take that one step today.",
+          "Pray for wisdom when the boundary is unclear. Many situations mix both kinds. Ask God where your part stops, and bring a pastor or a trusted friend into the discussion.",
+          "Finish by yielding and giving thanks. Close in Jesus's name, grateful that God now carries what you have let go.",
         ],
       },
       {
         type: "p",
-        text: "The prayer pairs naturally with honest prayers about worry. If anxious thoughts are what you most need to bring to God, our [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace) walks through Philippians 4 step by step, and [faith and mental health](/christian-living/faith-and-mental-health) explains how prayer, community, and professional care work together.",
+        text: "This prayer fits well beside candid prayers about worry. If anxiety is the burden you most need to lay down, our [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace) moves through Philippians 4 one step at a time, and our article on [faith and mental health](/christian-living/faith-and-mental-health) shows how prayer, church community, and professional help can work hand in hand.",
       },
       {
         type: "h2",
-        text: "A Scripture-shaped serenity prayer of your own",
+        text: "Writing your own Scripture-shaped serenity prayer",
       },
       {
         type: "p",
-        text: "Once you know the shape of the prayer, you can expand it in your own words. Here is an original example you might adapt:",
+        text: "When you understand how the prayer is built, you can stretch it into your own language. Here is an original sample to adapt:",
       },
       {
         type: "p",
-        text: "Father, this morning I bring You the things that sit outside my hands: the test results I am waiting for, the friend who will not return my calls, the years I cannot relive. I lay them at Your feet and ask for a quiet heart. Show me the one thing I can do today, and give me the nerve to do it instead of putting it off again. Where I cannot tell my part from Yours, give me the wisdom You promise to those who ask. Teach me to live this single day in Your strength, and keep my hope fixed on the day when You make all things new. Through Jesus, who trusted You even in the garden, Amen.",
+        text: "Lord, I come to You with everything I cannot fix: the diagnosis I am afraid to hear, the relationship that has gone quiet, the mistakes I cannot undo. I set them down before You and ask for a settled spirit. Point me to the single task that is mine today, and give me the boldness to stop delaying it. Where I cannot see where my part ends and Yours begins, grant me the wisdom You have promised to those who ask. Help me walk through this one day in Your strength, and keep my eyes on the day You will make everything new. In the name of Jesus, who trusted You in Gethsemane, Amen.",
       },
       {
         type: "p",
-        text: "The Serenity Prayer will never replace the pattern Jesus gave his disciples. For that foundation, see our study of [the Lord's Prayer](/prayers/lords-prayer-meaning). But as a short, honest cry for help, it has served believers and seekers for nearly a century, and it can serve you today.",
+        text: "No prayer can take the place of the one Jesus taught his followers, and for that groundwork you can explore our study of [the Lord's Prayer](/prayers/lords-prayer-meaning). Yet as a brief, sincere plea for help, the Serenity Prayer has carried believers and seekers alike for close to a hundred years, and it can carry you as well.",
       },
     ],
   },
@@ -160,31 +160,31 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
   {
     pillar: "prayers",
     slug: "how-to-pray",
-    title: "How to Pray: A Simple Biblical Guide for Beginners",
+    title: "How to Pray: A Beginner's Guide Rooted in Scripture",
     description:
-      "Never sure what to say to God? Learn how to pray from Matthew 6, the Lord's Prayer pattern, the ACTS model, praying Scripture, and honest help with obstacles.",
+      "Unsure what to say when you talk to God? Learn to pray from Matthew 6, the Lord's Prayer outline, the ACTS method, praying Scripture, and help for obstacles.",
     keywords:
-      "how to pray, how to pray to god, how to pray for beginners, learning to pray christian, acts prayer model, how to start praying",
+      "how to pray, how to pray to god, how to pray for beginners, christian prayer for new believers, acts method of prayer, how to begin praying",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New beginner's guide to prayer built on Matthew 6 and the Lord's Prayer.",
+    updateNote: "New introduction to prayer for beginners, based on Matthew 6 and the Lord's Prayer.",
     readMinutes: 9,
     faq: [
       {
-        q: "Is there a right way to pray?",
-        a: "There is no magic formula. Jesus warned against showy prayers and empty repetition (Matthew 6:5–8) and then gave a pattern rather than a script. Prayer is sincere, trusting conversation with God the Father through Jesus.",
+        q: "Is there a correct way to pray?",
+        a: "No formula guarantees results. In Matthew 6:5–8 Jesus cautioned against praying for an audience and against empty repetition, then offered a pattern instead of a fixed script. Prayer is honest, trusting conversation with God the Father through his Son.",
       },
       {
-        q: "What is the ACTS prayer model?",
-        a: "ACTS stands for Adoration, Confession, Thanksgiving, and Supplication. It is a simple teaching outline, not a biblical command, that helps beginners include praise, repentance, gratitude, and requests in their prayers.",
+        q: "What does the ACTS prayer model stand for?",
+        a: "The letters stand for Adoration, Confession, Thanksgiving, and Supplication. It is a teaching aid rather than a biblical command, and it helps newcomers make room for praise, repentance, gratitude, and requests when they pray.",
       },
       {
-        q: "Do I have to close my eyes or kneel to pray?",
-        a: "No. Scripture shows people praying standing, kneeling, lying down, with hands lifted, and while walking. Posture can help focus, but God looks at the heart.",
+        q: "Must I kneel or close my eyes when I pray?",
+        a: "Not at all. The Bible describes people praying on their knees, standing, lying down, walking, and with raised hands. A posture may help you concentrate, but God is looking at your heart.",
       },
       {
-        q: "Why do Christians pray \"in Jesus's name\"?",
-        a: "Jesus taught his disciples to ask in his name (John 16:23–24). It means coming to the Father on the basis of who Jesus is and what he has done, not on our own merit. It is a confession of trust, not a password.",
+        q: "What does it mean to pray \"in Jesus's name\"?",
+        a: "In John 16:23–24 Jesus told his disciples to ask in his name. To do so is to approach the Father relying on who Jesus is and what he has accomplished, not on our own record. It expresses trust; it is not a code word.",
       },
     ],
     sources: [
@@ -197,108 +197,108 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "If you have ever wanted to pray but felt awkward, unsure, or tongue-tied, you are in good company. Jesus's own disciples, men who had grown up in a praying culture, watched him pray and then asked, \"Lord, teach us to pray\" (Luke 11:1). Prayer is something we learn. The good news is that the Bible does not leave beginners guessing. It gives a clear invitation, a simple pattern, and patient encouragement for the days when prayer feels hard. This guide walks you through the essentials so you can start talking with God today.",
+        text: "Perhaps you want to pray but feel clumsy or don't know where to begin. That puts you alongside the first disciples. Raised in a culture saturated with prayer, they still watched Jesus pray and then asked him, \"Lord, teach us to pray\" (Luke 11:1). Prayer is learned, and Scripture does not make newcomers figure it out alone. It offers a warm invitation, a straightforward pattern, and steady encouragement for seasons when praying is a struggle. This guide covers the basics so you can begin speaking with God right away.",
       },
       {
         type: "h2",
-        text: "What prayer is (and what it is not)",
+        text: "What prayer is, and what it isn't",
       },
       {
         type: "p",
-        text: "At its heart, prayer is talking with God as a child talks with a loving father. It is not a performance, a technique for getting what we want, or a test of eloquence. Christians pray to the Father, through the Son, by the help of the Holy Spirit. We come not because we are impressive but because Jesus has opened the way. Hebrews puts it boldly: \"Let's therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need\" (Hebrews 4:16).",
+        text: "Prayer is, at bottom, a child speaking to a father who loves them. It is not a show, a method for extracting favors, or a contest of fine words. Christians address the Father, come through the Son, and are helped by the Holy Spirit. We approach God not because we have earned a hearing but because Jesus has made a way. The letter to the Hebrews says it with confidence: \"Let's therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need\" (Hebrews 4:16).",
       },
       {
         type: "p",
-        text: "Even when words fail, you are not alone. Paul admits, \"we don't know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can't be uttered\" (Romans 8:26). A sigh offered to God in faith is a real prayer.",
+        text: "When you run out of words, you still have help. Paul confesses, \"we don't know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can't be uttered\" (Romans 8:26). Even a wordless sigh, offered in faith, counts as prayer.",
       },
       {
         type: "h2",
-        text: "Jesus's first lesson: Matthew 6:5–8",
+        text: "Jesus's opening lesson in Matthew 6:5–8",
       },
       {
         type: "p",
-        text: "Before Jesus gave his model prayer, he cleared away two bad habits. First, he warned against praying to be seen: \"When you pray, you shall not be as the hypocrites, for they love to stand and pray in the synagogues and in the corners of the streets, that they may be seen by men\" (Matthew 6:5). Instead, \"enter into your inner room, and having shut your door, pray to your Father who is in secret\" (verse 6). Prayer is first of all a private relationship, not a public display.",
+        text: "Jesus began by removing two harmful habits before he taught his model prayer. The first was praying for an audience: \"When you pray, you shall not be as the hypocrites, for they love to stand and pray in the synagogues and in the corners of the streets, that they may be seen by men\" (Matthew 6:5). His alternative was simple: \"enter into your inner room, and having shut your door, pray to your Father who is in secret\" (verse 6). Before it is anything else, prayer is a personal relationship rather than a public act.",
       },
       {
         type: "p",
-        text: "Second, he warned against piling up words: \"In praying, don't use vain repetitions, as the Gentiles do; for they think that they will be heard for their much speaking\" (verse 7). Then comes one of the most freeing sentences in the Bible: \"your Father knows what things you need, before you ask him\" (verse 8). We do not pray to inform God or wear him down. We pray because he is our Father and delights to hear his children.",
+        text: "The second habit was heaping up words: \"In praying, don't use vain repetitions, as the Gentiles do; for they think that they will be heard for their much speaking\" (verse 7). Then Jesus adds a line that lifts a great weight: \"your Father knows what things you need, before you ask him\" (verse 8). Prayer is not about briefing God or outlasting him. We come to him as his children, and our Father is glad to listen.",
       },
       {
         type: "h2",
-        text: "Use the Lord's Prayer as your pattern",
+        text: "Let the Lord's Prayer guide you",
       },
       {
         type: "p",
-        text: "Jesus then said, \"Pray like this\" (Matthew 6:9). The Lord's Prayer can be prayed word for word, and many churches do. It also works as an outline you fill in with your own concerns. Each line opens a door:",
+        text: "Next Jesus said, \"Pray like this\" (Matthew 6:9). Many churches recite the Lord's Prayer exactly as written, and you can too. You can also treat it as a framework and fill each part with your own concerns. Every phrase invites something:",
       },
       {
         type: "ul",
         items: [
-          "\"Our Father in heaven, may your name be kept holy.\" Start with who God is. Praise him for one thing you know about his character.",
-          "\"Let your Kingdom come. Let your will be done on earth as it is in heaven.\" Ask for God's purposes in your home, church, city, and the world before your own list.",
-          "\"Give us today our daily bread.\" Bring your practical needs: food, work, health, rent, wisdom for a decision.",
-          "\"Forgive us our debts, as we also forgive our debtors.\" Confess specific sins and release the people who have wronged you.",
-          "\"Bring us not into temptation, but deliver us from the evil one.\" Ask for strength where you are weak and protection from spiritual harm.",
+          "\"Our Father in heaven, may your name be kept holy.\" Begin with God himself, praising one quality of his character you are sure of.",
+          "\"Let your Kingdom come. Let your will be done on earth as it is in heaven.\" Pray for God's purposes in your household, congregation, neighborhood, and world before turning to your own needs.",
+          "\"Give us today our daily bread.\" Bring everyday concerns: groceries, a job, your health, the rent, guidance on a choice.",
+          "\"Forgive us our debts, as we also forgive our debtors.\" Name particular sins and let go of grudges against those who have hurt you.",
+          "\"Bring us not into temptation, but deliver us from the evil one.\" Pray for strength in your weak spots and for protection from spiritual danger.",
         ],
       },
       {
         type: "p",
-        text: "For a deeper phrase-by-phrase study, read our full guide to [the Lord's Prayer meaning](/prayers/lords-prayer-meaning), and read the whole sermon around it in [Matthew 6](/bible/matthew/6).",
+        text: "To go line by line in more detail, see our complete study of [the Lord's Prayer meaning](/prayers/lords-prayer-meaning), and read the surrounding Sermon on the Mount in [Matthew 6](/bible/matthew/6).",
       },
       {
         type: "h2",
-        text: "The ACTS model: an easy outline",
+        text: "ACTS: a simple outline to follow",
       },
       {
         type: "p",
-        text: "Many churches teach new believers a memory aid called ACTS. It is not found in the Bible as a formula, but it reflects the kinds of prayer Scripture models and keeps your prayers from shrinking to a shopping list.",
+        text: "Plenty of congregations give new Christians a memory device known as ACTS. Scripture never presents it as a formula, but it mirrors the kinds of prayer the Bible models and stops your prayers from shrinking into a list of wants.",
       },
       {
         type: "ul",
         items: [
-          "Adoration: praise God for who he is, his holiness, mercy, power, and faithfulness. The Psalms are full of examples.",
-          "Confession: agree with God about your sin and receive his cleansing. \"If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness\" (1 John 1:9).",
-          "Thanksgiving: thank him for specific gifts, both large and small. \"In everything give thanks, for this is the will of God in Christ Jesus toward you\" (1 Thessalonians 5:18).",
-          "Supplication: bring requests for yourself and others. James reminds us, \"pray for one another, that you may be healed\" (James 5:16).",
+          "Adoration: worship God for his holiness, mercy, power, and faithfulness. The Psalms offer countless models.",
+          "Confession: acknowledge your sin honestly before God and accept his cleansing. \"If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness\" (1 John 1:9).",
+          "Thanksgiving: thank God for particular gifts, great and small. \"In everything give thanks, for this is the will of God in Christ Jesus toward you\" (1 Thessalonians 5:18).",
+          "Supplication: present your requests and those of others. James urges, \"pray for one another, that you may be healed\" (James 5:16).",
         ],
       },
       {
         type: "p",
-        text: "A short ACTS prayer might sound like this: \"Lord, You are patient and kind beyond anything I deserve. I confess I was harsh with my brother today and proud about it. Thank You for the job I have and the friend who checked on me this week. Please give my mother relief from her pain, and help me apologize well tonight. In Jesus's name, Amen.\" Thanksgiving deserves its own time too; see our [prayer of gratitude and thanksgiving](/prayers/prayer-of-gratitude-and-thanksgiving).",
+        text: "A brief ACTS prayer could go like this: “Father, Your patience and kindness are far more than I deserve. I admit I snapped at my coworker today and felt justified doing it. Thank You for food on the table and for the neighbor who brought soup when I was sick. Please ease my father's pain, and give me humility to make things right tomorrow. In Jesus's name, Amen.” Gratitude also deserves time of its own; try our [prayer of gratitude and thanksgiving](/prayers/prayer-of-gratitude-and-thanksgiving).",
       },
       {
         type: "h2",
-        text: "Pray the words of Scripture",
+        text: "Praying the Bible back to God",
       },
       {
         type: "p",
-        text: "When you do not know what to say, borrow God's own words. Open to a psalm, read a verse slowly, and turn it into a prayer. Psalm 23 becomes \"Lord, be my shepherd today; lead me beside quiet waters in this hectic week.\" Psalm 139:23 becomes a request for God to search your heart. A good starting place is the Psalms, which are prayers inspired by the Holy Spirit and cover every emotion from joy to despair. Our [Psalm 23 meaning](/bible-study/psalm-23-meaning) study is a helpful companion. Praying Scripture keeps your prayers rooted in truth and slowly teaches you a richer vocabulary for talking with God.",
+        text: "If words won't come, use the ones God has already given. Turn to a psalm, read one verse at a time, and shape it into prayer. Psalm 23 might become “Lord, shepherd me through this busy week and lead me to still waters.” Psalm 139:23 can become a plea for God to examine your heart. The Psalms make an ideal starting point, since they are Spirit-inspired prayers spanning every feeling from delight to despair, and our [Psalm 23 meaning](/bible-study/psalm-23-meaning) study can walk with you. Praying Scripture anchors you in truth and gradually widens the language you bring to God.",
       },
       {
         type: "h2",
-        text: "Keep praying: persistence and common obstacles",
+        text: "Keep at it: perseverance and common hurdles",
       },
       {
         type: "p",
-        text: "Jesus \"spoke a parable to them that they must always pray, and not give up\" (Luke 18:1). He also promised, \"Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you\" (Matthew 7:7). Persistence is not about convincing a reluctant God. It is about staying close to a good one while we wait. Here are obstacles nearly every beginner meets, with a practical response for each:",
+        text: "Jesus \"spoke a parable to them that they must always pray, and not give up\" (Luke 18:1), and he promised, \"Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you\" (Matthew 7:7). Perseverance does not mean persuading an unwilling God; it means remaining near a good God while we wait. Nearly every new pray-er runs into the hurdles below, and each has a practical answer:",
       },
       {
         type: "ul",
         items: [
-          "\"My mind wanders.\" Pray out loud, write your prayers in a notebook, or walk while you pray. When you drift, simply return without guilt.",
-          "\"I don't have time.\" Start with five minutes at a set time and place. Jesus himself rose early to pray in a quiet spot (Mark 1:35). A [morning prayer to start the day](/prayers/morning-prayer-to-start-the-day) is an easy anchor.",
-          "\"I feel like God isn't listening.\" Feelings rise and fall; God's promises do not. Keep praying the truths of Scripture, and tell God honestly how you feel. The psalmists did.",
-          "\"I'm not good enough to pray.\" No one is. Prayer rests on Jesus's worthiness, not yours. Confession is a doorway into prayer, not a barrier to it.",
-          "\"God didn't give me what I asked.\" Sometimes the answer is yes, sometimes wait, sometimes no, and sometimes something better than we imagined. Keep trusting his wisdom and love.",
+          "“I can't focus.” Try praying aloud, writing prayers in a journal, or praying on a walk. When your thoughts drift, come back without beating yourself up.",
+          "“I'm too busy.” Begin with five minutes at the same time and place each day. Jesus also got up early to pray somewhere quiet (Mark 1:35), and a [morning prayer to start the day](/prayers/morning-prayer-to-start-the-day) makes a simple anchor.",
+          "“God doesn't seem to hear me.” Emotions come and go, but God's promises stay put. Keep praying what Scripture says is true, and be honest with God about your feelings, as the psalm writers were.",
+          "“I'm not worthy to pray.” Nobody is. Prayer depends on Jesus's merit, not your own, and confession opens the door to prayer rather than blocking it.",
+          "“I didn't get what I asked for.” God may answer yes, not yet, no, or with something better than we pictured. Go on trusting his love and wisdom.",
         ],
       },
       {
         type: "h2",
-        text: "Your first week of prayer",
+        text: "A seven-day starter plan",
       },
       {
         type: "p",
-        text: "Try this simple plan. Each day, choose a quiet moment and spend five to ten minutes with God. On day one, pray the Lord's Prayer slowly, pausing after each line. On day two, use the ACTS outline. On day three, read Psalm 23 and pray it back to God. On day four, write a short list of people you love and pray for each by name. On day five, spend the whole time giving thanks. On day six, confess anything weighing on your conscience and receive God's forgiveness. On day seven, pray with someone else, a spouse, friend, or small group. By the end of the week, you will have practiced the main ways Christians have prayed for two thousand years, and you will discover that the Father has been waiting to hear from you all along.",
+        text: "Here is an easy week to try. Set aside five to ten quiet minutes with God each day. Day one: say the Lord's Prayer slowly, stopping after every phrase. Day two: pray through the ACTS outline. Day three: read Psalm 23 and turn it into prayer. Day four: write a list of the people closest to you and lift each name to God. Day five: devote the entire time to thanksgiving. Day six: confess whatever is troubling your conscience and accept God's forgiveness. Day seven: pray alongside another person, whether a spouse, a friend, or your small group. When the week is over, you will have tried the main forms of prayer Christians have used for two millennia, and you will find that your Father was eager to hear from you the whole time.",
       },
     ],
   },
@@ -307,31 +307,31 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
   {
     pillar: "prayers",
     slug: "prayer-before-meals",
-    title: "Prayer Before Meals: Short Graces for Families",
+    title: "Prayer Before Meals: Simple Table Graces for Families",
     description:
-      "Why Christians give thanks before eating, plus short original mealtime prayers for families, kids, and guests, and the classic \"Come, Lord Jesus\" table prayer.",
+      "Learn why Christians say grace, then use short original prayers before meals for families, children, and guests, plus the traditional \"Come, Lord Jesus\" grace.",
     keywords:
-      "prayer before meals, mealtime prayer, grace before meals, short prayer before eating, table prayer for kids, christian dinner prayer",
+      "prayer before meals, saying grace at dinner, grace before eating, short mealtime blessing, children's table prayer, christian family grace",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New collection of mealtime graces with the biblical basis for giving thanks.",
+    updateNote: "Fresh set of table graces, with the Scripture behind giving thanks for food.",
     readMinutes: 7,
     faq: [
       {
-        q: "Is praying before meals commanded in the Bible?",
-        a: "There is no single verse requiring a prayer before every meal, but Scripture repeatedly models giving thanks for food. Jesus gave thanks before feeding crowds, and Paul teaches that food is received with thanksgiving (1 Timothy 4:4–5).",
+        q: "Does the Bible command a prayer before every meal?",
+        a: "No single verse requires it, yet the Bible repeatedly shows God's people thanking him for food. Jesus gave thanks before multiplying bread for the crowds, and Paul says food is to be received with thanksgiving (1 Timothy 4:4–5).",
       },
       {
-        q: "What is a short prayer before meals?",
-        a: "A simple one is: \"Thank You, Father, for this food and for the hands that made it. Bless our time together, in Jesus's name. Amen.\" Short, sincere words are enough.",
+        q: "What is a good short prayer before eating?",
+        a: "Try this: \"Father, thank You for this meal and for everyone who helped prepare it. Bless our time at this table, in Jesus's name. Amen.\" A few heartfelt words are plenty.",
       },
       {
-        q: "Where does \"Come, Lord Jesus, be our guest\" come from?",
-        a: "It is a traditional table prayer long associated with German Lutheran households and often linked to Martin Luther's tradition. It has been used for generations and is in the public domain.",
+        q: "What is the origin of \"Come, Lord Jesus, be our guest\"?",
+        a: "This table grace has long been associated with German Lutheran families and is often connected with the tradition stemming from Martin Luther. Households have prayed it for generations, and it is in the public domain.",
       },
       {
-        q: "Should I pray before eating in a restaurant?",
-        a: "Many Christians do, quietly and briefly. Jesus warned against praying to be seen (Matthew 6:5), so the goal is sincere thanks, not display. A short, unhurried grace is appropriate almost anywhere.",
+        q: "Is it okay to say grace in a restaurant?",
+        a: "Yes, and many believers do so briefly and quietly. Because Jesus cautioned against praying to be noticed (Matthew 6:5), the aim is honest gratitude rather than a show. A simple, calm grace fits nearly any setting.",
       },
     ],
     sources: [
@@ -344,31 +344,31 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Pausing to pray before a meal is one of the oldest and simplest Christian habits. In many homes it is the one moment each day when the whole family bows together. Mealtime grace can become routine, but at its best it reminds us that every bite is a gift, that God is present at our table, and that gratitude is the right response to his kindness. This guide explains the biblical reasons for giving thanks before eating and offers a collection of short, fresh prayers you can use with children, guests, and on busy weeknights.",
+        text: "Stopping to give thanks before eating ranks among the simplest and most ancient habits of Christian life. For many families it is the only time all day when everyone bows their heads together. Saying grace can become rote, yet when it is done well it reminds us that each mouthful is a gift, that God sits with us at the table, and that thankfulness is the fitting answer to his generosity. Below you will find the biblical basis for thanking God before meals and a set of brief, new prayers for kids, company, and hurried weeknights.",
       },
       {
         type: "h2",
-        text: "Why Christians give thanks before eating",
+        text: "The biblical reasons for saying grace",
       },
       {
         type: "p",
-        text: "Israel was taught to connect food with praise from the beginning. Moses told the people, \"You shall eat and be full, and you shall bless Yahweh your God for the good land which he has given you\" (Deuteronomy 8:10). The psalmist saw every creature's daily meal as coming from God's open hand: \"The eyes of all wait for you. You give them their food in due season. You open your hand, and satisfy the desire of every living thing\" (Psalm 145:15–16).",
+        text: "From early on, God's people learned to tie eating to worship. Moses instructed Israel, \"You shall eat and be full, and you shall bless Yahweh your God for the good land which he has given you\" (Deuteronomy 8:10). A psalm pictures all creatures receiving their meals from God's hand: \"The eyes of all wait for you. You give them their food in due season. You open your hand, and satisfy the desire of every living thing\" (Psalm 145:15–16).",
       },
       {
         type: "p",
-        text: "Jesus practiced this habit openly. Before feeding the five thousand, \"he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves\" (Matthew 14:19). John records that \"Jesus took the loaves; and having given thanks, he distributed\" them (John 6:11). After his resurrection, at the table in Emmaus, \"he took the bread and gave thanks\" (Luke 24:30), and the disciples recognized him in that familiar act. Even Paul, on a storm-battered ship, \"took bread, he gave thanks to God in the presence of all, then he broke it and began to eat\" (Acts 27:35), encouraging frightened sailors by his calm gratitude.",
+        text: "Jesus kept this practice in plain view. When he fed the five thousand, \"he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves\" (Matthew 14:19). In John's account, \"Jesus took the loaves; and having given thanks, he distributed\" them (John 6:11). After he rose, at supper in Emmaus, \"he took the bread and gave thanks\" (Luke 24:30), and that familiar gesture opened the disciples' eyes. Paul did the same aboard a ship in a storm: he \"took bread, he gave thanks to God in the presence of all, then he broke it and began to eat\" (Acts 27:35), and his steady thankfulness heartened the terrified crew.",
       },
       {
         type: "p",
-        text: "Paul also gives the theology behind the practice: \"every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving. For it is sanctified through the word of God and prayer\" (1 Timothy 4:4–5). Grace before meals does not make food magically holy. It receives ordinary food as a gift and sets the meal apart for God's glory, in keeping with \"whether therefore you eat, or drink, or whatever you do, do all to the glory of God\" (1 Corinthians 10:31).",
+        text: "Paul supplies the reasoning, too: \"every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving. For it is sanctified through the word of God and prayer\" (1 Timothy 4:4–5). Saying grace does not turn food into something sacred by magic. Rather, it accepts everyday food as God's gift and dedicates the meal to his glory, in line with \"whether therefore you eat, or drink, or whatever you do, do all to the glory of God\" (1 Corinthians 10:31).",
       },
       {
         type: "h2",
-        text: "A traditional table prayer",
+        text: "A time-honored table grace",
       },
       {
         type: "p",
-        text: "One of the best-loved graces in Protestant history comes from German Lutheran homes and has been passed down for generations. Its usual English form is:",
+        text: "Among the most cherished graces in the Protestant world is one handed down through German Lutheran families over many generations. In English it usually goes:",
       },
       {
         type: "p",
@@ -376,71 +376,71 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The prayer is short enough for a toddler to learn and rich enough for adults to mean. It asks Jesus to be present at the table as he was in the homes of Mary, Martha, Zacchaeus, and the disciples at Emmaus. Some families add a second line after the meal, thanking God for what they have received. Luther's Small Catechism also encouraged households to pray before and after eating, often using Psalm 145:15–16 at the start of the meal.",
+        text: "A preschooler can memorize it, yet grown-ups can pray it with full meaning. It invites Jesus to join the meal just as he sat at table with Zacchaeus, with Mary and Martha, and with the two disciples at Emmaus. Some households follow the meal with a second prayer of thanks for what they have eaten. Luther's Small Catechism likewise urged families to pray both before and after meals, frequently opening with Psalm 145:15–16.",
       },
       {
         type: "h2",
-        text: "Short mealtime prayers for every day",
+        text: "Brief graces for ordinary days",
       },
       {
         type: "p",
-        text: "These original prayers are meant to be read aloud as written or reshaped in your own words.",
+        text: "These prayers are original to this guide; say them as they stand or adapt them in your own words.",
       },
       {
         type: "ul",
         items: [
-          "Gracious Father, the table is full because Your hand is open. Teach us to eat with thankful hearts and to remember those whose plates are empty tonight. In Jesus's name, Amen.",
-          "Lord, thank You for the farmers, drivers, grocers, and cooks whose work brought this meal to us. Bless each one, and bless our conversation as we eat. Amen.",
-          "God of every good gift, we did not earn this bread, but You gave it anyway. Make us generous the way You are generous. Through Christ our Lord, Amen.",
-          "Father, slow us down for this meal. Quiet the rush of the day, help us really listen to one another, and let this table be a place of kindness. Amen.",
-          "Jesus, You fed the hungry crowds and ate with sinners. Sit with us now, nourish our bodies with this food and our souls with Your presence. Amen.",
+          "Generous Lord, our plates are full because You give so freely. Help us eat with grateful hearts and keep in mind the people going hungry tonight. In Jesus's name, Amen.",
+          "Father, we thank You for everyone whose labor put this food before us: those who planted, hauled, stocked, and cooked it. Bless them, and bless our talk around this table. Amen.",
+          "Giver of all good things, we never earned this meal, yet You provided it. Shape us into people as generous as You. Through Christ our Lord, Amen.",
+          "Lord, help us pause as we sit down. Calm the hurry of this day, teach us to truly hear each other, and make this table a place of gentleness. Amen.",
+          "Jesus, You fed hungry multitudes and shared meals with sinners. Join us here; strengthen our bodies with this food and our hearts with Your company. Amen.",
         ],
       },
       {
         type: "h2",
-        text: "Mealtime prayers for kids",
+        text: "Table prayers for children",
       },
       {
         type: "p",
-        text: "Children learn to pray by hearing and repeating simple words. Rhythm and rhyme help them remember. Let them take turns leading, and do not be afraid of giggles; joy belongs at the table too.",
+        text: "Kids learn to pray by listening to and echoing simple phrases, and a bit of rhyme and rhythm helps the words stick. Give them turns to lead, and don't worry about a few laughs; gladness has a place at the table.",
       },
       {
         type: "ul",
         items: [
-          "Thank You, God, for crunchy, sweet, and warm things too; every yummy bite we eat is a little gift from You. Amen.",
-          "God who made the sun and rain that help the gardens grow, thank You for our food today, and help us share it so. Amen.",
-          "Dear Jesus, thank You for my plate and for my family here. Help me use good manners and be kind to those sitting near. Amen.",
-          "Thank You, Lord, for milk and bread, for apples, peas, and cheese; You give us all the food we need, so thank You, God, for these! Amen.",
+          "For soup that's hot and fruit that's sweet, for every tasty thing we eat, we thank You, God, with happy hearts, before our dinner starts. Amen.",
+          "You send the rain, You warm the ground, You make the seeds grow all around; thank You, Lord, for food to eat, and teach us all to share our treat. Amen.",
+          "Jesus, thank You for this meal and for the people at my table. Help me say please and thank you, and be as kind as I am able. Amen.",
+          "For carrots, rice, and bread so good, for crackers, beans, and berries too, You give us everything we need, so, Lord, we say thank You! Amen.",
         ],
       },
       {
         type: "p",
-        text: "Older children can be invited to name one thing they are thankful for that day before someone closes in prayer. That small practice turns grace into a family conversation and helps kids notice God's kindness in everyday life. For more ideas on faith at home, see [teaching kids the Bible at home](/christian-living/teaching-kids-the-bible-at-home).",
+        text: "Invite older kids to share one thing from their day they are grateful for before an adult finishes with prayer. That simple habit makes grace a family conversation and trains children to spot God's goodness in ordinary moments. You will find more ideas in our guide to [teaching kids the Bible at home](/christian-living/teaching-kids-the-bible-at-home).",
       },
       {
         type: "h2",
-        text: "Prayers for holidays, guests, and hard seasons",
+        text: "Graces for holidays, company, and difficult times",
       },
       {
         type: "p",
-        text: "Special meals often call for a slightly fuller prayer. When guests join you, keep the prayer welcoming and brief so no one feels uncomfortable.",
+        text: "Festive meals may call for a somewhat longer prayer. When visitors are present, keep your words warm and short so that nobody feels awkward.",
       },
       {
         type: "ul",
         items: [
-          "For a holiday table: Lord of the harvest, thank You for the people gathered here and for the ones we miss today. Bless this feast, heal what is broken among us, and fill this house with gratitude. Amen.",
-          "When hosting guests: Father, thank You for friends at our table. Bless this food and this evening, and let everyone here feel at home. Amen.",
-          "In a lean season: Provider God, this meal is simpler than we hoped, but it is still Your gift. Thank You for enough for today, and help us trust You for tomorrow. Amen.",
-          "After a loss: Lord, the table feels different now. Thank You for the years we shared meals with the one we miss. Comfort us as we eat together. Amen.",
+          "At a holiday meal: God of the harvest, thank You for everyone around this table and for those we are missing today. Bless this celebration, mend what is broken between us, and fill our home with thankfulness. Amen.",
+          "With guests: Lord, thank You for the friends who have joined us. Bless this meal and our evening together, and help each person here feel welcome. Amen.",
+          "When money is tight: God who provides, this dinner is plainer than we wished, yet it still comes from You. Thank You for enough today, and teach us to trust You with tomorrow. Amen.",
+          "In grief: Father, our table is not the same anymore. Thank You for every meal we shared with the one we have lost. Comfort us as we eat together now. Amen.",
         ],
       },
       {
         type: "h2",
-        text: "Keeping grace from becoming a habit without heart",
+        text: "Keeping mealtime grace heartfelt",
       },
       {
         type: "p",
-        text: "Any repeated prayer can slide into autopilot. That is not a reason to stop, but it is a reason to refresh. Rotate between a memorized grace and a spontaneous one. Sing a short doxology occasionally. Read a single verse such as \"Oh taste and see that Yahweh is good\" (Psalm 34:8) before praying. Pray after the meal as well as before, as the Old Testament pattern of eating, being full, and then blessing God suggests. Most of all, let gratitude spill beyond the table into the rest of life. If you want to cultivate that wider thankfulness, our [prayer of gratitude and thanksgiving](/prayers/prayer-of-gratitude-and-thanksgiving) is a good next step, and our [prayer for family unity](/prayers/prayer-for-family-unity) fits naturally around the dinner table.",
+        text: "Every prayer we repeat can drift into habit without thought. That is no reason to quit, only a reason to renew it. Alternate between a memorized grace and one made up on the spot. Now and then, sing a brief doxology. Read a single verse, such as \"Oh taste and see that Yahweh is good\" (Psalm 34:8), before you pray. Give thanks after eating too, following the Old Testament pattern of eating, being satisfied, and then blessing God. Above all, let thankfulness overflow from the table into the rest of your life. To grow in that broader gratitude, take a look at our [prayer of gratitude and thanksgiving](/prayers/prayer-of-gratitude-and-thanksgiving), and our [prayer for family unity](/prayers/prayer-for-family-unity) fits well at the dinner table.",
       },
     ],
   },
@@ -449,31 +449,31 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
   {
     pillar: "prayers",
     slug: "bedtime-prayer",
-    title: "Bedtime Prayers for Adults and Kids",
+    title: "Bedtime Prayers for Kids and Adults",
     description:
-      "Short bedtime prayers for children and adults, Psalm 4:8, the classic \"Now I lay me down to sleep,\" and simple ways to build a nightly family prayer habit.",
+      "Simple bedtime prayers for kids and grown-ups, the promise of Psalm 4:8, the traditional \"Now I lay me down to sleep,\" and tips for a nightly family routine.",
     keywords:
-      "bedtime prayer, bedtime prayer for kids, night prayer before sleep, short bedtime prayers, now i lay me down to sleep prayer, children's evening prayer",
+      "bedtime prayer, bedtime prayers for children, prayer before going to sleep, short night prayers, now i lay me down to sleep meaning, family bedtime prayer routine",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New collection of short bedtime prayers and tips for a family prayer routine.",
+    updateNote: "Fresh set of brief bedtime prayers with ideas for a family prayer routine at night.",
     readMinutes: 7,
     faq: [
       {
-        q: "What is a good short bedtime prayer?",
-        a: "Try: \"Lord, thank You for today. Forgive me where I went wrong, watch over the people I love, and give me peaceful sleep. In Jesus's name, Amen.\" Short and honest is best at the end of the day.",
+        q: "What is a simple short prayer for bedtime?",
+        a: "Here is one: \"Father, thank You for this day. Forgive what I did wrong, keep the people I love safe, and grant me restful sleep. In Jesus's name, Amen.\" At day's end, a brief and sincere prayer works best.",
       },
       {
-        q: "Who wrote \"Now I lay me down to sleep\"?",
-        a: "The author is unknown. The prayer appeared in the New England Primer in the 1700s and was used for generations to teach children to read and pray. It is in the public domain.",
+        q: "Who is the author of \"Now I lay me down to sleep\"?",
+        a: "Nobody knows. The prayer was printed in the New England Primer during the 1700s, and for generations that book taught children both their letters and their prayers. The text is in the public domain.",
       },
       {
-        q: "Is the line \"If I should die before I wake\" too scary for kids?",
-        a: "Some children find it unsettling, and many families substitute a gentler line. Others use it to talk calmly about God's care in life and death. Know your child and choose what helps them rest in God's love.",
+        q: "Is \"If I should die before I wake\" frightening for children?",
+        a: "Some kids are troubled by it, so many parents swap in a softer line. Others use it as an opening for a calm conversation about God caring for us in life and in death. Consider your own child and pick whatever helps them rest in God's love.",
       },
       {
-        q: "What Bible verse is good for bedtime?",
-        a: "Psalm 4:8 is a classic: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety.\" Psalm 3:5 and Proverbs 3:24 are also comforting at night.",
+        q: "Which Bible verse is best to read at bedtime?",
+        a: "A favorite is Psalm 4:8: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety.\" Psalm 3:5 and Proverbs 3:24 also bring comfort at night.",
       },
     ],
     sources: [
@@ -486,27 +486,27 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "The last moments of the day are a natural time to turn toward God. The house grows quiet, the to-do list is set aside, and the heart has space to reflect. For children, a bedtime prayer is often their first experience of talking with God on their own. For adults, it is a way to hand the day back to the Lord before sleep. This guide gathers short prayers for both, explains the classic children's prayer many of us grew up with, and offers practical help for making evening prayer a lasting family habit. If you are wrestling with sleeplessness or a restless mind, our [prayer for peace and sleep](/prayers/prayer-for-peace-and-sleep) goes deeper into that struggle; this page focuses on simple, everyday bedtime prayers.",
+        text: "As the day winds down, it is natural to turn our thoughts to God. The house quiets, tasks are put away, and there is finally room to reflect. A bedtime prayer is often a child's first time speaking to God on their own, while for adults it is a way to give the day back to the Lord before falling asleep. Here you will find short prayers for both, an explanation of the traditional children's prayer many grew up saying, and practical ideas for turning evening prayer into a family habit that sticks. If insomnia or racing thoughts are your main struggle, our [prayer for peace and sleep](/prayers/prayer-for-peace-and-sleep) addresses that more fully; this page sticks to simple, nightly bedtime prayers.",
       },
       {
         type: "h2",
-        text: "The Bible's invitation to pray at night",
+        text: "How Scripture invites us to pray at night",
       },
       {
         type: "p",
-        text: "David wrote one of Scripture's most beloved evening verses: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety\" (Psalm 4:8). In a nearby psalm he recalled, \"I laid myself down and slept. I awakened; for Yahweh sustains me\" (Psalm 3:5). Sleep itself is a gift: \"he gives sleep to his loved ones\" (Psalm 127:2). And God's watchful care does not pause when ours does: \"he who keeps Israel will neither slumber nor sleep\" (Psalm 121:4). Our [Psalm 121 meaning](/bible/psalm-121-meaning) study unpacks that promise further.",
+        text: "Among the Bible's best-loved verses for evening is David's: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety\" (Psalm 4:8). In the previous psalm he remembered, \"I laid myself down and slept. I awakened; for Yahweh sustains me\" (Psalm 3:5). Rest is God's gift: \"he gives sleep to his loved ones\" (Psalm 127:2). And while we close our eyes, God keeps watching: \"he who keeps Israel will neither slumber nor sleep\" (Psalm 121:4). For more on that promise, see our [Psalm 121 meaning](/bible/psalm-121-meaning) study.",
       },
       {
         type: "p",
-        text: "Scripture also links bedtime with teaching children. Moses told parents to talk about God's words \"when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up\" (Deuteronomy 6:7). Lying down is named on purpose. The minutes before a child falls asleep are some of the most open and tender of the whole day.",
+        text: "The Bible also connects bedtime with teaching the next generation. Moses urged parents to speak of God's commands \"when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up\" (Deuteronomy 6:7). Lying down is mentioned deliberately, since the last minutes before a child drifts off are among the gentlest and most receptive of the day.",
       },
       {
         type: "h2",
-        text: "The classic: \"Now I lay me down to sleep\"",
+        text: "The traditional prayer: \"Now I lay me down to sleep\"",
       },
       {
         type: "p",
-        text: "Generations of English-speaking children learned this prayer, which appeared in the New England Primer during the 1700s. Its author is unknown, and it is in the public domain. The traditional words are:",
+        text: "Countless English-speaking children have learned this prayer, which was printed in the New England Primer in the 1700s. No one knows who wrote it, and it belongs to the public domain. Here is its traditional form:",
       },
       {
         type: "p",
@@ -514,78 +514,78 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The prayer was written in an era when childhood illness was common, and its third line reflects an honest trust in God for both life and death. Some children find that line frightening, though, and many families adapt it. One original alternative is: \"Now I lay me down to sleep, I pray the Lord my soul to keep; hold me close all through the night, and wake me to the morning light.\" Whichever you choose, the heart of the prayer is the same: entrusting ourselves to God, echoing the psalm Jesus prayed from the cross: \"Into your hand I commend my spirit\" (Psalm 31:5; compare Luke 23:46).",
+        text: "It comes from a time when children often fell seriously ill, and its third line expresses frank trust in God whether we live or die. Because some kids find that line scary, plenty of families change it. One original alternative goes: “Now I lay me down to sleep, I pray the Lord my soul to keep; hold me close all through the night, and wake me to the morning light.” Either way, the prayer's core stays the same: placing ourselves in God's care, much as Jesus did on the cross when he prayed the psalm, \"Into your hand I commend my spirit\" (Psalm 31:5; compare Luke 23:46).",
       },
       {
         type: "h2",
-        text: "Short bedtime prayers for kids",
+        text: "Brief bedtime prayers for children",
       },
       {
         type: "p",
-        text: "Young children do best with short words they can repeat or memorize. Let them add names and details of their own.",
+        text: "Little ones do well with brief phrases they can echo or learn by heart. Encourage them to fill in their own names and details.",
       },
       {
         type: "ul",
         items: [
-          "Dear God, thank You for my bed, my blanket, and my pillow too. Thank You for the fun today. Help me sleep and dream of You. Amen.",
-          "Jesus, You are with me when the lights go out. You are bigger than the dark and stronger than my fears. Please keep me safe tonight. Amen.",
-          "Thank You, God, for Mom and Dad, for friends and grandparents and pets. Please bless each one I love tonight, and help me rest. Amen.",
-          "Lord, I'm sorry for the times today I wasn't kind. Thank You for forgiving me. Help me start fresh tomorrow. Amen.",
-          "God, the stars are shining because You put them there. You know my name and You hold me in Your care. Good night, God. Amen.",
+          "Thank You, God, for a cozy bed, a pillow soft beneath my head, and all the fun I had today. Stay close to me as I sleep, I pray. Amen.",
+          "Jesus, You stay with me when it gets dark. You are bigger than the night and stronger than anything that scares me. Please watch over me while I sleep. Amen.",
+          "Thank You, God, for the people who love me, for my friends, my grandparents, and my pets. Bless every one of them tonight, and help me rest well. Amen.",
+          "Lord, I'm sorry for the moments today when I wasn't nice. Thank You for forgiving me, and help me do better tomorrow. Amen.",
+          "God, You hung every star in the sky. You know my name, and You hold me close. Good night, God. Amen.",
         ],
       },
       {
         type: "h2",
-        text: "Short bedtime prayers for adults",
+        text: "Brief bedtime prayers for grown-ups",
       },
       {
         type: "p",
-        text: "Adult evening prayers often include three movements: thanks for the day, honesty about failure, and trust for the night ahead.",
+        text: "Evening prayers for adults tend to move through three steps: gratitude for the day, honesty about where we fell short, and trust for the hours of the night.",
       },
       {
         type: "ul",
         items: [
-          "Father, I give back to You the hours of this day: the good conversations and the clumsy ones, the work finished and the work left undone. Thank You that You hold it all. Let me rest in that. Amen.",
-          "Lord Jesus, before I sleep, I confess the words I wish I could take back today. Wash me clean, settle my conscience, and help me make things right tomorrow. Amen.",
-          "God of the night watches, I name the people on my heart: those who are sick, those who are lonely, those far from You. Keep them tonight as You keep me. Amen.",
-          "Father, tomorrow is not mine to carry yet. I set it down beside the bed and trust You with it. Give my body sleep and my soul quiet. Amen.",
+          "Lord, I hand this day back to You: the conversations that went well and the ones that didn't, the tasks completed and the ones still waiting. Thank You for holding all of it. Help me rest in that. Amen.",
+          "Jesus, before I fall asleep, I admit the things I said today that I regret. Cleanse me, quiet my conscience, and help me set things right in the morning. Amen.",
+          "God who watches through the night, I bring You the people on my mind: the sick, the lonely, and those who do not know You. Keep them tonight just as You keep me. Amen.",
+          "Father, I don't have to carry tomorrow yet. I lay it down next to my bed and leave it with You. Give my body rest and my soul peace. Amen.",
         ],
       },
       {
         type: "p",
-        text: "For couples, praying together briefly before sleep can be a quiet strength in marriage. One spouse might thank God for something specific about the other, and the other might close by praying for the coming day. It need not take more than a minute. Paul's counsel, \"Don't let the sun go down on your wrath\" (Ephesians 4:26), gives bedtime prayer a special place in reconciling small tensions before they harden.",
+        text: "Married couples can find real strength in a short prayer together before sleep. One partner might thank God for something particular about the other, and the other might end by praying for tomorrow. A minute is enough. Paul's instruction, \"Don't let the sun go down on your wrath\" (Ephesians 4:26), makes bedtime prayer a natural moment to settle minor frictions before they set.",
       },
       {
         type: "h2",
-        text: "Building a bedtime prayer habit",
+        text: "Making bedtime prayer a habit",
       },
       {
         type: "p",
-        text: "Habits grow from small, repeatable steps attached to things you already do. The goal is not a perfect routine but a steady one.",
+        text: "Lasting habits grow from small steps you can repeat, linked to things you already do. Aim for steadiness rather than perfection.",
       },
       {
         type: "ul",
         items: [
-          "Attach prayer to an existing routine: after brushing teeth, after the bedtime story, or when the lamp goes off.",
-          "Keep it short at first. Two minutes every night beats twenty minutes once a month.",
-          "Let children lead. Start by having them repeat your words, then invite them to add one thing they are thankful for and one person to pray for.",
-          "Use a simple pattern, such as \"thank You, sorry, please,\" so everyone knows what to expect.",
-          "Read one verse before praying. Psalm 4:8, Proverbs 3:24, or Matthew 11:28 make good bedtime companions.",
-          "Put screens away before prayer, so the last words of the day are spoken to God rather than scrolled past.",
-          "Be gentle with missed nights. Simply start again; God's mercies do not run out.",
+          "Link prayer to something already in your routine, such as brushing teeth, finishing a story, or switching off the light.",
+          "Start small. A two-minute prayer each night is better than a long one once in a while.",
+          "Give kids a turn to lead. Begin by letting them echo you, then ask them to name one thing they are grateful for and one person to pray for.",
+          "Follow an easy pattern like “thank You, sorry, please,” so everyone knows what comes next.",
+          "Read a single verse before you pray; Psalm 4:8, Proverbs 3:24, and Matthew 11:28 all suit bedtime well.",
+          "Set devices aside before praying, so the day's final words go to God instead of to a screen.",
+          "Show yourself grace when you skip a night. Just begin again, since God's mercies never run dry.",
         ],
       },
       {
         type: "p",
-        text: "Evening prayer pairs naturally with prayer at dawn. Bookending your day with the Lord, using a [morning prayer to start the day](/prayers/morning-prayer-to-start-the-day) and a short prayer at night, frames everything in between with his presence. If you want a longer reflection for the end of the day, try our [evening devotional reflection](/devotionals/evening-devotional-reflection).",
+        text: "Praying at night goes hand in hand with praying in the morning. Opening the day with a [morning prayer to start the day](/prayers/morning-prayer-to-start-the-day) and closing it with a brief prayer at bedtime surrounds all your hours with God's presence. For a fuller end-of-day practice, try our [evening devotional reflection](/devotionals/evening-devotional-reflection).",
       },
       {
         type: "h2",
-        text: "A closing prayer for tonight",
+        text: "A prayer to close tonight",
       },
       {
         type: "p",
-        text: "Lord, the day is done and I am tired. Thank You for every grace I noticed and the many I missed. Forgive what I did wrong, and heal what others did against me. Watch over this home, the people I love, and the people I find hard to love. You never sleep, so I can. Into Your hands I place my body, my mind, and my tomorrow. Give me rest, and wake me ready to serve You. In Jesus's name, Amen.",
+        text: "Father, this day is over and I am worn out. Thank You for the kindnesses I saw and the countless ones I overlooked. Forgive my wrongs, and heal the hurts others caused me. Guard this house, the people I love, and the people I struggle to love. Because You never sleep, I can rest. I put my body, my thoughts, and my tomorrow into Your hands. Grant me sleep, and wake me eager to serve You. In Jesus's name, Amen.",
       },
     ],
   },

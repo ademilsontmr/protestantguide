@@ -11,32 +11,32 @@ export const occasionVerseArticles: ProtestantArticle[] = [
   {
     pillar: "bible",
     slug: "birthday-bible-verses",
-    title: "Birthday Bible Verses: Blessings for Every Age",
+    title: "Birthday Bible Verses: Scripture Blessings for Any Age",
     description:
-      "Birthday Bible verses for cards, kids, friends, and older adults—Numbers 6, Psalm 139, Psalm 90—quoted from the WEB with original card wording ideas.",
+      "Birthday Bible verses for kids, friends, cards, and elderly loved ones—Numbers 6, Psalm 139, Psalm 90—from the public-domain WEB, plus fresh card wording.",
     keywords:
-      "birthday bible verses, bible verses for birthday cards, birthday blessing scripture, happy birthday bible verse, birthday verses for kids",
+      "birthday bible verses, scripture for a birthday card, birthday blessings from the bible, christian birthday wishes verse, bible verses for a child's birthday",
     published: PUBLISHED,
     updated: PUBLISHED,
     updateNote:
-      "New guide: birthday blessings from Scripture for cards, children, and older adults, quoted from the public-domain World English Bible.",
+      "Newly added: Scripture blessings for birthday cards, children’s parties, and elderly loved ones, all quoted from the public-domain World English Bible.",
     readMinutes: 8,
     faq: [
       {
-        q: "What is a good Bible verse for a birthday card?",
-        a: "Numbers 6:24–26 is the classic choice: \"Yahweh bless you, and keep you. Yahweh make his face to shine on you, and be gracious to you. Yahweh lift up his face toward you, and give you peace.\" Psalm 118:24 and Psalm 139:14 are also short enough to fit inside almost any card.",
+        q: "Which Bible verse works best in a birthday card?",
+        a: "The traditional pick is Numbers 6:24–26: \"Yahweh bless you, and keep you. Yahweh make his face to shine on you, and be gracious to you. Yahweh lift up his face toward you, and give you peace.\" If space is tight, Psalm 118:24 or Psalm 139:14 will fit comfortably in even a small card.",
       },
       {
-        q: "Does the Bible mention birthdays?",
-        a: "The Bible mentions only a few birthday celebrations, such as Pharaoh's in Genesis 40 and Herod's in Mark 6, and neither is held up as a model. But Scripture says a great deal about thanking God for life, numbering our days, and blessing one another, which is why most Protestants gladly celebrate birthdays with prayer and gratitude.",
+        q: "Are birthdays mentioned in the Bible?",
+        a: "Only a handful of birthday feasts appear—Pharaoh’s in Genesis 40 and Herod’s in Mark 6—and Scripture does not present either as an example to follow. Even so, the Bible is full of thanksgiving for life, prayers to number our days, and words of blessing, so most Protestants happily mark birthdays with gratitude and prayer.",
       },
       {
-        q: "What Bible verse can I use for a child's birthday?",
-        a: "Psalm 139:14 (\"I am fearfully and wonderfully made\"), Matthew 19:14, and Luke 2:52, which describes Jesus growing in wisdom and stature, all work well for children and are easy to read aloud at a party.",
+        q: "What is a good verse for a child’s birthday?",
+        a: "Try Psalm 139:14 (\"I am fearfully and wonderfully made\"), Luke 2:52, which tells how Jesus grew in wisdom and stature, or Matthew 19:14. Each is short, simple for children to grasp, and easy to read aloud before the cake comes out.",
       },
       {
-        q: "Can I print these Bible verses on cards or gifts?",
-        a: "Yes. Every quotation on this page comes from the World English Bible, which is in the public domain, so you may print it on cards, cakes, banners, or keepsakes without asking permission.",
+        q: "May I print these verses on cards and gifts?",
+        a: "Yes. All the quotations here are taken from the World English Bible, a public-domain translation, so you can put them on cards, cakes, banners, or keepsakes with no permission needed.",
       },
     ],
     sources: [
@@ -49,15 +49,15 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "A birthday is a small, yearly reminder that life is a gift we did not make for ourselves. That is why so many Christians want something more than \"hope your day is great\" inside a card. A single line of Scripture can tell a friend, a grandchild, or a ninety-year-old aunt that God made them on purpose and has carried them through another year. This guide collects birthday Bible verses grouped by who you are writing to, quotes each one from the public-domain World English Bible (WEB), explains the most popular passages, and finishes with short original wording you can copy into a card or caption.",
+        text: "Every birthday quietly says the same thing: you did not give yourself life, and you did not keep yourself alive this past year. No wonder many believers want to write more than “have a great day” in a card. One verse can assure a toddler, a college friend, or a great-aunt turning ninety that God formed them deliberately and has held them for another twelve months. Below you will find birthday Bible verses sorted by the person you are writing for, each quoted from the public-domain World English Bible (WEB), along with notes on the best-loved passages and a set of original lines ready for a card or caption.",
       },
       {
         type: "h2",
-        text: "Birthday blessing verses for anyone",
+        text: "Birthday blessings that suit anyone",
       },
       {
         type: "p",
-        text: "These passages work for nearly every age and relationship. They speak of God's care, his faithfulness through the years, and the joy of being alive in his presence.",
+        text: "Whatever the age or relationship, these verses fit. They celebrate God’s steady care across the years and the gladness of living before his face.",
       },
       {
         type: "ul",
@@ -74,19 +74,19 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Numbers 6:24–26 — the blessing God wrote himself",
+        text: "Numbers 6:24–26 — a blessing in God’s own words",
       },
       {
         type: "p",
-        text: "This is the priestly blessing that God gave Aaron to speak over Israel, and it may be the oldest blessing in the Bible still used every week in churches. Its three lines build on one another: God keeps you, God turns his face toward you in grace, and God gives you peace. The repeated image of God's face matters. In the ancient world a king who turned his face toward you was granting favor and access. Speaking these words over someone on their birthday is not a magic formula; it is a prayer that they will know God's friendly attention in the year ahead.",
+        text: "God handed these words to Aaron so the priests could pronounce them over Israel, and congregations still hear them at the close of worship week after week, making this perhaps the most ancient biblical blessing in regular use. The three lines climb step by step: the Lord guards you, the Lord looks on you with grace, the Lord grants you peace. Notice how often God’s face appears. In the ancient Near East, a ruler who lifted his face toward a subject was offering welcome and favor. Saying this blessing on someone’s birthday works no magic; it simply asks that they enjoy God’s kindly gaze through the coming year.",
       },
       {
         type: "h3",
-        text: "Psalm 139 — made on purpose",
+        text: "Psalm 139 — no accident",
       },
       {
         type: "p",
-        text: "No passage says \"happy birthday\" quite like Psalm 139:13–16. David praises God for forming him in his mother's womb and declares, \"I will give thanks to you, for I am fearfully and wonderfully made.\" Verse 16 adds that God saw him before he was born and wrote his days in a book. For a teenager wrestling with self-worth or an adult who feels overlooked, these lines say that their existence was intended, not accidental. You can read the whole psalm in the [Psalm 139 chapter](/bible/psalms/139).",
+        text: "If any passage could stand in for “happy birthday,” it is Psalm 139:13–16. David thanks God for shaping him before birth and confesses, \"I will give thanks to you, for I am fearfully and wonderfully made.\" Then verse 16 says God saw him in the womb and recorded all his days in a book ahead of time. A teen battling insecurity or an adult who feels invisible needs to hear exactly this: they were wanted and planned, not a random outcome. The complete text is in the [Psalm 139 chapter](/bible/psalms/139).",
       },
       {
         type: "ul",
@@ -102,7 +102,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Children respond best to short verses with a clear picture: being welcomed by Jesus, growing taller and wiser, or being a gift to their family. Parents can read one of these before the candles are blown out, and Sunday school teachers can write one on a class birthday card. For more memory verses sized for young readers, see our guide to [Bible verses for kids](/bible/bible-verses-for-kids).",
+        text: "Young children remember verses that are brief and paint a picture—Jesus welcoming little ones, a boy growing up, a baby as a gift to the family. A mom or dad can read one just before the candles, and a children’s ministry leader can copy one onto the class card. Our guide to [Bible verses for kids](/bible/bible-verses-for-kids) has many more memory verses pitched at young readers.",
       },
       {
         type: "ul",
@@ -116,15 +116,15 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luke 2:52 is a quiet favorite for growth charts and birthday photos. It reminds a child that even Jesus grew up one year at a time, and that growing in wisdom and in friendship with God matters as much as growing in height.",
+        text: "Families often pencil Luke 2:52 beside the height marks on a doorframe or under a yearly birthday photo. It tells a child that Jesus, too, got older one birthday at a time, and that becoming wiser and closer to God counts just as much as getting taller.",
       },
       {
         type: "h2",
-        text: "Verses for milestone and older-adult birthdays",
+        text: "Verses for milestone birthdays and older adults",
       },
       {
         type: "p",
-        text: "Turning sixty, seventy-five, or ninety deserves words that honor a long life without pretending age is easy. Scripture treats gray hair as a crown, promises that God carries his people into old age, and calls the older generation to pass on what they have seen of God's faithfulness. These verses are especially fitting for grandparents, retired pastors, and longtime church members.",
+        text: "A sixtieth, seventy-fifth, or ninetieth birthday calls for words that honor many years without pretending aging is painless. The Bible calls white hair a crown, promises that the Lord will carry his people all the way to old age, and urges the elderly to tell younger believers what God has done. Grandparents, retired ministers, and faithful church members of many decades will especially appreciate these.",
       },
       {
         type: "ul",
@@ -140,74 +140,74 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Psalm 90:12 — counting days wisely",
+        text: "Psalm 90:12 — numbering our days",
       },
       {
         type: "p",
-        text: "Psalm 90 is the only psalm attributed to Moses, and it sets human life against God's eternity: \"from everlasting to everlasting, you are God.\" Verse 12 turns that sobering truth into a prayer. Counting our days is not morbid; it is how we learn what is worth our time. A milestone birthday is a natural moment to pray this verse, followed by verse 14, which asks God to \"satisfy us in the morning with your loving kindness, that we may rejoice and be glad all our days.\"",
+        text: "Of all 150 psalms, Psalm 90 is the single one whose heading names Moses as its author. It contrasts our short lives with God’s endless existence—\"from everlasting to everlasting, you are God.\" Verse 12 transforms that sobering contrast into a request. To count our days is not gloomy; it is how we discover what deserves our hours. On a landmark birthday, pray this verse and then add verse 14, asking God to \"satisfy us in the morning with your loving kindness, that we may rejoice and be glad all our days.\"",
       },
       {
         type: "h2",
-        text: "How to use birthday verses in cards and celebrations",
+        text: "Using birthday verses in cards and parties",
       },
       {
         type: "p",
-        text: "A verse lands better when it comes with a sentence of your own. Pick the passage that fits the person, then add a line explaining why you chose it. The wording ideas below are original to Protestant Guide and free to adapt.",
+        text: "Scripture carries more weight when you add a few words of your own. Choose a passage that suits the person and tell them briefly why it made you think of them. The sample lines that follow were written for Protestant Guide, and you are welcome to change them however you like.",
       },
       {
         type: "ul",
         items: [
-          "For a close friend: \"Another year of watching God be faithful to you. Praying Numbers 6:24–26 over every month ahead.\"",
-          "For a child: \"God made you on purpose and loves the person you are growing into. Happy birthday!\"",
-          "For a grandparent: \"Your gray hair is a crown, and your stories of God's goodness are a gift to all of us.\"",
-          "For a coworker: \"Wishing you a year of good work, real rest, and the peace only God gives.\"",
-          "For a social media caption: \"One more year of grace I didn't earn. Psalm 118:24.\"",
-          "For someone in a hard season: \"Your birthday isn't a reminder that you're alone. God still has his face turned toward you.\"",
+          "For a best friend: \"I’ve seen God keep his promises to you all year. I’m praying Numbers 6:24–26 over the months to come.\"",
+          "For a child: \"God planned you, and he delights in who you’re becoming. Happy birthday!\"",
+          "For a grandparent: \"Your silver hair is a crown, and the stories you tell about God’s faithfulness are treasures to our whole family.\"",
+          "For a colleague: \"Here’s to a new year of meaningful work, good rest, and God’s own peace.\"",
+          "For a social post: \"Another year of grace I could never earn. Psalm 118:24.\"",
+          "For someone who is struggling: \"This birthday doesn’t mean you’re forgotten. God’s face is still turned toward you.\"",
         ],
       },
       {
         type: "p",
-        text: "Families can also start a simple tradition: at each birthday dinner, someone reads the person's chosen verse and everyone shares one way they saw God at work in that person over the past year. Because WEB quotations are public domain, you can print the verse on a cake topper, bookmark, or framed print without permission. If you want a verse for each morning of the new year, our [daily Bible verse guide](/devotionals/daily-bible-verse-guide) offers a simple rhythm.",
+        text: "Here is an easy family custom: at the birthday meal, read aloud the verse the guest of honor picked, then go around the table and name one way God was visibly at work in their life this year. WEB text is public domain, so feel free to print the verse on a bookmark, cake topper, or framed gift. For a fresh verse every morning of the year ahead, try the rhythm in our [daily Bible verse guide](/devotionals/daily-bible-verse-guide).",
       },
       {
         type: "h2",
-        text: "A birthday prayer from Scripture",
+        text: "A Scripture-shaped birthday prayer",
       },
       {
         type: "p",
-        text: "Lord, thank you for the gift of this life and for every day you wrote in your book before one of them came to be. You formed this person with care, and you have carried them through another year. Bless them and keep them. Make your face shine on them and be gracious to them. Teach them to count their days with wisdom, satisfy them each morning with your steadfast love, and give them your peace in the year ahead. In Jesus's name, Amen.",
+        text: "Father, we thank you for the gift of life and for writing every one of this person’s days in your book before the first had arrived. You shaped them with care and have brought them safely through one more year. Bless and keep them; let your face shine on them and show them grace. Teach them to number their days wisely, fill each morning with your unfailing love, and grant them your peace for the year ahead. We pray in Jesus’s name. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "wedding-bible-verses",
-    title: "Wedding Bible Verses for Ceremonies and Cards",
+    title: "Wedding Bible Verses for the Ceremony, Vows, and Cards",
     description:
-      "Wedding Bible verses for ceremony readings, vows, unity candles, and cards—Ruth 1, Ecclesiastes 4, Song of Solomon 8—quoted from the public-domain WEB.",
+      "Wedding Bible verses for readings, vows, unity candles, and cards—Ruth 1, Ecclesiastes 4, Song of Solomon 8—each quoted from the public-domain WEB.",
     keywords:
-      "wedding bible verses, bible verses for wedding ceremony, wedding readings scripture, bible verses for wedding cards, unity candle verse",
+      "wedding bible verses, scripture readings for a wedding ceremony, bible verses for wedding vows, cord of three strands verse, christian wedding card verses",
     published: PUBLISHED,
     updated: PUBLISHED,
     updateNote:
-      "New guide: Scripture readings for wedding ceremonies, vows, unity rituals, and cards, quoted from the public-domain World English Bible.",
+      "Newly added: Bible readings for the ceremony, vows, unity rituals, and wedding cards, all quoted from the public-domain World English Bible.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is the most popular Bible reading at a wedding?",
-        a: "1 Corinthians 13:4–8 is the most common, followed by Ruth 1:16–17, Ecclesiastes 4:9–12, Song of Solomon 8:6–7, and Colossians 3:12–14. Many couples choose one Old Testament and one New Testament reading.",
+        q: "Which Bible reading is chosen most often for weddings?",
+        a: "1 Corinthians 13:4–8 tops the list. Close behind are Ruth 1:16–17, Ecclesiastes 4:9–12, Song of Solomon 8:6–7, and Colossians 3:12–14. A common approach is to pair one reading from the Old Testament with one from the New.",
       },
       {
-        q: "Was Ruth 1:16–17 written about marriage?",
-        a: "No. Ruth spoke these words to her mother-in-law Naomi, not to a husband. Couples still use them because they express the kind of covenant loyalty marriage requires—\"where you go, I will go\"—and because Ruth later married Boaz in one of Scripture's most faithful love stories.",
+        q: "Is Ruth 1:16–17 actually about marriage?",
+        a: "Not originally. Ruth made this pledge to Naomi, her mother-in-law, rather than to a spouse. Couples borrow it because it captures the covenant faithfulness a marriage needs—\"where you go, I will go\"—and because Ruth went on to marry Boaz in one of the Bible’s most loyal love stories.",
       },
       {
-        q: "What verse is used for a unity candle or cord of three strands?",
-        a: "Ecclesiastes 4:12 is the usual choice: \"a threefold cord is not quickly broken.\" Christians often explain the third strand as God at the center of the marriage, while Mark 10:9 and Genesis 2:24 fit unity candle and sand ceremonies.",
+        q: "Which verse goes with a unity candle or a cord of three strands?",
+        a: "Most couples use Ecclesiastes 4:12: \"a threefold cord is not quickly broken.\" Christians commonly treat the third strand as God holding the marriage together. For candle or sand ceremonies, Mark 10:9 and Genesis 2:24 are natural fits.",
       },
       {
-        q: "Can I print these verses on wedding programs and invitations?",
-        a: "Yes. The World English Bible is in the public domain, so you may print its wording on programs, invitations, signs, and favors without requesting permission or adding a copyright notice.",
+        q: "Can these verses go on programs and invitations?",
+        a: "Yes. Because the World English Bible is public domain, its text may appear on programs, invitations, welcome signs, and favors without any permission request or copyright line.",
       },
     ],
     sources: [
@@ -220,15 +220,15 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Choosing Scripture for a wedding is one of the few planning tasks that is about the marriage rather than the party. The readings frame what the couple is promising and in whose presence they are promising it. This guide gathers wedding Bible verses for the ceremony itself, for vows, for unity rituals such as candles and cords, and for cards and toasts. Every quotation comes from the public-domain World English Bible (WEB), so you can print it freely. If you are looking for a broader study of what Scripture teaches about married love, see our companion guide to [Bible verses about marriage and love](/christian-living/bible-verses-about-marriage-and-love).",
+        text: "Among all the decisions a couple makes before the big day, picking Scripture is one of the rare ones that concerns the marriage instead of the reception. The readings set the vows in context: what is being pledged, and before whom. Here you will find wedding Bible verses for the service, for the vows, for symbolic moments like candles and braided cords, and for cards and toasts. All quotations are from the public-domain World English Bible (WEB), so you may print them without restriction. For a fuller study of Scripture’s teaching on married love, read our companion piece on [Bible verses about marriage and love](/christian-living/bible-verses-about-marriage-and-love).",
       },
       {
         type: "h2",
-        text: "Classic ceremony readings",
+        text: "Traditional readings for the ceremony",
       },
       {
         type: "p",
-        text: "Most Protestant ceremonies include one or two readings, often read by a family member or friend before the officiant's message. These passages are the ones pastors are asked for most often, and each carries a different emphasis: covenant, companionship, passion, or Christlike character.",
+        text: "A typical Protestant wedding has one or two Scripture readings, usually given by a relative or close friend just before the pastor speaks. Couples request the passages below more than any others, and each highlights something different—covenant, partnership, desire, or the character of Christ.",
       },
       {
         type: "ul",
@@ -244,27 +244,27 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Genesis 2:24 — the first wedding text",
+        text: "Genesis 2:24 — Scripture’s first wedding verse",
       },
       {
         type: "p",
-        text: "Jesus himself quoted Genesis 2:24 when asked about marriage (Mark 10:7–8), which makes it the foundational wedding verse in Christian teaching. It describes three movements: leaving parents, joining a spouse, and becoming one flesh. Leaving does not mean abandoning family; it means a new household now takes first place. Joining speaks of loyalty that holds when feelings dip. One flesh describes a union of whole lives, bodies included, that God himself establishes. Reading it at a ceremony reminds everyone that marriage was God's idea before it was ours. You can read the full context in [Genesis 2](/bible/genesis/2).",
+        text: "When Jesus was questioned about marriage, he answered by quoting Genesis 2:24 (Mark 10:7–8), so Christians treat it as the bedrock text for weddings. The verse moves in three steps. A man leaves his parents—not cutting them off, but recognizing that a new home now comes first. He joins his wife, a loyalty meant to hold when emotions fade. And the two become one flesh, a God-made union of entire lives, including their bodies. Hearing it read during the service reminds the congregation that marriage began in God’s design, not human invention. The surrounding story is in [Genesis 2](/bible/genesis/2).",
       },
       {
         type: "h3",
-        text: "Song of Solomon 8:6–7 — love stronger than death",
+        text: "Song of Solomon 8:6–7 — a love as strong as death",
       },
       {
         type: "p",
-        text: "The Song of Solomon celebrates romantic and physical love without embarrassment, and its closing chapter reaches a climax: \"Set me as a seal on your heart, as a seal on your arm; for love is strong as death.\" A seal in the ancient world marked ownership and identity, so the bride is asking to belong to her beloved openly and permanently. Verse 7 adds that floods cannot drown this love and money cannot buy it. It is a fitting reading for couples who want to honor the joy and intensity of marriage alongside its duties.",
+        text: "The Song of Solomon delights in romance and physical love without blushing, and its last chapter reaches a peak: \"Set me as a seal on your heart, as a seal on your arm; for love is strong as death.\" In biblical times a seal identified its owner, so the bride is asking to be known publicly and permanently as her beloved’s own. Verse 7 continues that no flood can drown such love and no fortune can purchase it. Couples who want their ceremony to celebrate the delight and fire of marriage, not only its obligations, often choose this reading.",
       },
       {
         type: "h2",
-        text: "Verses for vows and the exchange of rings",
+        text: "Verses for the vows and ring exchange",
       },
       {
         type: "p",
-        text: "Some couples write their own vows and want a line of Scripture woven in. Short verses work best here, spoken slowly while facing each other. Ruth's pledge is the most famous, but there are others that express commitment, humility, and service.",
+        text: "Couples who compose their own vows sometimes like to include a line from the Bible. Brief verses suit this moment best, said slowly while bride and groom face each other. Ruth’s promise is the best known, though several other passages also voice commitment, humility, and a servant’s heart.",
       },
       {
         type: "ul",
@@ -279,15 +279,15 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Ephesians 5 is sometimes avoided at weddings because people fear it will be misheard. Read in full, Paul's instruction to husbands sets the highest possible bar: love modeled on Christ, who gave himself up for his people. Placing that verse in a husband's vow is a public promise of sacrificial, protective, servant-hearted love.",
+        text: "Some couples skip Ephesians 5 out of worry that guests will misunderstand it. Yet taken as a whole, Paul’s charge to husbands is the most demanding standard imaginable: to love as Christ did when he laid down his life for the church. A groom who speaks that verse in his vows is promising, before witnesses, a love that sacrifices, protects, and serves.",
       },
       {
         type: "h2",
-        text: "Unity candle, cord, and sand ceremony verses",
+        text: "Verses for unity candles, cords, and sand",
       },
       {
         type: "p",
-        text: "Unity rituals give guests a picture of two lives being joined. A brief verse read by the officiant explains the symbol and keeps the moment centered on God rather than on the candle or the jar of sand.",
+        text: "Symbolic rituals let the congregation see two lives becoming one. When the officiant reads a short verse alongside the gesture, it explains the meaning and keeps attention on God instead of on the flame or the vase of colored sand.",
       },
       {
         type: "ul",
@@ -301,74 +301,74 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Ecclesiastes 4:12 — the cord of three strands",
+        text: "Ecclesiastes 4:12 — three strands together",
       },
       {
         type: "p",
-        text: "The Teacher in Ecclesiastes was writing about companionship in general, observing that two people working together survive what would crush one alone. His last line adds a surprise: a cord of three strands. Christian couples have long seen in that third strand the presence of God binding husband and wife together. The interpretation goes beyond the verse's original focus, but it fits the wider biblical picture of marriage as a covenant made before God. Braiding three cords during the ceremony makes the point visible.",
+        text: "In context, the Teacher of Ecclesiastes is reflecting on friendship and partnership broadly: two people side by side can endure blows that would flatten someone alone. Then he adds an unexpected twist—a three-stranded cord. Generations of Christian couples have read that extra strand as God himself weaving husband and wife together. That reading stretches past the verse’s first meaning, yet it matches the Bible’s larger vision of marriage as a covenant sworn in God’s presence. Braiding three cords during the service turns the idea into something guests can watch.",
       },
       {
         type: "h2",
-        text: "Wedding card verses and original wording ideas",
+        text: "Verses and fresh wording for wedding cards",
       },
       {
         type: "p",
-        text: "Guests often stand in front of a blank card unsure what to write. Pair a short verse with a sentence of blessing in your own voice. The lines below are original and can be adapted freely.",
+        text: "Many guests freeze over an empty card. Combine a brief verse with a sentence of blessing that sounds like you. These sample lines are original and yours to adjust.",
       },
       {
         type: "ul",
         items: [
-          "\"Praying your home is built by the Lord and filled with patience, laughter, and forgiveness. Psalm 127:1.\"",
-          "\"Two are better than one, and three strands hold even stronger. May Christ stay at the center of your marriage.\"",
-          "\"Many waters can't quench love. We're asking God to make yours steady through every season.\"",
-          "\"Congratulations! May you keep choosing each other the way Christ chose you.\"",
-          "For a toast: \"Ruth said, 'Where you go, I will go.' Here's to a lifetime of going together.\"",
-          "For an anniversary card: \"Still praying Colossians 3:14 over you: walk in love, the bond that holds everything together.\"",
+          "\"May the Lord build your home and fill it with laughter, patience, and quick forgiveness. Psalm 127:1.\"",
+          "\"Two are stronger than one, and a third strand makes the cord stronger still. Keep Christ in the middle of it all.\"",
+          "\"No flood can drown real love. We’re praying God keeps yours steady in every season ahead.\"",
+          "\"Congratulations! May you go on choosing each other just as Christ has chosen you.\"",
+          "For a toast: \"Ruth promised, 'Where you go, I will go.' Let’s raise a glass to a whole life of going together.\"",
+          "For an anniversary: \"We’re still praying Colossians 3:14 for you—walk in love, the bond that ties everything together.\"",
         ],
       },
       {
         type: "p",
-        text: "When choosing readings, read the full chapter around each verse so you understand what it says, then pick passages that reflect what you want your marriage to be. Many pastors suggest one reading that celebrates love and one that describes its daily character. For practical wisdom beyond the wedding day, our article on [Christian marriage principles](/christian-living/christian-marriage-biblical-principles) covers communication, conflict, and faith at home.",
+        text: "Before settling on a reading, look at the whole chapter it comes from so you grasp its meaning, and then select passages that describe the marriage you hope to build. Pastors frequently recommend pairing a text that celebrates love with one that describes how love behaves day to day. For guidance that reaches past the honeymoon, see our article on [Christian marriage principles](/christian-living/christian-marriage-biblical-principles), which addresses communication, disagreements, and faith in the home.",
       },
       {
         type: "h2",
-        text: "A wedding prayer from Scripture",
+        text: "A Scripture-shaped wedding prayer",
       },
       {
         type: "p",
-        text: "Gracious God, you joined the first man and woman and called it good. Join this husband and wife as one, and let no one separate what you have put together. Clothe them with compassion, kindness, humility, and patience. Teach them to forgive as Christ forgave them, and to bear with one another in love. Build their house, guard their hearts, and make their love strong as death and steady through every flood. May their marriage point others to Christ's faithful love for his church. Amen.",
+        text: "Lord God, in the beginning you brought the first man and woman together and declared it good. Unite this husband and wife now, and let nothing pull apart what you have joined. Dress them in compassion, kindness, humility, and patience. Teach them to bear with each other in love and to forgive as freely as Christ has forgiven them. Build their home and keep watch over their hearts; make their love as strong as death and unshaken by any flood. Let their marriage display Christ’s faithful love for his people. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "good-morning-bible-verses",
-    title: "Good Morning Bible Verses to Start Your Day",
+    title: "Good Morning Bible Verses to Begin Each Day With God",
     description:
-      "Good morning Bible verses to start the day with God—Lamentations 3, Psalm 5, Psalm 143, Psalm 118:24—quoted from the WEB, with original text messages.",
+      "Good morning Bible verses for starting your day with God—Lamentations 3, Psalm 5, Psalm 143, Psalm 118:24—from the public-domain WEB, with sample texts.",
     keywords:
-      "good morning bible verses, morning scripture to start the day, bible verses for the morning, good morning blessings scripture, morning devotional verses",
+      "good morning bible verses, scripture to begin the day, morning bible verses for encouragement, good morning scripture messages, verses for morning quiet time",
     published: PUBLISHED,
     updated: PUBLISHED,
     updateNote:
-      "New guide: Scripture for the start of the day, morning prayer verses, and original good-morning messages, quoted from the public-domain World English Bible.",
+      "Newly added: Scripture for the first minutes of the day, psalms for morning prayer, and original good-morning texts, quoted from the public-domain World English Bible.",
     readMinutes: 8,
     faq: [
       {
-        q: "What is a good Bible verse to start the day?",
-        a: "Psalm 118:24 is the most popular: \"This is the day that Yahweh has made. We will rejoice and be glad in it!\" Lamentations 3:22–23, which says God's mercies \"are new every morning,\" and Psalm 143:8 are close favorites.",
+        q: "What Bible verse is good for starting the day?",
+        a: "The best-known choice is Psalm 118:24: \"This is the day that Yahweh has made. We will rejoice and be glad in it!\" Two other favorites are Lamentations 3:22–23, where God’s mercies \"are new every morning,\" and the prayer of Psalm 143:8.",
       },
       {
-        q: "Did Jesus pray in the morning?",
-        a: "Yes. Mark 1:35 says that \"early in the morning, while it was still dark, he rose up and went out, and departed into a deserted place, and prayed there.\" Many Christians follow his example with a few quiet minutes before the day's demands begin.",
+        q: "Did Jesus pray early in the morning?",
+        a: "He did. According to Mark 1:35, \"early in the morning, while it was still dark, he rose up and went out, and departed into a deserted place, and prayed there.\" Following that pattern, many believers set aside a few unhurried minutes before the day starts pulling at them.",
       },
       {
-        q: "Is it okay to send good morning Bible verses by text?",
-        a: "Yes, and a short verse with a personal sentence can encourage a friend more than an image alone. Keep it brief, choose a verse that fits their situation, and avoid using Scripture to lecture.",
+        q: "Is texting a good morning Bible verse a good idea?",
+        a: "Yes. A short verse plus one personal line usually encourages a friend more than a forwarded graphic. Keep it short, match the verse to what they are facing, and never use Scripture as a way to scold.",
       },
       {
-        q: "Can I share these verses freely?",
-        a: "Yes. All quotations here come from the World English Bible, which is public domain, so you may copy them into texts, social posts, printed cards, or church slides without permission.",
+        q: "Are these verses free to share?",
+        a: "Yes. Every quotation is from the World English Bible, which is in the public domain, so you may paste it into messages, social posts, printed cards, or worship slides without asking anyone.",
       },
     ],
     sources: [
@@ -381,15 +381,15 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "The first few minutes after waking tend to set the tone for everything that follows. For many people those minutes belong to a phone screen full of news, email, and worry. The Psalms suggest another way to begin: turning toward God before the day turns toward you. This guide gathers good morning Bible verses for your own quiet time and for encouraging friends and family, all quoted from the public-domain World English Bible (WEB). Pair them with our [morning prayer to start the day](/prayers/morning-prayer-to-start-the-day) for a simple daily routine.",
+        text: "How you spend the first minutes of the morning often colors the rest of the day. For a lot of us, those minutes go to headlines, inboxes, and a rising list of worries on a glowing screen. The Psalms point to a different start: face God before the day’s demands come looking for you. Gathered here are good morning Bible verses for personal devotions and for cheering on friends and family, every one quoted from the public-domain World English Bible (WEB). Combine them with our [morning prayer to start the day](/prayers/morning-prayer-to-start-the-day) and you have an easy daily rhythm.",
       },
       {
         type: "h2",
-        text: "Verses about God's mercy every morning",
+        text: "Verses on mercy that arrives each morning",
       },
       {
         type: "p",
-        text: "Scripture often links the morning with fresh mercy. Whatever went wrong yesterday, a new day arrives as a sign that God has not given up on us. These verses are ideal for reading before you get out of bed.",
+        text: "Again and again the Bible ties daybreak to new mercy. However badly yesterday went, the sunrise announces that God is still for us. Read one of these while you are still lying in bed.",
       },
       {
         type: "ul",
@@ -404,27 +404,27 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Lamentations 3:22–23 — mercy written in the ruins",
+        text: "Lamentations 3:22–23 — hope spoken among ruins",
       },
       {
         type: "p",
-        text: "These lines are often printed on coffee mugs, but they were written in grief. Lamentations mourns the destruction of Jerusalem, and chapter 3 begins with a man describing his own affliction in raw terms. Then, in the middle of the book, the writer remembers something that gives him hope: God's loving kindnesses mean we are not consumed, and his compassions are new every morning. That setting makes the verse stronger, not weaker. It is not a cheerful slogan for good days; it is a confession that God's faithfulness holds even when the night was terrible. The hymn \"Great Is Thy Faithfulness\" draws its title from verse 23.",
+        text: "You will find these words on mugs and wall art, yet their author wrote them through tears. Lamentations is a dirge over Jerusalem’s fall, and its third chapter opens with a man cataloging his suffering in brutal detail. Right at the book’s center, though, he calls something to mind that revives his hope: because of the Lord’s steadfast love we are not wiped out, and his compassion is renewed every morning. Knowing that background makes the verse more powerful. It is less a sunny motto for easy days than a testimony that God stays faithful after the worst night. The hymn \"Great Is Thy Faithfulness\" takes its name from verse 23.",
       },
       {
         type: "h3",
-        text: "Psalm 3:5 — waking up as a gift",
+        text: "Psalm 3:5 — every waking is a gift",
       },
       {
         type: "p",
-        text: "David wrote Psalm 3 while fleeing from his own son Absalom. Surrounded by enemies, he still slept, and he woke up. He credits both to God: \"Yahweh sustains me.\" Most of us take waking up for granted, but this verse turns the simple fact of opening your eyes into a reason for thanks. It is a good verse to say aloud before checking your phone.",
+        text: "Psalm 3 comes from the time David was running from his son Absalom. Enemies were all around him, yet he lay down, slept, and woke again—and he gives God the credit for all of it: \"Yahweh sustains me.\" We rarely think twice about waking up, but this verse makes the plain act of opening our eyes something to thank God for. Try speaking it aloud before you pick up your phone.",
       },
       {
         type: "h2",
-        text: "Morning prayer verses from the Psalms",
+        text: "Psalms written for morning prayer",
       },
       {
         type: "p",
-        text: "Several psalms were clearly written as morning prayers. They model what to bring to God at the start of the day: requests, trust, praise, and a desire to be guided. Reading one slowly is itself a way to pray.",
+        text: "A number of psalms were plainly composed for the start of the day. They show us what to carry to God at dawn—petitions, trust, praise, and a longing for direction. Simply reading one slowly becomes a prayer.",
       },
       {
         type: "ul",
@@ -439,19 +439,19 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Psalm 5:3 — praying and then watching",
+        text: "Psalm 5:3 — asking, then looking for the answer",
       },
       {
         type: "p",
-        text: "David describes two actions: laying his requests before God and then watching expectantly. The picture may come from a priest arranging an offering on the altar or a watchman scanning the horizon. Either way, morning prayer is not a box to check before moving on. It opens a day of quiet attention, looking for how God will answer. Try writing one request on a sticky note in the morning and noticing at night what happened. You can read the full psalm in [Psalm 5](/bible/psalms/5).",
+        text: "Two verbs shape David’s morning: he sets his requests before God, and then he keeps watch. The image might be borrowed from a priest laying out a sacrifice or from a sentry studying the horizon. In both cases, prayer at dawn is more than a task to tick off. It begins a day of alert expectation, watching for God’s reply. One practical idea: write a single request on a sticky note when you wake, and at bedtime look back at what God did with it. The whole psalm is in [Psalm 5](/bible/psalms/5).",
       },
       {
         type: "h2",
-        text: "Verses for strength and peace before a busy day",
+        text: "Verses for strength and calm before a full day",
       },
       {
         type: "p",
-        text: "Some mornings begin with dread: a hard meeting, a medical appointment, a difficult conversation, or simply exhaustion. These verses speak directly to the worries that crowd in before breakfast.",
+        text: "Certain mornings start with a knot in the stomach—a tense meeting, a doctor’s visit, a hard talk you cannot avoid, or plain weariness. These passages answer the anxieties that show up before the coffee does.",
       },
       {
         type: "ul",
@@ -466,75 +466,75 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jesus's own habit is worth noticing. Mark 1:35 records that after a long night of healing crowds, he rose while it was still dark and went to a solitary place to pray. If the Son of God needed unhurried time with the Father before a demanding day, so do we. For more passages on carrying burdens to God, see our guide to [Bible verses about strength](/bible/bible-verses-about-strength).",
+        text: "Look at how Jesus himself began a day. Mark 1:35 tells us that after an evening spent healing crowds, he got up before sunrise and slipped away to a quiet place to pray. If the Son of God sought unhurried time with his Father ahead of a busy day, we certainly need it too. Our guide to [Bible verses about strength](/bible/bible-verses-about-strength) offers more passages for handing heavy loads to God.",
       },
       {
         type: "h2",
-        text: "How to use good morning verses",
+        text: "Ways to use good morning verses",
       },
       {
         type: "ul",
         items: [
-          "Keep one verse on your nightstand and read it before you reach for your phone.",
-          "Pray Psalm 143:8 in your own words while the coffee brews, asking God to show you the way for this specific day.",
-          "Choose one verse a week and repeat it each morning until you can say it from memory.",
-          "Read the whole chapter around your verse on weekends, when there is more time.",
-          "Send one friend a verse with a short personal note instead of forwarding a generic image.",
+          "Leave a single verse beside your bed and read it before you touch your phone.",
+          "While the coffee is brewing, turn Psalm 143:8 into your own prayer and ask God for direction in today’s particular situations.",
+          "Pick one verse for the week and repeat it every morning until it is memorized.",
+          "On a slower weekend morning, read the full chapter your verse comes from.",
+          "Rather than forwarding a generic picture, text one friend a verse along with a personal sentence.",
         ],
       },
       {
         type: "p",
-        text: "If you like sending a good morning text, here are a few original lines you can pair with a verse. Because WEB quotations are public domain, you can share them freely anywhere.",
+        text: "If sending a morning text is your habit, here are some original lines to combine with a verse. WEB quotations are public domain, so you can share them anywhere you like.",
       },
       {
         type: "ul",
         items: [
-          "\"Good morning! His mercies are new today, and so is your chance to start fresh. Lamentations 3:23.\"",
-          "\"Praying for you before your big day. God goes before you, so you won't walk in alone.\"",
-          "\"Rise and shine—this is a day the Lord made, and he made it with you in mind.\"",
-          "\"Thinking of you this morning. Whatever last night held, joy can still come with the sunrise.\"",
-          "\"Coffee, a deep breath, and Psalm 5:3. Bring him your requests and watch for his answer.\"",
+          "\"Morning! God’s mercies are brand new today, and so is your fresh start. Lamentations 3:23.\"",
+          "\"Praying for you ahead of today. God is already there, so you won’t be walking in by yourself.\"",
+          "\"Up and at it—the Lord made this day, and he had you in mind when he did.\"",
+          "\"You were on my mind this morning. Whatever the night brought, joy can still arrive with the sunrise.\"",
+          "\"A cup of coffee, a slow breath, and Psalm 5:3. Tell him what you need and keep an eye out for his answer.\"",
         ],
       },
       {
         type: "h2",
-        text: "A morning prayer from Scripture",
+        text: "A Scripture-shaped morning prayer",
       },
       {
         type: "p",
-        text: "Lord, I laid down and slept, and I woke because you sustain me. Thank you for mercies that are new this morning and for faithfulness that did not fail through the night. Let me hear your steadfast love today and show me the way I should walk. Be my strength this morning and my peace when trouble comes. Let the words of my mouth and the thoughts of my heart please you, and help me do my work for you rather than for applause. Through Jesus Christ, Amen.",
+        text: "Lord, I lay down and slept, and I have woken because you hold me up. Thank you that your mercies are fresh this morning and that your faithfulness never slipped while I slept. Let me hear of your unfailing love today, and show me the road to take. Be my strength now and my peace when trouble arrives. May my words and my thoughts be pleasing to you, and help me work for you instead of for anyone’s praise. Through Jesus Christ, Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "bible-verses-for-graduation",
-    title: "Bible Verses for Graduation and New Beginnings",
+    title: "Bible Verses for Graduation, Graduates, and Fresh Starts",
     description:
-      "Bible verses for graduation cards and speeches—Jeremiah 29:11, Proverbs 3:5–6, Joshua 1:9—quoted from the public-domain WEB, with original card ideas.",
+      "Bible verses for graduation cards and speeches—Jeremiah 29:11, Proverbs 3:5–6, Joshua 1:9—quoted from the public-domain WEB, with new card wording.",
     keywords:
-      "bible verses for graduation, graduation bible verses, scripture for graduates, bible verses for graduation cards, verses for high school graduates",
+      "bible verses for graduation, scripture for graduation cards, bible verses for college graduates, graduation blessing scripture, encouraging verses for graduates",
     published: PUBLISHED,
     updated: PUBLISHED,
     updateNote:
-      "New guide: Scripture for graduates on guidance, courage, and new beginnings, with original card wording, quoted from the public-domain World English Bible.",
+      "Newly added: Scripture on guidance, courage, and new beginnings for graduates, with original card lines, quoted from the public-domain World English Bible.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is the best Bible verse for a graduation card?",
-        a: "Jeremiah 29:11, Proverbs 3:5–6, and Joshua 1:9 are the most common. Proverbs 16:9 (\"A man's heart plans his course, but Yahweh directs his steps\") is a strong choice for a graduate who is still unsure what comes next.",
+        q: "Which Bible verse is best for a graduation card?",
+        a: "The usual favorites are Jeremiah 29:11, Proverbs 3:5–6, and Joshua 1:9. For a graduate who has no clear plan yet, Proverbs 16:9 (\"A man's heart plans his course, but Yahweh directs his steps\") is an especially good fit.",
       },
       {
-        q: "Is Jeremiah 29:11 a promise for individual graduates?",
-        a: "It was first spoken to Jewish exiles in Babylon who would wait seventy years, so it is not a guarantee of quick success. Christians rightly take comfort that the same God has good purposes for his people, but the verse is about God's faithfulness through long seasons, not a smooth career path.",
+        q: "Does Jeremiah 29:11 promise success to each graduate?",
+        a: "Its first hearers were Judean exiles in Babylon facing a seventy-year wait, so it does not guarantee fast results. Believers may rightly draw comfort that the same God intends good for his people, but the verse speaks of his faithfulness across long, slow seasons rather than of an easy career.",
       },
       {
-        q: "What Bible verse is good for a high school graduate?",
-        a: "1 Timothy 4:12 (\"Let no man despise your youth\") and Ecclesiastes 12:1 (\"Remember also your Creator in the days of your youth\") speak directly to young people, while Psalm 32:8 promises God's guidance for the road ahead.",
+        q: "What verse suits a high school graduate?",
+        a: "Two verses speak straight to the young: 1 Timothy 4:12 (\"Let no man despise your youth\") and Ecclesiastes 12:1 (\"Remember also your Creator in the days of your youth\"). Psalm 32:8 adds God’s promise to guide them on the road ahead.",
       },
       {
-        q: "Can I print these verses on graduation cards or banners?",
-        a: "Yes. The World English Bible is in the public domain, so its text may be printed on cards, banners, cap decorations, or programs without permission.",
+        q: "Can these verses be printed on cards or banners?",
+        a: "Yes. The World English Bible is a public-domain translation, so you may put its wording on cards, banners, decorated caps, or ceremony programs with no permission required.",
       },
     ],
     sources: [
@@ -547,15 +547,15 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Graduation is a strange mix of celebration and uncertainty. The diploma marks years of hard work, yet the question everyone asks next—\"So what are you doing now?\"—can feel heavy. Scripture does not hand graduates a five-year plan, but it offers something sturdier: a God who guides, goes ahead, and finishes what he starts. This guide collects Bible verses for graduation grouped by theme, all quoted from the public-domain World English Bible (WEB), with short explanations and original wording for cards and speeches.",
+        text: "Graduation day brings joy and uncertainty in the same breath. The diploma honors years of effort, but the inevitable follow-up—\"So what’s next?\"—can land like a weight. The Bible will not give a graduate a detailed five-year plan, yet it gives something far more solid: a God who leads, walks ahead, and completes what he begins. In this guide you will find Bible verses for graduation organized by theme, each quoted from the public-domain World English Bible (WEB), with brief commentary and original lines for cards and speeches.",
       },
       {
         type: "h2",
-        text: "Verses about guidance and the road ahead",
+        text: "Verses on guidance for the road ahead",
       },
       {
         type: "p",
-        text: "Most graduates want to know where they are going. These passages do not promise a map, but they promise a guide. They work equally well for high school seniors, college graduates, and adults finishing a degree later in life.",
+        text: "Nearly every graduate wonders where life is headed. These verses never promise a detailed itinerary, but they do promise a Guide. They fit a high school senior, a new college graduate, or an adult finishing a degree after years in the workforce.",
       },
       {
         type: "ul",
@@ -571,27 +571,27 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Proverbs 3:5–6 — trusting more than planning",
+        text: "Proverbs 3:5–6 — trust above the plan",
       },
       {
         type: "p",
-        text: "Proverbs is written as a father's counsel to a son on the edge of adulthood, which makes it a natural book for graduates. Verses 5 and 6 do not tell young people to stop thinking; the rest of Proverbs praises careful planning. They warn against leaning on our own understanding as if it were the final word. Acknowledging God \"in all your ways\" means bringing every choice—school, job, city, relationships—to him. The promise of straight paths speaks of a road made passable, not one free of hills. For a deeper look, read our study of [Proverbs 3:5–6](/bible/proverbs-3-5-6-meaning).",
+        text: "Because Proverbs is framed as a father advising his son on the threshold of adulthood, it suits graduates naturally. Verses 5 and 6 are not anti-planning—elsewhere the book commends forethought. What they caution against is treating our own reasoning as the last word. To acknowledge God \"in all your ways\" is to bring every decision before him: which school, which job, which city, which relationships. And straight paths mean a road God makes travelable, not one without any climbs. Our study of [Proverbs 3:5–6](/bible/proverbs-3-5-6-meaning) goes further.",
       },
       {
         type: "h3",
-        text: "Jeremiah 29:11 — hope for a long season",
+        text: "Jeremiah 29:11 — hope that outlasts a long wait",
       },
       {
         type: "p",
-        text: "This is probably the most-printed graduation verse, and it deserves to be read in context. Jeremiah wrote it in a letter to exiles in Babylon, telling them to build houses, plant gardens, and seek the welfare of the city where they lived, because their return was seventy years away. God's good plans were real, but they unfolded slowly and in an unexpected place. For a graduate starting an entry-level job far from home, that context is encouraging: faithfulness in an ordinary place is part of God's plan, not a detour from it. See our full guide to [Jeremiah 29:11](/bible/jeremiah-29-11-meaning).",
+        text: "Few verses appear on more graduation cards, and it is worth reading where it comes from. Jeremiah sent it in a letter to captives in Babylon, urging them to build homes, plant gardens, and pursue the good of their foreign city, since going home lay seventy years off. God’s good intentions were genuine, but they worked out gradually and in a place no one would have chosen. That is good news for a graduate beginning an entry-level job in an unfamiliar town: being faithful somewhere ordinary is part of God’s plan, not a detour around it. Read more in our guide to [Jeremiah 29:11](/bible/jeremiah-29-11-meaning).",
       },
       {
         type: "h2",
-        text: "Verses about courage and new beginnings",
+        text: "Verses on courage and fresh starts",
       },
       {
         type: "p",
-        text: "Leaving school means leaving familiar routines and friends. These verses speak to the fear that comes with stepping into the unknown, and to the hope that God makes new things possible.",
+        text: "Finishing school means saying goodbye to familiar schedules and classmates. The passages below address the anxiety of stepping into what is unknown and the hope that God can open new paths.",
       },
       {
         type: "ul",
@@ -606,11 +606,11 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Joshua 1:9 — courage grounded in presence",
+        text: "Joshua 1:9 — courage that rests on company",
       },
       {
         type: "p",
-        text: "Joshua was stepping into Moses's role, about to lead a nation into unfamiliar territory. God's command to be strong and courageous is repeated three times in the chapter, and each time the reason is the same: God will be with him. Courage here is not self-confidence; it is confidence in a companion. That is exactly what graduates need to hear. They do not have to feel ready. They need to know who is going with them. The full chapter is in [Joshua 1](/bible/joshua/1).",
+        text: "Joshua was taking over from Moses and preparing to lead Israel into a land none of them knew. Three times in this chapter God tells him to be strong and courageous, and every time the ground for it is identical: the Lord will be with him. The courage in view is not self-assurance but confidence in the One walking alongside. Graduates need exactly that message. Feeling prepared is not the requirement; knowing who goes with them is. Read the whole chapter in [Joshua 1](/bible/joshua/1).",
       },
       {
         type: "h2",
@@ -618,7 +618,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "High school graduates in particular may hear that real life starts later. Scripture disagrees. These verses call young people to live faithfully now, to use their gifts, and to remember that their work matters to God.",
+        text: "Teens finishing high school are often told that real life begins someday later. The Bible says otherwise. These passages urge young believers to live faithfully today, to put their gifts to use, and to know that their work counts before God.",
       },
       {
         type: "ul",
@@ -634,34 +634,34 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Reformers stressed that every honest calling—teacher, plumber, nurse, programmer, parent—can be done for God's glory. Luther taught that ordinary daily work done in faith, like a household servant's chores, is no less pleasing to God than a monk's prayers. Ephesians 2:10 and Colossians 3:23 give graduates that same freedom. Whatever they do next, it is not too small for God to use. For more encouragement on hard days ahead, our collection of [Bible verses for encouragement](/bible/bible-verses-for-encouragement) is a helpful companion.",
+        text: "One of the Reformation’s great recoveries was that any honest vocation—nurse, electrician, teacher, coder, parent—can bring glory to God. Luther argued that a household servant doing everyday chores in faith pleases God every bit as much as a monk at prayer. Ephesians 2:10 and Colossians 3:23 hand graduates that same liberty: no next step is too humble for God to use. When hard days come, our collection of [Bible verses for encouragement](/bible/bible-verses-for-encouragement) makes a good companion.",
       },
       {
         type: "h2",
-        text: "Graduation card and speech ideas",
+        text: "Ideas for graduation cards and speeches",
       },
       {
         type: "p",
-        text: "A verse is most meaningful when it comes with a sentence showing you know the graduate. Here are original lines to adapt. Since WEB quotations are public domain, you can print them on cards, cap decorations, or banners freely.",
+        text: "A verse means most when it is paired with a line that shows you really know the graduate. Adapt the original lines below as you wish. WEB text is public domain, so you can freely print it on cards, decorated caps, or banners.",
       },
       {
         type: "ul",
         items: [
-          "\"You worked hard for this, and God was with you every late night. He'll be with you in what comes next too. Joshua 1:9.\"",
-          "\"You don't need every answer today. Plan your course, and trust him to direct your steps.\"",
-          "\"So proud of the person you've become. The God who began this good work in you will finish it.\"",
-          "\"Wherever you go next, may your light shine and point people to your Father in heaven.\"",
-          "For a speech opening: \"Proverbs was written for people standing exactly where we stand—at the edge of adulthood, with a lot of choices and a little wisdom.\"",
-          "For a parent's note: \"We prayed for you before you could walk. We'll keep praying as you walk out the door.\"",
+          "\"You earned this, and God was beside you through every all-nighter. He’ll be beside you in whatever comes next. Joshua 1:9.\"",
+          "\"Nobody expects you to have it all figured out today. Make your plans, and trust the Lord to guide each step.\"",
+          "\"We’re so proud of who you’ve grown into. The God who started this good work in you will see it through.\"",
+          "\"Wherever you land next, may your light shine and lead others to your Father in heaven.\"",
+          "To open a speech: \"Proverbs was written for people right where we are now—on the edge of adulthood, with plenty of decisions and not much wisdom yet.\"",
+          "From a parent: \"We prayed for you before you took your first step. We’ll keep praying as you step out the front door.\"",
         ],
       },
       {
         type: "h2",
-        text: "A prayer for graduates from Scripture",
+        text: "A Scripture-shaped prayer for graduates",
       },
       {
         type: "p",
-        text: "Father, thank you for carrying this graduate through every exam, assignment, and doubt. As they step into what comes next, help them trust you with all their heart and not lean on their own understanding. Direct their steps, light their path with your Word, and give wisdom generously when they ask. Make them strong and courageous, knowing you go before them. Let their work be done heartily for you and their light shine for your glory. Complete the good work you began in them, through Jesus Christ our Lord. Amen.",
+        text: "Father, thank you for bringing this graduate through every test, project, and moment of doubt. As they move into the next chapter, teach them to trust you wholeheartedly and not rely on their own understanding. Guide their steps, light their way with your Word, and pour out wisdom whenever they ask. Make them strong and brave, confident that you walk ahead of them. May they work wholeheartedly for you and let their light shine to your glory. Finish the good work you started in them, through Jesus Christ our Lord. Amen.",
       },
     ],
   },

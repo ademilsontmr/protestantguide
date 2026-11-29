@@ -15,31 +15,31 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "what-is-the-trinity",
-    title: "What Is the Trinity? One God in Three Persons",
+    title: "What Is the Trinity? One God, Three Persons Explained",
     description:
-      "What is the Trinity? A clear Protestant guide to one God in three persons: the biblical basis, the Nicene Creed, modalism and Arianism, and why analogies fall short.",
+      "What is the Trinity? A Protestant explanation of one God in three persons, its roots in Scripture and the Nicene Creed, errors like Arianism, and weak analogies.",
     keywords:
-      "what is the trinity, trinity explained, one god in three persons, is the trinity in the bible, father son and holy spirit",
+      "what is the trinity, doctrine of the trinity explained, one god three persons meaning, trinity in scripture, nicene creed and the trinity",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide explaining the doctrine of the Trinity from Scripture and the creeds.",
+    updateNote: "New article on the doctrine of the Trinity as taught in Scripture and the historic creeds.",
     readMinutes: 10,
     faq: [
       {
-        q: "Is the word \"Trinity\" in the Bible?",
-        a: "No. The word was first used in Latin by Tertullian around the early third century. But the teaching it names is drawn from Scripture: there is one God, and the Father, the Son, and the Holy Spirit are each fully God and yet distinct from one another.",
+        q: "Does the word “Trinity” appear in the Bible?",
+        a: "It does not. Tertullian coined the Latin term early in the third century. What the word summarizes, however, comes straight from the biblical text: God is one, and yet the Father, the Son, and the Holy Spirit are each completely God while remaining distinct persons.",
       },
       {
-        q: "Do Christians worship three gods?",
-        a: "No. Christians are monotheists. The Bible insists there is only one God (Deuteronomy 6:4). The Trinity does not add gods; it describes the one God as he has revealed himself: one being, three persons.",
+        q: "Do Christians believe in three gods?",
+        a: "They do not. Christianity is a monotheistic faith, and Scripture is emphatic that God is one (Deuteronomy 6:4). The doctrine of the Trinity does not multiply deities; it describes how the single God has made himself known, as one being in three persons.",
       },
       {
-        q: "Is the Trinity a contradiction?",
-        a: "A contradiction would be saying God is one and three in the same sense. The doctrine says God is one in essence or being and three in persons. That is a mystery beyond full human understanding, but it is not a logical contradiction.",
+        q: "Isn’t the Trinity a contradiction?",
+        a: "It would be one only if Christians said God is one and three in exactly the same respect. The claim is that God is one in essence and three in persons. Human minds cannot fully grasp that, which makes it a mystery, but a mystery is not the same thing as a logical impossibility.",
       },
       {
-        q: "Which churches deny the Trinity?",
-        a: "Groups such as Jehovah's Witnesses, The Church of Jesus Christ of Latter-day Saints, Christadelphians, and Oneness Pentecostals reject the historic doctrine. Lutheran, Reformed, Anglican, Methodist, Baptist, and most Pentecostal churches affirm it as essential Christian teaching.",
+        q: "Which groups reject the Trinity?",
+        a: "Jehovah’s Witnesses, The Church of Jesus Christ of Latter-day Saints, Christadelphians, and Oneness Pentecostals all set aside the historic teaching. By contrast, Lutheran, Reformed, Anglican, Methodist, Baptist, and most Pentecostal bodies treat it as a non-negotiable part of the Christian faith.",
       },
     ],
     sources: [
@@ -60,57 +60,57 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Every Sunday, millions of Protestants are baptized, blessed, and dismissed \"in the name of the Father and of the Son and of the Holy Spirit.\" Yet when someone asks, \"What is the Trinity?\" many believers struggle to answer. Some reach for an illustration about water or an egg; others say it is simply a mystery and leave it there. The doctrine is indeed beyond our full comprehension, but it is not vague. Christians across the centuries have stated it with care, because it describes who God actually is. This guide explains the teaching in plain words, shows where it comes from in Scripture, and points out the mistakes the church learned to avoid.",
+        text: "Week after week, Protestant congregations baptize new believers, pronounce benedictions, and send worshipers home in the threefold name of Father, Son, and Holy Spirit. Ask those same worshipers to explain the Trinity, though, and many will hesitate. A few will mention ice and steam or the parts of an egg; others will shrug and call it a mystery. It is a mystery in the sense that no creature can take it all in, yet the doctrine itself is precise. Generations of Christians have worded it carefully because it tells us who God really is. Below you will find the teaching set out simply, traced to its biblical roots, and guarded against the errors the early church identified and refused.",
       },
       {
         type: "h2",
-        text: "The Trinity in one sentence",
+        text: "A one-sentence summary of the Trinity",
       },
       {
         type: "p",
-        text: "There is one God, eternally existing as three distinct persons, the Father, the Son, and the Holy Spirit, each of whom is fully and equally God. Three claims are packed into that sentence, and the doctrine needs all three at once: God is one; the Father, Son, and Spirit are each truly God; and the three are genuinely distinct from each other, not three names for the same person. Remove any one of these and you end up with something other than the Christian faith.",
+        text: "The one true God exists eternally as three distinct persons, Father, Son, and Holy Spirit, and each of them is God in the full and equal sense. That statement holds three truths together, and the doctrine collapses if any of them is dropped. First, God is one. Second, the Father, the Son, and the Spirit are each genuinely divine. Third, they are really distinct from one another rather than three labels for a single individual. Lose one of these and what remains is no longer the faith the church has confessed.",
       },
       {
         type: "p",
-        text: "Theologians use two words to keep this straight. God is one in \"essence\" or \"being\" (what God is), and three in \"persons\" (who God is). The Father is not the Son, the Son is not the Spirit, and the Spirit is not the Father, yet they share one undivided divine life. They are not three parts of God, each holding a third of the divine nature. Each person is wholly God.",
+        text: "To keep these truths in balance, theologians distinguish between what God is and who God is. In essence or being, God is one; in persons, God is three. The Son is not the Father, the Spirit is not the Son, and the Father is not the Spirit, and yet all three possess a single, undivided divine life. Nor should we imagine God split into thirds, with each person holding a fraction of deity. The whole of God is present in each person.",
       },
       {
         type: "h2",
-        text: "Where the Bible teaches it",
+        text: "The biblical basis for the Trinity",
       },
       {
         type: "p",
-        text: "The Trinity is not stated in a single verse, but it rises out of the whole biblical story. The Old Testament lays the foundation with an uncompromising confession of one God: \"Hear, Israel: Yahweh is our God. Yahweh is one\" (Deuteronomy 6:4). Through Isaiah, God declares, \"I am Yahweh, and there is no one else. Besides me, there is no God\" (Isaiah 45:5). The New Testament never retreats from this. The apostles were devout Jewish monotheists.",
+        text: "No lone verse spells out the full doctrine; instead it emerges from the sweep of Scripture as a whole. The Old Testament sets down an unbending confession that God is one: “Hear, Israel: Yahweh is our God. Yahweh is one” (Deuteronomy 6:4). Isaiah records the same insistence: “I am Yahweh, and there is no one else. Besides me, there is no God” (Isaiah 45:5). Far from softening this conviction, the New Testament writers held it as faithful Jews committed to one God alone.",
       },
       {
         type: "p",
-        text: "Yet the same apostles worshiped Jesus and spoke of the Spirit as God. John begins his Gospel, \"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1), language that both distinguishes the Word from God the Father and identifies him as God. When Ananias lied about his gift, Peter told him he had lied \"to the Holy Spirit\" and in the next breath, \"You haven't lied to men, but to God\" (Acts 5:3–4). Paul could write that \"to us there is one God, the Father... and one Lord, Jesus Christ, through whom are all things\" (1 Corinthians 8:6), placing Jesus inside Israel's confession of the one Lord.",
+        text: "Those same writers nevertheless worshiped Jesus and treated the Spirit as divine. John opens his Gospel with the words “In the beginning was the Word, and the Word was with God, and the Word was God” (John 1:1), at once distinguishing the Word from the Father and calling him God. In Acts, Peter accuses Ananias of lying “to the Holy Spirit” and then says the lie was “to God” (Acts 5:3–4). And Paul, reshaping the Shema itself, speaks of “one God, the Father” alongside “one Lord, Jesus Christ” (1 Corinthians 8:6), so that Jesus is named within the confession of the one Lord.",
       },
       {
         type: "ul",
         items: [
-          "At Jesus's baptism all three persons appear together: the Son comes up from the water, the Spirit descends \"as a dove,\" and the Father's voice says, \"This is my beloved Son, with whom I am well pleased\" (Matthew 3:16–17).",
-          "The Great Commission names one name shared by three: \"baptizing them in the name of the Father and of the Son and of the Holy Spirit\" (Matthew 28:19).",
-          "Paul closes a letter with a three-part blessing: \"The grace of the Lord Jesus Christ, God's love, and the fellowship of the Holy Spirit be with you all\" (2 Corinthians 13:14).",
-          "Peter describes salvation as the work of the Father's foreknowledge, the Spirit's sanctifying, and obedience to Jesus Christ (1 Peter 1:2).",
-          "Jesus speaks of the Spirit as \"another Counselor\" whom the Father will send (John 14:16), showing that the Spirit is a distinct person, not merely a force.",
+          "The baptism of Jesus shows Father, Son, and Spirit at the same moment: the Son rises from the Jordan, the Spirit comes down “as a dove,” and the Father announces, “This is my beloved Son, with whom I am well pleased” (Matthew 3:16–17).",
+          "In the Great Commission, three persons share a single name: “baptizing them in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19).",
+          "Paul ends his second letter to Corinth with a three-part blessing that joins the grace of Jesus Christ, the love of God, and “the fellowship of the Holy Spirit” (2 Corinthians 13:14).",
+          "Peter traces salvation to the Father’s foreknowledge, the sanctifying work of the Spirit, and obedience to Jesus Christ (1 Peter 1:2).",
+          "Jesus calls the Spirit “another Counselor” sent by the Father (John 14:16), language that marks the Spirit as a distinct person and not an impersonal energy.",
         ],
       },
       {
         type: "h2",
-        text: "How the church put it into words",
+        text: "How the creeds defined the doctrine",
       },
       {
         type: "p",
-        text: "Early Christians prayed and baptized in a Trinitarian way long before they wrote formal definitions. Definitions came when teachers proposed ideas that threatened the gospel. The Council of Nicaea in AD 325 confessed that the Son is \"of one being with the Father,\" using the Greek word homoousios. The Council of Constantinople in 381 expanded the creed to confess the Holy Spirit as \"the Lord, the giver of life,\" who \"with the Father and the Son is worshiped and glorified.\" This Nicene-Constantinopolitan Creed is the most widely shared statement of faith in Christianity, recited by Orthodox, Roman Catholic, and many Protestant congregations alike.",
+        text: "Christians were baptizing and praying in the threefold name well before anyone drafted formal definitions. Those definitions arrived only when teachers began spreading ideas that endangered the gospel. In AD 325 the Council of Nicaea declared the Son to be “of one being with the Father,” the Greek term being homoousios. In 381 the Council of Constantinople enlarged the creed to name the Holy Spirit “the Lord, the giver of life,” who is “worshiped and glorified” together with the Father and the Son. The resulting Nicene-Constantinopolitan Creed remains the most broadly shared confession in Christendom, spoken in Orthodox, Roman Catholic, and numerous Protestant churches.",
       },
       {
         type: "p",
-        text: "The Reformers did not reopen these questions. Luther's Augsburg Confession (1530) begins its first article by affirming the Nicene teaching on God. The Westminster Confession of Faith (1646) states that \"in the unity of the Godhead there be three persons, of one substance, power, and eternity.\" Baptist confessions, Anglican Articles, and Methodist Articles of Religion all say the same. You can read how this fits with other shared convictions in our overview of [core Protestant doctrines](/protestantism/core-protestant-doctrines).",
+        text: "The Reformation left this settlement intact. The opening article of Luther’s Augsburg Confession (1530) affirms the Nicene doctrine of God. The Westminster Confession of Faith (1646) teaches that “in the unity of the Godhead there be three persons, of one substance, power, and eternity.” Anglican Articles, Methodist Articles of Religion, and Baptist confessions speak in the same voice. For how the Trinity sits alongside other shared beliefs, see our summary of [core Protestant doctrines](/protestantism/core-protestant-doctrines).",
       },
       {
         type: "h2",
-        text: "Three errors the church rejected",
+        text: "Three errors the early church refused",
       },
       {
         type: "h3",
@@ -118,7 +118,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Modalism, associated with the third-century teacher Sabellius, says God is one person who appears in three different modes or roles: as Father in creation, as Son in redemption, and as Spirit in the church. It sounds simple, but it cannot explain why the Son prays to the Father, why the Father speaks from heaven while the Son stands in the Jordan, or why Jesus promises to send another Counselor. A version of this view survives today in Oneness Pentecostal churches.",
+        text: "Linked with Sabellius in the third century, modalism teaches that God is a single person who shows up in three successive roles: Father when creating, Son when redeeming, and Spirit when indwelling the church. Its simplicity is appealing, yet it has no good answer for a Son who prays to his Father, a Father whose voice sounds from heaven while the Son stands in the river, or a Jesus who promises to send another Counselor. Oneness Pentecostalism carries a form of this view today.",
       },
       {
         type: "h3",
@@ -126,7 +126,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Tritheism overcorrects in the other direction, treating the Father, Son, and Spirit as three separate gods who cooperate closely. This keeps the distinctions but loses the oneness that Scripture insists upon. Christians do not picture a committee of deities; they worship one God.",
+        text: "Tritheism swings too far the other way, picturing Father, Son, and Spirit as three separate deities who work in close partnership. The distinctions survive, but the unity Scripture demands disappears. Christian worship is not directed toward a divine committee; it is offered to the one God.",
       },
       {
         type: "h3",
@@ -134,75 +134,75 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Arianism, named after the Alexandrian priest Arius, holds that the Son is the first and highest creature, exalted but not eternal. Its slogan was that there was a time when the Son did not exist. Nicaea rejected this because a created Son could neither reveal God fully nor save us. Similar ideas appear in modern groups that call Jesus a god but not God. For a fuller treatment of Christ's deity, see [Is Jesus God?](/bible-study/is-jesus-god).",
+        text: "Arius, a priest in Alexandria, taught that the Son was the first and greatest of God’s creatures, honored above all others but not eternal. His followers summed it up by saying there was once a time when the Son was not. Nicaea condemned the idea, since a Son who was merely created could not fully show us God or rescue us. Modern movements that describe Jesus as a god, yet not as God, echo the same claim. Our article [Is Jesus God?](/bible-study/is-jesus-god) examines the deity of Christ in more depth.",
       },
       {
         type: "h2",
-        text: "Analogies and their limits",
+        text: "Why analogies for the Trinity fall short",
       },
       {
         type: "p",
-        text: "Teachers often reach for comparisons. Water can be ice, liquid, or steam. An egg has a shell, white, and yolk. A man can be a father, a son, and a husband. Each picture captures something, but each also slips into one of the errors above. Water changing states is modalism, because the same thing takes turns being different forms. The egg suggests God has three parts, none of which is fully God. The man with three roles is again one person wearing different hats.",
+        text: "Illustrations are a teacher’s natural tool. People point to water appearing as ice, liquid, and vapor, to an egg’s shell, white, and yolk, or to one man who is at once a son, a husband, and a father. Every one of these captures a sliver of truth, and every one also drifts into an error just described. Water shifting from state to state is modalism, since one substance takes turns in different forms. The egg implies that God has three components, none of them fully God. The man with several roles is still a single person changing hats.",
       },
       {
         type: "p",
-        text: "That does not mean analogies are useless; they can help a child grasp that \"three\" and \"one\" can both be true in different senses. But mature faith learns to say where the picture breaks. In the end, the best guide is not an object from nature but the way the Bible itself speaks: the Father sends, the Son is sent and obeys, the Spirit is poured out and testifies, and all three are worshiped as the one Lord.",
+        text: "Analogies are not worthless; they can show a child that something may be three in one way and one in another. Growing believers, though, should learn where each image breaks down. Ultimately the surest guide is not something from nature but Scripture’s own pattern of speech, in which the Father sends, the Son is sent and obeys, the Spirit is poured out and bears witness, and all three receive worship as the one Lord.",
       },
       {
         type: "h2",
-        text: "Why the Trinity matters",
+        text: "Why the doctrine of the Trinity matters",
       },
       {
         type: "ul",
         items: [
-          "It shows that God is love in himself. Before creation, the Father loved the Son in the Spirit, so God did not need the world in order to love.",
-          "It makes the gospel possible. The Father sends the Son to save, the Son offers himself, and the Spirit applies that salvation to our hearts. Read [What Is the Gospel?](/protestantism/what-is-the-gospel) for how these fit together.",
-          "It shapes prayer. Christians pray to the Father, through the Son, in the power of the Spirit (Romans 8:26).",
-          "It guards the identity of Jesus. Without the Trinity, either Jesus is not God or the Father and Son collapse into one person.",
+          "It reveals that love belongs to God’s very nature. Long before the world existed, the Father loved the Son in the Spirit, so God never needed creation in order to love.",
+          "It is the shape of the gospel. The Father sends the Son, the Son gives himself for sinners, and the Spirit brings that rescue home to the heart. See [What Is the Gospel?](/protestantism/what-is-the-gospel) for how the pieces connect.",
+          "It forms Christian prayer, which rises to the Father, through the Son, by the help of the Spirit (Romans 8:26).",
+          "It protects who Jesus is. Take away the Trinity and either Jesus stops being God or the Father and the Son merge into one person.",
         ],
       },
       {
         type: "p",
-        text: "Genesis 1:26 already hints at a richness within God when he says, \"Let's make man in our image.\" Christians have long seen in such texts a foreshadowing of what the New Testament makes plain. The Trinity is not an abstract puzzle added to Christianity. It is the shape of the God who meets us in Jesus.",
+        text: "Even in Genesis 1:26 God speaks in a way that suggests fullness within himself: “Let's make man in our image.” Christian readers have long taken such passages as early glimpses of what the New Testament later brings into the open. The Trinity, then, is no abstract riddle bolted onto the faith. It is simply who God is as he comes to us in Jesus Christ.",
       },
       {
         type: "h2",
-        text: "A prayer to the triune God",
+        text: "Praying to the triune God",
       },
       {
         type: "p",
-        text: "Holy Father, thank you for loving me before I knew you. Lord Jesus, eternal Son, thank you for becoming one of us and giving yourself for me. Holy Spirit, thank you for living in me and teaching me to call God my Father. One God, blessed forever, I worship you with my whole heart. Amen.",
+        text: "Father in heaven, you loved me long before I ever turned to you, and I thank you. Lord Jesus, eternal Son, you took on our humanity and gave your life for mine, and I thank you. Holy Spirit, you dwell within me and teach me to cry out to God as my Father, and I thank you. One God, blessed forever, receive the worship of my whole heart. Amen.",
       },
     ],
   },
   {
     pillar: "protestantism",
     slug: "who-is-the-holy-spirit",
-    title: "Who Is the Holy Spirit? Person, Deity, and Work",
+    title: "Who Is the Holy Spirit? His Person, Deity, and Work",
     description:
-      "Who is the Holy Spirit? A Protestant guide to the Spirit's personhood and deity, his work in salvation, Scripture, and the church, and the debate over the gifts.",
+      "Who is the Holy Spirit? A Protestant look at the Spirit as a divine person, his role in salvation, Scripture, and the church, and the debate over spiritual gifts.",
     keywords:
-      "who is the holy spirit, what does the holy spirit do, is the holy spirit a person, holy spirit gifts, cessationism vs continuationism",
+      "who is the holy spirit, role of the holy spirit, holy spirit as a person, spiritual gifts debate, cessationist and continuationist views",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide on the person and work of the Holy Spirit across Protestant traditions.",
+    updateNote: "New article on the Holy Spirit’s person and work as understood across Protestant churches.",
     readMinutes: 11,
     faq: [
       {
-        q: "Is the Holy Spirit a force or a person?",
-        a: "Scripture presents the Spirit as a person: he teaches, speaks, testifies, intercedes, can be lied to, and can be grieved (John 14:26; Acts 13:2; Ephesians 4:30). An impersonal force cannot be grieved. Historic Christianity confesses the Spirit as the third person of the Trinity.",
+        q: "Is the Holy Spirit a person or an impersonal force?",
+        a: "The Bible portrays the Spirit as personal. He teaches and speaks, bears witness, prays on our behalf, can be lied to, and can be grieved (John 14:26; Acts 13:2; Ephesians 4:30), and no mere power can feel grief. The historic church confesses him as the third person of the Trinity.",
       },
       {
-        q: "When does a Christian receive the Holy Spirit?",
-        a: "Most Protestants teach that every believer receives the Spirit at conversion, since \"if any man doesn't have the Spirit of Christ, he is not his\" (Romans 8:9). Classical Pentecostals add a distinct experience, called baptism in the Spirit, usually marked by speaking in tongues.",
+        q: "When does a believer receive the Holy Spirit?",
+        a: "The majority Protestant view is that the Spirit comes to every Christian at conversion, because “if any man doesn't have the Spirit of Christ, he is not his” (Romans 8:9). Classical Pentecostals also teach a further experience, the baptism in the Spirit, normally accompanied by speaking in tongues.",
       },
       {
-        q: "Are miraculous gifts like tongues and prophecy for today?",
-        a: "Protestants disagree. Pentecostal and charismatic believers say all the gifts continue. Cessationists believe the sign gifts ended with the apostolic age. Many others are open but cautious, welcoming the gifts while testing them carefully by Scripture.",
+        q: "Are gifts like tongues and prophecy still given today?",
+        a: "Protestants are divided here. Pentecostals and charismatics hold that every gift remains active. Cessationists think the sign gifts ceased when the apostolic era closed. A large number sit in between, receiving the gifts gladly while weighing them carefully against Scripture.",
       },
       {
         q: "What is the fruit of the Spirit?",
-        a: "Galatians 5:22–23 lists love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. These qualities are the Spirit's character growing in a believer, and every Christian tradition agrees they matter more than any particular gift.",
+        a: "Paul names it in Galatians 5:22–23: love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. This fruit is the Spirit’s own character taking shape in a believer, and all Christian traditions agree it outweighs any single gift.",
       },
     ],
     sources: [
@@ -219,133 +219,133 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Of the three persons of the Trinity, the Holy Spirit is the one Christians often find hardest to describe. We can picture a father, and Jesus walked the roads of Galilee, but the Spirit seems invisible and elusive. Older English Bibles called him the Holy Ghost, which only added to the haze. Some believers think of the Spirit as a feeling during worship; others think of a mysterious power. Scripture gives a much clearer picture. The Holy Spirit is God, a personal presence who gives life, speaks through Scripture, unites believers to Christ, and equips the church. This guide walks through what the Bible says and where Protestant traditions agree and differ.",
+        text: "Many Christians find the Holy Spirit the hardest of the three divine persons to put into words. A father is easy to picture, and Jesus lived a human life in Galilee, but the Spirit can seem unseen and hard to pin down. The older English title “Holy Ghost” did not help matters. For some believers the Spirit is a warm feeling in worship; for others, a vague power. The Bible paints a far sharper portrait. The Holy Spirit is God himself, a personal presence who gives life, speaks in the Scriptures, joins believers to Christ, and equips the church for its work. What follows surveys the biblical teaching and notes where Protestant traditions agree and where they part.",
       },
       {
         type: "h2",
-        text: "The Spirit is a person, not a force",
+        text: "The Holy Spirit is a person",
       },
       {
         type: "p",
-        text: "Jesus never speaks of the Spirit as an \"it.\" He calls him \"another Counselor\" who \"will be with you forever\" (John 14:16), and the word another implies someone like Jesus himself. \"The Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you\" (John 14:26). Teaching and reminding are personal acts.",
+        text: "Jesus never refers to the Spirit as a thing. He promises “another Counselor” who “will be with you forever” (John 14:16), and the word another suggests someone of the same kind as Jesus. He adds that this Counselor “will teach you all things, and will remind you of all that I said to you” (John 14:26). Only a person teaches and reminds.",
       },
       {
         type: "ul",
         items: [
-          "He speaks: \"the Holy Spirit said, 'Separate Barnabas and Saul for me'\" (Acts 13:2).",
-          "He testifies about Jesus (John 15:26) and assures believers \"that we are children of God\" (Romans 8:16).",
-          "He prays for us \"with groanings which can't be uttered\" when we do not know how to pray (Romans 8:26).",
-          "He can be grieved: \"Don't grieve the Holy Spirit of God, in whom you were sealed for the day of redemption\" (Ephesians 4:30).",
-          "He makes decisions, distributing gifts \"to each one separately as he desires\" (1 Corinthians 12:11).",
+          "He speaks: “the Holy Spirit said, 'Separate Barnabas and Saul for me'” (Acts 13:2).",
+          "He bears witness to Jesus (John 15:26) and confirms to believers “that we are children of God” (Romans 8:16).",
+          "He intercedes “with groanings which can't be uttered” when we cannot find words to pray (Romans 8:26).",
+          "He can be grieved: “Don't grieve the Holy Spirit of God, in whom you were sealed for the day of redemption” (Ephesians 4:30).",
+          "He chooses, handing out gifts “to each one separately as he desires” (1 Corinthians 12:11).",
         ],
       },
       {
         type: "h2",
-        text: "The Spirit is fully God",
+        text: "The Holy Spirit is fully divine",
       },
       {
         type: "p",
-        text: "The Bible treats the Spirit as divine, not as a lesser being. In Acts 5, Peter tells Ananias that lying to the Holy Spirit is lying \"to God\" (Acts 5:3–4). Paul says believers are \"a temple of God\" because \"God's Spirit lives in you\" (1 Corinthians 3:16). The Spirit shares the single divine name in the baptismal formula of Matthew 28:19. He does what only God does: he gives life, searches the depths of God, and raises the dead.",
+        text: "Scripture does not rank the Spirit as a lower being; it treats him as God. Peter tells Ananias that lying to the Holy Spirit amounts to lying “to God” (Acts 5:3–4). Paul calls believers “a temple of God” on the ground that “God's Spirit lives in you” (1 Corinthians 3:16). In Matthew 28:19 the Spirit shares the one divine name into which disciples are baptized. And he carries out works that belong to God alone: giving life, searching the deep things of God, and raising the dead.",
       },
       {
         type: "p",
-        text: "The early church formally confessed this at the Council of Constantinople in AD 381, after some teachers had argued that the Spirit was a created servant. The council added to the Nicene Creed that the Spirit is \"the Lord, the giver of life, who proceeds from the Father,\" and who \"with the Father and the Son is worshiped and glorified.\" Western churches later added the phrase \"and the Son\" (the filioque), a wording most Protestant churches inherited. For how the Spirit relates to the Father and the Son, see our guide [What Is the Trinity?](/protestantism/what-is-the-trinity).",
+        text: "When certain teachers in the fourth century claimed the Spirit was a created servant, the Council of Constantinople answered in AD 381. It expanded the Nicene Creed to confess the Spirit as “the Lord, the giver of life, who proceeds from the Father,” worshiped and glorified together with the Father and the Son. Later the Western church inserted “and the Son” (the filioque), and most Protestant churches received that wording. Our article [What Is the Trinity?](/protestantism/what-is-the-trinity) explains how the Spirit relates to the other two persons.",
       },
       {
         type: "h2",
-        text: "What the Holy Spirit does",
+        text: "The work of the Holy Spirit",
       },
       {
         type: "h3",
-        text: "In salvation",
+        text: "His work in salvation",
       },
       {
         type: "p",
-        text: "No one comes to faith without the Spirit's work. Jesus said the Spirit \"will convict the world about sin, about righteousness, and about judgment\" (John 16:8). He told Nicodemus that \"unless one is born of water and spirit, he can't enter into God's Kingdom\" (John 3:5). Paul writes that God \"saved us through the washing of regeneration and renewing by the Holy Spirit\" (Titus 3:5). The Spirit opens blind eyes, unites believers to Christ, and seals them as God's own. This is why the Reformers, while insisting on salvation by grace through faith, also insisted that faith itself is the Spirit's gift.",
+        text: "Faith never arises apart from the Spirit. Jesus said he would “convict the world about sin, about righteousness, and about judgment” (John 16:8), and he told Nicodemus that no one can enter God’s kingdom without being “born of water and spirit” (John 3:5). Paul speaks of God saving us “through the washing of regeneration and renewing by the Holy Spirit” (Titus 3:5). It is the Spirit who gives sight to the blind, binds believers to Christ, and marks them as belonging to God. For that reason the Reformers, who championed salvation by grace through faith, were just as clear that faith itself comes as a gift of the Spirit.",
       },
       {
         type: "h3",
-        text: "In Scripture",
+        text: "His work in Scripture",
       },
       {
         type: "p",
-        text: "Peter explains that biblical prophecy did not originate in human will, \"but holy men of God spoke, being moved by the Holy Spirit\" (2 Peter 1:21). Paul calls every Scripture \"God-breathed\" (2 Timothy 3:16). John Calvin spoke of the \"inner testimony of the Holy Spirit,\" by which the same Spirit who inspired the Bible persuades readers that it is God's Word. Protestants hold that the Spirit does not bypass Scripture with new revelations that compete with it; he illuminates and applies what he has already spoken.",
+        text: "According to Peter, prophecy did not spring from human initiative; rather, “holy men of God spoke, being moved by the Holy Spirit” (2 Peter 1:21). Paul describes all Scripture as “God-breathed” (2 Timothy 3:16). John Calvin wrote of the Spirit’s “inner testimony,” meaning that the Spirit who inspired the Bible also convinces its readers that it truly is God’s Word. Protestants therefore hold that the Spirit does not route around Scripture with fresh revelations that rival it; he lights up and applies the words he has already given.",
       },
       {
         type: "h3",
-        text: "In the Christian life and the church",
+        text: "His work in believers and the church",
       },
       {
         type: "p",
-        text: "The Spirit makes believers holy over time, producing \"love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control\" (Galatians 5:22–23). He empowers witness: \"you will receive power when the Holy Spirit has come upon you\" (Acts 1:8). He binds Christians into one body, for \"in one Spirit we were all baptized into one body\" (1 Corinthians 12:13). And he gives gifts \"for the profit of all\" (1 Corinthians 12:7), such as teaching, serving, encouragement, leadership, mercy, healing, and prophecy. Paul's command to \"be filled with the Spirit\" (Ephesians 5:18) is a call to ongoing dependence, not a one-time achievement.",
+        text: "Over a lifetime the Spirit makes believers holy, growing in them “love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control” (Galatians 5:22–23). He gives courage to testify, as Jesus promised: “you will receive power when the Holy Spirit has come upon you” (Acts 1:8). He knits Christians into a single body (1 Corinthians 12:13). And he hands out gifts “for the profit of all” (1 Corinthians 12:7), among them teaching, service, encouragement, leadership, mercy, healing, and prophecy. When Paul urges believers to “be filled with the Spirit” (Ephesians 5:18), he is describing continual reliance, not a box checked once.",
       },
       {
         type: "h2",
-        text: "Pentecost and the debate over spiritual gifts",
+        text: "Pentecost and the spiritual gifts debate",
       },
       {
         type: "p",
-        text: "On the day of Pentecost, the disciples \"were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak\" (Acts 2:4). All Protestants celebrate Pentecost as the birthday of the church. They differ on how much of that day's experience should be expected now. Three broad positions are held by sincere, Bible-believing Christians.",
+        text: "At Pentecost the disciples were filled with the Spirit and “began to speak with other languages” as he enabled them (Acts 2:4). Every Protestant church honors that day as the church’s birthday. Where they differ is on how much of what happened then believers should expect now. Earnest Christians who trust the Bible hold a range of positions, summarized below.",
       },
       {
         type: "ul",
         items: [
-          "Pentecostal: Classical Pentecostalism, which grew rapidly after the Azusa Street revival in Los Angeles beginning in 1906, teaches a baptism in the Spirit subsequent to conversion, ordinarily evidenced by speaking in tongues. See our guide to the [Pentecostal tradition](/protestantism/pentecostal-church-tradition-explained).",
-          "Charismatic: From around 1960, believers in Episcopal, Lutheran, Catholic, and other churches began embracing tongues, prophecy, and healing without necessarily adopting Pentecostal theology of a second blessing. Learn more about the [charismatic movement](/protestantism/charismatic-movement-protestant).",
-          "Cessationist: Many Reformed, Presbyterian, Baptist, and Lutheran teachers, following theologians such as B. B. Warfield, hold that miraculous sign gifts authenticated the apostles and ended once the New Testament was complete. They often cite 1 Corinthians 13:8, though that verse is read differently by each side.",
-          "Open but cautious: A large middle group believes God can still give any gift but resists making tongues a test of spiritual maturity, stressing order and the testing of prophecy by Scripture.",
+          "Pentecostal: Classical Pentecostalism, which spread quickly after the Azusa Street revival began in Los Angeles in 1906, teaches a baptism in the Spirit that follows conversion and is normally shown by speaking in tongues. Read more about the [Pentecostal tradition](/protestantism/pentecostal-church-tradition-explained).",
+          "Charismatic: Starting around 1960, members of Episcopal, Lutheran, Catholic, and other churches welcomed tongues, prophecy, and healing, often without taking on the Pentecostal doctrine of a second blessing. See our overview of the [charismatic movement](/protestantism/charismatic-movement-protestant).",
+          "Cessationist: Numerous Reformed, Presbyterian, Baptist, and Lutheran teachers, in the line of theologians like B. B. Warfield, argue that the miraculous sign gifts served to confirm the apostles and ceased when the New Testament was finished. They frequently appeal to 1 Corinthians 13:8, a verse each side interprets in its own way.",
+          "Open but cautious: Many believers in the middle think God may still grant any gift, yet they refuse to treat tongues as a measure of maturity and stress orderly worship and testing prophecy against Scripture.",
         ],
       },
       {
         type: "p",
-        text: "Both sides bring real strengths. Continuationists remind the church that the Spirit is living and active, not a doctrine on a shelf. Cessationists guard the finality and sufficiency of Scripture against claims of new revelation. Paul's own priority in 1 Corinthians 12–14 is clear: gifts are given to build up others, and love is the greater way.",
+        text: "Each side contributes something valuable. Continuationists keep reminding the church that the Spirit is alive and at work, not a doctrine filed away. Cessationists protect the completeness and sufficiency of Scripture from claims of additional revelation. Paul’s own emphasis in 1 Corinthians 12–14 settles the priorities: gifts exist to strengthen others, and love is the more excellent way.",
       },
       {
         type: "h2",
-        text: "Why knowing the Spirit matters",
+        text: "Why it matters to know the Spirit",
       },
       {
         type: "p",
-        text: "If the Spirit is a person, then Christians relate to him, not just about him. Believers are never alone, because Jesus promised the Counselor would live with them and \"be in you\" (John 14:17). Holiness is not a self-improvement project; it is the Spirit's fruit. Prayer is not a performance, because the Spirit helps our weakness. And unity across denominations is possible, since there is \"one body and one Spirit\" (Ephesians 4:4).",
+        text: "Because the Spirit is a person, Christians do more than hold beliefs about him; they have fellowship with him. No believer is ever abandoned, since Jesus said the Counselor would remain with his people and “be in you” (John 14:17). Growth in holiness is not a self-help program but the fruit he produces. Prayer need not be a performance, because he helps us in our weakness. And Christians across denominational lines can pursue unity, for there is “one body and one Spirit” (Ephesians 4:4).",
       },
       {
         type: "h2",
-        text: "A prayer for the Spirit's help",
+        text: "Praying for the Spirit’s help",
       },
       {
         type: "p",
-        text: "Holy Spirit, Lord and giver of life, thank you for opening my eyes to Jesus. Teach me through the Scriptures, produce your fruit in me, and use whatever gifts you give me to serve others. Keep me from grieving you, and fill me again today, so that my life points to Christ. Amen.",
+        text: "Holy Spirit, Lord and giver of life, you opened my eyes to see Jesus, and I am grateful. Teach me as I read the Scriptures, grow your fruit in my character, and use any gifts you give me for the good of others. Guard me from grieving you, and fill me afresh today so that my life directs people to Christ. Amen.",
       },
     ],
   },
   {
     pillar: "protestantism",
     slug: "what-is-baptism",
-    title: "What Is Baptism? Meaning and Protestant Views",
+    title: "What Is Baptism? Its Meaning and Protestant Views",
     description:
-      "What is baptism? What it means, believer's vs infant baptism, immersion vs sprinkling, and how Baptist, Reformed, Lutheran, Anglican, and Methodist churches differ.",
+      "What is baptism? Its biblical meaning, infant vs believer’s baptism, immersion or sprinkling, and how Baptist, Lutheran, Reformed, and Methodist views differ.",
     keywords:
-      "what is baptism, meaning of baptism, infant baptism vs believers baptism, immersion vs sprinkling, does baptism save you",
+      "what is baptism, biblical meaning of baptism, believers baptism or infant baptism, baptism by immersion or sprinkling, is baptism required for salvation",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide comparing Protestant teaching and practice on baptism.",
+    updateNote: "New article comparing how Protestant churches teach and practice baptism.",
     readMinutes: 11,
     faq: [
       {
-        q: "Do you have to be baptized to be saved?",
-        a: "Most Protestants teach that salvation is by grace through faith (Ephesians 2:8–9) and that baptism is commanded but not a work that earns salvation; the thief on the cross was promised paradise without it. Lutherans call baptism a means of grace through which God gives forgiveness, while still teaching that faith receives it.",
+        q: "Is baptism necessary for salvation?",
+        a: "The broad Protestant teaching is that we are saved by grace through faith (Ephesians 2:8–9); baptism is a command to obey, not a deed that earns God’s favor, which is why the thief on the cross could be promised paradise without it. Lutherans describe baptism as a means of grace by which God bestows forgiveness, while still holding that faith is what receives the gift.",
       },
       {
-        q: "Why do some churches baptize babies?",
-        a: "Lutheran, Reformed, Presbyterian, Anglican, and Methodist churches see baptism as a sign of God's covenant promise, which extends to believers' children (Acts 2:39), much as circumcision did in Israel. They also point to whole households being baptized in Acts.",
+        q: "Why are babies baptized in some churches?",
+        a: "Lutheran, Reformed, Presbyterian, Anglican, and Methodist churches treat baptism as the sign of God’s covenant promise, a promise that includes the children of believers (Acts 2:39) in the way circumcision did under the old covenant. They also cite the household baptisms recorded in Acts.",
       },
       {
-        q: "Is sprinkling a valid form of baptism?",
-        a: "Churches that baptize infants generally accept sprinkling, pouring, or immersion. Baptists and many other evangelicals hold that immersion is the biblical mode because the Greek word means to dip and the act pictures burial and resurrection with Christ.",
+        q: "Does sprinkling count as a valid baptism?",
+        a: "Churches that baptize infants usually recognize sprinkling, pouring, and immersion alike. Baptists and many other evangelicals argue that immersion is the biblical mode, since the Greek verb means to dip and going under the water portrays burial and rising with Christ.",
       },
       {
-        q: "Should I be baptized again if I was baptized as a baby?",
-        a: "It depends on your convictions and your church. Baptist churches usually ask believers baptized as infants to be baptized as believers. Churches that practice infant baptism regard a valid Trinitarian baptism as unrepeatable. Talk with a pastor and study Romans 6 and Colossians 2.",
+        q: "If I was baptized as an infant, should I be baptized again?",
+        a: "That turns on your own convictions and your congregation’s practice. Baptist churches typically ask those baptized as babies to receive believer’s baptism. Churches that baptize infants view any valid baptism in the triune name as unrepeatable. Speak with a pastor and work through Romans 6 and Colossians 2.",
       },
     ],
     sources: [
@@ -362,47 +362,47 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Few Christian practices are as visible, or as debated, as baptism. One church fills a tank behind the pulpit and lowers a teenager under the water while the congregation cheers. Another gathers around a font as a pastor pours water three times over a sleeping infant's head. A third holds baptisms in a river on a summer afternoon. All of them obey the same command of Jesus, and all of them believe baptism matters. Yet they disagree about who should be baptized, how, and what exactly happens. This guide explains what baptism means in the New Testament, then lays out the main Protestant positions fairly so you can understand your own church and your neighbor's.",
+        text: "Baptism is among the most public things a church does, and among the most argued over. In one sanctuary a teenager is lowered beneath the water of a baptistery behind the pulpit as the room erupts in applause. In another, a congregation stands around a font while the minister pours water three times on the head of a dozing baby. Elsewhere, believers wade into a river on a warm afternoon. Each of these churches is following the same command from Jesus, and each takes baptism seriously. Still, they part ways over who should receive it, how it should be done, and what it accomplishes. Here we look first at what the New Testament says baptism means, then describe the leading Protestant positions evenly, so you can make sense of your own church’s practice and the practice down the street.",
       },
       {
         type: "h2",
-        text: "Baptism in plain terms",
+        text: "Baptism defined simply",
       },
       {
         type: "p",
-        text: "Baptism is the rite of initiation into the Christian church, using water in the name of the triune God. Jesus commanded it before his ascension: \"Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit\" (Matthew 28:19). Together with the Lord's Supper, it is one of the two ordinances or sacraments that Protestant churches recognize. The word comes from a Greek verb meaning to dip, plunge, or wash.",
+        text: "Baptism is the Christian rite of entry into the church, performed with water in the name of the triune God. Just before his ascension Jesus gave the instruction: “Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19). Protestant churches recognize two ordinances or sacraments, and baptism stands beside the Lord’s Supper as one of them. The term itself derives from a Greek verb that means to dip, to plunge, or to wash.",
       },
       {
         type: "h2",
-        text: "What baptism signifies",
+        text: "The meaning of baptism",
       },
       {
         type: "p",
-        text: "Whatever their disagreements, Protestants share a common vocabulary drawn from the apostles. Baptism is connected with union with Christ in his death and resurrection: \"We were buried therefore with him through baptism into death, that just as Christ was raised from the dead through the glory of the Father, so we also might walk in newness of life\" (Romans 6:4). It pictures cleansing from sin, as Ananias told Saul, \"Arise, be baptized, and wash away your sins, calling on the name of the Lord\" (Acts 22:16). It marks entry into the one body, because \"in one Spirit we were all baptized into one body\" (1 Corinthians 12:13). And it is a badge of belonging: \"as many of you as were baptized into Christ have put on Christ\" (Galatians 3:27).",
+        text: "For all their differences, Protestants draw on a shared set of apostolic images. Baptism speaks of being joined to Christ in his death and his rising; Paul says believers were buried with him through baptism so that, as Christ was raised, “we also might walk in newness of life” (Romans 6:4). It portrays the washing away of sin, as Ananias urged Saul to “be baptized, and wash away your sins” (Acts 22:16). It signals incorporation into the church, since “in one Spirit we were all baptized into one body” (1 Corinthians 12:13). And it serves as a mark of identity, for those “baptized into Christ have put on Christ” (Galatians 3:27).",
       },
       {
         type: "p",
-        text: "Peter offers a striking line: baptism \"now saves you—not the putting away of the filth of the flesh, but the answer of a good conscience toward God, through the resurrection of Jesus Christ\" (1 Peter 3:21). The water itself has no magic; what matters is the response of faith and the risen Christ to whom baptism points. How to hold those words together with salvation by grace is exactly where the traditions part ways.",
+        text: "Peter’s first letter contains a remarkable statement: baptism “now saves you,” not by scrubbing dirt off the body but as “the answer of a good conscience toward God” through Christ’s resurrection (1 Peter 3:21). He makes plain that water has no power of its own; what counts is the answer of faith and the risen Lord the rite points to. Exactly how to fit those words together with salvation by grace is the point at which the traditions diverge.",
       },
       {
         type: "h2",
-        text: "Who should be baptized?",
+        text: "Who is baptism for?",
       },
       {
         type: "h3",
-        text: "Believer's baptism",
+        text: "Baptism of believers",
       },
       {
         type: "p",
-        text: "Baptists, most Pentecostals, Churches of Christ, many nondenominational congregations, and Anabaptists such as Mennonites baptize only those who personally profess faith. They note that every clear New Testament example involves people who first heard and believed. On the day of Pentecost, \"those who gladly received his word were baptized\" (Acts 2:41). The Ethiopian official asked, \"What is keeping me from being baptized?\" after hearing the gospel (Acts 8:36). For these churches, baptism is a public testimony of a faith already present, and an infant cannot yet make that confession. The modern movement traces back to Zurich in January 1525, when early Anabaptists performed adult baptisms, and to English Baptists in the early seventeenth century. Learn more in our guide to the [Baptist tradition](/protestantism/baptist-church-tradition-explained).",
+        text: "Baptists, the majority of Pentecostals, Churches of Christ, numerous nondenominational churches, and Anabaptist groups such as the Mennonites baptize only people who confess faith for themselves. Their reasoning starts from the observation that each unambiguous New Testament case involves hearers who first believed. At Pentecost, “those who gladly received his word were baptized” (Acts 2:41), and the Ethiopian official, having just heard the good news, asked, “What is keeping me from being baptized?” (Acts 8:36). On this view baptism publicly declares a faith that already exists, a declaration no infant can make. The movement goes back to Zurich in January 1525, when the first Anabaptists baptized adults, and to the English Baptists of the early 1600s. Our guide to the [Baptist tradition](/protestantism/baptist-church-tradition-explained) tells more of that story.",
       },
       {
         type: "h3",
-        text: "Infant baptism",
+        text: "Baptism of infants",
       },
       {
         type: "p",
-        text: "Lutherans, Reformed and Presbyterian churches, Anglicans, and Methodists baptize the infant children of believers as well as adult converts. They argue that God has always included children in his covenant: Israelite boys received circumcision as infants, and Paul links circumcision with baptism in Colossians 2:11–12. Peter's Pentecost sermon said, \"the promise is to you, and to your children\" (Acts 2:39). Acts also records entire households being baptized, as when the Philippian jailer \"was immediately baptized, he and all his household\" (Acts 16:33). These churches also stress that infant baptism displays grace that comes before any human response, and they expect baptized children to profess faith personally as they grow, often in confirmation.",
+        text: "Lutheran, Reformed, Presbyterian, Anglican, and Methodist churches baptize adult converts and also the babies of believing parents. Their case rests on the claim that God’s covenant has always embraced children: boys in Israel were circumcised in infancy, and Colossians 2:11–12 connects circumcision with baptism. At Pentecost Peter declared, “the promise is to you, and to your children” (Acts 2:39), and Acts reports whole households receiving baptism, as when the jailer at Philippi “was immediately baptized, he and all his household” (Acts 16:33). These traditions add that baptizing infants shows grace arriving before any human response, and they look for baptized children to own the faith personally as they mature, frequently through confirmation.",
       },
       {
         type: "h2",
@@ -410,84 +410,84 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Baptists insist on immersion. The meaning of the Greek word, the imagery of burial in Romans 6 and Colossians 2:12, and narratives in which people go \"down into the water\" (Acts 8:38) or gather where \"there was much water\" (John 3:23) all point, they say, to full submersion. English Particular Baptists made immersion a defining mark in their London Confession of 1644.",
+        text: "Baptists hold that only immersion will do. They point to the sense of the Greek word, to the burial imagery of Romans 6 and Colossians 2:12, and to accounts of people going “down into the water” (Acts 8:38) or baptizing where “there was much water” (John 3:23), all of which in their reading imply going fully under. The Particular Baptists of England made immersion a defining conviction in their 1644 London Confession.",
       },
       {
         type: "p",
-        text: "Churches that baptize infants usually allow any of the three modes. The Westminster Confession states that dipping is not necessary and that baptism is rightly administered by pouring or sprinkling. They note that the Spirit is described as \"poured out\" and that cleansing in the Old Testament often involved sprinkling. Even the early Christian manual known as the Didache, generally dated to the late first or early second century, permitted pouring water on the head when there was not enough water for immersion. Many Lutheran, Anglican, and Methodist churches today offer immersion on request.",
+        text: "Churches that baptize infants generally accept all three modes. According to the Westminster Confession, dipping is not required, and baptism is properly given by pouring or sprinkling. Supporters observe that Scripture speaks of the Spirit being “poured out” and that Old Testament purification rites frequently used sprinkling. Even the Didache, an early Christian handbook usually dated to the late first or early second century, allowed water to be poured on the head when too little was available to immerse. Today many Lutheran, Anglican, and Methodist congregations will immerse when asked.",
       },
       {
         type: "h2",
-        text: "How the major traditions understand it",
+        text: "Baptism in the major Protestant traditions",
       },
       {
         type: "ul",
         items: [
-          "Baptist: an ordinance of obedience and public profession, given only to believers by immersion. It symbolizes but does not cause regeneration.",
-          "Reformed and Presbyterian: a sacrament and sign and seal of the covenant of grace. The Spirit truly offers what baptism signifies, but its effect is not tied to the moment of administration, and salvation does not depend on it absolutely. See the [Presbyterian tradition](/protestantism/presbyterian-church-tradition-explained).",
-          "Lutheran: a means of grace in which God works forgiveness of sins and new birth through the Word joined to the water. Luther's Small Catechism (1529) says it is not water alone that does this but God's Word with the water and faith that trusts it. See the [Lutheran tradition](/protestantism/lutheran-church-tradition-explained).",
-          "Anglican: Article 27 of the Thirty-nine Articles calls baptism a sign of regeneration by which those rightly receiving it are grafted into the church. Anglicans range from those who stress the sacrament's objective grace to evangelicals who emphasize the faith that receives it. See the [Anglican tradition](/protestantism/anglican-episcopal-tradition-explained).",
-          "Methodist: following John Wesley, a sacrament of initiation and a means of grace, administered to infants and adults by any mode, with personal faith and growth in holiness expected to follow. See the [Methodist tradition](/protestantism/methodist-wesleyan-tradition-explained).",
+          "Baptist: an ordinance of obedience and public confession, reserved for believers and performed by immersion. It pictures regeneration but does not bring it about.",
+          "Reformed and Presbyterian: a sacrament that signs and seals the covenant of grace. The Spirit genuinely offers what baptism represents, though its effect is not bound to the moment the water is applied, and salvation does not hang absolutely upon it. See the [Presbyterian tradition](/protestantism/presbyterian-church-tradition-explained).",
+          "Lutheran: a means of grace through which God grants forgiveness and new birth by his Word joined to the water. Luther’s Small Catechism (1529) teaches that the water alone does not do this, but God’s Word with the water, together with faith that trusts that Word. See the [Lutheran tradition](/protestantism/lutheran-church-tradition-explained).",
+          "Anglican: Article 27 of the Thirty-nine Articles describes baptism as a sign of regeneration through which those who receive it rightly are grafted into the church. Some Anglicans emphasize the sacrament’s objective grace, while evangelical Anglicans stress the faith that receives it. See the [Anglican tradition](/protestantism/anglican-episcopal-tradition-explained).",
+          "Methodist: in John Wesley’s line, a sacrament of initiation and a means of grace, offered to adults and babies alike in whatever mode, in the expectation that a living faith and a holy life will grow from it. See the [Methodist tradition](/protestantism/methodist-wesleyan-tradition-explained).",
         ],
       },
       {
         type: "h2",
-        text: "Baptism and salvation by grace",
+        text: "How baptism relates to salvation by grace",
       },
       {
         type: "p",
-        text: "Mainstream Protestantism holds firmly that \"by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast\" (Ephesians 2:8–9). Baptism is therefore not a work by which a person earns God's favor. Paul even said, \"Christ sent me not to baptize, but to preach the Good News\" (1 Corinthians 1:17), which would be strange if the rite itself were the cause of salvation. Most Protestants see baptism as the normal and commanded first step of a believer's obedience, and refusing it deliberately would be a serious matter.",
+        text: "Historic Protestantism stands firmly on Paul’s teaching that salvation is “the gift of God, not of works” (Ephesians 2:8–9), received through faith so that nobody can boast. It follows that baptism is not a human achievement that wins God’s approval. Paul could even say, “Christ sent me not to baptize, but to preach the Good News” (1 Corinthians 1:17), an odd remark if the ceremony itself produced salvation. For most Protestants, baptism is the ordinary, commanded first act of obedience for a new believer, and to refuse it willfully would be no small thing.",
       },
       {
         type: "p",
-        text: "Lutherans would gently add that baptism is not our work at all but God's. In their view, it is precisely because baptism is God's gift that it gives what it promises, received by faith. Reformed Christians speak of baptism as a seal that strengthens faith. Baptists speak of it as faith's first public act. All agree that it points away from ourselves to Christ. Our article on [the five solas](/protestantism/five-solas-explained) explains why grace and faith are central.",
+        text: "Lutherans add a gentle correction: baptism is not our deed but God’s. Precisely because it is his gift, they say, it delivers what it promises, and faith receives it. Reformed believers call baptism a seal that confirms and strengthens faith. Baptists describe it as the first public step faith takes. Each of them agrees that baptism directs our gaze away from ourselves and toward Christ. To see why grace and faith sit at the heart of these discussions, read our explanation of [the five solas](/protestantism/five-solas-explained).",
       },
       {
         type: "h2",
-        text: "If you are considering baptism",
+        text: "Thinking about being baptized?",
       },
       {
         type: "p",
-        text: "Talk with a pastor about what your church teaches and why. Read Romans 6, Acts 8, and Colossians 2 slowly. If you trust Christ and have never been baptized, do not delay out of fear or embarrassment; the Ethiopian official's question still stands. And if you were baptized as a child, give thanks for the promise spoken over you and take hold of it personally by faith.",
+        text: "Ask a pastor to walk you through your church’s teaching and the reasons behind it. Take time with Romans 6, Acts 8, and Colossians 2. If you have put your trust in Christ but have never been baptized, do not hold back because of nerves or embarrassment; the question the Ethiopian asked is still worth asking. And if you were baptized as a child, thank God for the promise made over you and embrace it for yourself in faith.",
       },
       {
         type: "h2",
-        text: "A prayer about baptism",
+        text: "A prayer concerning baptism",
       },
       {
         type: "p",
-        text: "Lord Jesus, thank you for dying and rising for me. Whether I am preparing to be baptized or remembering a baptism long ago, help me to live as one who belongs to you, dead to sin and alive to God. Let my life match the promise of the water. Amen.",
+        text: "Lord Jesus, you died and rose again for me, and I thank you. Whether my baptism lies ahead or was long ago, teach me to live as someone who is yours, finished with sin and alive to God. May the way I live agree with the promise of the water. Amen.",
       },
     ],
   },
   {
     pillar: "protestantism",
     slug: "what-is-heaven",
-    title: "What Is Heaven? What the Bible Teaches",
+    title: "What Is Heaven? What the Bible Actually Teaches",
     description:
-      "What is heaven like? What the Bible says about heaven: being with Christ after death, the resurrection body, and the promised new heavens and new earth.",
+      "What is heaven like? A biblical guide to being with Christ at death, the resurrection of the body, and God’s promise of a new heavens and a new earth.",
     keywords:
-      "what is heaven, what is heaven like, what does the bible say about heaven, new heavens and new earth, intermediate state, will we recognize each other in heaven",
+      "what is heaven, what will heaven be like, bible teaching on heaven, new heaven and new earth, intermediate state after death, recognizing loved ones in heaven",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New doctrinal guide to the Christian hope of heaven and the new creation.",
+    updateNote: "New doctrinal article on the Christian hope of heaven and the coming new creation.",
     readMinutes: 10,
     faq: [
       {
-        q: "Do Christians go to heaven immediately when they die?",
-        a: "Most Protestants believe that at death the believer's soul goes immediately to be with Christ. Paul said he would rather \"be absent from the body and to be at home with the Lord\" (2 Corinthians 5:8). This is a conscious, joyful but temporary state awaiting the resurrection of the body.",
+        q: "Do believers go straight to heaven when they die?",
+        a: "The common Protestant view is that a Christian’s soul enters Christ’s presence at the moment of death. Paul wrote that he preferred “to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8). It is a conscious and joyful condition, though a temporary one, as believers await the raising of the body.",
       },
       {
-        q: "Will we recognize each other in heaven?",
-        a: "Scripture suggests yes. The risen Jesus was recognized by his friends, and Paul comforts grieving believers with the promise of being reunited with those who died in Christ (1 Thessalonians 4:13–18). Our identities are not erased but redeemed.",
+        q: "Will we know each other in heaven?",
+        a: "The Bible points that way. Jesus’ friends recognized him after he rose, and Paul consoles mourning Christians with the hope of reunion with believers who have died (1 Thessalonians 4:13–18). Our personal identities are redeemed, not wiped away.",
       },
       {
-        q: "Will heaven be boring?",
-        a: "The Bible pictures the final state as a renewed creation where God's servants \"will serve him\" and \"see his face\" (Revelation 22:3–4). It is a life of worship, meaningful work, relationships, and endless discovery of God, not floating on clouds.",
+        q: "Won’t heaven get boring?",
+        a: "Scripture describes the final state as a restored creation in which God’s servants “will serve him” and “see his face” (Revelation 22:3–4). Instead of drifting on clouds, the redeemed enjoy worship, purposeful work, friendship, and a never-ending discovery of who God is.",
       },
       {
-        q: "Who goes to heaven?",
-        a: "Protestants teach that eternal life is God's gift received through faith in Jesus Christ, not earned by good works. Those who trust in Christ are forgiven and welcomed into God's presence because of his death and resurrection.",
+        q: "Who will go to heaven?",
+        a: "Protestant teaching holds that eternal life is a gift from God, received by trusting Jesus Christ rather than earned through good deeds. Everyone who relies on Christ is forgiven and brought into God’s presence on the basis of his death and resurrection.",
       },
     ],
     sources: [
@@ -504,124 +504,124 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Ask a group of people what heaven is like and you will hear a mix of images: clouds and harps, pearly gates, departed loved ones watching from above, or simply a vague sense of peace. Many of these pictures owe more to cartoons and greeting cards than to the Bible. Scripture's teaching is both more modest and far more thrilling. It speaks of being with Christ the moment a believer dies, and then of something even greater: the resurrection of the body and a renewed creation where God lives with his people forever. This guide sets out what the Bible says about heaven as a doctrine, so that Christian hope rests on God's promises rather than on guesswork.",
+        text: "Put the question “What is heaven like?” to a room full of people and the answers will vary widely: fluffy clouds and golden harps, gates made of pearl, lost relatives looking down from the sky, or just a hazy feeling of calm. Much of this imagery comes from comic strips and sympathy cards rather than from Scripture. What the Bible actually says is in some ways more restrained and in other ways far more exciting. It promises that a believer is with Christ immediately after death, and beyond that it promises something greater still: bodies raised from the grave and a renewed world in which God makes his home with his people forever. This article lays out the biblical doctrine of heaven so that hope can stand on God’s word instead of on speculation.",
       },
       {
         type: "h2",
-        text: "What \"heaven\" means in Scripture",
+        text: "How Scripture uses the word heaven",
       },
       {
         type: "p",
-        text: "The Bible uses the word heaven in several ways. Sometimes it means the sky, where birds fly and rain falls. Sometimes it refers to the realm of stars. Most importantly, it names the dwelling place of God, the unseen reality where his rule is perfectly obeyed. That is why Jesus taught his disciples to pray that God's will be done \"on earth as it is in heaven.\" Heaven is first of all where God is, and the Christian hope is to be where he is.",
+        text: "In the Bible, heaven can mean several things. At times it is simply the sky, where rain forms and birds soar. At other times it refers to the realm of the stars. Above all, though, it is the place where God dwells, the hidden reality in which his will is done without resistance. This is why Jesus taught his followers to ask that God’s will be done “on earth as it is in heaven.” Heaven is, first and foremost, the place of God’s presence, and Christians long to be where he is.",
       },
       {
         type: "p",
-        text: "Jesus described his Father's house as a place of welcome: \"In my Father's house are many homes. If it weren't so, I would have told you. I am going to prepare a place for you\" (John 14:2). Notice that the heart of the promise is relational. He continues, \"I will come again, and will receive you to myself; that where I am, you may be there also\" (John 14:3). Heaven without Jesus would not be heaven at all.",
+        text: "Jesus spoke of his Father’s house, with its “many homes,” as a place ready for guests, and he told his friends, “I am going to prepare a place for you” (John 14:2). The core of that promise is a relationship, as the next verse shows: “I will come again, and will receive you to myself; that where I am, you may be there also” (John 14:3). A heaven without Jesus would not be heaven.",
       },
       {
         type: "h2",
-        text: "Stage one: with Christ at death",
+        text: "First stage: with Christ after death",
       },
       {
         type: "p",
-        text: "Theologians call the period between a person's death and the final resurrection the \"intermediate state.\" The New Testament says that believers who die go immediately into the presence of the Lord. Jesus told the dying thief, \"today you will be with me in Paradise\" (Luke 23:43). Paul, facing possible execution, wrote, \"to me to live is Christ, and to die is gain,\" and he described his desire \"to depart and be with Christ, which is far better\" (Philippians 1:21, 23). Elsewhere he said Christians are willing \"to be absent from the body and to be at home with the Lord\" (2 Corinthians 5:8).",
+        text: "The time between death and the final resurrection is what theologians call the “intermediate state.” According to the New Testament, believers who die pass at once into the Lord’s presence. On the cross Jesus assured the repentant thief, “today you will be with me in Paradise” (Luke 23:43). Paul, uncertain whether he would be executed, wrote that “to die is gain” and spoke of longing “to depart and be with Christ, which is far better” (Philippians 1:21, 23). In another letter he described believers as ready “to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8).",
       },
       {
         type: "p",
-        text: "This state is conscious and blessed. Hebrews describes \"the spirits of just men made perfect\" gathered in \"the heavenly Jerusalem\" (Hebrews 12:22–23). The Westminster Confession says the souls of the righteous are received into the highest heavens, where they behold the face of God while waiting for the full redemption of their bodies. Most Protestants hold this view. A minority, including some who speak of \"soul sleep,\" understand death as an unconscious rest until the resurrection; Luther himself sometimes used the language of sleep, though he did not mean the dead were simply gone. Either way, the believer's next conscious moment is with Christ.",
+        text: "Those who have died in Christ are aware and at rest in blessing. Hebrews pictures “the spirits of just men made perfect” assembled in “the heavenly Jerusalem” (Hebrews 12:22–23). The Westminster Confession teaches that the souls of the righteous are taken into the highest heavens, where they see God’s face as they await the complete redemption of their bodies. This is the view of most Protestants. A smaller number, sometimes speaking of “soul sleep,” regard death as an unconscious rest lasting until the resurrection; Luther at times used the image of sleep, though he did not mean the dead had ceased to exist. On either view, the next thing a believer knows is Christ.",
       },
       {
         type: "p",
-        text: "Yet this stage is not the end. Being with Christ without a body is wonderful, but Scripture calls it incomplete. The final hope is bigger.",
+        text: "Still, this first stage is not the final chapter. To be with Christ apart from the body is glorious, yet the Bible treats it as unfinished. The ultimate hope is larger.",
       },
       {
         type: "h2",
-        text: "Stage two: the resurrection of the body",
+        text: "Second stage: the body raised",
       },
       {
         type: "p",
-        text: "Christianity does not teach that souls escape their bodies forever. The Apostles' Creed confesses belief in \"the resurrection of the body.\" Jesus's own resurrection is the model. He invited his disciples, \"See my hands and my feet, that it is truly me. Touch me and see, for a spirit doesn't have flesh and bones, as you see that I have\" (Luke 24:39). Paul calls the risen Christ \"the first fruits of those who are asleep\" (1 Corinthians 15:20), meaning his resurrection is the first portion of a harvest to come.",
+        text: "The Christian faith does not promise that souls will be freed from bodies for good. In the Apostles’ Creed believers confess “the resurrection of the body,” and Jesus’ own rising is the pattern. He invited his frightened disciples to touch him, since “a spirit doesn't have flesh and bones” (Luke 24:39). Paul names the risen Christ “the first fruits of those who are asleep” (1 Corinthians 15:20), the first sheaf of a harvest still to be gathered.",
       },
       {
         type: "p",
-        text: "What will that body be like? Paul answers with contrasts: \"The body is sown perishable; it is raised imperishable. It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power. It is sown a natural body; it is raised a spiritual body\" (1 Corinthians 15:42–44). \"Spiritual\" here does not mean ghostly; it means fully animated by God's Spirit. Christ \"will change the body of our humiliation to be conformed to the body of his glory\" (Philippians 3:21). The same person will rise, healed and transformed, with no more sickness, aging, or decay. As John admits, \"It is not yet revealed what we will be; but we know that when he is revealed, we will be like him; for we will see him just as he is\" (1 John 3:2).",
+        text: "What kind of body will it be? Paul replies with a set of contrasts, comparing the body to a seed: what goes into the ground perishable, dishonored, and weak comes up imperishable, glorious, and strong. Sown as a natural body, “it is raised a spiritual body” (1 Corinthians 15:42–44). By spiritual he does not mean ghostlike but wholly enlivened by the Spirit of God. Christ will transform our lowly bodies “to be conformed to the body of his glory” (Philippians 3:21). The very same person will be raised, made whole and changed, free from illness, aging, and decline. John confesses that we cannot yet see the full picture, yet he is sure that when Christ appears “we will be like him” (1 John 3:2).",
       },
       {
         type: "h2",
-        text: "Stage three: new heavens and a new earth",
+        text: "Third stage: a new heaven and a new earth",
       },
       {
         type: "p",
-        text: "The Bible's last chapters do not show believers leaving earth for a distant spiritual realm. They show heaven coming down. Isaiah heard God promise, \"behold, I create new heavens and a new earth\" (Isaiah 65:17), and Peter wrote that \"we look for new heavens and a new earth, in which righteousness dwells\" (2 Peter 3:13). Paul says creation itself \"will be delivered from the bondage of decay into the liberty of the glory of the children of God\" (Romans 8:21).",
+        text: "At the close of the Bible, believers are not carried off to some far-away spiritual sphere. Instead, heaven descends. Isaiah recorded God’s promise, “behold, I create new heavens and a new earth” (Isaiah 65:17), and Peter told his readers that “we look for new heavens and a new earth, in which righteousness dwells” (2 Peter 3:13). Paul adds that the created order itself will be set free “from the bondage of decay” (Romans 8:21).",
       },
       {
         type: "p",
-        text: "John's vision in [Revelation 21](/bible/revelation/21) gathers these threads: \"I saw a new heaven and a new earth\" (Revelation 21:1), and a voice announced, \"Behold, God's dwelling is with people, and he will dwell with them\" (21:3). Then comes the promise that has comforted countless mourners: \"He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more\" (21:4). The story that began in a garden ends in a garden city, with the curse lifted and God present without any barrier.",
+        text: "In [Revelation 21](/bible/revelation/21), John’s vision brings all of these promises together: “I saw a new heaven and a new earth” (Revelation 21:1), and a voice declared, “Behold, God's dwelling is with people, and he will dwell with them” (21:3). Then follows a promise that has consoled grieving people for centuries: God “will wipe away every tear from their eyes,” and death, mourning, and pain will be gone for good (21:4). The narrative that opened in a garden closes in a city-garden, the curse removed and God dwelling among his people with nothing in between.",
       },
       {
         type: "h2",
-        text: "What is heaven like?",
+        text: "What will heaven be like?",
       },
       {
         type: "ul",
         items: [
-          "God is seen. \"They will see his face\" (Revelation 22:4). Christians have long called this the beatific vision, the deepest joy of the redeemed.",
-          "Evil is gone. \"There will be no curse any more\" (Revelation 22:3). No sin, injustice, or death will spoil the new creation.",
-          "Life is active. \"His servants will serve him\" and \"reign forever and ever\" (Revelation 22:3, 5). Rest is not idleness but work without frustration.",
-          "God's people are diverse. John saw \"a great multitude... out of every nation and of all tribes, peoples, and languages\" (Revelation 7:9).",
-          "It surpasses imagination. Things \"which an eye didn't see, and an ear didn't hear\" are what \"God has prepared for those who love him\" (1 Corinthians 2:9).",
+          "We will behold God. “They will see his face” (Revelation 22:4). The church has named this the beatific vision, the highest delight of the redeemed.",
+          "Evil will be banished. “There will be no curse any more” (Revelation 22:3). Sin, injustice, and death will have no place in the new creation.",
+          "Life will be full of purpose. “His servants will serve him” and they “reign forever and ever” (Revelation 22:3, 5). Rest there means work freed from futility, not idleness.",
+          "God’s family will be richly varied. John beheld “a great multitude... out of every nation and of all tribes, peoples, and languages” (Revelation 7:9).",
+          "It will exceed anything we can picture: what “an eye didn't see, and an ear didn't hear” is what “God has prepared for those who love him” (1 Corinthians 2:9).",
         ],
       },
       {
         type: "p",
-        text: "Some questions Scripture leaves open, such as exactly what our daily activities will be or how time will work. Wise teachers avoid filling these gaps with speculation or with stories of near-death visits, which cannot carry the weight of God's Word.",
+        text: "Scripture leaves certain questions unanswered, such as what our ordinary days will involve or how time will function. Sound teachers resist filling those blanks with guesswork or with accounts of near-death experiences, which are too fragile to bear the weight that only God’s Word can carry.",
       },
       {
         type: "h2",
-        text: "How heaven shapes life now",
+        text: "How the hope of heaven shapes today",
       },
       {
         type: "p",
-        text: "Paul reminds believers that \"our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ\" (Philippians 3:20). That hope does not make Christians careless about this world; it does the opposite. If God will renew creation and raise the body, then caring for people, bodies, and the earth matters now. The Heidelberg Catechism draws comfort from this, teaching that believers already taste the beginning of eternal joy in their hearts. Grief is real, but Christians do not \"grieve like the rest, who have no hope\" (1 Thessalonians 4:13). Heaven is not earned by good deeds; it is received as a gift through faith in Jesus. Read [What Is the Gospel?](/protestantism/what-is-the-gospel) to see how that gift is offered, and our guide to the [rapture and end times](/protestantism/rapture-and-end-times) for how Christ's return fits the story.",
+        text: "Paul tells believers that “our citizenship is in heaven,” and from there they await their Savior (Philippians 3:20). Far from making Christians indifferent to the present world, this hope has the reverse effect. If God intends to renew creation and raise bodies, then caring for people, for bodies, and for the earth matters right now. The Heidelberg Catechism finds comfort here, saying believers already sense in their hearts the beginning of eternal joy. Sorrow is real, yet Christians do not “grieve like the rest, who have no hope” (1 Thessalonians 4:13). Heaven is never a reward for good works; it is a gift received by faith in Jesus. See [What Is the Gospel?](/protestantism/what-is-the-gospel) for how that gift is offered, and our article on the [rapture and end times](/protestantism/rapture-and-end-times) for where Christ’s return fits in the story.",
       },
       {
         type: "h2",
-        text: "A prayer of hope",
+        text: "A prayer of Christian hope",
       },
       {
         type: "p",
-        text: "Lord Jesus, thank you for going ahead to prepare a place for me. When I grieve, remind me that death is not the end. When I am weary, lift my eyes to the day you make all things new. Until then, help me live as a citizen of your kingdom, and keep me close to you, now and forever. Amen.",
+        text: "Lord Jesus, you went ahead of me to prepare a place, and I am thankful. In seasons of grief, remind me that death does not have the last word. In seasons of weariness, turn my eyes toward the day when you renew everything. Until that day, teach me to live as a citizen of your kingdom, and hold me near to you now and always. Amen.",
       },
     ],
   },
   {
     pillar: "protestantism",
     slug: "rapture-and-end-times",
-    title: "The Rapture and End Times: Protestant Views",
+    title: "The Rapture and End Times: How Protestants Differ",
     description:
-      "What is the rapture? Pre-, mid-, and post-tribulation views, the three millennial positions, dispensationalism, and what all orthodox Protestants agree on.",
+      "What is the rapture? Pre-, mid-, and post-tribulation timing, the three millennium views, dispensationalism, and the shared hope all orthodox Protestants confess.",
     keywords:
-      "rapture and end times, what is the rapture, pre tribulation rapture, premillennialism vs amillennialism, dispensationalism explained, second coming of christ",
+      "rapture and end times, rapture meaning in the bible, pretribulation vs posttribulation rapture, three views of the millennium, dispensationalism and covenant theology, return of christ",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide comparing Protestant views of the rapture, the millennium, and Christ's return.",
+    updateNote: "New article comparing Protestant positions on the rapture, the millennium, and the return of Christ.",
     readMinutes: 11,
     faq: [
       {
-        q: "Is the word \"rapture\" in the Bible?",
-        a: "Not in English. It comes from the Latin rapiemur, used in the Vulgate for \"we will be caught up\" in 1 Thessalonians 4:17. All Christians believe believers will be caught up to meet the Lord; they disagree about when this happens and whether it is separate from the second coming.",
+        q: "Does the word “rapture” appear in the Bible?",
+        a: "Not in English translations. The term derives from rapiemur, the Latin Vulgate’s rendering of “we will be caught up” in 1 Thessalonians 4:17. Christians agree that believers will be caught up to meet the Lord; the dispute concerns the timing and whether that event is distinct from the second coming.",
       },
       {
-        q: "What is the pre-tribulation rapture?",
-        a: "It is the view, popular among dispensational evangelicals, that Christ will remove believers from the earth before a seven-year tribulation, then return visibly with them afterward. Others place the rapture in the middle or at the end of the tribulation.",
+        q: "What does pre-tribulation rapture mean?",
+        a: "It is the position, common among dispensational evangelicals, that Christ will take believers off the earth before a seven-year tribulation and later return visibly with them. Other Christians place the rapture at the tribulation’s midpoint or at its close.",
       },
       {
-        q: "Can we know when Jesus will return?",
-        a: "No. Jesus said, \"no one knows of that day and hour, not even the angels of heaven, but my Father only\" (Matthew 24:36). Every attempt to set a date has failed, and Scripture calls believers to readiness rather than calculation.",
+        q: "Is it possible to know when Jesus will return?",
+        a: "It is not. Jesus said, “no one knows of that day and hour, not even the angels of heaven, but my Father only” (Matthew 24:36). Every predicted date so far has come and gone, and the Bible asks believers to stay ready instead of doing arithmetic.",
       },
       {
-        q: "Is belief in the rapture required to be a Christian?",
-        a: "Belief in Christ's personal return, the resurrection, and final judgment is part of historic Christian faith. Specific views about the timing of the rapture or the nature of the millennium are secondary matters on which faithful Protestants differ.",
+        q: "Must a Christian believe in the rapture?",
+        a: "Historic Christianity confesses that Christ will personally return, raise the dead, and judge the world. Particular positions on when the rapture happens or what the millennium means are secondary questions on which faithful Protestants disagree.",
       },
     ],
     sources: [
@@ -638,62 +638,62 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Few topics generate more books, sermon series, and late-night debates than the end times. Novels and films have made the rapture a household word, and every war in the Middle East seems to bring a new wave of charts and predictions. At the same time, many churchgoers feel confused. Is the rapture the same as the second coming? What is the tribulation? Why does one pastor talk about a thousand-year reign while another says we are in the millennium now? This guide lays out the main Protestant positions as fairly as possible, explains the vocabulary, and then highlights the far larger ground that all orthodox Christians share.",
+        text: "The end times inspire more books, sermon series, and heated late-night conversations than almost any other subject. Best-selling novels and movies have turned the rapture into everyday vocabulary, and each new conflict in the Middle East seems to produce a fresh round of prophecy charts. Meanwhile, plenty of people in the pews are simply puzzled. Are the rapture and the second coming one event or two? What exactly is the tribulation? Why does one preacher speak of a coming thousand-year reign while another insists we are living in the millennium already? This article explains the terms, presents the leading Protestant views as evenhandedly as possible, and then points to the much broader territory every orthodox Christian holds in common.",
       },
       {
         type: "h2",
-        text: "What every orthodox Protestant agrees on",
+        text: "Common ground among orthodox Protestants",
       },
       {
         type: "p",
-        text: "Before looking at disagreements, it helps to see the common foundation. The Apostles' Creed confesses that Christ \"will come to judge the living and the dead,\" and every major Protestant confession affirms it. When Jesus ascended, angels told the disciples, \"This Jesus, who was received up from you into the sky, will come back in the same way as you saw him going into the sky\" (Acts 1:11). His return will be personal, bodily, and visible.",
+        text: "Starting with agreement makes the disagreements easier to place. The Apostles’ Creed declares that Christ “will come to judge the living and the dead,” and every major Protestant confession says the same. As Jesus ascended, angels assured the watching disciples that this same Jesus “will come back in the same way” they had seen him go (Acts 1:11). He will return in person, in his body, and in plain sight.",
       },
       {
         type: "ul",
         items: [
-          "Christ will return in glory: they \"will see the Son of Man coming on the clouds of the sky with power and great glory\" (Matthew 24:30).",
-          "The dead will be raised: \"all who are in the tombs will hear his voice, and will come out\" (John 5:28–29).",
-          "There will be a final judgment: \"we must all be revealed before the judgment seat of Christ\" (2 Corinthians 5:10), and God \"has appointed a day in which he will judge the world in righteousness\" (Acts 17:31).",
-          "God will make all things new, bringing a new heavens and new earth where his people live with him forever. See [What Is Heaven?](/protestantism/what-is-heaven).",
-          "No one knows the date, and believers are called to be ready, faithful, and hopeful.",
+          "Christ will come back in glory, and the nations will see the Son of Man arriving on the clouds “with power and great glory” (Matthew 24:30).",
+          "The dead will rise, for “all who are in the tombs will hear his voice, and will come out” (John 5:28–29).",
+          "A final judgment is coming: “we must all be revealed before the judgment seat of Christ” (2 Corinthians 5:10), on the day God has fixed to “judge the world in righteousness” (Acts 17:31).",
+          "God will renew everything, creating new heavens and a new earth where his people will live with him forever. Read [What Is Heaven?](/protestantism/what-is-heaven).",
+          "Nobody knows the date, so Christians are summoned to readiness, faithfulness, and hope.",
         ],
       },
       {
         type: "h2",
-        text: "What is the rapture?",
+        text: "The rapture defined",
       },
       {
         type: "p",
-        text: "The key passage is [1 Thessalonians 4](/bible/1-thessalonians/4): \"For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God's trumpet. The dead in Christ will rise first, then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever\" (1 Thessalonians 4:16–17). Paul adds in 1 Corinthians 15:52 that this will happen \"in a moment, in the twinkling of an eye, at the last trumpet.\"",
+        text: "Everything starts with [1 Thessalonians 4](/bible/1-thessalonians/4), where Paul says the Lord will come down from heaven with a shout and a trumpet blast. Those who died in Christ rise first, and then living believers “will be caught up together with them in the clouds, to meet the Lord in the air” (1 Thessalonians 4:16–17), so that they remain with him forever. In 1 Corinthians 15:52 Paul says it will occur “in the twinkling of an eye, at the last trumpet.”",
       },
       {
         type: "p",
-        text: "The English word rapture comes from the Latin rapiemur, \"we will be caught up.\" Every Bible-believing Christian affirms that living believers will be caught up to meet Christ. The debate is about timing: is this a separate event before Christ's visible return, or is it part of that single return? That question is bound up with how one understands the \"tribulation,\" a period of intense distress Jesus described as \"great suffering, such as has not been from the beginning of the world until now\" (Matthew 24:21).",
+        text: "Our English word rapture is borrowed from the Latin rapiemur, meaning “we will be caught up.” All Christians who accept the Bible’s authority agree that believers alive at that moment will be caught up to meet the Lord. The real question is when. Is the catching up a distinct event that comes before Christ’s visible appearing, or is it one aspect of a single return? The answer depends heavily on how one reads the “tribulation,” the time of severe distress Jesus called “great suffering, such as has not been from the beginning of the world until now” (Matthew 24:21).",
       },
       {
         type: "h2",
-        text: "Pre-, mid-, and post-tribulation views",
+        text: "Timing views: pre-, mid-, and post-tribulation",
       },
       {
         type: "ul",
         items: [
-          "Pre-tribulation: Christ removes the church before a seven-year tribulation, often linked to the \"one week\" of Daniel 9:27. Supporters point to promises such as \"God didn't appoint us to wrath\" (1 Thessalonians 5:9) and \"I also will keep you from the hour of testing\" (Revelation 3:10). They see the rapture as a coming for his saints and the second coming as a coming with them.",
-          "Mid-tribulation: believers are caught up halfway through the seven years, before the most severe judgments. Some link this to the \"middle of the week\" in Daniel 9:27 or to the last trumpet. This view has fewer advocates today.",
-          "Pre-wrath: a related view places the rapture later in the tribulation but before the outpouring of God's final wrath.",
-          "Post-tribulation: the church passes through the tribulation, and the catching up happens at Christ's single, visible return. Believers rise to meet him in the air and accompany him back to earth, the way citizens went out to welcome an arriving king. Supporters note that Matthew 24:31 places the gathering of the elect after the tribulation and that 2 Thessalonians 2:3 says the rebellion comes first.",
+          "Pre-tribulation: the church is taken up before a seven-year tribulation, which is frequently tied to the “one week” of Daniel 9:27. Advocates cite the assurance that believers are not appointed “to wrath” (1 Thessalonians 5:9) and the promise of being kept “from the hour of testing” (Revelation 3:10), and they distinguish Christ coming for his saints at the rapture from his coming with them at the second advent.",
+          "Mid-tribulation: believers are taken up at the halfway point of the seven years, ahead of the harshest judgments, an idea some connect with the “middle of the week” in Daniel 9:27 or with the last trumpet. Relatively few hold it today.",
+          "Pre-wrath: a closely related position that puts the rapture well into the tribulation yet before God pours out his final wrath.",
+          "Post-tribulation: the church endures the tribulation, and believers are caught up at Christ’s one visible return, rising to greet him in the air and escorting him back to earth, much as townspeople once went out to meet a visiting king. Proponents observe that Matthew 24:31 puts the gathering of the elect after the tribulation and that 2 Thessalonians 2:3 says the rebellion must come first.",
         ],
       },
       {
         type: "p",
-        text: "Many amillennial and postmillennial Christians do not use the rapture category at all in the popular sense, seeing 1 Thessalonians 4 as describing the general resurrection at the one second coming.",
+        text: "Many amillennial and postmillennial believers set aside the popular rapture framework entirely, reading 1 Thessalonians 4 as a description of the general resurrection that accompanies the one second coming.",
       },
       {
         type: "h2",
-        text: "Three views of the millennium",
+        text: "The three millennial views",
       },
       {
         type: "p",
-        text: "[Revelation 20](/bible/revelation/20) describes saints who \"lived and reigned with Christ for a thousand years\" (Revelation 20:4). How to read that passage divides Protestants into three main camps.",
+        text: "In [Revelation 20](/bible/revelation/20), John sees saints who “lived and reigned with Christ for a thousand years” (Revelation 20:4). Interpretations of that passage sort Protestants into three principal positions.",
       },
       {
         type: "h3",
@@ -701,7 +701,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Christ returns before (pre-) the millennium and reigns on earth for a literal or extended period before the final judgment. Historic premillennialism, represented by some church fathers and by twentieth-century scholars such as George Eldon Ladd, generally places the rapture at the end of the tribulation. Dispensational premillennialism usually holds a pre-tribulation rapture.",
+        text: "In this view Christ comes back before (pre-) the millennium and rules on earth for a literal thousand years or an extended era prior to the last judgment. Historic premillennialism, found among some early church fathers and defended in the twentieth century by scholars like George Eldon Ladd, usually locates the rapture at the end of the tribulation. Dispensational premillennialism typically teaches a pre-tribulation rapture.",
       },
       {
         type: "h3",
@@ -709,7 +709,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The thousand years is symbolic of the present age between Christ's first and second comings, during which Christ reigns from heaven and the souls of departed believers reign with him. Shaped by Augustine's City of God, this view has been common among Lutheran, Reformed, and Anglican churches. The Augsburg Confession (1530), Article 17, rejects the idea of an earthly kingdom of the saints before the resurrection of the dead.",
+        text: "Here the thousand years stands for the present age between the first and second comings of Christ, in which he reigns from heaven and departed believers reign with him. Influenced by Augustine’s City of God, this reading has long been widespread in Lutheran, Reformed, and Anglican churches. Article 17 of the Augsburg Confession (1530) rejects the notion that the saints will hold an earthly kingdom before the dead are raised.",
       },
       {
         type: "h3",
@@ -717,43 +717,43 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Christ returns after (post-) a long era in which the gospel spreads and the world is widely transformed by Christian faith. Many Puritans held this hopeful outlook, as did Jonathan Edwards and numerous nineteenth-century American evangelicals who linked it to missions and social reform. It declined after the world wars but still has advocates in some Reformed circles.",
+        text: "According to this position Christ returns after (post-) an extended age during which the gospel advances and Christian faith transforms much of the world. Many Puritans embraced this optimistic outlook, as did Jonathan Edwards and a host of nineteenth-century American evangelicals who tied it to missionary work and social reform. Its popularity waned after the two world wars, though some Reformed circles still defend it.",
       },
       {
         type: "h2",
-        text: "Dispensationalism explained",
+        text: "What dispensationalism teaches",
       },
       {
         type: "p",
-        text: "Dispensationalism is a system of interpretation developed by John Nelson Darby, a leader among the Plymouth Brethren, in the 1830s. It divides history into distinct eras, or dispensations, and keeps a strong distinction between God's purposes for Israel and for the church. It spread in America through Bible conferences and especially the Scofield Reference Bible of 1909. Later, Hal Lindsey's The Late Great Planet Earth (1970) and the Left Behind novels beginning in 1995 brought pre-tribulation teaching to a mass audience. Today it is widespread among Baptist, Bible church, and many Pentecostal congregations, though some evangelicals hold modified \"progressive dispensational\" positions. Covenant theology, held by Reformed and Presbyterian churches, sees more continuity between Israel and the church. Our article on [Calvinism vs Arminianism](/protestantism/calvinism-vs-arminianism) touches on related Reformed distinctives.",
+        text: "Dispensationalism is an interpretive framework worked out in the 1830s by John Nelson Darby, a prominent figure among the Plymouth Brethren. It separates history into a series of eras, or dispensations, and draws a sharp line between God’s purposes for Israel and his purposes for the church. American Bible conferences spread it widely, and the Scofield Reference Bible of 1909 did even more. Decades later, Hal Lindsey’s The Late Great Planet Earth (1970) and the Left Behind series, launched in 1995, carried the pre-tribulation outlook to millions of readers. It remains common in Baptist, Bible church, and many Pentecostal settings, while some evangelicals hold a revised “progressive dispensational” view. Covenant theology, the framework of Reformed and Presbyterian churches, sees greater continuity between Israel and the church. For related Reformed emphases, see our comparison of [Calvinism vs Arminianism](/protestantism/calvinism-vs-arminianism).",
       },
       {
         type: "h2",
-        text: "A warning against date-setting",
+        text: "Why date-setting is a mistake",
       },
       {
         type: "p",
-        text: "Jesus could not have been clearer: \"no one knows of that day and hour, not even the angels of heaven, but my Father only\" (Matthew 24:36). Before ascending he told the apostles, \"It isn't for you to know times or seasons which the Father has set within his own authority\" (Acts 1:7). History is littered with failed predictions. William Miller's followers expected Christ in 1843 and then on October 22, 1844, a day remembered as the Great Disappointment. Radio broadcaster Harold Camping announced May 21, 2011, and was wrong again. Such predictions damage faith, mislead the vulnerable, and give unbelievers reason to mock.",
+        text: "Jesus left no room for doubt when he said that the day and hour are known by “my Father only” (Matthew 24:36). Just before his ascension he also told the apostles that the “times or seasons” belong to the Father’s authority, not theirs to know (Acts 1:7). The record of failed forecasts is long. Followers of William Miller looked for Christ in 1843 and again on October 22, 1844, the date later called the Great Disappointment. Radio host Harold Camping named May 21, 2011, and he too was mistaken. Predictions like these shake believers, deceive the vulnerable, and hand skeptics a reason to scoff.",
       },
       {
         type: "p",
-        text: "Scripture's emphasis is readiness, not speculation: \"be ready, for in an hour that you don't expect, the Son of Man will come\" (Matthew 24:44). The delay is itself an act of mercy, for the Lord \"is patient with us, not wishing that anyone should perish, but that all should come to repentance\" (2 Peter 3:9).",
+        text: "The Bible’s stress falls on being prepared, not on guessing: “be ready, for in an hour that you don't expect, the Son of Man will come” (Matthew 24:44). Even the waiting is a mercy: the Lord delays because he does not want anyone to perish and longs for all “to come to repentance” (2 Peter 3:9).",
       },
       {
         type: "h2",
-        text: "Living in hope",
+        text: "Waiting with hope",
       },
       {
         type: "p",
-        text: "Paul ended his teaching on the catching up of believers not with a timeline but with pastoral care: \"comfort one another with these words\" (1 Thessalonians 4:18). Christians of every eschatological view can share that comfort, along with the church's oldest prayer, the cry at the close of the Bible: \"Yes, come, Lord Jesus\" (Revelation 22:20). Hold your convictions humbly, love those who read the details differently, and keep your eyes on \"the blessed hope and appearing of the glory of our great God and Savior, Jesus Christ\" (Titus 2:13).",
+        text: "When Paul finished describing how believers will be caught up, he did not hand his readers a chart; he gave them a pastoral charge: “comfort one another with these words” (1 Thessalonians 4:18). Christians of every end-times persuasion can offer one another that comfort and join in the church’s most ancient prayer, voiced in the Bible’s final chapter: “Yes, come, Lord Jesus” (Revelation 22:20). Keep your views with humility, show love to those who interpret the details another way, and fix your attention on “the blessed hope,” the glorious appearing of our God and Savior Jesus Christ (Titus 2:13).",
       },
       {
         type: "h2",
-        text: "A prayer for the Lord's return",
+        text: "Praying for Christ’s return",
       },
       {
         type: "p",
-        text: "Lord Jesus, I believe you are coming again. Keep me awake and faithful, not anxious about dates or headlines, but busy with the work you have given me. Comfort those who grieve with the hope of the resurrection, and make me ready to meet you with joy. Come, Lord Jesus. Amen.",
+        text: "Lord Jesus, I trust your promise that you will come again. Keep me alert and faithful, free from fretting over dates and news reports, and occupied with the tasks you have entrusted to me. Console all who mourn with the hope of resurrection, and prepare me to greet you gladly. Come, Lord Jesus. Amen.",
       },
     ],
   },

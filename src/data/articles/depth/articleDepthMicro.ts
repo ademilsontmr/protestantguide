@@ -5,163 +5,163 @@ export const ARTICLE_DEPTH_MICRO: Record<string, ContentBlock[]> = {
   "bible-verses-about-strength": [
     {
       type: "p",
-      text: "Share this article with a veteran or first responder in your church—they often receive shallow thanks without biblical strength language that honors limping faith.",
+      text: "Pass these verses along to a first responder or military veteran in your congregation; many hear a quick “thank you for your service” but rarely a word from Scripture that honors strength found while limping.",
     },
   ],
   "prayer-for-family-unity": [
     {
       type: "p",
-      text: "Schedule quarterly family meetings with opener prayer and written agenda so spiritual unity includes logistics, not only feelings.",
+      text: "Try a family meeting every three months that opens in prayer and follows a short written agenda, so unity in Christ also covers calendars, chores, and money rather than feelings alone.",
     },
   ],
   "prayer-of-gratitude-and-thanksgiving": [
     {
       type: "p",
-      text: "Keep a running gratitude list on the refrigerator so children see Protestant thankfulness as daily habit, not holiday performance.",
+      text: "Tape an ongoing thank-you list to the fridge and let everyone add to it; children learn that Christian gratitude is an everyday practice instead of a once-a-year holiday ritual.",
     },
   ],
   "prayers-to-strengthen-faith": [
     {
       type: "p",
-      text: "Ask your pastor which doctrinal book matches your doubt; reading with prayer beats anonymous forums that profit from outrage.",
+      text: "Bring your specific doubt to your pastor and ask for one solid book that addresses it; prayerful reading with a trusted guide serves you better than anonymous forums built to reward outrage.",
     },
   ],
   "prayer-for-anxiety-and-peace": [
     {
       type: "p",
-      text: "Church nurseries can post Philippians 4 near rocking chairs as reminder to volunteers that anxious parents need tangible peace, not platitudes.",
+      text: "A church nursery might hang Philippians 4 beside the rocking chairs, reminding volunteers that worried parents dropping off little ones need real, practical calm rather than slogans.",
     },
   ],
   "morning-prayer-to-start-the-day": [
     {
       type: "p",
-      text: "Lay leaders pray the same short litany before elder meetings so business sessions begin under Christ, not Robert's Rules alone.",
+      text: "Some elder boards open every meeting with the same brief litany, so that budget lines and motions are handled under the lordship of Christ and not by procedure alone.",
     },
   ],
   "daily-reflection-messages-scripture": [
     {
       type: "p",
-      text: "Photograph journal pages quarterly; image backup preserves insight when notebooks travel or flood.",
+      text: "Every few months, snap photos of your journal pages; a digital copy keeps hard-won insights safe if a notebook is lost on a trip or ruined by water.",
     },
   ],
   "weekly-biblical-messages-for-life": [
     {
       type: "p",
-      text: "Publish weekly theme in church newsletter so absent members continue meditation and arrive prepared for discussion.",
+      text: "Print the week’s theme in the church bulletin or newsletter so members who missed Sunday can keep meditating and still come ready to join the conversation.",
     },
   ],
   "90-day-new-testament-devotional": [
     {
       type: "p",
-      text: "Pair reading with Acts map handout so geography cements memory better than chapter numbers alone.",
+      text: "Hand out a simple map of Paul’s journeys alongside the readings in Acts; picturing the places fixes the story in memory far better than chapter numbers do.",
     },
   ],
   "daily-bible-verse-habit": [
     {
       type: "p",
-      text: "Seniors without smartphones post printed verse on bathroom mirror; technology is optional, Scripture exposure is not.",
+      text: "An older believer without a smartphone can tape a printed verse to the bathroom mirror; apps are optional, but daily contact with Scripture is not.",
     },
   ],
   "one-year-bible-reading-plan": [
     {
       type: "p",
-      text: "Midyear review Sunday lets congregation confess neglect without shame and restart together, embodying grace over streak pride.",
+      text: "A midyear check-in Sunday gives the whole congregation room to admit they fell behind and begin again together, showing grace instead of pride in unbroken streaks.",
     },
   ],
   "evening-devotional-reflection": [
     {
       type: "p",
-      text: "Campers recite even one psalm stanza around fire before tents zip; wilderness still preaches when Wi-Fi is absent.",
+      text: "On camping trips, read a single stanza of a psalm by the fire before everyone zips into their tents; creation keeps preaching even where there is no signal.",
     },
   ],
   "how-to-study-bible-by-book": [
     {
       type: "p",
-      text: "Record yourself teaching the book outline and send to missions partner overseas—teaching deepens your grasp while serving the body.",
+      text: "Record a short video walking through your book outline and send it to a missionary your church supports; teaching sharpens your own understanding while it encourages theirs.",
     },
   ],
   "chapter-by-chapter-bible-study-method": [
     {
       type: "p",
-      text: "Label journal spine with book name and year finished; future you will thank the habit when counseling others through same book.",
+      text: "Write the book’s name and the year you finished on the spine of each study journal; years later, when you walk a friend through that same book, your notes will be waiting.",
     },
   ],
   "major-bible-characters-study-guide": [
     {
       type: "p",
-      text: "Invite shut-ins to suggest character next series; their wisdom often picks Deborah when curricula default to obvious males only.",
+      text: "Ask homebound members which figure the next series should cover; their seasoned picks often surface people like Deborah whom standard curricula tend to skip.",
     },
   ],
   "how-to-study-a-bible-passage": [
     {
       type: "p",
-      text: "Email completed observation notes to accountability partner monthly; external eyes catch blind spots in interpretation swiftly.",
+      text: "Once a month, send your observation notes to an accountability partner; a second reader quickly spots interpretive blind spots you would miss on your own.",
     },
   ],
   "topical-bible-study-themes": [
     {
       type: "p",
-      text: "Close topical series with communion if Lord's Supper texts appeared—worship seals study in gospel sign, not notebook only.",
+      text: "When a topical series has worked through texts on the Lord’s Supper, end it at the Table; worship then seals the study with the gospel sign, not just a filled notebook.",
     },
   ],
   "book-of-john-study-guide": [
     {
       type: "p",
-      text: "Baptism candidates read John with mentor before class; narrative Christology prepares questions better than abstract lectures alone.",
+      text: "Have baptism candidates read John alongside a mentor before their class begins; meeting Jesus through the narrative raises better questions than an abstract lecture can.",
     },
   ],
   "what-is-sola-scriptura": [
     {
       type: "p",
-      text: "Session on sola Scriptura belongs in membership class slide deck with real examples of tradition corrected by text.",
+      text: "Give sola Scriptura its own session in the membership class, using concrete historical cases where a church tradition was corrected by the plain text of the Bible.",
     },
   ],
   "fruit-of-the-spirit-study": [
     {
       type: "p",
-      text: "Deacons visit nursing homes exhibiting gentleness fruit; members see sanctification modeled outside Sunday hour.",
+      text: "When deacons visit nursing homes with patience and gentleness, members get to watch the Spirit’s fruit at work far from the Sunday service.",
     },
   ],
   "core-protestant-doctrines": [
     {
       type: "p",
-      text: "Doctrine class ends each night rehearsing Apostles' Creed aloud so Protestant orthodoxy lives in voice, not binder.",
+      text: "Close each doctrine class by saying the Apostles’ Creed out loud together, so historic Protestant belief lives on people’s lips and not only in a binder.",
     },
   ],
   "key-reformation-leaders-beyond-luther": [
     {
       type: "p",
-      text: "Biography pairings with primary source quotes beat hagiography films; assign one letter from Calvin or Knox per week.",
+      text: "Pair each biography with the reformer’s own words—one letter from Calvin or Knox a week does more than a glossy film that turns heroes into saints without flaws.",
     },
   ],
   "psalm-121-meaning": [
     {
       type: "p",
-      text: "Missionary sending liturgy may include responsive reading of 121 before commissioning prayer—congregation participates in sending theology.",
+      text: "A missionary commissioning service can include Psalm 121 as a responsive reading just before the prayer of sending, letting the whole church voice its trust in the Keeper.",
     },
   ],
   "bible-verses-about-gods-promises": [
     {
       type: "p",
-      text: "Premarital counseling can trace promise texts with couples planning covenant, not consumer wedding aesthetics alone.",
+      text: "In premarital counseling, walk engaged couples through these promise passages so they plan a covenant before God and not merely a picture-perfect wedding day.",
     },
   ],
   "bible-verses-about-hope": [
     {
       type: "p",
-      text: "Hospice volunteers carry hope cards drawn from this guide; dying saints need eschatological hope beyond pain management vocabulary.",
+      text: "Hospice volunteers can carry small cards printed with verses from this guide; believers near death need the hope of resurrection, not only the language of pain control.",
     },
   ],
   "prayer-for-finances": [
     {
       type: "p",
-      text: "Church benevolence teams pray before distributing funds so mercy remains worship, not bureaucracy only.",
+      text: "A benevolence team that prays together before handing out assistance keeps acts of mercy as worship rather than letting them become paperwork.",
     },
   ],
   "armor-of-god-ephesians-6": [
     {
       type: "p",
-      text: "Sunday school can craft cardboard armor while teachers explain each piece—the tactile lesson sticks with tactile learners decades later.",
+      text: "Children’s classes can build armor out of cardboard while the teacher explains each piece; hands-on learners often remember that lesson for decades.",
     },
   ],
 };

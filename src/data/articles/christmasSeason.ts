@@ -17,29 +17,29 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     slug: "christmas-bible-verses",
     title: "Christmas Bible Verses: The Story of Jesus' Birth",
     description:
-      "The best Christmas Bible verses—Isaiah 9:6, Micah 5:2, Luke 2, Matthew 1—quoted from the WEB with short explanations for cards, family devotions, and worship.",
+      "Christmas Bible verses from Isaiah 9:6 and Micah 5:2 to Matthew 1 and Luke 2, quoted in the WEB with brief notes for cards, devotions, and church services.",
     keywords:
-      "christmas bible verses, bible verses about the birth of jesus, christmas scripture, nativity bible verses, christmas verses for cards",
+      "christmas bible verses, scripture about jesus being born, nativity story verses, christmas card bible verses, old testament prophecies of christmas",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New seasonal guide to the prophecies and Gospel accounts of Christ's birth.",
+    updateNote: "New seasonal guide tracing the prophecies and Gospel accounts of Jesus’ birth.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is the main Christmas Bible verse?",
-        a: "Luke 2:10–11 is the most read: \"Don't be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David's city, a Savior, who is Christ the Lord.\" Isaiah 9:6 and John 3:16 are also very popular.",
+        q: "What is the best-known Christmas Bible verse?",
+        a: "The passage read most often is the angel’s message in Luke 2:10–11: \"Don't be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David's city, a Savior, who is Christ the Lord.\" Isaiah 9:6 and John 3:16 are close behind in popularity.",
       },
       {
-        q: "Where is the Christmas story in the Bible?",
-        a: "The birth of Jesus is told in Matthew 1:18–2:12 and Luke 1:26–2:20. John 1:1–14 explains its meaning: the eternal Word became flesh.",
+        q: "Where in the Bible is the Christmas story found?",
+        a: "Two Gospels narrate the birth: Matthew 1:18–2:12 and Luke 1:26–2:20. John 1:1–14 then explains what it means, that the eternal Word took on flesh.",
       },
       {
-        q: "Which Old Testament verses predict Jesus's birth?",
-        a: "Key prophecies include Isaiah 7:14 (the virgin will conceive), Isaiah 9:6 (a child is born, a son is given), and Micah 5:2 (a ruler from Bethlehem). Matthew quotes Isaiah 7:14 and Micah 5:2 directly.",
+        q: "Which Old Testament passages foretell the birth of Jesus?",
+        a: "The central prophecies are Isaiah 7:14, where the virgin conceives; Isaiah 9:6, where a child is born and a son given; and Micah 5:2, which names Bethlehem as the ruler’s birthplace. Matthew cites both Isaiah 7:14 and Micah 5:2 word for word.",
       },
       {
-        q: "What is a good short Christmas verse for a card?",
-        a: "Popular choices are Luke 2:14 (\"Glory to God in the highest, on earth peace, good will toward men\"), Matthew 1:23 (\"God with us\"), and 2 Corinthians 9:15 (\"thanks be to God for his unspeakable gift!\").",
+        q: "What short Christmas verse works well in a card?",
+        a: "Three favorites fit easily: Matthew 1:23 (\"God with us\"), Luke 2:14 (\"Glory to God in the highest, on earth peace, good will toward men\"), and 2 Corinthians 9:15 (\"thanks be to God for his unspeakable gift!\").",
       },
     ],
     sources: [
@@ -56,7 +56,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Every December, Bible reading and Bible searches climb as people look for the words behind the carols, cards, and candlelight services. YouVersion's Christmas data show the same passages from Luke and Matthew returning to the top of the list year after year. This guide gathers the most loved Christmas Bible verses, quoted from the public-domain World English Bible, and arranges them as the story unfolds: from ancient promises, to the angel's announcement, to the manger, to the meaning of it all. Use them for family devotions, church slides, social posts, or the inside of a card.",
+        text: "As December arrives, more people open the Bible, and search for it, than at almost any other time of year, wanting the words that stand behind the carols, the greeting cards, and the candlelight services. According to YouVersion’s seasonal data, the same passages from Matthew and Luke rise to the top every Christmas. Below you will find the best-loved Christmas Bible verses, quoted from the public-domain World English Bible and set out in the order of the story itself: the ancient promises first, then the angel’s news, the night in Bethlehem, and finally what it all means. They work equally well for family devotions, slides at church, a social media post, or a handwritten card.",
       },
       {
         type: "h2",
@@ -64,7 +64,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Christmas does not begin in Bethlehem. It begins in Genesis 3:15, when God promised that the offspring of the woman would crush the serpent's head, and it runs through the prophets for centuries. The first Christians read Jesus's birth as the fulfillment of these specific promises.",
+        text: "The Christmas story starts long before Bethlehem. Its first hint comes in Genesis 3:15, where God says the woman’s offspring will crush the serpent’s head, and the thread runs on through centuries of prophets. When the earliest Christians looked at Jesus’ birth, they saw these particular promises coming true.",
       },
       {
         type: "ul",
@@ -78,15 +78,15 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Isaiah 9:6 — four names for one child",
+        text: "Isaiah 9:6 — one child, four names",
       },
       {
         type: "p",
-        text: "Isaiah spoke these words around 700 years before Jesus, when Assyria was crushing the northern tribes of Israel. Into that darkness he promised a child with four names. Wonderful Counselor: a king whose wisdom never fails. Mighty God: a title Isaiah uses for God himself in 10:21. Everlasting Father: a ruler who cares for his people forever. Prince of Peace: one who ends war and brings shalom. No ordinary king could carry those names. Christians see them fulfilled in Jesus, both fully human and fully divine. Handel set this verse to music in Messiah, and it is still one of the most quoted lines of the season.",
+        text: "Roughly seven centuries before Jesus, as Assyria was overrunning Israel’s northern tribes, Isaiah announced a child who would carry four names. He would be Wonderful Counselor, a king of flawless wisdom; Mighty God, the very title Isaiah gives to God in 10:21; Everlasting Father, a ruler who never stops caring for his people; and Prince of Peace, the one who puts an end to war and restores shalom. Those names are too large for any merely human king. Christians find them fulfilled in Jesus, truly God and truly man. Handel’s Messiah set the verse to music, and it remains one of the most quoted lines of the season.",
       },
       {
         type: "h2",
-        text: "The announcements",
+        text: "The angel’s announcements",
       },
       {
         type: "ul",
@@ -100,7 +100,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The name Jesus is the Greek form of Joshua, which means \"Yahweh saves.\" The angel tells Joseph exactly what that means: he will save his people from their sins. Christmas is not first about a sweet baby, but about a rescuer. Mary's song in Luke 1:46–55, called the Magnificat, celebrates a God who lifts up the humble and fills the hungry with good things.",
+        text: "“Jesus” comes to us through Greek from the Hebrew name Joshua, meaning “Yahweh saves,” and the angel spells out its meaning for Joseph: this child will save his people from their sins. So at its heart Christmas celebrates a rescuer, not simply a gentle baby. In the Magnificat, her song in Luke 1:46–55, Mary praises a God who raises up the lowly and fills hungry people with good things.",
       },
       {
         type: "h2",
@@ -118,11 +118,11 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Luke 2:10–11 — good news for shepherds",
+        text: "Luke 2:10–11 — news for the night shift",
       },
       {
         type: "p",
-        text: "The first people to hear the announcement were shepherds working the night shift, people of low status whose testimony was not even accepted in some courts. The angel gives them three titles in one breath: Savior, Christ (the promised Messiah), and Lord (the name used for God in the Greek Old Testament). The sign that confirms it all is strangely humble: a newborn lying in an animal's feeding trough. The King of glory arrived in a way that anyone, rich or poor, could approach.",
+        text: "God sent the news first to shepherds keeping watch through the night, men of such low standing that some courts would not even accept their testimony. In a single sentence the angel calls the baby Savior, Christ (the long-promised Messiah), and Lord (the word the Greek Old Testament uses for God). And the proof he offers is surprisingly ordinary: an infant lying in a feeding trough meant for animals. The King of glory came in a way that put him within reach of everyone, poor or rich.",
       },
       {
         type: "h2",
@@ -130,7 +130,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Matthew 2 tells of magi from the east who followed a star to Jerusalem and then to Bethlehem. \"When they saw the star, they rejoiced with exceedingly great joy. They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him\" (Matthew 2:10–11). Their gifts of gold, frankincense, and myrrh have often been read as signs of Jesus's kingship, his divinity, and his coming death. Their visit, remembered at Epiphany on January 6, shows that the child born in Israel came for the nations too.",
+        text: "In Matthew 2, magi from the east follow a star first to Jerusalem and then on to Bethlehem. \"When they saw the star, they rejoiced with exceedingly great joy. They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him\" (Matthew 2:10–11). Christians have long seen in their gold, frankincense, and myrrh a picture of Jesus as king, as God, and as the one who would die. The church remembers their visit at Epiphany on January 6, a reminder that the child born in Israel came for every nation.",
       },
       {
         type: "h2",
@@ -148,7 +148,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "These verses explain why the birth matters. The eternal Son of God took on real human flesh, a doctrine called the incarnation, so that he could live the life we failed to live and die the death we deserved. The manger points to the cross, and the cross to the empty tomb. That is why John 3:16, the most searched verse in the world, is also a Christmas verse: God so loved the world that he gave his Son.",
+        text: "Here the Bible tells us why the birth matters so much. In the incarnation, God’s eternal Son took on genuine human flesh so that he could live the obedient life we never managed and die the death our sins had earned. The manger leads to the cross, and the cross to the empty tomb. That is also why John 3:16, searched more than any other verse in the world, belongs among the Christmas verses: God loved the world so much that he gave his Son.",
       },
       {
         type: "h2",
@@ -167,7 +167,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Because these quotations come from the World English Bible, which is in the public domain, you can print and share them freely. For a daily rhythm leading up to December 25, follow our Advent Bible reading plan, and read the full chapters of [Luke 2](/bible/luke/2) and [Matthew 1](/bible/matthew/1) in the Holy Bible reader.",
+        text: "Every quotation here is taken from the World English Bible, which is public domain, so you are free to print, copy, and share them. If you want a daily pattern for the weeks before December 25, try our Advent Bible reading plan, and open the complete chapters of [Luke 2](/bible/luke/2) and [Matthew 1](/bible/matthew/1) in the Holy Bible reader.",
       },
       {
         type: "h2",
@@ -175,7 +175,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Father, thank you for keeping your promises and sending your Son, born in Bethlehem. Lord Jesus, Immanuel, you came near to save us from our sins. Holy Spirit, fill our homes with the joy the angels announced and the peace that only Christ gives. Like the shepherds, may we hurry to worship him, and like Mary, may we treasure these things in our hearts. Amen.",
+        text: "Faithful Father, you kept every promise when you sent your Son to be born in Bethlehem, and we thank you. Lord Jesus, Immanuel, you drew near to rescue us from our sins. Holy Spirit, fill our homes with the joy the angels proclaimed and the peace no one but Christ can give. Make us quick, like the shepherds, to come and worship, and teach us, like Mary, to treasure these things in our hearts. Amen.",
       },
     ],
   },
@@ -184,29 +184,29 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     slug: "advent-bible-reading-plan",
     title: "Advent Bible Reading Plan 2026: Daily Readings",
     description:
-      "A free Advent Bible reading plan for 2026: daily Scripture from November 29 to Christmas Day, with weekly themes of hope, peace, joy, and love for families.",
+      "Free Advent 2026 Bible reading plan with one passage a day from November 29 through Christmas, grouped under weekly themes of hope, peace, joy, and love.",
     keywords:
-      "advent bible reading plan, advent reading plan 2026, advent devotional, advent scripture readings, daily advent readings for families",
+      "advent bible reading plan, advent 2026 daily scripture, advent readings for families, advent devotional plan, scripture for advent wreath",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New dated Advent 2026 plan, November 29 through December 25.",
+    updateNote: "New date-by-date Advent 2026 plan running from November 29 to December 25.",
     readMinutes: 9,
     faq: [
       {
-        q: "When does Advent start in 2026?",
-        a: "Advent 2026 begins on Sunday, November 29, the fourth Sunday before Christmas. Christmas Day falls on Friday, December 25, so this year's Advent season lasts 26 days plus Christmas.",
+        q: "What date does Advent begin in 2026?",
+        a: "Advent starts on Sunday, November 29, 2026, the fourth Sunday before Christmas. With Christmas Day on Friday, December 25, the season runs 26 days before Christmas itself.",
       },
       {
-        q: "What are the four themes of Advent?",
-        a: "Many Protestant churches use hope, peace, joy, and love for the four Sundays, often lighting one candle each week. Some traditions order them differently or use names such as prophecy, Bethlehem, shepherds, and angels.",
+        q: "What do the four weeks of Advent stand for?",
+        a: "In many Protestant churches the four Sundays carry the themes of hope, peace, joy, and love, with a new candle lit each week. Other traditions arrange the themes in a different order or name them prophecy, Bethlehem, shepherds, and angels.",
       },
       {
-        q: "Do Protestants celebrate Advent?",
-        a: "Yes. Lutherans, Anglicans, Methodists, Presbyterians, and many Baptist and nondenominational churches observe Advent as a season of preparation for Christmas, though it is not commanded in Scripture.",
+        q: "Is Advent a Protestant practice?",
+        a: "It is. Lutheran, Anglican, Methodist, and Presbyterian churches keep Advent, as do many Baptist and nondenominational congregations, as a time of getting ready for Christmas. Scripture does not command it, but many find it helpful.",
       },
       {
-        q: "How long does each Advent reading take?",
-        a: "Most readings in this plan take five to ten minutes, short enough to read aloud with children at dinner or bedtime.",
+        q: "How much time does each day’s reading take?",
+        a: "Most days need only five to ten minutes, which makes them easy to read aloud with kids at the dinner table or before bed.",
       },
     ],
     sources: [
@@ -223,7 +223,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Advent comes from the Latin adventus, meaning \"coming\" or \"arrival.\" For centuries, Christians have set apart the four weeks before Christmas to remember how God's people waited for the Messiah and to prepare their hearts for his return. In 2026, Advent begins on Sunday, November 29, and Christmas falls on a Friday. This free reading plan gives you one short passage for each day from November 29 through Christmas Day, arranged under the four themes many Protestant churches use: hope, peace, joy, and love. Each reading takes about five to ten minutes.",
+        text: "The word Advent comes from the Latin adventus, “coming” or “arrival.” For many centuries the church has used the four weeks leading up to Christmas to recall the long wait of God’s people for the Messiah and to get ready, in heart and habit, for his return. This year Advent opens on Sunday, November 29, 2026, and Christmas lands on a Friday. The free plan below assigns one brief passage to every day from November 29 to Christmas Day, grouped under the four themes common in Protestant churches: hope, peace, joy, and love. Expect each reading to take five to ten minutes.",
       },
       {
         type: "h2",
@@ -231,14 +231,14 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Read the passage, ask one or two questions, and pray briefly. If you have children, read aloud at dinner and let each person share one word or picture from the text. If you use an Advent wreath, light the candle for the week before reading. Missing a day is fine; simply pick up with today's date rather than trying to catch up. The goal is not a perfect streak but a heart that is ready to celebrate Christ.",
+        text: "Each day, read the passage, talk through a question or two, and close with a short prayer. With children, try reading at dinner and asking everyone to name one word or image that stood out. Families with an Advent wreath can light that week’s candle first. If you miss a day, don’t try to make it up; just start again with today’s reading. What matters is not an unbroken streak but a heart prepared to rejoice in Christ.",
       },
       {
         type: "ul",
         items: [
-          "What does this passage show about God's promises?",
-          "What does it reveal about the coming King?",
-          "How should I wait for Christ's return this week?",
+          "What promise of God appears in today’s reading?",
+          "What do I learn here about the King who is coming?",
+          "How can I wait for Christ’s return well this week?",
         ],
       },
       {
@@ -247,18 +247,18 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The first week looks back to the earliest promises of a Savior. Hope in Scripture is not wishful thinking; it is confidence in what God has said he will do.",
+        text: "Week one goes back to the very first promises that a Savior would come. Biblical hope is not a vague wish; it is settled confidence that God will do what he has said.",
       },
       {
         type: "ul",
         items: [
-          "Sun, Nov 29 — Genesis 3:8–15: the first promise that the woman's offspring will crush the serpent.",
-          "Mon, Nov 30 — Genesis 12:1–3: through Abraham's family all nations will be blessed.",
-          "Tue, Dec 1 — Isaiah 9:1–7: a great light and a child called Prince of Peace.",
-          "Wed, Dec 2 — Isaiah 11:1–10: a shoot from Jesse's stump and a kingdom of righteousness.",
-          "Thu, Dec 3 — Jeremiah 33:14–16: a righteous Branch for David.",
-          "Fri, Dec 4 — Micah 5:2–5: a ruler from little Bethlehem.",
-          "Sat, Dec 5 — Romans 15:4–13: the God of hope fills us with joy and peace.",
+          "Sun, Nov 29 — Genesis 3:8–15: God’s first promise that the woman’s offspring will crush the serpent.",
+          "Mon, Nov 30 — Genesis 12:1–3: every nation will be blessed through Abraham’s family.",
+          "Tue, Dec 1 — Isaiah 9:1–7: light dawns, and a child is named Prince of Peace.",
+          "Wed, Dec 2 — Isaiah 11:1–10: a shoot springs from Jesse’s stump and brings a righteous kingdom.",
+          "Thu, Dec 3 — Jeremiah 33:14–16: God will raise up a righteous Branch for David.",
+          "Fri, Dec 4 — Micah 5:2–5: a ruler will come from small Bethlehem.",
+          "Sat, Dec 5 — Romans 15:4–13: the God of hope fills believers with joy and peace.",
         ],
       },
       {
@@ -267,18 +267,18 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The second week turns to the messengers who prepared the way. God's peace begins with comfort for people who have been far from him.",
+        text: "In week two the focus shifts to the messengers sent to prepare the way. The peace God gives starts with comfort for those who have been far from him.",
       },
       {
         type: "ul",
         items: [
-          "Sun, Dec 6 — Isaiah 40:1–11: \"Comfort, comfort my people,\" and a voice in the wilderness.",
-          "Mon, Dec 7 — Malachi 3:1–4: the messenger who will prepare the Lord's way.",
-          "Tue, Dec 8 — Luke 1:5–25: the angel's promise to Zechariah and Elizabeth.",
-          "Wed, Dec 9 — Luke 1:57–80: John the Baptist's birth and Zechariah's song of salvation.",
-          "Thu, Dec 10 — Mark 1:1–8: John prepares the way in the wilderness.",
-          "Fri, Dec 11 — John 1:1–14: the Word who was with God became flesh.",
-          "Sat, Dec 12 — Philippians 4:4–7: the peace of God that guards our hearts.",
+          "Sun, Dec 6 — Isaiah 40:1–11: \"Comfort, comfort my people,\" and a voice crying in the wilderness.",
+          "Mon, Dec 7 — Malachi 3:1–4: God promises a messenger to prepare the Lord’s way.",
+          "Tue, Dec 8 — Luke 1:5–25: an angel brings Zechariah and Elizabeth a promise.",
+          "Wed, Dec 9 — Luke 1:57–80: John the Baptist is born, and Zechariah sings of salvation.",
+          "Thu, Dec 10 — Mark 1:1–8: John prepares the way out in the wilderness.",
+          "Fri, Dec 11 — John 1:1–14: the Word who was with God becomes flesh.",
+          "Sat, Dec 12 — Philippians 4:4–7: God’s peace stands guard over our hearts.",
         ],
       },
       {
@@ -287,18 +287,18 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The third week, sometimes marked with a pink candle, celebrates the joy of salvation drawing near, especially through Mary and Joseph's faith.",
+        text: "Week three, often marked by a pink or rose candle, rejoices that salvation is drawing close, seen above all in the faith of Mary and Joseph.",
       },
       {
         type: "ul",
         items: [
-          "Sun, Dec 13 — Isaiah 35: the desert blooms and the redeemed return singing.",
-          "Mon, Dec 14 — Zephaniah 3:14–20: the Lord rejoices over his people with singing.",
-          "Tue, Dec 15 — Luke 1:26–38: Gabriel's announcement to Mary.",
-          "Wed, Dec 16 — Luke 1:39–56: Mary visits Elizabeth and sings the Magnificat.",
-          "Thu, Dec 17 — Matthew 1:18–25: Joseph's dream and the name Immanuel.",
-          "Fri, Dec 18 — Psalm 98: sing a new song, for the Lord has done marvelous things.",
-          "Sat, Dec 19 — Isaiah 61:1–3: good news for the poor and the brokenhearted.",
+          "Sun, Dec 13 — Isaiah 35: the desert bursts into bloom and the redeemed come home singing.",
+          "Mon, Dec 14 — Zephaniah 3:14–20: the Lord sings with delight over his people.",
+          "Tue, Dec 15 — Luke 1:26–38: Gabriel brings his message to Mary.",
+          "Wed, Dec 16 — Luke 1:39–56: Mary goes to Elizabeth, and her song of praise, the Magnificat.",
+          "Thu, Dec 17 — Matthew 1:18–25: Joseph dreams, and the child is called Immanuel.",
+          "Fri, Dec 18 — Psalm 98: sing a new song to the Lord, who has done marvelous things.",
+          "Sat, Dec 19 — Isaiah 61:1–3: good news for the poor and healing for the brokenhearted.",
         ],
       },
       {
@@ -307,16 +307,16 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The last days before Christmas focus on the love that moved God to send his Son and the humility of the Son who came.",
+        text: "In the final days before Christmas, the readings dwell on [the love that led the Father to send his Son](/bible/john-3-16-meaning) and on the humility of the Son in coming.",
       },
       {
         type: "ul",
         items: [
-          "Sun, Dec 20 — 1 John 4:7–16: God showed his love by sending his only Son.",
-          "Mon, Dec 21 — Galatians 4:4–7: in the fullness of time, God sent his Son so we could be adopted.",
-          "Tue, Dec 22 — Philippians 2:5–11: Christ emptied himself and took the form of a servant.",
-          "Wed, Dec 23 — Titus 2:11–14: the grace of God has appeared, bringing salvation.",
-          "Thu, Dec 24 (Christmas Eve) — Isaiah 52:7–10: how beautiful are the feet of those who bring good news.",
+          "Sun, Dec 20 — 1 John 4:7–16: God revealed his love by sending his only Son.",
+          "Mon, Dec 21 — Galatians 4:4–7: when the time was full, God sent his Son so we could become his children.",
+          "Tue, Dec 22 — Philippians 2:5–11: Christ emptied himself, taking a servant’s form.",
+          "Wed, Dec 23 — Titus 2:11–14: God’s grace has appeared and brings salvation.",
+          "Thu, Dec 24 (Christmas Eve) — Isaiah 52:7–10: beautiful are the feet of those who announce good news.",
         ],
       },
       {
@@ -325,7 +325,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Read Luke 2:1–20 aloud with your family or church: the journey to Bethlehem, the birth in a feeding trough, the angels' song, and the shepherds' worship. If you have time, add John 3:16–17. For more passages to share today, see our guide to Christmas Bible verses. Then, on January 6, read Matthew 2:1–12 to remember the wise men at Epiphany.",
+        text: "Gather your family or congregation and read Luke 2:1–20 out loud: the trip to Bethlehem, the baby laid in a feeding trough, the song of the angels, and the shepherds coming to worship. Add John 3:16–17 if time allows, and turn to our guide to [Christmas Bible verses](/bible/christmas-bible-verses) for more passages to share. Twelve days later, on January 6, read Matthew 2:1–12 to mark Epiphany and the coming of the wise men.",
       },
       {
         type: "h2",
@@ -333,7 +333,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Advent looks in two directions. It remembers the first coming of Jesus in humility, and it looks forward to his second coming in glory. The Bible's last prayer is an Advent prayer: \"Yes, come, Lord Jesus\" (Revelation 22:20). As you read, let the waiting of Israel teach you to wait well for the day when Christ will make all things new. That hope changes how we spend December: less hurry, more worship, and generosity toward people who are struggling this season.",
+        text: "Advent faces both backward and forward. It recalls Jesus’ first coming in lowliness, and it anticipates his return in glory. In fact, the closing prayer of the whole Bible is an Advent prayer: \"Yes, come, Lord Jesus\" (Revelation 22:20). Let Israel’s long waiting train you to wait faithfully for the day Christ makes everything new. That hope reshapes December itself, with less rushing, more worship, and open-handed generosity toward those for whom this season is hard.",
       },
       {
         type: "h2",
@@ -341,7 +341,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Many people find that a month of daily Advent readings builds a habit they want to keep. When January comes, continue with our 2027 Bible reading plan, which takes you through the whole Bible in a year, or with the daily Bible verse habit guide if you prefer something shorter.",
+        text: "A month of daily Advent readings often leaves people with a habit they don’t want to lose. In January, you can carry it forward with our [2027 Bible reading plan](/devotionals/bible-reading-plan-2027), which covers the entire Bible in twelve months, or, if you want something lighter, with the daily Bible verse habit guide.",
       },
     ],
   },
@@ -350,29 +350,29 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     slug: "bible-reading-plan-2027",
     title: "Bible Reading Plan 2027: Month-by-Month Schedule",
     description:
-      "A free 2027 Bible reading plan: read the whole Bible from January 1 to December 31 with a simple month-by-month schedule of Old and New Testament readings.",
+      "Read the whole Bible in 2027 with this free plan: a month-by-month schedule pairing Old and New Testament readings from January 1 to December 31.",
     keywords:
-      "bible reading plan 2027, 2027 bible reading schedule, read the bible in 2027, monthly bible reading plan, whole bible in a year 2027",
+      "bible reading plan 2027, 2027 read through the bible schedule, one year bible plan 2027, old and new testament daily readings, new year bible reading plan",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New 2027 schedule with balanced monthly Old and New Testament ranges.",
+    updateNote: "New 2027 schedule with evenly balanced monthly Old and New Testament portions.",
     readMinutes: 8,
     faq: [
       {
-        q: "How many chapters a day to read the Bible in 2027?",
-        a: "The Protestant Bible has 1,189 chapters. Reading about three and a quarter chapters a day, roughly two and a half from the Old Testament and one from the New Testament, finishes it by December 31, 2027.",
+        q: "How many chapters per day do I need to read the Bible in 2027?",
+        a: "There are 1,189 chapters in the Protestant Bible. At about three and a quarter chapters a day, roughly two and a half from the Old Testament and one from the New, you will finish on December 31, 2027.",
       },
       {
-        q: "When should I start the 2027 Bible reading plan?",
-        a: "January 1, 2027, which is a Friday, is the natural start. If you begin later, start with the current month's readings and add a few extra chapters on weekends, or simply finish in early 2028.",
+        q: "When is the best day to start the 2027 plan?",
+        a: "The obvious starting point is Friday, January 1, 2027. If you join later, begin with the readings for the current month and add a few chapters on weekends, or just let the plan run into early 2028.",
       },
       {
-        q: "Is this a chronological or canonical plan?",
-        a: "It is canonical: it follows the order of books in a Protestant Bible, with one Old Testament track and one New Testament track read side by side.",
+        q: "Does this plan follow chronological or canonical order?",
+        a: "Canonical order. It moves through the books as they appear in a Protestant Bible, with an Old Testament track and a New Testament track read in parallel.",
       },
       {
-        q: "What if I fall behind?",
-        a: "Skip to today's date instead of trying to catch up everything at once. Missed readings can be made up later, or the plan can stretch into a second year. Consistency matters more than speed.",
+        q: "What should I do if I get behind?",
+        a: "Jump to today’s reading rather than trying to cram everything you missed. You can make up the gaps later or let the plan spill into another year. Steady reading counts for more than speed.",
       },
     ],
     sources: [
@@ -389,7 +389,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Every December, searches for a new year's Bible reading plan climb as people decide that this will be the year they finally read the whole Bible. This free 2027 plan is built to make that goal realistic. It splits the 1,189 chapters of the Protestant Bible into twelve monthly portions of almost identical length, with two tracks read side by side: one through the Old Testament and one through the New. January 1, 2027 is a Friday, so you can start the year with a short first weekend and settle into the rhythm.",
+        text: "Each December brings a wave of searches for a new year’s Bible reading plan from people resolving that this will finally be the year they read Scripture cover to cover. This free 2027 plan aims to make that resolution achievable. It divides the 1,189 chapters of the Protestant Bible into twelve monthly portions of nearly equal size and runs two tracks in parallel, one through the Old Testament and one through the New. Because January 1, 2027 falls on a Friday, you get a gentle opening weekend before the weekly rhythm sets in.",
       },
       {
         type: "h2",
@@ -398,11 +398,11 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Old Testament track: about 77 chapters a month, or two to three chapters a day.",
-          "New Testament track: about 22 chapters a month, or roughly one chapter on most days.",
-          "Total: around three and a quarter chapters daily, about 15 to 20 minutes for most readers.",
-          "Order: canonical, following your Bible's table of contents, so you always know what comes next.",
-          "Flexibility: each month stands alone, so a bad week never ruins the year.",
+          "Old Testament: around 77 chapters each month, which is two or three a day.",
+          "New Testament: around 22 chapters each month, about one a day on most days.",
+          "Combined: roughly three and a quarter chapters a day, or 15 to 20 minutes for most people.",
+          "Sequence: canonical, matching your Bible’s table of contents, so the next reading is never a mystery.",
+          "Built-in grace: every month is self-contained, so one rough week cannot derail the whole year.",
         ],
       },
       {
@@ -411,7 +411,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Each line shows the Old Testament range first, then the New Testament range. Divide each range by the number of days in the month, or read a little more on weekends if your weekdays are busy.",
+        text: "On each line the Old Testament portion comes first and the New Testament portion second. Split each portion across the days of the month, or front-load weekends if weekdays are crowded.",
       },
       {
         type: "ul",
@@ -436,7 +436,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Winter takes you through the beginnings: creation, the patriarchs, the Exodus, and the law, alongside Matthew and Mark's accounts of Jesus. Spring covers Israel's history in the land and the Gospels of Luke and John, with Easter falling on March 28, 2027, near your reading of the final chapters of Mark and the beginning of Luke's passion story. Summer moves through the end of the kings, Job, and the Psalms, while the New Testament track follows Paul's missionary journeys and his letter to the Romans. Fall brings the great prophets Isaiah and Jeremiah and the shorter letters, and December closes the year with Daniel, the minor prophets, and Revelation, ending with the promise of a new creation just as the Christmas season begins.",
+        text: "In winter you cover the foundations: creation, the patriarchs, the Exodus, and the giving of the law, with Matthew and Mark telling the story of Jesus alongside. Spring brings Israel’s life in the promised land and the Gospels of Luke and John; Easter falls on March 28, 2027, just as you finish Mark and head toward Luke’s account of the passion. Summer carries you through the later kings, Job, and the Psalms, while the New Testament side follows Paul’s missionary travels and his letter to the Romans. Autumn is the season of Isaiah, Jeremiah, and the shorter epistles, and December wraps up with Daniel, the minor prophets, and Revelation, closing on the promise of a new creation right as Christmas approaches.",
       },
       {
         type: "h2",
@@ -445,12 +445,12 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Choose a fixed time and place, such as before breakfast or during a lunch break.",
-          "Read the New Testament chapter first on busy days so you never lose touch with Jesus's story.",
-          "Keep a one-line journal: one thing you learned about God each day.",
-          "Use a reading partner or small group and check in once a week.",
-          "When you hit difficult books like Leviticus or Chronicles, read an introduction first and look for how they point to Christ.",
-          "Mark each finished month on a calendar and celebrate small milestones.",
+          "Set a regular time and spot, perhaps before breakfast or over lunch.",
+          "On hectic days, read the New Testament chapter first so you stay connected to the story of Jesus.",
+          "Write one line a day noting something you learned about God.",
+          "Find a reading partner or a small group and touch base weekly.",
+          "Before tackling demanding books like Leviticus or Chronicles, read a short introduction and watch for how they point to Christ.",
+          "Tick off each completed month on a calendar and celebrate the small wins.",
         ],
       },
       {
@@ -459,7 +459,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The best time to prepare for a year of reading is the month before it starts. Pick the Bible you will use, whether a printed copy you can mark or the free online reader. Decide where you will keep track of progress, such as a paper checklist taped inside your Bible or a note on your phone. Tell one friend or family member about your goal and ask them to check on you in February, the month when many readers stall in the laws of Leviticus. If you are following our Advent plan, the habit you build in December will carry you straight into January 1.",
+        text: "The month before a reading year begins is the ideal time to prepare. Choose your Bible, either a printed copy you are happy to write in or the free online reader. Settle on how you will track progress, whether a paper checklist tucked inside the cover or a note on your phone. Share your goal with a friend or relative and ask them to follow up in February, when plenty of readers bog down in the laws of Leviticus. And if you are already using our Advent plan, the daily rhythm you form in December will lead you right into January 1.",
       },
       {
         type: "h2",
@@ -467,7 +467,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "A whole-Bible plan is not the only faithful option. If three chapters a day is too much right now, try our 90-day New Testament devotional first, or read one chapter a day through the Gospels and Psalms. For a deeper explanation of different approaches, including chronological and topical plans, see the one-year Bible reading plan guide. Every chapter in this schedule links to the free Holy Bible reader, so you can start reading [Genesis 1](/bible/genesis/1) right now.",
+        text: "Reading the entire Bible in a year is one good path, not the only one. If three chapters a day feels like too much for this season of life, start with our 90-day New Testament devotional, or take one chapter a day through the Gospels and the Psalms. Our one-year Bible reading plan guide explains other approaches in more depth, including chronological and topical plans. Every chapter on this schedule opens in the free Holy Bible reader, so you can begin with [Genesis 1](/bible/genesis/1) today.",
       },
       {
         type: "h2",
@@ -475,7 +475,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Lord, as a new year begins, give me a hunger for your Word. Open my eyes to see wonderful things in your law. When I am tired or distracted, help me to keep going, and when I fall behind, remind me that your mercies are new every morning. Let this year of reading draw me closer to Jesus and change the way I love you and others. Amen.",
+        text: "Lord, at the start of this new year, make me hungry for your Word. Open my eyes to the wonderful things in your law. On days when I am weary or distracted, keep me reading, and when I fall behind, remind me that your mercies are new every morning. Use these months in Scripture to draw me nearer to Jesus and to reshape how I love you and the people around me. Amen.",
       },
     ],
   },

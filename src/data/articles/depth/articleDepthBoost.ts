@@ -5,311 +5,311 @@ export const ARTICLE_DEPTH_BOOST: Record<string, ContentBlock[]> = {
   "how-to-read-the-bible-for-beginners": [
     {
       type: "h2",
-      text: "Track your first ninety days",
+      text: "Keep a simple log for your first three months",
     },
     {
       type: "p",
-      text: "Weeks one through four in a Gospel, weeks five through eight rotating Psalms and Proverbs, weeks nine through twelve in a short epistle like 1 John. Log chapter numbers on a wall calendar; visible progress beats hidden guilt. When you miss a day, mark grace and continue—baptism is not a reading streak contract.",
+      text: "Spend the first month in one Gospel, the second month alternating between Psalms and Proverbs, and the third in a brief letter such as 1 John. Jot each chapter number on a paper calendar where you will see it; a visible record encourages you far more than private guilt. Missed a day? Write “grace” in the box and pick up again tomorrow—your standing with God does not depend on an unbroken streak.",
     },
   ],
   "bible-verses-about-strength": [
     {
       type: "h2",
-      text: "Pastoral use in hospital rooms",
+      text: "Reading strength passages at a hospital bedside",
     },
     {
       type: "p",
-      text: "Read strength texts aloud slowly, pausing for breath. Ask patients which promise they need repeated tomorrow. Pair Joshua 1 with presence of God, not machismo. Deacons should carry printed chapters when phones die—paper Bible pages comfort when glass screens feel clinical.",
+      text: "Take strength passages slowly when you read them to the sick, leaving room for the patient to breathe. Ask which promise they would like to hear again on your next visit. Present Joshua 1 as a word about God’s presence, not about toughing it out. Deacons do well to bring printed chapters, since a phone battery can fail and a paper page often feels warmer than a glowing screen.",
     },
   ],
   "prayer-for-protection-and-safety": [
     {
       type: "h2",
-      text: "Night travel and children's fears",
+      text: "Prayers for night journeys and children’s fears",
     },
     {
       type: "p",
-      text: "Parents blessing beds with Psalm 121 or 91 shapes young theology. Teen drivers hear Shechem prayers before keys. Mission teams post watch rosters with intercessors—not superstition, but church as body guarding one another.",
+      text: "When parents pray Psalm 121 or Psalm 91 at bedtime, children learn early who keeps them. A teenager can hear a short blessing before taking the car keys. Mission teams can set up a schedule of people praying while they travel—not as a charm, but as the body of Christ watching over its members.",
     },
   ],
   "prayer-for-family-unity": [
     {
       type: "h2",
-      text: "After arguments",
+      text: "Praying once the argument is over",
     },
     {
       type: "p",
-      text: "Pause before rehashing winners. Pray Matthew 18 sequence: private, witnesses, church. Forgiveness prayers are not denial of abuse—call elders when safety is threatened. Unity without justice is toxin.",
+      text: "Resist replaying who won. Follow the pattern of Matthew 18: talk privately first, bring in witnesses if needed, then the church. Praying for forgiveness never means hiding abuse—if anyone is unsafe, contact your elders. Peace that ignores justice poisons a home.",
     },
   ],
   "prayer-of-gratitude-and-thanksgiving": [
     {
       type: "h2",
-      text: "Thanksgiving in grief",
+      text: "Giving thanks while grieving",
     },
     {
       type: "p",
-      text: "Job blessed God's name amid ash. Gratitude does not cancel lament—both belong in mature prayer. Thank God for unseen carriers: hospice nurse, funeral friend, psalm on tongue.",
+      text: "Sitting in ashes, Job still blessed the name of the Lord. Thanks and lament are not rivals; a mature prayer life holds both. Thank God for the quiet helpers—the hospice nurse, the friend at the funeral, the psalm you remembered when words failed.",
     },
   ],
   "prayers-to-strengthen-faith": [
     {
       type: "h2",
-      text: "Intellectual doubt pathways",
+      text: "When doubts are intellectual",
     },
     {
       type: "p",
-      text: "Read reasonable defenders and critics with a mentor. Pray Psalm 119:18 before library days. Faith seeking understanding is Augustinian, not anti-intellectual—just keep Christ crucified as scandal and power, not philosophy club trophy.",
+      text: "Work through thoughtful critics and careful defenders alongside a trusted mentor. Before a day of study, pray Psalm 119:18 and ask God to open your eyes. Augustine’s “faith seeking understanding” shows that belief and thinking belong together—only remember that Christ crucified is both offense and power, never a trophy for winning debates.",
     },
   ],
   "lords-prayer-meaning": [
     {
       type: "h2",
-      text: "Forgiveness clause daily",
+      text: "Praying the forgiveness line every day",
     },
     {
       type: "p",
-      text: "Unforgiven grudges block prayer integrity. Name one person before God; choose release or restitution path with elder counsel. Forgive trespasses as you want Father to forgive yours—not sentimental, covenantal.",
+      text: "A grudge you refuse to release undercuts the honesty of your prayers. Bring one name before God today and, with an elder’s advice, decide whether the way forward is letting go or seeking restitution. Asking the Father to forgive as we forgive is a covenant pledge, not a soft feeling.",
     },
   ],
   "prayer-for-anxiety-and-peace": [
     {
       type: "h2",
-      text: "Breath prayer companion",
+      text: "A breath prayer to pair with this one",
     },
     {
       type: "p",
-      text: "Inhale Father; exhale Son; inhale Spirit; exhale shalom. Repeat while walking. Combine with counseling when trauma history exists—prayer and therapy cooperate in Protestant care.",
+      text: "Breathe in “Father,” breathe out “Son”; breathe in “Spirit,” breathe out “peace.” Keep the rhythm as you walk. If past trauma is involved, add professional counseling—Protestant pastoral care sees prayer and therapy as partners, not competitors.",
     },
   ],
   "morning-prayer-to-start-the-day": [
     {
       type: "h2",
-      text: "Sabbath morning difference",
+      text: "How the Lord’s Day morning differs",
     },
     {
       type: "p",
-      text: "Preview sermon text Saturday night. Sunday dawn prayer centers on assembly, not solo spirituality only. Prepare heart to encourage brothers you avoided last month.",
+      text: "Read the sermon passage on Saturday evening. On Sunday at daybreak, let your prayer turn toward the gathered church rather than private devotion alone. Ask God to ready you to encourage the brother or sister you have been avoiding for weeks.",
     },
   ],
   "daily-reflection-messages-scripture": [
     {
       type: "h2",
-      text: "Quarterly review",
+      text: "A review every three months",
     },
     {
       type: "p",
-      text: "Every three months reread journal entries—spot recurring sins and grace patterns. Bring summary to accountability partner. Growth visible on paper fuels worship better than vague feelings.",
+      text: "Each quarter, read back through your journal and look for the sins that keep returning and the ways grace keeps showing up. Share a short summary with someone who holds you accountable. Seeing growth written down stirs worship more than fuzzy impressions do.",
     },
   ],
   "weekly-biblical-messages-for-life": [
     {
       type: "h2",
-      text: "Holiday overlays",
+      text: "Layering in the holidays",
     },
     {
       type: "p",
-      text: "Christmas week trace promise-fulfillment themes; Easter week resurrection applications; Thanksgiving week generosity texts. Seasonal rhythm helps families anticipate Christ, not commercial calendars alone.",
+      text: "During Christmas week, follow the thread of promise and fulfillment; in Easter week, apply the resurrection; at Thanksgiving, read passages on generosity. A seasonal rhythm teaches families to look forward to Christ instead of letting store calendars set the pace.",
     },
   ],
   "90-day-new-testament-devotional": [
     {
       type: "h2",
-      text: "Memorize one chapter",
+      text: "Learn one chapter by heart",
     },
     {
       type: "p",
-      text: "Pick Philippians or Colossians for memorization while reading whole NT. Memory hides bread in heart for drought months after sprint ends.",
+      text: "While you read through the whole New Testament, choose Philippians or Colossians to memorize. Scripture stored in memory is bread saved up for the dry months that follow the sprint.",
     },
   ],
   "daily-bible-verse-habit": [
     {
       type: "h2",
-      text: "Verse cards for kids",
+      text: "Verse cards for children",
     },
     {
       type: "p",
-      text: "Index cards on fridge; reward curiosity with chapter read aloud. Children quote before understanding—catechesis grows into confession later.",
+      text: "Stick index cards on the refrigerator and answer a child’s questions by reading the whole chapter aloud. Kids often recite before they understand, and that early catechesis later ripens into their own confession of faith.",
     },
   ],
   "one-year-bible-reading-plan": [
     {
       type: "h2",
-      text: "Bilingual households",
+      text: "Families that speak two languages",
     },
     {
       type: "p",
-      text: "Alternate WEB and mother-tongue translation same chapter—discussion at dinner cements immigrants and second generation. Protestant missions prize vernacular Scripture.",
+      text: "Read the day’s chapter in the WEB and in the family’s heart language, then talk it over at dinner—it knits immigrant parents and their children together. Protestant missions have always treasured Scripture in the language people actually speak.",
     },
   ],
   "evening-devotional-reflection": [
     {
       type: "h2",
-      text: "Lights-out psalm rotation",
+      text: "Rotating psalms at lights-out",
     },
     {
       type: "p",
-      text: "Cycle Psalms 4, 127, 134 monthly. Sing or whisper. Couples pray facing each other briefly—marriage as small church.",
+      text: "Move through Psalms 4, 127, and 134 over the course of a month, sung or quietly spoken. Spouses can pray briefly face to face, a reminder that a marriage is a little church.",
     },
   ],
   "how-to-study-bible-by-book": [
     {
       type: "h2",
-      text: "Seminary without seminary",
+      text: "A seminary education at home",
     },
     {
       type: "p",
-      text: "Audit free lectures on the book you study; compare notes to your outline. Protestant lay training expects congregants who can detect error in Sunday school handouts.",
+      text: "Find free lectures on the book you are working through and check them against your own outline. Protestant churches hope for members equipped to notice when a Sunday school handout goes astray.",
     },
   ],
   "chapter-by-chapter-bible-study-method": [
     {
       type: "h2",
-      text: "Map geography",
+      text: "Follow the map",
     },
     {
       type: "p",
-      text: "Print maps for journeys in Acts or Joshua. Spatial awareness prevents abstract moralizing. Free Bible atlases online anchor missionary movements historically.",
+      text: "Print maps of the routes in Joshua or Acts. Knowing where events happened keeps you from turning stories into floating moral lessons, and free online Bible atlases ground the spread of the early mission in real places.",
     },
   ],
   "major-bible-characters-study-guide": [
     {
       type: "h2",
-      text: "Antagonists and outsiders",
+      text: "Villains and outsiders worth studying",
     },
     {
       type: "p",
-      text: "Study Pharaoh, Haman, Judas, and Herod—not for entertainment but to spot tyranny patterns. God's people often tempted to mirror villains while denouncing them.",
+      text: "Look closely at Pharaoh, Haman, Herod, and Judas—not as entertainment, but to learn how tyranny and betrayal take shape. Believers can condemn such figures while quietly copying their habits.",
     },
   ],
   "how-to-study-a-bible-passage": [
     {
       type: "h2",
-      text: "Teach-back method",
+      text: "Explain it back",
     },
     {
       type: "p",
-      text: "Explain passage to spouse in five minutes without notes. Gaps reveal lazy reading. Teaching is Protestant priesthood exercised at kitchen tables.",
+      text: "Without notes, walk your spouse or a friend through the passage in five minutes. Wherever you stumble, you probably skimmed. Teaching at the kitchen table is the priesthood of all believers in action.",
     },
   ],
   "topical-bible-study-themes": [
     {
       type: "h2",
-      text: "Justice and mercy week",
+      text: "A week on justice and mercy",
     },
     {
       type: "p",
-      text: "Micah 6:8 anchors one sample week: act justly passages Monday, love mercy Tuesday, walk humbly Wednesday, Christ fulfills Thursday, church practices Friday.",
+      text: "Build a sample week on Micah 6:8: Monday on doing justice, Tuesday on loving mercy, Wednesday on walking humbly, Thursday on how Christ fulfills all three, and Friday on how the church lives them out.",
     },
   ],
   "book-of-john-study-guide": [
     {
       type: "h2",
-      text: "John's feasts",
+      text: "The feasts in John’s Gospel",
     },
     {
       type: "p",
-      text: "Track Passover, Tabernacles, Dedication in John's timeline—Jesus replaces temple symbols. Preachers avoid anti-Judaism by showing fulfillment, not contempt for Jewish worship.",
+      text: "Mark where Passover, Tabernacles, and Dedication fall in John’s account and watch Jesus take up the meaning of the temple’s symbols. Teachers guard against anti-Jewish readings by presenting this as fulfillment, never as scorn for Israel’s worship.",
     },
   ],
   "what-is-sola-scriptura": [
     {
       type: "h2",
-      text: "Private interpretation with counsel",
+      text: "Reading for yourself, but not alone",
     },
     {
       type: "p",
-      text: "Bring innovative readings to pastors before blogging hot takes. Blogosphere apostles damaged many sheep; humility restores Protestant order.",
+      text: "Run a novel interpretation past your pastors before posting it online. Self-appointed internet apostles have hurt many believers; humble accountability keeps Protestant reading healthy.",
     },
   ],
   "fruit-of-the-spirit-study": [
     {
       type: "h2",
-      text: "Conflict lab",
+      text: "Practicing in real conflict",
     },
     {
       type: "p",
-      text: "Role-play patience in traffic and gentleness with critics. Spirit fruit verified in traffic jams, not retreat centers only.",
+      text: "Act out patience behind the wheel and gentleness toward a critic. The Spirit’s fruit shows itself in rush-hour traffic, not just at a quiet retreat.",
     },
   ],
   "core-protestant-doctrines": [
     {
       type: "h2",
-      text: "Catechism memory in adults",
+      text: "Adults memorizing the catechism",
     },
     {
       type: "p",
-      text: "Memorize Heidelberg Q1 or Baptist questions on Scripture. Adults who cannot summarize gospel should join new member class without shame.",
+      text: "Learn the first question of the Heidelberg Catechism or a Baptist catechism’s answers on Scripture. Any adult who cannot yet sum up the gospel can join a membership class with no embarrassment at all.",
     },
   ],
   "key-reformation-leaders-beyond-luther": [
     {
       type: "h2",
-      text: "Anabaptist reminder",
+      text: "Remembering the Anabaptists",
     },
     {
       type: "p",
-      text: "Memorialist descendants emphasize believer's baptism and conscience—majority Protestants disagree on pacifism yet share gospel. History is messy family reunion.",
+      text: "Heirs of the Anabaptists stress believer’s baptism, a memorial view of the Supper, and freedom of conscience. Most Protestants differ with them on pacifism yet hold the same gospel—church history is an untidy family gathering.",
     },
   ],
   "five-solas-explained": [
     {
       type: "h2",
-      text: "Worship lyric audit",
+      text: "Checking the songs you sing",
     },
     {
       type: "p",
-      text: "Sing hymns this month scanning each sola. Replace vague Jesus-is-my-boyfriend choruses occasionally with confession rooted in cross grammar.",
+      text: "This month, test your hymns and choruses against each of the solas. Now and then trade a vague, romantic chorus for a song of confession shaped by the language of the cross.",
     },
   ],
   "psalm-121-meaning": [
     {
       type: "h2",
-      text: "Missionary sending",
+      text: "Sending out missionaries",
     },
     {
       type: "p",
-      text: "Congregations sing 121 over missionaries commissioned—church sends under Keeper God, not adventure tourism.",
+      text: "When a church commissions missionaries, singing Psalm 121 over them says they go under the care of the God who keeps, not on a thrill-seeking trip.",
     },
   ],
   "bible-verses-about-gods-promises": [
     {
       type: "h2",
-      text: "Wedding and funeral folders",
+      text: "Promises for weddings and funerals",
     },
     {
       type: "p",
-      text: "Pastors curate promise lists for rites—ensure couples hear covenant not consumer vows. Funerals trumpet 1 Corinthians 15, not generic sentiment.",
+      text: "Pastors can assemble lists of promises for these services so couples hear covenant language instead of consumer-style vows, and so funerals proclaim 1 Corinthians 15 rather than vague comfort.",
     },
   ],
   "bible-verses-about-hope": [
     {
       type: "h2",
-      text: "Addiction recovery groups",
+      text: "Hope in addiction recovery",
     },
     {
       type: "p",
-      text: "Hope verses bridge twelve-step and church accountability when addicts return. Celebrate sobriety anniversaries with Romans 5 endurance language.",
+      text: "When people in recovery come back to church, hope passages help connect twelve-step work with congregational accountability. Mark sobriety anniversaries with the endurance language of Romans 5.",
     },
   ],
   "prayer-for-finances": [
     {
       type: "h2",
-      text: "Classism in church",
+      text: "Class divisions in the church",
     },
     {
       type: "p",
-      text: "Pray against pride when income rises and despair when income falls. Elders budget church meals so poorer members never skip fellowship from cost.",
+      text: "Ask God to guard you from pride when money increases and from despair when it shrinks. Elders can budget for shared meals so that no member stays home from fellowship because of the cost.",
     },
   ],
   "armor-of-god-ephesians-6": [
     {
       type: "h2",
-      text: "Stand therefore posture",
+      text: "The posture of standing firm",
     },
     {
       type: "p",
-      text: "Verse 13 ties armor to having done all—to stand. Protestants stand in gospel facts, not mystical formulas. Daily stand in identity before battling habits.",
+      text: "Verse 13 links the armor to standing firm after having done everything. Protestants stand on what the gospel declares, not on mystical techniques—begin each day by taking your stand in who you are in Christ before fighting old habits.",
     },
   ],
 };

@@ -5,286 +5,286 @@ import type { ContentBlock } from "../../articleTypes";
  */
 export const DENOMINATION_FAMILY_DEPTH: Record<string, ContentBlock[]> = {
   "lutheran-church-tradition-explained": [
-    { type: "h2", text: "Book of Concord in the pew" },
+    { type: "h2", text: "The Book of Concord in the pew" },
     {
       type: "p",
-      text: "Confirmands still memorize Small Catechism questions on creed, Lord's Prayer, and sacraments. Formula of Concord settled sixteenth-century disputes on Christ's presence and human choice after justification. Visiting pastors may preach on Romans while quoting Luther's Galatians commentary—confessional Lutherans expect sermons to align with subscribed documents, not merely rhyme with them.",
+      text: "Confirmation students still memorize Small Catechism answers on the Creed, the Lord's Prayer, and the sacraments. The Formula of Concord ended sixteenth-century quarrels over Christ's presence and the will after justification. A guest pastor may preach Romans while quoting Luther on Galatians, and confessional hearers expect the sermon to agree with the documents he has subscribed, not merely sound similar.",
     },
-    { type: "h2", text: "Law and gospel rhythm" },
+    { type: "h2", text: "Law and gospel in rhythm" },
     {
       type: "p",
-      text: "Lutheran preaching alternates accusation (law) and promise (gospel) so congregations hear Christ for sinners, not generic moralism. ELCA parishes may emphasize social witness; LCMS teachers stress scriptural inerrancy in pastoral formation. Both retain weekly Eucharist in many congregations—a Protestant pattern Rome once found surprising.",
+      text: "Lutheran sermons move from law that accuses to gospel that promises, so hearers meet Christ for sinners instead of vague moralism. ELCA parishes may stress public witness; LCMS educators stress inerrancy in training pastors. Both keep weekly communion in many congregations, which surprises visitors who think only Rome does that.",
     },
     {
       type: "p",
-      text: "Compare justification language in [core Protestant doctrines](/protestantism/core-protestant-doctrines) and hymnody with [Methodist Wesleyan](/protestantism/methodist-wesleyan-tradition-explained) grace teachings.",
+      text: "Set Lutheran justification beside [core Protestant doctrines](/protestantism/core-protestant-doctrines), and compare its hymns with grace teaching in the [Methodist Wesleyan](/protestantism/methodist-wesleyan-tradition-explained) family.",
     },
   ],
   "reformed-calvinist-tradition-explained": [
-    { type: "h2", text: "TULIP without caricature" },
+    { type: "h2", text: "TULIP minus the caricature" },
     {
       type: "p",
-      text: "Canons of Dort framed divine election to comfort persecuted churches, not to breed arrogance. Pastors in the Dutch Reformed tradition still preach Heidelberg's first question: misery, deliverance, gratitude shape the Christian life. American Calvinists debate supralapsarian order at conferences, then serve communion side by side.",
+      text: "The Canons of Dort set out election to console persecuted churches, not to feed pride. Dutch Reformed ministers still preach Heidelberg's first question, where misery, deliverance, and gratitude shape the Christian life. American Calvinists may argue supralapsarian order at a conference and then share the Lord's Table together.",
     },
-    { type: "h2", text: "Common grace and cultural labor" },
+    { type: "h2", text: "Common grace and cultural work" },
     {
       type: "p",
-      text: "Abraham Kuyper's \"every square inch\" motto sent Reformed Christians into universities, labor unions, and art studios. Regulative principle churches sing only Psalms in some parishes; urban Reformed plants adopt hymns and projectors yet keep expository sermons. Korean presbyteries multiply while European state churches shrink—same confessions, different demographics.",
+      text: "Abraham Kuyper's \"every square inch\" claim sent Reformed believers into universities, unions, and studios. Strict regulative-principle parishes sing only psalms, while urban plants use hymns and screens but keep expository preaching. Korean presbyteries keep multiplying as Europe's state churches shrink: one set of confessions, two demographic stories.",
     },
   ],
   "presbyterian-church-tradition-explained": [
-    { type: "h2", text: "How a complaint travels" },
+    { type: "h2", text: "How an appeal moves" },
     {
       type: "p",
-      text: "A member appeals a session decision to presbytery; presbytery may investigate doctrine or discipline. General Assembly committees study sexuality, war, and property disputes—connectionalism means dollars and clergy flow between small towns and seminaries. PCA churches plant quickly in Sun Belt suburbs; PC(USA) congregations debate property after realignments.",
+      text: "A member can appeal a session ruling to presbytery, which may examine the doctrine or discipline involved. General Assembly committees study sexuality, war, and property fights, and connectionalism moves money and ministers between small towns and seminaries. The PCA plants fast in Sun Belt suburbs, while PC(USA) churches dispute property after realignments.",
     },
     { type: "h2", text: "Formation and mission" },
     {
       type: "p",
-      text: "Westminster Shorter Catechism once trained American literacy alongside doctrine. Today Presbyterian Disaster Assistance and global partner churches carry relief to Haiti, Malawi, and migrant camps. Visitors should ask how elders guard gospel clarity when political petitions reach the session.",
+      text: "The Westminster Shorter Catechism once taught Americans to read as it taught doctrine. Today Presbyterian Disaster Assistance and overseas partners bring relief to Haiti, Malawi, and migrant camps. Visitors might ask how elders keep the gospel clear when political petitions reach the session.",
     },
   ],
   "baptist-church-tradition-explained": [
-    { type: "h2", text: "Soul competency and democracy" },
+    { type: "h2", text: "Soul competency and church democracy" },
     {
       type: "p",
-      text: "Roger Williams' Rhode Island experiment tied religious freedom to believer's baptism. Southern Baptist Convention votes by messengers—churches fund seminaries and mission boards through cooperative programs. Independent Baptist storefronts may reject those boards entirely yet preach the same Romans 3 text.",
+      text: "Roger Williams bound religious liberty in Rhode Island to believer's baptism. Southern Baptists decide matters by messengers, and churches fund seminaries and missions through cooperative giving. An Independent Baptist storefront may refuse those boards and still preach the same text from Romans 3.",
     },
     { type: "h2", text: "Baptism and the table" },
     {
       type: "p",
-      text: "Most Baptists practice believer's immersion as ordinance, not sacramental regeneration. Closed communion protects regenerate membership; open communion welcomes all confessing Christ—ask before you approach the elements. Reformed Baptists (1689 Confession) add Calvinist doctrine without infant baptism.",
+      text: "Most Baptists treat believer's immersion as an ordinance rather than a regenerating sacrament. Closed communion guards a regenerate membership, while open communion welcomes all who confess Christ, so ask before you take the elements. Reformed Baptists, under the 1689 Confession, join Calvinist doctrine with believer's baptism.",
     },
     {
       type: "p",
-      text: "Triangulate with [Anabaptist](/protestantism/anabaptist-mennonite-tradition-explained) peace ethics and [Restorationist](/protestantism/restorationist-churches-of-christ) patternism debates.",
+      text: "Triangulate with [Anabaptist](/protestantism/anabaptist-mennonite-tradition-explained) peace ethics and the pattern debates among [Restorationist](/protestantism/restorationist-churches-of-christ) churches.",
     },
   ],
   "anabaptist-mennonite-tradition-explained": [
-    { type: "h2", text: "Reading the Sermon on the Mount politically" },
+    { type: "h2", text: "The Sermon on the Mount as public ethic" },
     {
       type: "p",
-      text: "Anabaptist ethics treat enemy love as ecclesial policy—conscientious objection is not mere private feeling. Switzerland drowned Felix Manz for rebaptism; modern Mennonite Central Committee documents water projects in drylands with the same gospel memory. Urban assimilated Mennonites publish peace theology while Old Order neighbors farm without electricity.",
+      text: "Anabaptists treat love of enemies as church policy, so conscientious objection is more than private feeling. Zurich drowned Felix Manz in 1527 for rebaptizing; today Mennonite Central Committee reports on water projects in drylands, carrying the same gospel memory. Assimilated urban Mennonites write peace theology while Old Order neighbors farm without electricity.",
     },
-    { type: "h2", text: "Baptism as church vow" },
+    { type: "h2", text: "Baptism as a vow to the church" },
     {
       type: "p",
-      text: "Believer's baptism follows instruction and mutual discernment; the congregation covenants to disciple the newly baptized. Visitors should respect that membership means accountability—bonnets and suspenders optional, Christ-likeness not optional.",
+      text: "Baptism follows teaching and shared discernment, and the congregation pledges to disciple each new member. Guests should know membership means accountability: plain dress is optional, likeness to Christ is not.",
     },
   ],
   "anglican-episcopal-tradition-explained": [
     { type: "h2", text: "Lex orandi, lex credendi" },
     {
       type: "p",
-      text: "What Anglicans pray weekly shapes what they believe. Rite I retains thees; Rite II modernizes while keeping Cranmer's cadence. Nigeria's Anglican provinces outsize England numerically; Sydney evangelicals preach in robes while affirming Protestant inerrancy.",
+      text: "How Anglicans pray each week shapes what they believe. In the Episcopal prayer book, Rite I keeps “thee” while Rite II updates the wording yet keeps Cranmer's cadence. Nigeria's Anglicans now outnumber England's, and Sydney evangelicals wear robes while holding to an inerrant Bible.",
     },
-    { type: "h2", text: "Sacramental range" },
+    { type: "h2", text: "A wide sacramental range" },
     {
       type: "p",
-      text: "Low church Evangelical Catholics affirm real spiritual presence; Anglo-Catholics incense the altar. Both read the same lectionary psalms. When visiting TEC or ACNA parishes, read the local statement on marriage and Scripture before assuming global communion uniformity.",
+      text: "Low-church evangelicals affirm Christ's real spiritual presence; Anglo-Catholics cense the altar. Both pray the same lectionary psalms. Before visiting a TEC or ACNA parish, read its own statement on marriage and Scripture rather than assuming the Communion is uniform.",
     },
   ],
   "methodist-wesleyan-tradition-explained": [
-    { type: "h2", text: "Wesley's quadrilateral in practice" },
+    { type: "h2", text: "The Wesleyan quadrilateral in practice" },
     {
       type: "p",
-      text: "Scripture norms Methodist ethics, but tradition, reason, and experience interpret it pastorally. United Methodist Book of Discipline weighs conference votes; Global Methodists formed when sexuality disputes broke historic connectionalism. African bishops may outnumber American members within decades.",
+      text: "Scripture is the norm for Methodist ethics, with tradition, reason, and experience guiding its pastoral use; scholar Albert Outler later coined the term. Conference votes shape the United Methodist Book of Discipline, and the Global Methodist Church formed when sexuality disputes broke the old connection. African members may soon outnumber Americans.",
     },
     { type: "h2", text: "Means of grace" },
     {
       type: "ul",
       items: [
-        "Works of piety — prayer, fasting, communion, Scripture.",
-        "Works of mercy — visiting prisoners, feeding poor, abolitionist legacy.",
-        "Societies and class meetings — small-group accountability.",
-        "Sanctifying grace — love of God and neighbor deepening after justification.",
+        "Works of piety: prayer, fasting, the Lord's Supper, Scripture.",
+        "Works of mercy: visiting prisoners, feeding the poor, the abolitionist legacy.",
+        "Societies and class meetings: accountability in small groups.",
+        "Sanctifying grace: love for God and neighbor deepening after justification.",
       ],
     },
   ],
   "congregational-church-tradition-explained": [
-    { type: "h2", text: "Mayflower to voting pews" },
+    { type: "h2", text: "From the Mayflower to the voting pew" },
     {
       type: "p",
-      text: "New England congregationalists covenanted towns around meetinghouses; each church called its pastor without bishop. Pilgrims and Puritans disagreed on church purity yet shared congregational ballots. Andover Seminary trained missionaries who exported voluntary societies alongside the gospel.",
+      text: "New England Congregationalists covenanted whole towns around meetinghouses, and each church called its own pastor without a bishop. Pilgrims and Puritans differed on church purity yet both voted as congregations. Andover Seminary graduates carried voluntary societies abroad along with the gospel.",
     },
-    { type: "h2", text: "United Church of Christ today" },
+    { type: "h2", text: "The United Church of Christ now" },
     {
       type: "p",
-      text: "UCC merges Congregational, Evangelical, and Reformed legacies—local autonomy with national advocacy. National settings pass resolutions; congregations still choose their preacher. Compare [Presbyterian connectionalism](/protestantism/presbyterian-church-tradition-explained) for contrast.",
+      text: "The UCC unites Congregational, Evangelical, and Reformed streams, pairing local autonomy with national advocacy. National bodies pass resolutions, but congregations still choose their preachers. For contrast, see [Presbyterian connectionalism](/protestantism/presbyterian-church-tradition-explained).",
     },
   ],
   "moravian-church-unitas-fratrum": [
     { type: "h2", text: "Daily Texts and heart piety" },
     {
       type: "p",
-      text: "Moravians still print daily watchwords pairing Old and New Testament verses—Pietist DNA in pocket form. Easter sunrise bands in Winston-Salem wake neighborhoods with brass before sunrise service. Christ's wounds language sounds sentimental until you read martyr stories from Herrnhut.",
+      text: "Moravians still publish daily watchwords pairing an Old Testament and a New Testament verse, Pietism in pocket size. In Winston-Salem, brass bands wake the streets before the Easter sunrise service. Devotion to Christ's wounds can sound sentimental until you read of the costly missions sent from Herrnhut.",
     },
     { type: "h2", text: "Unity without empire" },
     {
       type: "p",
-      text: "Moravians negotiated with planters to evangelize enslaved Caribbeans—a compromised history they now study honestly. Love feast cups pass without transubstantiation claims; communion remains distinct and reverent.",
+      text: "Early missionaries bargained with planters for access to enslaved Caribbeans, a compromised history the church now studies honestly. Love feast cups are shared with no sacramental claim, while communion remains distinct and reverent.",
     },
   ],
   "quaker-friends-church-tradition": [
     { type: "h2", text: "Testimonies as public theology" },
     {
       type: "p",
-      text: "SPICES—Simplicity, Peace, Integrity, Community, Equality, Stewardship—frame decisions in many yearly meetings. Civil rights lawyer Bayard Rustin brought Quaker nonviolence into national politics. Evangelical Friends publish Scripture while liberal unprogrammed meetings may resist creeds entirely.",
+      text: "Many yearly meetings weigh decisions by SPICES: Simplicity, Peace, Integrity, Community, Equality, Stewardship. Civil rights organizer Bayard Rustin, raised among Friends, brought Quaker nonviolence into national politics. Evangelical Friends publish Scripture resources, while liberal unprogrammed meetings may reject creeds outright.",
     },
     { type: "h2", text: "Clearness committees" },
     {
       type: "p",
-      text: "Friends surround members discerning marriage, career, or church membership with listening prayer instead of interrogation. Business meetings seek unity; recorded ministers speak when the gathered sense Christ's leading.",
+      text: "A member discerning marriage, career, or membership is surrounded with prayerful listening, not interrogation. Business meetings seek unity, and recorded ministers speak when the gathering senses Christ leading.",
     },
   ],
   "restorationist-churches-of-christ": [
-    { type: "h2", text: "Hermeneutic of silence" },
+    { type: "h2", text: "A hermeneutic of silence" },
     {
       type: "p",
-      text: "Restorationists ask whether the New Testament authorizes organ, kitchen fellowship, or missionary societies. Reasonable Christians disagree on silence: some call it prohibition, others liberty. Graduate School of Harding University still trains biographies of Alexander Campbell for preachers.",
+      text: "Restorationists ask whether the New Testament authorizes organs, fellowship kitchens, or missionary societies. Sincere believers read silence differently: as prohibition, or as liberty. Church of Christ schools such as Harding University still teach preachers Alexander Campbell's life and thought.",
     },
-    { type: "h2", text: "Invitation and baptism same hour" },
+    { type: "h2", text: "Invitation and baptism in one hour" },
     {
       type: "p",
-      text: "Altar appeals end with immediate trip to baptistry for immersion \"for remission of sins\" in many congregations—language outsiders find unfamiliar yet hear as Acts 2:38 preaching. Weekly communion by tray underlines weekly gospel proclamation.",
+      text: "In many congregations the invitation leads straight to the baptistry for immersion \"for remission of sins,\" phrasing outsiders find odd but members hear as Acts 2:38 preaching. Communion trays passed every week underline weekly gospel proclamation.",
     },
   ],
   "seventh-day-adventist-tradition": [
-    { type: "h2", text: "Sanctuary doctrine after 1844" },
+    { type: "h2", text: "The sanctuary teaching after 1844" },
     {
       type: "p",
-      text: "Adventists teach Miller misread Daniel 8:14 horizon: Christ entered a heavenly sanctuary cleansing phase—not earthly return on October 22, 1844. Investigative judgment language describes a pre-Advent heavenly review affirming who abides in Christ. Critics call it peculiar; Adventists hear Daniel, Hebrews, and Revelation woven together. Read slowly with [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage) before debating headlines.",
+      text: "Adventists teach that William Miller misread what Daniel 8:14 foretold: October 22, 1844 began Christ's cleansing ministry in a heavenly sanctuary, not his return to earth. Investigative judgment names a pre-Advent review in heaven confirming who abides in Christ. Critics find it peculiar; Adventists hear Daniel, Hebrews, and Revelation woven together. Work through [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage) before arguing headlines.",
     },
-    { type: "h2", text: "Ellen G. White and the Spirit of prophecy" },
+    { type: "h2", text: "Ellen G. White and the Spirit of Prophecy" },
     {
       type: "p",
-      text: "White's visions shaped Sabbath schools, hospital menus, and education policy. Official teaching calls her writings a lesser light to Scripture, not a new canon. Debates continue over how to quote her on dress, diet, and last-day events—local churches vary in frequency of citation from pulpit.",
+      text: "White's visions shaped Sabbath schools, hospital diets, and education policy. Official teaching calls her writings a lesser light leading to Scripture, not added canon. Members still debate how to apply her counsel on dress, diet, and last-day events, and pulpits vary in how often they quote her.",
     },
-    { type: "h2", text: "Three angels' messages" },
+    { type: "h2", text: "The three angels' messages" },
     {
       type: "ul",
       items: [
-        "First angel — fear God, honor Creator (Revelation 14:6–7), tied to Sabbath memorial.",
-        "Second angel — fall of Babylon, warning against oppressive religious systems.",
-        "Third angel — warn against beast worship; perseverance of saints through final crisis.",
+        "First angel: fear God and worship the Creator (Revelation 14:6–7), linked to the Sabbath memorial.",
+        "Second angel: Babylon's fall, a warning about oppressive religious systems.",
+        "Third angel: warning against beast worship; the saints persevere through the final crisis.",
       ],
     },
   ],
   "pietist-tradition-evangelical-protestantism": [
-    { type: "h2", text: "Collegia pietatis still everywhere" },
+    { type: "h2", text: "Collegia pietatis are everywhere" },
     {
       type: "p",
-      text: "Spener wanted lay people to read Scripture aloud in homes—not only hear sermons. Wesley's bands, Confessing Church circles under Hitler, and suburban women's Bible studies carry the same impulse. Pietism mistrusted dry orthodoxy yet rarely left Protestant confessions entirely.",
+      text: "Spener wanted laypeople reading Scripture aloud together at home, not just hearing sermons. Wesley's bands, Confessing Church circles under Hitler, and suburban women's Bible studies share that impulse. Pietists distrusted dry orthodoxy yet seldom left the Protestant confessions.",
     },
-    { type: "h2", text: "Narrow bridge to fundamentalism" },
+    { type: "h2", text: "A narrow bridge to fundamentalism" },
     {
       type: "p",
-      text: "Halle missionaries opposed moral laxity; later Fundamentalist-Modernist fights borrowed Pietist biblicism without Pietist warmth. Modern evangelicals should discern which Pietist roots nurture mission and which collapse into anti-intellectualism.",
+      text: "Halle's missionaries resisted moral laxity, and the later fundamentalist-modernist fights kept Pietist biblicism but lost its warmth. Evangelicals today must tell which Pietist roots feed mission and which wither into anti-intellectualism.",
     },
   ],
   "pentecostal-church-tradition-explained": [
     { type: "h2", text: "Spirit baptism and mission" },
     {
       type: "p",
-      text: "Classical Pentecostals teach tongues as initial evidence of Spirit baptism empowering witness—Assemblies of God retain the phrase in doctrine while allowing pastoral flexibility. Healing lines and altar calls follow detailed teaching on substitutionary atonement in healthier congregations.",
+      text: "Classical Pentecostals teach tongues as the initial evidence of Spirit baptism, which empowers witness; the Assemblies of God keeps the phrase in doctrine while allowing pastoral flexibility. In healthy churches, healing lines and altar calls follow careful teaching on substitutionary atonement.",
     },
-    { type: "h2", text: "Global south dominance" },
+    { type: "h2", text: "The Global South's weight" },
     {
       type: "p",
-      text: "Brazilian Assemblies, Nigerian Redeemed, and Filipino Jesus Is Lord congregations dwarf historic U.S. headquarters membership rolls. Immigration reshapes American Pentecostal worship—Spanish, Korean, and Haitian Creole services multiply in one building.",
+      text: "Brazil's Assemblies, Nigeria's Redeemed Christian Church of God, and the Philippines' Jesus Is Lord Church dwarf the membership of historic U.S. headquarters. Immigration reshapes American worship too, with Spanish, Korean, and Haitian Creole services in one building.",
     },
   ],
   "holiness-movement-nazarene-wesleyan": [
-    { type: "h2", text: "Second blessing vocabulary" },
+    { type: "h2", text: "Second-blessing vocabulary" },
     {
       type: "p",
-      text: "Phoebe Palmer invited seekers to lay consecration on the altar and claim holiness by faith—a formula Wesley might not recognize yet spawned revival. Nazarene Articles of Faith keep entire sanctification articles while affirming justification by grace through faith.",
+      text: "Phoebe Palmer urged seekers to lay their consecration on the altar and claim holiness by faith, a method Wesley might not recognize but one that sparked revival. The Nazarene Articles of Faith keep entire sanctification while affirming justification by grace through faith.",
     },
-    { type: "h2", text: "Education and world mission" },
+    { type: "h2", text: "Schools and world mission" },
     {
       type: "p",
-      text: "Nazarene universities on six continents train nurses and pastors together—Wesleyan holiness applied to service. Wesleyan Church plants in Philippines and Appalachia share holiness camps with abolitionist memory.",
+      text: "Nazarene schools train nurses and pastors side by side, holiness put to work in service. Wesleyan congregations from the Philippines to Appalachia share holiness camps and an abolitionist memory.",
     },
   ],
   "charismatic-movement-protestant": [
-    { type: "h2", text: "Staying in your label" },
+    { type: "h2", text: "Keeping your label" },
     {
       type: "p",
-      text: "1970s Lutherans, Episcopalians, and Baptists received tongues without changing denominational bylaws—Vineyard and charismatic renewal conferences supplied theology they lacked locally. Today some Anglican charismatics raise hands during Evensong; Lutheran charismatics keep lectionary preaching.",
+      text: "In the 1970s Lutherans, Episcopalians, and Baptists spoke in tongues without amending denominational bylaws, while Vineyard and renewal conferences supplied missing theology. Now Anglican charismatics may lift hands at Evensong and Lutheran charismatics keep lectionary preaching.",
     },
-    { type: "h2", text: "Discernment amid experience" },
+    { type: "h2", text: "Discernment within experience" },
     {
       type: "p",
-      text: "Paul's order in 1 Corinthians 14 becomes operating manual: prophecy judged, tongues interpreted, love exceeds gifts. Charismatics who skip exegesis breed novelty; charismatics who flee experience breed dryness.",
+      text: "Paul's order in 1 Corinthians 14 works as a manual: prophecy weighed, tongues interpreted, love above gifts. Skip exegesis and you breed novelty; flee experience and you breed dryness.",
     },
   ],
   "neo-pentecostal-tradition-explained": [
-    { type: "h2", text: "Cell churches and apostolic networks" },
+    { type: "h2", text: "Cell groups and apostolic oversight" },
     {
       type: "p",
-      text: "Neo-Pentecostalism multiplies through house cells, apostle-style oversight, and rapid church planting—Brazil's Igreja Universal and Africa's megachurches televise healing while negotiating politics. Titles like apostle and prophet function as leadership roles, not creedal additions.",
+      text: "Neo-Pentecostalism spreads through home cells, apostle-style oversight, and rapid planting; Brazil's Universal Church and African megachurches broadcast healing while navigating politics. Titles like apostle and prophet serve as leadership roles, not creedal additions.",
     },
-    { type: "h2", text: "Prosperity pressure" },
+    { type: "h2", text: "The pull of prosperity" },
     {
       type: "p",
-      text: "Seed-faith theology and architectural spectacle attract seekers; sober teachers recall Pentecost began in mission, not material guarantee. Compare classical [Pentecostal](/protestantism/pentecostal-church-tradition-explained) confessions for doctrinal guardrails.",
+      text: "Seed-faith giving and spectacular buildings draw seekers, but sober teachers recall that Pentecost launched mission, not material guarantees. For doctrinal guardrails, compare classical [Pentecostal](/protestantism/pentecostal-church-tradition-explained) confessions.",
     },
   ],
   "historically-black-protestant-tradition": [
     { type: "h2", text: "Freedom church institutions" },
     {
       type: "p",
-      text: "Richard Allen's Mother Bethel AME and Charles Mason's COGIC arose because White Protestant doors closed. Black Baptist conventions self-fund seminaries, pension boards, and voter education. Worship tolerates long prayers, shouted praise, and lament in the same service.",
+      text: "Richard Allen's Mother Bethel AME and Charles Mason's COGIC rose because White Protestant doors shut. Black Baptist conventions fund their own seminaries, pension boards, and voter education. One service can hold long prayers, shouted praise, and lament.",
     },
-    { type: "h2", text: "Social gospel and scripture" },
+    { type: "h2", text: "Social gospel and Scripture" },
     {
       type: "p",
-      text: "Exodus liberation language trains civil rights preaching; Jeremiah's justice complaints appear beside Pauline grace sermons. Pew's \"Historically Black Protestant\" label bundles cultural solidarity with doctrinal diversity—visit the local church statement.",
+      text: "Exodus liberation language shaped civil rights preaching, and Jeremiah's justice laments sit beside sermons on Pauline grace. Pew's \"Historically Black Protestant\" category groups cultural solidarity across doctrinal diversity, so read the local church's statement.",
     },
   ],
   "independent-nondenominational-churches": [
-    { type: "h2", text: "Governance behind the sign" },
+    { type: "h2", text: "Who governs behind the sign" },
     {
       type: "p",
-      text: "Many nondenominational megachurches operate elder boards copied from Baptist polity while trademarks hide affiliation. Multi-site video preaching centralizes theology; satellites inherit whatever senior pastor teaches on baptism or Spirit gifts.",
+      text: "Many nondenominational megachurches run elder boards borrowed from Baptist polity while their branding hides any affiliation. Multisite video preaching centralizes theology, so satellites inherit whatever the senior pastor teaches on baptism or spiritual gifts.",
     },
-    { type: "h2", text: "Hidden creeds" },
+    { type: "h2", text: "Creeds out of sight" },
     {
       type: "p",
-      text: "Absence of denominational name does not mean absence of doctrine—statements of faith live on websites, often Calvinist, charismatic, or seeker-targeted. Use [main Protestant denominations hub](/protestantism/main-protestant-denominations-explained) to name what a church actually teaches.",
+      text: "No denominational name does not mean no doctrine. Statements of faith sit on church websites, often Calvinist, charismatic, or seeker-focused. The [main Protestant denominations hub](/protestantism/main-protestant-denominations-explained) helps you name what a church actually teaches.",
     },
   ],
 };
 
 // Seventh-day Adventist expansion (part 2 — kept separate to avoid one giant paragraph block)
 DENOMINATION_FAMILY_DEPTH["seventh-day-adventist-tradition"].push(
-  { type: "h2", text: "Sabbath from creation to eternal rest" },
+  { type: "h2", text: "Sabbath from creation to final rest" },
   {
     type: "p",
-    text: "Adventists trace seventh-day rest to creation Sabbath in Genesis, not merely Jewish ceremonial law. Friday sundown to Saturday sundown worship frames family, nature walks, and community potlucks. They resist Sunday-only Lord's Day arguments as post-apostolic custom—not divine change of the commandment.",
+    text: "Adventists root seventh-day rest in the creation Sabbath of Genesis, not merely in Israel's ceremonial law. Worship from Friday sundown to Saturday sundown shapes family time, nature walks, and church potlucks. They see Sunday observance as post-apostolic custom, not a divine change to the commandment.",
   },
   { type: "h2", text: "Conditional immortality and resurrection hope" },
   {
     type: "p",
-    text: "Soul sleep teaching denies conscious torment of the lost between death and resurrection—hellfire debates with wider evangelicalism continue. Funeral sermons emphasize waking to Christ at last trump, tying Advent hope to 1 Thessalonians 4.",
+    text: "Adventists teach that the dead sleep until the resurrection and reject eternal conscious torment, keeping hell debates alive with wider evangelicalism. Funeral sermons stress waking to Christ at the last trumpet, binding Advent hope to 1 Thessalonians 4.",
   },
-  { type: "h2", text: "Health message and Loma Linda" },
+  { type: "h2", text: "The health message and Loma Linda" },
   {
     type: "ul",
     items: [
-      "Wholistic stewardship — body as temple informs diet, exercise, rest.",
-      "Early Battle Creek sanitarium experiments influenced Kellogg brothers.",
-      "Loma Linda University Medical Center anchors Blue Zone longevity research.",
-      "Many members practice vegetarianism; few congregations mandate it for membership.",
+      "Whole-person stewardship: the body as temple shapes diet, exercise, and rest.",
+      "John Harvey Kellogg's Battle Creek sanitarium shaped the Kellogg brothers' experiments.",
+      "Loma Linda, home to a major Adventist medical center, is a focal point of Blue Zone research on long life.",
+      "Many members are vegetarian; few congregations require it for membership.",
     ],
   },
   { type: "h2", text: "Sabbath School and global publishing" },
   {
     type: "p",
-    text: "Quarterly lesson study unites Accra, Manila, and Texas classrooms before main service. Adventist Review, Hope Channel, and missionary colleges scale faster than some older Protestant boards—youth Pathfinder clubs blend camping with creation care.",
+    text: "Before the main service, classes in Accra, Manila, and Texas study the same quarterly lesson. Adventist Review, Hope Channel, and mission colleges have grown faster than some older Protestant boards, and Pathfinder clubs mix camping with creation care.",
   },
   {
     type: "p",
-    text: "Place this family on the map via [main Protestant denominations](/protestantism/main-protestant-denominations-explained); contrast baptism and Sabbath with [Baptist](/protestantism/baptist-church-tradition-explained) and [Lutheran](/protestantism/lutheran-church-tradition-explained) neighbors.",
+    text: "Locate this family on the map through [main Protestant denominations](/protestantism/main-protestant-denominations-explained), then compare baptism and Sabbath with [Baptist](/protestantism/baptist-church-tradition-explained) and [Lutheran](/protestantism/lutheran-church-tradition-explained) neighbors.",
   }
 );

@@ -4,287 +4,287 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
   "daily-bible-verse-habit": [
     {
       type: "h2",
-      text: "Why a daily verse is not enough alone",
+      text: "Why one verse by itself falls short",
     },
     {
       type: "p",
-      text: "A single verse can spark worship, but discipleship needs context. Protestants built the habit of morning and evening Scripture so families would not live on slogans. Pair one displayed verse with at least one paragraph read aloud—Psalm or Gospel—to anchor the day.",
+      text: "One verse can stir praise, but growing as a disciple requires the surrounding passage. Protestant households developed morning and evening Bible reading precisely so they would not survive on catchphrases. Alongside the verse you post on the fridge, read at least one paragraph out loud, from a psalm or a Gospel, to give the day a foundation.",
     },
     {
       type: "h2",
-      text: "Build a sustainable rhythm",
+      text: "Setting up a rhythm that lasts",
     },
     {
       type: "ul",
       items: [
-        "Same time and place—coffee table or commute.",
-        "Physical Bible plus app backup.",
-        "One sentence prayer after reading.",
-        "Share one insight with spouse or child.",
-        "Weekly review: what did God repeat?",
+        "Pick a fixed time and spot, such as the breakfast table or the train.",
+        "Keep a printed Bible, with an app as a backup.",
+        "Pray a single sentence when you finish reading.",
+        "Tell a spouse or child one thing you noticed.",
+        "Once a week, ask which theme God kept bringing up.",
       ],
     },
     {
       type: "h2",
-      text: "When you miss days",
+      text: "After a missed day",
     },
     {
       type: "p",
-      text: "Guilt masquerades as spirituality. Return tomorrow without doubling chapters to punish yourself. Grace trains consistency; shame trains hiding. Track streaks privately if helpful, but preach Philippians 3:13—forgetting what lies behind.",
+      text: "Guilt likes to pass itself off as devotion. Just pick up again tomorrow, without reading double as a penalty. Grace builds faithfulness, while shame teaches us to hide. Keep a private streak count if it helps, but remember Philippians 3:13 and its call to forget what lies behind.",
     },
     {
       type: "h2",
-      text: "Connect to the site",
+      text: "Using the tools on this site",
     },
     {
       type: "p",
-      text: "Use [daily verse](/daily-verse) for refreshers, then open the full chapter in the [Holy Bible](/bible). Read the [daily Bible verse guide](/devotionals/daily-bible-verse-guide) when teaching newcomers, and link to [one-year reading plan](/devotionals/one-year-bible-reading-plan) when you outgrow snippets.",
+      text: "Visit the [daily verse](/daily-verse) page for a quick prompt, then read the whole chapter in the [Holy Bible](/bible). Share the [daily Bible verse guide](/devotionals/daily-bible-verse-guide) with people just starting out, and move to the [one-year reading plan](/devotionals/one-year-bible-reading-plan) once single verses no longer feel like enough.",
     },
   ],
   "90-day-new-testament-devotional": [
     {
       type: "h2",
-      text: "Why ninety days",
+      text: "The case for ninety days",
     },
     {
       type: "p",
-      text: "Three months fits a semester, postpartum fog, or new believer sprint. The New Testament bangs its drum fast: Jesus rises, church explodes, letters debug quarrels. Protestants use short NT plans to taste the gospel's logic before tackling prophets and kings.",
+      text: "Three months is about the length of a school term, a season with a newborn, or a new believer's first big push. The New Testament moves quickly: Jesus is raised, the church spreads, and the apostles' letters sort out disputes. Many Protestants start with a short New Testament plan to grasp how the gospel fits together before taking on the prophets and the histories of the kings.",
     },
     {
       type: "h2",
-      text: "Weekly rhythm suggestion",
+      text: "A suggested weekly pattern",
     },
     {
       type: "ul",
       items: [
-        "Mon–Fri: one to two chapters.",
-        "Saturday: review notes.",
-        "Sunday: attend worship with preached Word.",
-        "Carry one question to your pastor monthly.",
+        "Monday through Friday: read one or two chapters.",
+        "Saturday: look back over your notes.",
+        "Sunday: hear the Word preached in public worship.",
+        "Once a month, bring a question to your pastor.",
       ],
     },
     {
       type: "h2",
-      text: "Books to emphasize",
+      text: "Where to slow down",
     },
     {
       type: "p",
-      text: "Gospels ground identity; Acts shows mission; Romans and Galatians teach grace; Ephesians and Philippians teach church and joy; James and 1 Peter speak suffering. Revelation last—not because unimportant, but because it needs the rest as tutor.",
+      text: "The Gospels establish who we are in Christ, Acts displays the church on mission, Romans and Galatians explain grace, Ephesians and Philippians speak of the church and of joy, and James and 1 Peter address suffering. Save Revelation for the end, not because it matters less, but because the rest of the New Testament helps you read it.",
     },
     {
       type: "h2",
-      text: "After day ninety",
+      text: "Once you reach day ninety",
     },
     {
       type: "p",
-      text: "Do not stop—shift to whole Bible plan or gospel plus epistle rotation. Celebrate with communion and testimony; invite a friend into the next ninety.",
+      text: "Keep going by switching to a whole-Bible plan or alternating a Gospel with a letter. Mark the finish at the Lord's Table and by sharing what you learned, and ask a friend to join you for the next ninety days.",
     },
   ],
   "evening-devotional-reflection": [
     {
       type: "h2",
-      text: "Evening examen (Protestant style)",
+      text: "A Protestant evening review",
     },
     {
       type: "p",
-      text: "Catholics coined examen; Protestants practice evening review without sacramental offset. Ask where you saw mercy, where you resisted the Spirit, what you need tomorrow's grace for. Confess specifically, thank concretely, sleep entrusting tomorrow to the Shepherd.",
+      text: "The examen comes from Ignatius of Loyola and the Catholic tradition, but Protestants have long kept their own evening review of the day. Ask where you noticed God's mercy, where you pushed back against the Spirit, and what you will need grace for tomorrow. Confess particular sins, give thanks for particular gifts, and go to sleep trusting the Shepherd with the morning.",
     },
     {
       type: "h2",
-      text: "Household bedtime liturgy",
+      text: "A simple bedtime order for the home",
     },
     {
       type: "p",
-      text: "Read one psalm, one short prayer, bless children by name. Keep phones outside bedrooms when possible—the feed is not lullaby. Deacons and elders model this; young singles can journal instead.",
+      text: "Read a psalm, pray a brief prayer, and bless each child by name. Where you can, leave phones outside the bedroom, because a social feed makes a poor lullaby. Church leaders can show the way in their own homes, and single adults may prefer to journal.",
     },
     {
       type: "h2",
-      text: "When nights are anxious",
+      text: "On nights full of worry",
     },
     {
       type: "p",
-      text: "Pair with [prayer for peace and sleep](/prayers/prayer-for-peace-and-sleep) if available or anxiety prayers. Memorize Psalm 4:8. Avoid doom-scrolling prophecy threads; Scripture's last word is resurrection.",
+      text: "Combine this with our [prayer for peace and sleep](/prayers/prayer-for-peace-and-sleep) or other prayers for anxiety. Commit Psalm 4:8 to memory. Stay away from late-night scrolling through end-times speculation; the final word of Scripture is resurrection.",
     },
     {
       type: "h2",
-      text: "Morning partnership",
+      text: "Pairing evening with morning",
     },
     {
       type: "p",
-      text: "Evening review without morning Scripture is lopsided. Link habits via [daily verse habit](/devotionals/daily-bible-verse-habit).",
+      text: "Reviewing the day at night without reading Scripture in the morning leaves things off balance. Tie the two together with a [daily verse habit](/devotionals/daily-bible-verse-habit).",
     },
   ],
   "weekly-biblical-messages-for-life": [
     {
       type: "h2",
-      text: "Theme week planning",
+      text: "Planning a themed week",
     },
     {
       type: "p",
-      text: "Choose one biblical theme—mercy, wisdom, work, speech—and gather four passages across Testaments. Protestants avoid theme weeks that ignore context; each day still reads full paragraphs, not isolated cheer.",
+      text: "Pick a single biblical theme, such as mercy, wisdom, work, or the way we speak, and collect four passages from both Testaments. Protestants are wary of themes that pull verses out of context, so every day should still include whole paragraphs rather than lone encouraging lines.",
     },
     {
       type: "h2",
-      text: "Monday to Friday sketch",
+      text: "An outline for the workweek",
     },
     {
       type: "ul",
       items: [
-        "Story passage (OT narrative).",
-        "Prophetic or wisdom word.",
-        "Gospel scene.",
-        "Epistle instruction.",
-        "Psalm or hymn response.",
+        "An Old Testament story.",
+        "A word from the prophets or wisdom books.",
+        "A scene from the Gospels.",
+        "Teaching from one of the letters.",
+        "A psalm or hymn sung in reply.",
       ],
     },
     {
       type: "h2",
-      text: "For small groups",
+      text: "Using it in small groups",
     },
     {
       type: "p",
-      text: "Assign members to open with summary, application, and prayer. Leaders guard against therapy replacing text. Celebrate corporate witness—a meal for a widow fits the week's mercy theme.",
+      text: "Ask different members to begin with a summary, an application, or a prayer. Leaders should make sure the conversation stays on the passage rather than drifting into a therapy session. Act on the theme together, too: bringing dinner to a widow suits a week on mercy.",
     },
     {
       type: "h2",
-      text: "Archive themes",
+      text: "Keeping a record of themes",
     },
     {
       type: "p",
-      text: "Save outlines in a folder; repeating annual themes helps families see growth. Pull from [topical Bible study](/bible-study/topical-bible-study-themes) when planning.",
+      text: "File your outlines in one folder; returning to the same themes each year lets a family see how they have grown. Our [topical Bible study](/bible-study/topical-bible-study-themes) page is a good source of ideas when you plan.",
     },
   ],
   "one-year-bible-reading-plan": [
     {
       type: "h2",
-      text: "Choose a plan that matches life",
+      text: "Pick a plan that fits your life",
     },
     {
       type: "p",
-      text: "Chronological, canonical, or blended OT/NT plans each have fans. Protestants succeed when the plan is realistic—twenty minutes daily beats heroic January that dies in Leviticus February. Print or app, but share accountability with one person.",
+      text: "Some readers love chronological plans, others prefer canonical order, and still others mix Old and New Testament readings. What matters most is realism: twenty steady minutes a day outlasts an ambitious January that collapses somewhere in Leviticus. Paper or app both work, but ask one person to hold you accountable.",
     },
     {
       type: "h2",
-      text: "When you fall behind",
+      text: "If you get behind",
     },
     {
       type: "p",
-      text: "Catch up by reading summaries and resuming today, not by cramming ten chapters to salve ego. Missing days does not revoke baptism. Mark grace on the calendar and continue.",
+      text: "Skim summaries of what you missed and rejoin the plan at today's reading instead of cramming ten chapters to soothe your pride. Skipped days do not undo your baptism. Note God's grace on the calendar and keep reading.",
     },
     {
       type: "h2",
-      text: "Worship integration",
+      text: "Linking reading with worship",
     },
     {
       type: "p",
-      text: "Notice when preached texts overlap daily readings—thank God for double hearing. Bring questions to elders; Protestant pastors love diligent readers.",
+      text: "Watch for Sundays when the sermon text lines up with your daily reading, and thank God for hearing it twice. Take your questions to your elders; Protestant pastors are glad to help people who read carefully.",
     },
     {
       type: "h2",
-      text: "Whole-Bible payoff",
+      text: "The reward of reading it all",
     },
     {
       type: "p",
-      text: "After one year, you'll recognize biblical geography, apostle arguments, and how Psalms voice your prayers. Next year, slow down and study one book deeply via [book-by-book method](/bible-study/how-to-study-bible-by-book).",
+      text: "A year in, you will know the Bible's places, follow the apostles' reasoning, and find the Psalms giving words to your own prayers. The following year, slow the pace and dig into a single book using the [book-by-book method](/bible-study/how-to-study-bible-by-book).",
     },
   ],
   "daily-reflection-messages-scripture": [
     {
       type: "h2",
-      text: "Journal without narcissism",
+      text: "Journaling that looks beyond yourself",
     },
     {
       type: "p",
-      text: "Reflection journals ask: what did God say, what did I hear, what will I do? Protestants resist journals that never cite chapter and verse. Write Scripture first, feelings second, obedience third.",
+      text: "A reflection journal asks three questions: what did God say, what did I take from it, and what will I do about it? Protestants are suspicious of journals that never mention a chapter or verse. Put the Scripture on the page first, your feelings next, and your obedience last.",
     },
     {
       type: "h2",
-      text: "Prompts that work",
+      text: "Questions worth writing about",
     },
     {
       type: "ul",
       items: [
-        "What attribute of God appeared today?",
-        "Where did God's mercy meet my failure today?",
-        "Who can I encourage tomorrow?",
-        "What lie did I believe about myself or God?",
+        "Which of God's attributes did I notice today?",
+        "Where did God's mercy reach me in my failure today?",
+        "Whom could I encourage tomorrow?",
+        "What false belief about myself or about God did I accept?",
       ],
     },
     {
       type: "h2",
-      text: "Share selectively",
+      text: "Choose carefully what you share",
     },
     {
       type: "p",
-      text: "Social media testimonies tempt performance. Share depth with mentors, not applause meters. Small groups invite testimony after community safety exists.",
+      text: "Posting testimonies online can turn into a performance. Save your deepest reflections for mentors rather than for likes, and share in a small group once trust has been built there.",
     },
     {
       type: "h2",
-      text: "Bridge to public worship",
+      text: "Connecting with Sunday worship",
     },
     {
       type: "p",
-      text: "Sunday sermon notes belong in the journal. Connect private reflection to congregational songs and sacraments—Protestant piety is ecclesial, not solo mysticism.",
+      text: "Copy your sermon notes into your journal. Let your private reflections connect with the hymns and sacraments of your congregation, because Protestant devotion is lived within the church, not as a solitary mystical pursuit.",
     },
   ],
   "daily-bible-verse-guide": [
     {
       type: "h2",
-      text: "Historical roots of verse-a-day piety",
+      text: "Where the verse-a-day habit came from",
     },
     {
       type: "p",
-      text: "Genevan homes used weekly catechism; Victorian Sunday schools printed verse cards. Digital verse-of-the-day pages continue that democratization—Scripture in every pocket. The habit succeeds when it feeds congregational life, not when it replaces exposition.",
+      text: "Families in Reformation Geneva worked through the catechism each week, and Victorian Sunday schools handed out printed verse cards. Online verse-of-the-day pages carry on that effort to put Scripture into ordinary hands and pockets. The practice works best when it strengthens life in a local church, not when it stands in for preaching that explains the text.",
     },
     {
       type: "h2",
-      text: "From snippet to chapter",
+      text: "Moving from a verse to a chapter",
     },
     {
       type: "p",
-      text: "After a month on [Verse of the Day](/daily-verse), pick one book (Mark, Philippians, Psalms) and read sequentially in the [Holy Bible](/bible). Use [chapter-by-chapter Bible study](/bible-study/chapter-by-chapter-bible-study-method) questions on Saturdays.",
+      text: "Once you have used the [Verse of the Day](/daily-verse) for a month, choose a single book, such as Mark, Philippians, or Psalms, and read it straight through in the [Holy Bible](/bible). On Saturdays, work through the questions from our [chapter-by-chapter Bible study](/bible-study/chapter-by-chapter-bible-study-method) guide.",
     },
   ],
   "bible-verse-of-the-day": [
     {
       type: "h2",
-      text: "Journaling prompts",
+      text: "Prompts for your journal",
     },
     {
       type: "ul",
       items: [
-        "Phrase I cannot forget today is…",
-        "God is teaching me that He is…",
-        "I will repent of…",
-        "I will thank God for…",
-        "I will serve…",
+        "The phrase that stuck with me today…",
+        "Today God is showing me that He is…",
+        "I need to turn away from…",
+        "I am grateful to God for…",
+        "I will help or serve…",
       ],
     },
     {
       type: "h2",
-      text: "Group meditation",
+      text: "Meditating as a group",
     },
     {
       type: "p",
-      text: "Open a group chat with the [daily verse](/daily-verse) link each morning; one member paraphrases, another prays, a third names application. Point newcomers to the [Bible Verses](/bible-verses) hub when they ask for hope or anxiety passages.",
+      text: "Post the [daily verse](/daily-verse) link in a group chat every morning: one person restates it in their own words, another prays it, and a third suggests a way to live it out. When newcomers want passages on hope or worry, send them to the [Bible Verses](/bible-verses) hub.",
     },
   ],
   "random-vs-daily-bible-verse": [
     {
       type: "h2",
-      text: "Counseling and pastoral care",
+      text: "In counseling and pastoral settings",
     },
     {
       type: "p",
-      text: "Therapists and pastors sometimes invite a client to spin [random verse](/random-bible-verse) once, then walk through context together. Daily verses help accountability partners check in on the same text. Document insights in [evening devotional reflection](/devotionals/evening-devotional-reflection).",
+      text: "A counselor or pastor may ask someone to pull up a [random verse](/random-bible-verse) one time and then explore its context together. A shared daily verse lets accountability partners talk about the same passage. Record what you learn in an [evening devotional reflection](/devotionals/evening-devotional-reflection).",
     },
     {
       type: "h2",
-      text: "Memorization ladder",
+      text: "Step-by-step memorization",
     },
     {
       type: "p",
-      text: "Memorize Monday–Friday's [Verse of the Day](/daily-verse) lines; Saturday review; Sunday recite to family. Add a [Psalm 91](/bible/psalm-91-meaning) or [Psalm 121](/bible/psalm-121-meaning) monthly for variety.",
+      text: "Learn the [Verse of the Day](/daily-verse) from Monday to Friday, review on Saturday, and say them to your family on Sunday. Once a month, add a longer passage like [Psalm 91](/bible/psalm-91-meaning) or [Psalm 121](/bible/psalm-121-meaning) for variety.",
     },
   ],
 };

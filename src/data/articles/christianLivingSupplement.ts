@@ -5,197 +5,197 @@ export const CHRISTIAN_LIVING_SUPPLEMENT: Record<string, ContentBlock[]> = {
   "christian-family-life-biblical-guide": [
     {
       type: "h2",
-      text: "Deuteronomy 6 in American suburbs",
+      text: "Living out Deuteronomy 6 in the suburbs",
     },
     {
       type: "p",
-      text: "Moses commanded parents when you sit, walk, lie down, and rise—not only when Pharisees watch. SUV commutes and travel sports fragment time. Still, gospel conversation can anchor carpool: one question from Sunday sermon, one kid answers. Post a paper Bible verse on garage door. When teams steal every Sunday evening, negotiate with coaches early summer rather than rage-quitting church in autumn. Suburban idolatry is hurry; fight hurry with planned margins.",
+      text: "Moses told parents to speak of God’s words as they sit at home, walk along the road, lie down, and get up—not merely when religious leaders are looking on. Long drives in the minivan and weekend tournaments chop family time into pieces, yet the carpool can still become a place for the gospel: ask one question from Sunday’s sermon and let a child answer. Tape a printed verse to the inside of the garage door. If the team keeps scheduling over Sunday evenings, talk to the coach in early summer instead of walking away from church in a frustrated autumn. Hurry is the suburbs’ favorite idol, and the remedy is building in deliberate margin.",
     },
     {
       type: "p",
-      text: "Grandparents living far away need FaceTime liturgy: grandchildren recite creed, show crafts, pray goodnight. Deployed parents record Scripture for spouses. Family worship is mobile when Christ is center.",
+      text: "When grandparents live hundreds of miles away, a video call can carry a small liturgy: the grandkids say the creed, hold up their artwork, and pray goodnight. A parent on deployment can record Scripture readings for the spouse at home. Family worship travels well when Christ stays at the center.",
     },
     {
       type: "h2",
-      text: "Domestic violence and church response",
+      text: "How the church should respond to domestic abuse",
     },
     {
       type: "p",
-      text: "When abuse surfaces, clergy call law enforcement before marital counseling. Children witness terror; separation may be courage. Church discipline targets abusers, not victims who flee. Offer paid motel nights and legal referrals. Romans 12 hospitality includes safe houses. Forgiveness does not cancel restraining orders.",
+      text: "If abuse comes to light, pastors contact the police first and think about marriage counseling later. Children who see violence are terrorized, and leaving may be an act of courage. Any church discipline belongs to the abuser, never to the victim who escapes. Pay for a few nights in a motel and connect people with legal aid; the hospitality of Romans 12 includes providing a safe place to stay. Forgiving someone does not cancel a protective order.",
     },
   ],
   "growing-faith-in-hard-seasons": [
     {
       type: "h2",
-      text: "Spurgeon and the charcoal furnace",
+      text: "Spurgeon’s long fight with darkness",
     },
     {
       type: "p",
-      text: "The prince of preachers battled depression while preaching to thousands. He did not preach feelings as faith. He preached Christ when feelings flatlined. Modern Protestants quote Spurgeon memes without hospital visits—both matter. Read suffering saints to learn vocabulary for your valley.",
+      text: "Charles Spurgeon, often called the prince of preachers, struggled with depression even as he addressed crowds in the thousands. He never confused emotions with faith; when his feelings went flat, he kept proclaiming Christ. Today’s Protestants share his quotations online but sometimes skip visiting the sick—and both the words and the visits count. Reading saints who suffered gives you language for your own valley.",
     },
     {
       type: "h2",
-      text: "Desert seasons in Scripture",
+      text: "Wilderness stretches in the Bible",
     },
     {
       type: "p",
-      text: "Israel wandered forty years; Jesus fasted forty days; Paul trained three years in Arabia. God wastes nothing but He is not hurried. Your season may prune fruitfulness to deepen roots. Journal where God proved faithful five years ago when present data feel empty.",
+      text: "Israel spent forty years in the wilderness, Jesus fasted for forty days, and Paul spent three years in Arabia before his public ministry. God never wastes a season, though He is never in a rush. Your current stretch may be cutting back visible fruit so the roots can go deeper. When today feels empty, write down how God showed Himself faithful five years ago.",
     },
     {
       type: "p",
-      text: "Avoid comparing Instagram testimony highlights to your Monday doubt. Mature believers confess hidden wars to one elder yearly. Secrecy feeds shame; confessed weakness invites prayer armies.",
+      text: "Resist measuring your Monday-morning doubts against someone’s polished testimony reel. Seasoned believers tell at least one elder about their hidden battles each year. Shame grows in secrecy, while weakness that is confessed draws others into prayer.",
     },
   ],
   "biblical-wisdom-for-relationships": [
     {
       type: "h2",
-      text: "The sermon on the Mount and speech ethics",
+      text: "What the Sermon on the Mount says about speech",
     },
     {
       type: "p",
-      text: "Anger without cause, lustful looks, and oath exaggeration destroy trust before fists fly. Jesus internalizes righteousness. Digital anger counts—caps-lock is still murder in seed form. Practice twenty-four-hour cooling before public posts about Christians who offended you.",
+      text: "Long before anyone throws a punch, trust is eroded by unjustified anger, lingering lustful glances, and inflated promises. Jesus moves righteousness inward, to the heart. Online rage counts too: an all-caps comment is the seed of murder. Before you post publicly about a fellow Christian who hurt you, wait a full day.",
     },
     {
       type: "h2",
-      text: "Church discipline as love",
+      text: "Discipline in the church as an act of love",
     },
     {
       type: "p",
-      text: "Matthew 18 escalates for unrepentant sin, not petty taste. Gossip masquerades as concern; take it to the person. When leaders sin, congregations act for sheep protection. Relationship wisdom includes institutional courage.",
+      text: "The steps of Matthew 18 are for sin that goes unrepented, not for differences in preference. Gossip loves to pose as concern, so go to the person directly. When a leader falls into sin, the congregation acts to protect the flock. Wisdom in relationships sometimes requires courage at the level of the whole institution.",
     },
     {
       type: "p",
-      text: "Refugees, immigrants, and international students in American towns need friends, not projects only. Invite them to potluck before political debates. Love listens before correcting.",
+      text: "Immigrants, refugees, and international students living in American towns are looking for friends, not merely to be someone’s outreach project. Ask them to a church potluck before you ever discuss politics. Love hears people out before it corrects them.",
     },
   ],
   "everyday-discipleship-christian-life": [
     {
       type: "h2",
-      text: "Luther on milkmaids and software engineers",
+      text: "Luther’s milkmaid and the modern programmer",
     },
     {
       type: "p",
-      text: "Vocation theology claims God milks cows through milkmaids and debugs through programmers. Quality, honesty, and timely delivery worship. Cut corners and you steal from neighbor relying on your work. Union halls and cubicles both bow to Christ when conscience is clean.",
+      text: "The Protestant doctrine of vocation says God milks the cows through the milkmaid—and, we might add, fixes the bugs through the coder. Careful work, truthfulness, and meeting deadlines are forms of worship. Cutting corners robs the neighbor who depends on what you produce. The union hall and the office cubicle alike can honor Christ when your conscience is clear.",
     },
     {
       type: "h2",
-      text: "Environmental and consumer choices",
+      text: "Stewardship in what we use and buy",
     },
     {
       type: "p",
-      text: "Stewardship is not partisan slogan. Waste violates dominion mandate. Protestants need not agree on climate policy to reduce gluttony and share tools with neighbors. Buy less, give more, repair what you can.",
+      text: "Caring for creation is not a party slogan. Wastefulness betrays the mandate to exercise dominion well. Believers can disagree about climate legislation and still cut back on excess and lend their tools to the family next door. Purchase less, give more away, and fix what can be fixed.",
     },
     {
       type: "p",
-      text: "Political seasons tempt disciples to baptize parties. Vote, volunteer locally, love opponents at PTA meetings. Eternity outlasts midterms.",
+      text: "Election years tempt Christians to sanctify a political party. Cast your vote, serve in your own community, and show kindness to opponents at the school board meeting. Eternity will outlast every midterm.",
     },
   ],
   "christian-marriage-biblical-principles": [
     {
       type: "h2",
-      text: "Covenant repairs after betrayal",
+      text: "Rebuilding a covenant after infidelity",
     },
     {
       type: "p",
-      text: "Adultery shatters trust; gospel does not pretend otherwise. Recovery demands transparency, accountability software, and years of counseling. Some marriages survive; some should end when violence persists. pastors distinguish categories without one-size clichés.",
+      text: "An affair breaks trust, and the gospel does not pretend it doesn’t. Restoration requires full openness, accountability tools on devices, and often years of counseling. Some marriages are rebuilt; others ought to end where violence continues. Wise pastors tell these situations apart rather than reaching for one cliché that fits none of them.",
     },
     {
       type: "h2",
-      text: "Intimacy and aging bodies",
+      text: "Physical intimacy as bodies age",
     },
     {
       type: "p",
-      text: "Song of Solomon celebrates desire within covenant. Aging, illness, and medication affect intimacy; spouses discuss openly with doctors and pastors without shame. Celibacy in marriage from neglect differs from celibacy from mercy—address both.",
+      text: "The Song of Solomon rejoices in desire inside the covenant. Age, sickness, and prescriptions all change intimacy, and couples can talk frankly about it with their doctor and pastor without embarrassment. Abstaining because of neglect is very different from abstaining out of compassion during illness, and both deserve attention.",
     },
     {
       type: "p",
-      text: "Pray weekly for spouse eyes to see Christ at work in them—even when dishes annoy.",
+      text: "Each week, ask God to open your eyes to how Christ is working in your spouse—even on the nights the sink is full of dishes.",
     },
   ],
   "faith-and-mental-health": [
     {
       type: "h2",
-      text: "Integration model for churches",
+      text: "An integrated approach for congregations",
     },
     {
       type: "p",
-      text: "Healthy churches list licensed counselors in lobby, host grief groups, and train ushers in suicide question protocol. Sermons condemn demonic-only explanations for schizophrenia. Elders visit psych wards without treating patients as projects.",
+      text: "A healthy church posts a list of licensed counselors in its foyer, runs grief support groups, and teaches greeters how to ask directly about suicide. Its preaching rejects the idea that schizophrenia is only ever demonic. Its elders visit the psychiatric ward and treat patients as people, not projects.",
     },
     {
       type: "h2",
-      text: "Scripture and therapy speaking together",
+      text: "When Scripture and therapy work side by side",
     },
     {
       type: "p",
-      text: "CBT reframes lies; gospel names ultimate Truth. Trauma therapy processes memory; Psalms give voice. Neither replaces the other. Pastors sign releases so therapists and clergy coordinate when members consent.",
+      text: "Cognitive behavioral therapy helps expose distorted thoughts; the gospel names the Truth behind all truth. Trauma therapy helps process memories; the Psalms lend words to the pain. Neither takes the place of the other. With the member’s consent, a pastor can sign a release so the counselor and the church can coordinate care.",
     },
     {
       type: "p",
-      text: "Christians on disability benefits are not lazy—Paul collected offerings while planting churches. Financial stress worsens depression; deacons help with bills when appropriate.",
+      text: "Receiving disability benefits does not make a Christian lazy; Paul himself gathered financial gifts while he planted churches. Money worries deepen depression, and where it fits, deacons can step in to help with bills.",
     },
   ],
   "teaching-kids-the-bible-at-home": [
     {
       type: "h2",
-      text: "Competition with public school schedules",
+      text: "Competing with the school calendar",
     },
     {
       type: "p",
-      text: "Homework crowds family worship. Negotiate screen contracts before school year. Athletes hear Scripture audio to practice. Parents trade carpool so one family protects Wednesday nights.",
+      text: "Homework can push family devotions right off the evening. Agree on screen-time rules before classes start in the fall. Young athletes can listen to an audio Bible on the way to practice, and families can swap carpool duty so that at least one household keeps Wednesday nights free.",
     },
     {
       type: "h2",
-      text: "Children with disabilities and neurodiversity",
+      text: "Teaching children with disabilities or neurodivergence",
     },
     {
       type: "p",
-      text: "Picture Bibles, sensory fidgets during story, and shorter liturgies honor attention spans. Churches training buddies for kids with autism relieve parents weekly. God loves every learning style.",
+      text: "Illustrated Bibles, a fidget toy during the story, and a shortened order of worship all respect a child’s attention span. Churches that train volunteer buddies for children with autism give their parents a real break each week. God delights in every kind of learner.",
     },
     {
       type: "p",
-      text: "Homeschool, private, and public school families all need gospel at kitchen table—school type does not replace parental catechesis.",
+      text: "Whether children are homeschooled or attend private or public school, they need the gospel at the kitchen table; no school choice substitutes for parents teaching the faith.",
     },
   ],
   "bible-verses-about-forgiveness": [
     {
       type: "h2",
-      text: "Leviticus and forgiveness costs",
+      text: "What Leviticus teaches about the cost of forgiveness",
     },
     {
       type: "p",
-      text: "Old Testament sacrifices reminded Israel sin is expensive. Christ paid once. When you forgive, you absorb cost Jesus already measured—yet boundaries may still cost vacation plans or inheritance peace.",
+      text: "The sacrificial system of the Old Testament kept reminding Israel that sin is costly, and Christ paid that cost once for all. Forgiving someone means absorbing a debt Jesus has already weighed—though the boundaries that follow may still cost you a holiday trip or calm over an inheritance.",
     },
     {
       type: "p",
-      text: "Workplace forgiveness differs from family reunion. You may forgive a coworker's sarcasm while documenting HR patterns.",
+      text: "Forgiving at work looks different from forgiving at a family gathering. You can release a colleague’s cutting remarks and still keep notes on a pattern for human resources.",
     },
   ],
   "bible-verses-for-grief": [
     {
       type: "h2",
-      text: "All Saints and Protestant remembrance",
+      text: "All Saints Day and how Protestants remember",
     },
     {
       type: "p",
-      text: "Some Protestants observe All Saints Sunday reading names of departed. Others resist Catholic trappings yet benefit from annual remembrance. Light candles with caution—focus on resurrection, not séance.",
+      text: "Some Protestant churches keep All Saints Sunday by reading aloud the names of members who have died. Others are wary of anything that looks Catholic, yet still gain from a yearly time of remembrance. If you light candles, do it thoughtfully, keeping the focus on the resurrection rather than on contacting the dead.",
     },
     {
       type: "p",
-      text: "Pet loss grieves children deeply. Scripture prioritizes humans made in God's image yet compassion extends to every tear.",
+      text: "Children often grieve the death of a pet intensely. Scripture gives special place to people as God’s image-bearers, yet His compassion reaches every tear.",
     },
   ],
   "bible-verses-about-marriage-and-love": [
     {
       type: "h2",
-      text: "Reading Song of Solomon without embarrassment",
+      text: "Reading the Song of Solomon without blushing",
     },
     {
       type: "p",
-      text: "Protestants affirm wholesome desire. Pastors teach Song in premarital class so couples expect joy, not only duty. Allegorical readings must not erase human love entirely.",
+      text: "Protestant teaching affirms healthy desire. Some pastors cover the Song in premarital classes so that engaged couples anticipate delight and not just obligation. Allegorical interpretations should never erase the human love the book plainly describes.",
     },
     {
       type: "p",
-      text: "Long-distance engagement seasons lean on phone prayer and purity accountability—technology can guard or tempt.",
+      text: "Couples engaged across long distances can lean on praying together by phone and on accountability for purity; the same technology can protect or tempt.",
     },
   ],
 };

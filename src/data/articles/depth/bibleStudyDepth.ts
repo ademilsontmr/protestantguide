@@ -4,405 +4,405 @@ export const BIBLE_STUDY_DEPTH: Record<string, ContentBlock[]> = {
   "how-to-study-a-bible-passage": [
     {
       type: "h2",
-      text: "Start with the author's purpose",
+      text: "Begin with what the writer intended",
     },
     {
       type: "p",
-      text: "Before you annotate, ask what the human author wanted the first audience to hear. Prophets confront, poets praise, apostles explain Christ. Write the main idea in one sentence without using Christian jargon—if you cannot, reread the paragraph boundaries in a literal translation (ESV, NASB, or WEB). Protestant study prizes authorial intent under divine inspiration, not private allegory.",
+      text: "Ask first what the original audience was meant to hear, and only then reach for your highlighter. Apostles unfold Christ, psalmists worship, and prophets rebuke. Try stating the passage’s central point in one plain sentence free of church vocabulary; if that proves impossible, go back to a literal translation such as the WEB, NASB, or ESV and check where the paragraph actually begins and ends. Protestant study values the meaning the inspired author intended over clever private allegories.",
     },
     {
       type: "h2",
-      text: "Context ladder (Protestant method)",
+      text: "Climbing the context ladder",
     },
     {
       type: "ul",
       items: [
-        "Immediate verses: what problem is being solved in this scene?",
-        "Book: how does this passage advance the book's argument?",
-        "Testament: where are we in promise–fulfillment?",
-        "Bible: how do cross-references clarify tricky phrases?",
+        "The surrounding verses: what issue does this scene address?",
+        "The whole book: what does this passage contribute to the larger argument?",
+        "The testament: at what point in the story of promise and fulfillment does it stand?",
+        "The entire Bible: which cross-references shed light on puzzling wording?",
       ],
     },
     {
       type: "h2",
-      text: "Observation questions that work",
+      text: "Questions that sharpen observation",
     },
     {
       type: "p",
-      text: "Who speaks? Who is addressed? What repeated words or contrasts appear? Where does therefore point back to? Mark therefore and but—these are gospel rails. Copy key verbs: believe, repent, rejoice, endure. Observation is not lazy; it protects you from importing your agenda into Paul's letters or John's visions.",
+      text: "Identify the speaker and the listeners. Look for words that repeat and ideas set in contrast. When you meet a “therefore,” trace what it refers back to, and circle every “but,” since the gospel often turns on those hinges. Jot down the main verbs, such as repent, believe, endure, and rejoice. Careful observation is hard work, not idleness, and it keeps you from smuggling your own agenda into John’s visions or Paul’s letters.",
     },
     {
       type: "h2",
-      text: "Apply without moralism",
+      text: "Applying the text without sliding into moralism",
     },
     {
       type: "p",
-      text: "Application follows Christ, not guilt. If the text reveals sin, name it specifically and preach the cross. If it commands love, plan one concrete neighbor this week. Share your study with a believer who will push back kindly—Protestant faith grows in conversation, not solo smoothies. Pair this guide with [chapter-by-chapter study](/bible-study/chapter-by-chapter-bible-study-method) when you move from one paragraph to a full chapter.",
+      text: "Good application flows from Christ rather than from guilt. When a passage exposes sin, name that sin precisely and then run to the cross. When it calls for love, pick one actual neighbor to serve before the week ends. Talk through what you found with another believer who will lovingly challenge you, because Protestant faith matures in community rather than in isolation. Once you are ready to move beyond a single paragraph, continue with [studying a chapter at a time](/bible-study/chapter-by-chapter-bible-study-method).",
     },
   ],
   "chapter-by-chapter-bible-study-method": [
     {
       type: "h2",
-      text: "OIA review (Observe, Interpret, Apply)",
+      text: "A refresher on Observe, Interpret, Apply",
     },
     {
       type: "p",
-      text: "Observe without rushing: plot people, places, tensions. Interpret: what did this mean before you existed? Apply: what does faithfulness look like Monday? Protestants use OIA because it slows the heart enough for the Spirit to convict. A chapter a day beats skimming three books a week with amnesia.",
+      text: "In the observation step, take your time mapping the characters, settings, and points of tension. In interpretation, ask what the chapter meant long before you were born. In application, ask what faithful living will look like on an ordinary Monday. Protestants favor this three-step pattern because it slows us down enough for the Spirit to search our hearts. Reading one chapter attentively each day does more good than racing through several books and remembering none of them.",
     },
     {
       type: "h2",
-      text: "Outline each chapter on one page",
+      text: "Fit each chapter’s outline on a single page",
     },
     {
       type: "p",
-      text: "Title every section in your own words. Underline repeated phrases in the chapter and ask what links them. Mark where the chapter turns—where the argument or story pivots. Outlining trains you to preach and teach later; even private readers become household theologians for their kids.",
+      text: "Give every section a heading phrased in your own words. Note any phrase that recurs and consider what ties those repetitions together. Mark the turning point, the place where the story or argument shifts direction. Outlining like this prepares you to teach others someday, and even readers who never stand at a pulpit become better theologians at the family table.",
     },
     {
       type: "h2",
-      text: "When a chapter feels dense",
+      text: "Handling chapters that seem heavy",
     },
     {
       type: "p",
-      text: "Law chapters in Exodus, genealogies in Chronicles, and apocalyptic timing in Revelation intimidate beginners. Read once for storyline, twice for structure, third time with a study Bible introduction. Skip word studies on every noun; study the five words that change the sentence.",
+      text: "New readers often feel overwhelmed by the laws of Exodus, the family lists of Chronicles, or the apocalyptic sequences of Revelation. Take three passes: the first for the flow of the story, the second for its structure, and the third alongside the introduction in a study Bible. You do not need a word study for every noun; focus on the handful of words that actually change the meaning of the sentence.",
     },
     {
       type: "h2",
-      text: "Group accountability",
+      text: "Studying with others who hold you accountable",
     },
     {
       type: "p",
-      text: "Church small groups that assign one chapter and one application question outperform vague book clubs. Leaders should model humility—this is confession, not classroom. Use our [topical themes guide](/bible-study/topical-bible-study-themes) when a chapter sparks a theme you want to trace across Scripture.",
+      text: "A small group that reads one assigned chapter and wrestles with one application question tends to bear more fruit than a loosely run book club. Those who lead should show humility, treating the hour as shared confession rather than a lecture hall. If a chapter raises a theme you would like to follow through the rest of the Bible, turn to our [guide to topical study themes](/bible-study/topical-bible-study-themes).",
     },
   ],
   "topical-bible-study-themes": [
     {
       type: "h2",
-      text: "Build a topical map responsibly",
+      text: "Mapping a topic with care",
     },
     {
       type: "p",
-      text: "Topical study gathers verses on anxiety, leadership, money, or hope—but the danger is anthology without context. Protestants start topical after learning narrative spine: creation, fall, redemption, new creation. Otherwise you turn the Bible into fortune cookies. List themes, find anchor texts in both Testaments, then read whole chapters around each anchor.",
+      text: "A topical study collects passages on subjects like hope, money, anxiety, or leadership, yet it can easily become a pile of quotations stripped of context. Protestant teachers recommend learning the Bible’s main storyline first, from creation and fall through redemption to new creation, so that verses are not treated like fortune-cookie sayings. Make a list of themes, locate key anchor passages in both Testaments, and then read the full chapter surrounding each one.",
     },
     {
       type: "h2",
-      text: "Tools that keep context",
+      text: "Resources that protect context",
     },
     {
       type: "ul",
       items: [
-        "Cross-reference Bibles and Scripture indexes (Treasury of Scripture Knowledge).",
-        "Study Bible themes articles at the back of your edition.",
-        "Trusted confessions (Westminster, Baptist Faith & Message) for doctrinal boundaries.",
-        "Protestant Guide pillar articles that link to full chapters online.",
+        "Bibles with cross-references, along with Scripture indexes such as the Treasury of Scripture Knowledge.",
+        "The thematic articles printed in the back of many study Bibles.",
+        "Reliable confessions, such as the Westminster Confession or the Baptist Faith & Message, to mark doctrinal boundaries.",
+        "Protestant Guide pillar articles, which link straight to complete chapters online.",
       ],
     },
     {
       type: "h2",
-      text: "Sample Protestant themes",
+      text: "Themes worth tracing",
     },
     {
       type: "p",
-      text: "Justification, covenant, kingdom, Spirit, prayer, mission, suffering, resurrection. Trace each through Moses, prophets, Gospels, apostles. Note how the theme climaxes in Christ rather than your favorite political outcome. When a theme intersects life, write a prayer and a next step—topical study should end in worship, not note hoarding.",
+      text: "Consider covenant, justification, the kingdom, the Holy Spirit, mission, prayer, resurrection, and suffering. Follow any one of them from the books of Moses through the prophets and the Gospels into the apostolic letters, and notice how it reaches its peak in Christ rather than in whatever political result you happen to prefer. Where a theme touches your daily life, write out a prayer and decide on a next step, because topical study should lead to worship rather than a stockpile of notes.",
     },
     {
       type: "h2",
-      text: "Avoid common mistakes",
+      text: "Pitfalls to steer around",
     },
     {
       type: "p",
-      text: "Do not pickle one verse to win debates. Do not skip uncomfortable texts on the same topic. Pair topical weeks with a Gospel and an Epistle in your [one-year Bible reading plan](/devotionals/one-year-bible-reading-plan) so canon, not hobby, forms you.",
+      text: "Resist pulling a lone verse out of its setting just to win an argument, and do not pass over the uncomfortable passages that address the same subject. Balance your topical weeks by also reading a Gospel and a letter from your [Bible-in-a-year reading plan](/devotionals/one-year-bible-reading-plan), so that the whole canon, rather than a personal hobby, shapes you.",
     },
   ],
   "what-is-sola-scriptura": [
     {
       type: "h2",
-      text: "What sola Scriptura does not mean",
+      text: "Common misunderstandings of sola Scriptura",
     },
     {
       type: "p",
-      text: "It does not mean only me and my Bible in a parking lot. Protestants read commentaries, creeds, and pastors—yet Scripture judges them all. It does not mean every Christian instantly understands every verse; perspicuity refers to what is necessary for salvation, not that Revelation requires no teacher.",
+      text: "The principle is not a picture of a lone believer and a Bible cut off from everyone else. Protestants gladly learn from pastors, creeds, and commentaries, while holding that Scripture stands in judgment over all of them. Nor does it claim that every verse is instantly clear to every reader. The doctrine of perspicuity concerns what must be known for salvation; it does not suggest that a book like Revelation needs no teaching.",
     },
     {
       type: "h2",
-      text: "What it does mean",
+      text: "What the principle actually affirms",
     },
     {
       type: "p",
-      text: "God's written Word is the supreme court for doctrine and discipleship (2 Timothy 3:16–17). Traditions may help, but cannot bind conscience where Scripture speaks plainly. The Reformers fought indulgence preaching and fanciful allegory because souls were at stake—Trent answered with its own court, and Protestants still point seekers to open Bibles.",
+      text: "The written Word of God serves as the final court of appeal for belief and Christian living (2 Timothy 3:16–17). Church traditions can be valuable helpers, yet they have no power to bind the conscience where the Bible speaks clearly. The Reformers opposed the sale of indulgences and far-fetched allegorical readings because eternal souls hung in the balance. The Council of Trent responded by asserting a different authority, and Protestants continue to direct inquirers to the open pages of Scripture.",
     },
     {
       type: "h2",
-      text: "Practice in the pew",
+      text: "Living it out on Sunday and beyond",
     },
     {
       type: "p",
-      text: "Bring Bible to church. Check the sermon text at home. Ask whether applications flow from the passage or TED talks. Teach kids to ask where is that in the Bible. Link to [Five Solas](/protestantism/five-solas-explained) when friends conflate tradition with final authority.",
+      text: "Carry a Bible with you to worship, and look up the sermon passage again once you get home. Notice whether the applications you hear arise from the text itself or from motivational talks. Train children to ask, “Where does the Bible say that?” When friends treat tradition as though it were the final word, point them to our explanation of the [Five Solas](/protestantism/five-solas-explained).",
     },
     {
       type: "h2",
-      text: "Study next steps",
+      text: "Next steps for further study",
     },
     {
       type: "p",
-      text: "Memorize Psalm 119:105. Read the Westminster or Baptist confession Scripture proofs. Study one disputed passage with two commentaries and the text—train discernment before social media does it for you.",
+      text: "Commit Psalm 119:105 to memory. Work through the Scripture proof texts attached to the Westminster or a Baptist confession. Choose one contested passage and examine it with the text open beside two commentaries, building discernment yourself before social media shapes it for you.",
     },
   ],
   "major-bible-characters-study-guide": [
     {
       type: "h2",
-      text: "Biography with humility",
+      text: "Reading biographies humbly",
     },
     {
       type: "p",
-      text: "Biblical characters are not action figures—they are sinners in a grace story. Abraham lied, Moses struck the rock, David murdered, Peter denied. Protestant preaching refuses hagiography that hides repentance. Study lives to see Christ foreshadowed and faith stumbling forward.",
+      text: "The people of the Bible are not superheroes; they are sinners caught up in a story of grace. Moses struck the rock in anger, Abraham deceived, Peter denied his Lord, and David committed murder. Protestant preaching declines to polish saints into legends that conceal their repentance. We study their lives to glimpse Christ in shadow and to watch faith stumble its way forward.",
     },
     {
       type: "h2",
-      text: "Character study workflow",
+      text: "A step-by-step approach to a character study",
     },
     {
       type: "ul",
       items: [
-        "List every passage mentioning the person in canonical order.",
-        "Note vocation, fear, gifts, sins, prayer habits, and legacy.",
-        "Ask how the person points to Jesus' better priesthood, kingship, or prophetic word.",
-        "Write one warning and one encouragement for your household.",
+        "Gather every passage that mentions the person, arranged in canonical order.",
+        "Record their calling, gifts, fears, failings, habits of prayer, and lasting legacy.",
+        "Consider how this figure anticipates Jesus as the better prophet, priest, or king.",
+        "Write down one caution and one encouragement to share with your household.",
       ],
     },
     {
       type: "h2",
-      text: "Women and marginalized voices",
+      text: "Women and overlooked voices",
     },
     {
       type: "p",
-      text: "Deborah, Ruth, Hannah, Mary, Priscilla, Lydia—the narrative includes women's faith without flattening office texts. Study them in context, not as culture-war mascots. Let the text surprise you; Protestants need not choose between complementarian and egalitarian camps to learn from Mary's Magnificat.",
+      text: "Hannah, Deborah, Ruth, Mary, Lydia, and Priscilla all show that the biblical story honors the faith of women without erasing the passages about church office. Read their accounts in context rather than turning them into symbols for a culture war. Allow the text to surprise you; a Protestant does not have to settle the complementarian and egalitarian debate before learning from Mary’s song of praise in the Magnificat.",
     },
     {
       type: "h2",
-      text: "Christ as the greater character",
+      text: "Seeing Christ as the greater figure",
     },
     {
       type: "p",
-      text: "After Moses, read the Sermon on the Mount. After David, read David's Son who never sinned. Character study collapses into worship when you see shadows meeting substance—then apply with the Spirit's help, not hero mimicry.",
+      text: "When you finish studying Moses, turn to the Sermon on the Mount. When you finish David, look to the Son of David who never sinned. A character study becomes worship once you see the shadows give way to the substance, and from there you can apply what you learn by the Spirit’s strength instead of trying to copy a hero.",
     },
   ],
   "fruit-of-the-spirit-study": [
     {
       type: "h2",
-      text: "Fruit, not factory",
+      text: "Growth, not manufacturing",
     },
     {
       type: "p",
-      text: "Galatians 5 contrasts flesh works with Spirit fruit. Paul does not give a productivity hack—he promises organic growth where Christ crucified is proclaimed. You cannot staple patience onto a heart that loves legalism. Begin by reckoning yourself dead to sin and alive in Christ (Romans 6).",
+      text: "In Galatians 5 Paul sets the works of the flesh against the fruit of the Spirit. He is not offering a self-improvement technique; he is promising natural growth wherever Christ crucified is preached. Patience cannot simply be fastened onto a heart still in love with legalism. The starting point is to count yourself dead to sin and alive to God in Christ, as Romans 6 teaches.",
     },
     {
       type: "h2",
-      text: "Study each virtue in Paul",
+      text: "Tracing each quality through Paul’s letters",
     },
     {
       type: "p",
-      text: "Love—1 Corinthians 13. Joy—Philippians 1. Peace—Colossians 3. Patience—Romans 15. Kindness—Ephesians 4. Goodness—kind action when costly. Faithfulness—God keeps covenant; imitate in marriage and church membership. Gentleness—strength under control toward the weak. Self-control—Spirit-war against appetite.",
+      text: "For love, read 1 Corinthians 13; for joy, Philippians 1; for peace, Colossians 3; for patience, Romans 15; and for kindness, Ephesians 4. Goodness means doing kind things even when they cost you. Faithfulness reflects the God who keeps covenant, a trait to imitate in marriage and in church membership. Gentleness is strength held in check for the sake of the weak, and self-control is the Spirit’s battle against our appetites.",
     },
     {
       type: "h2",
-      text: "Works of the flesh mirror",
+      text: "The mirror of the flesh’s works",
     },
     {
       type: "p",
-      text: "Read Galatians 5:19–21 aloud in community—confess without vague blanket statements. Protestant sanctification admits specific sins, specific grace, specific witnesses. Accountability groups that name gossip, lust, or pride honestly grow fruit faster than positive-thinking seminars.",
+      text: "Read Galatians 5:19–21 out loud with fellow believers and confess concretely rather than hiding behind vague generalities. Protestant teaching on sanctification deals in particular sins, particular grace, and particular witnesses. Accountability partners who honestly name pride, gossip, or lust will see fruit grow faster than any seminar on positive thinking can produce.",
     },
     {
       type: "h2",
-      text: "Weekly habit",
+      text: "A habit for each week",
     },
     {
       type: "p",
-      text: "Pick one fruit, memorize one verse, practice one visible act—call the lonely member, forgive the coworker, fast from the phone. Review Sunday preaching: did the text drive application or self-help? Pair with [Armor of God study](/bible-study/armor-of-god-ephesians-6) when spiritual battle language appears alongside fruit lists.",
+      text: "Choose a single fruit, memorize a verse about it, and carry out one visible act: forgive a coworker, phone a lonely church member, or set your phone aside for a day. Then reflect on Sunday’s sermon and ask whether the passage shaped the application or whether it drifted into self-help. When warfare imagery shows up next to these lists of virtues, continue with our [study of the armor of God](/bible-study/armor-of-god-ephesians-6).",
     },
   ],
   "book-of-john-study-guide": [
     {
       type: "h2",
-      text: "Reading John for signs and belief",
+      text: "Following the signs toward belief",
     },
     {
       type: "p",
-      text: "John writes so you may believe Jesus is the Christ and have life in His name (20:31). Watch signs—water to wine, healings, Lazarus, the cross—and ask what they reveal about His identity. I AM statements are stakes in the ground; reject diluted Jesus who is only teacher.",
+      text: "John states his purpose plainly: he writes so that readers may believe Jesus is the Christ and find life in His name (20:31). Pay attention to the signs, from water turned to wine through the healings and the raising of Lazarus to the cross itself, and ask what each one shows about who Jesus is. The “I AM” sayings plant firm markers that rule out a watered-down Jesus who is merely a wise teacher.",
     },
     {
       type: "h2",
-      text: "Chapters to pace",
+      text: "Chapters to linger over",
     },
     {
       type: "ul",
       items: [
-        "Prologue (1) — Word became flesh.",
-        "Nicodemus night (3) — born again.",
-        "Samaritan woman (4) — living water.",
-        "Bread discourse (6) — hard teaching.",
-        "Foot washing (13) — servant King.",
-        "High priestly prayer (17) — union with Father.",
-        "Resurrection (20–21) — mission restored.",
+        "Chapter 1, the prologue: the Word takes on flesh.",
+        "Chapter 3, Nicodemus by night: the call to be born again.",
+        "Chapter 4, the woman of Samaria: the gift of living water.",
+        "Chapter 6, the bread of life: a teaching many found hard.",
+        "Chapter 13, washing the disciples’ feet: the King who serves.",
+        "Chapter 17, the high priestly prayer: oneness with the Father.",
+        "Chapters 20–21, the resurrection: the mission renewed.",
       ],
     },
     {
       type: "h2",
-      text: "John and the synoptics",
+      text: "How John relates to the other three Gospels",
     },
     {
       type: "p",
-      text: "Matthew gives discourse, Mark brevity, Luke compassion stories; John gives theological portraits from the beloved disciple. All four are Protestant canon—read John alongside Mark during Lent or Easter seasons for depth.",
+      text: "Mark is concise, Matthew collects long discourses, and Luke gathers stories of compassion, while John, the beloved disciple, offers rich theological portraits. All four belong to the Protestant canon, and reading John side by side with Mark during the Lent and Easter seasons adds real depth.",
     },
     {
       type: "h2",
-      text: "Application without mysticism",
+      text: "Practical application, not vague mysticism",
     },
     {
       type: "p",
-      text: "Abide language (chapter 15) is not vague spirituality—it is obedience, love, and persecution realism. Ask each week: does my branch bear fruit in my church? Use Protestant Guide [Gospel of John chapters](/bible/john/1) for TEXT alongside this guide.",
+      text: "The call to abide in chapter 15 is not fuzzy spirituality; it means obedience, love, and a realistic expectation of persecution. Each week, ask whether your branch is bearing fruit within your local church. Keep the [chapters of John’s Gospel](/bible/john/1) open in the Protestant Guide reader as you work through this guide.",
     },
   ],
   "how-to-study-bible-by-book": [
     {
       type: "h2",
-      text: "Book-first beats random chapter roulette",
+      text: "Why whole books outperform random chapters",
     },
     {
       type: "p",
-      text: "Studying by book respects author's structure—Paul's arguments, John's signs, Proverbs' couplets. Protestants inherited Reformation lectio continua: congregations heard whole books read aloud. Your living room can do the same with a calendar and pencil, not fifty apps.",
+      text: "Working through a book honors the structure its author built, whether that is the couplets of Proverbs, the signs in John, or the arguments in Paul. Protestants inherited the Reformation practice of lectio continua, in which congregations heard entire books read in sequence. You can follow the same pattern at home with nothing more than a pencil and a calendar instead of a phone full of apps.",
     },
     {
       type: "h2",
-      text: "Before chapter one",
+      text: "Groundwork before the first chapter",
     },
     {
       type: "p",
-      text: "Read the study Bible introduction: date, audience, genre, outline, key verses. Watch for repeated words—covenant, faith, obedience, Spirit. Note genre: law is not promise literature; apocalyptic is not newspaper. Genre mistakes create heresy as much as arrogance does.",
+      text: "Start with the introduction in your study Bible, noting its date, intended readers, genre, outline, and key verses. Keep an eye out for words that recur, such as faith, covenant, Spirit, and obedience. Pay attention to genre, since law is not the same as promise and apocalyptic writing is not a news report. Misreading genre can lead to heresy just as surely as pride can.",
     },
     {
       type: "h2",
-      text: "During the book",
+      text: "As you work through the book",
     },
     {
       type: "p",
-      text: "Summarize each chapter in ten words. Every four chapters, write how the main idea developed. When lost, read a Reformed or evangelical survey (Stott, Keller, or free church outlines). Do not stop because Leviticus or Numbers feel slow—wrestle with priests and offerings until Hebrews explains them.",
+      text: "Sum up each chapter in roughly ten words, and after every four chapters record how the central idea has unfolded. If you lose your way, consult an evangelical or Reformed survey, such as works by Stott or Keller or a free church outline. Do not give up when Numbers or Leviticus seems slow; keep wrestling with the priests and sacrifices until the book of Hebrews makes sense of them.",
     },
     {
       type: "h2",
-      text: "After the book",
+      text: "Once you have finished",
     },
     {
       type: "p",
-      text: "Teach one truth to your family. Memorize one chapter's key verse. Choose the next book by counselor recommendation, not mood—rotate Gospels, epistle, and Old Testament narrative yearly.",
+      text: "Share one truth from the book with your family, and memorize a key verse from one of its chapters. Pick your next book on the advice of a trusted counselor rather than on a whim, and rotate each year among a Gospel, an epistle, and an Old Testament narrative.",
     },
   ],
   "armor-of-god-ephesians-6": [
     {
       type: "h2",
-      text: "Armor in context (Ephesians 4–6)",
+      text: "Reading the armor within Ephesians 4–6",
     },
     {
       type: "p",
-      text: "Paul moves from unity in the church to household codes to spiritual war. Armor is not cosplay—it is truth-speaking, righteousness lived, gospel readiness, faith's shield, salvation's helmet, Scripture's sword. The battlefield is deception, not demonic trivia games.",
+      text: "Paul’s argument travels from unity in the church through instructions for households and finally to spiritual warfare. The armor is not a costume; it consists of speaking truth, living righteously, being ready with the gospel, holding up faith as a shield, wearing salvation as a helmet, and wielding Scripture as a sword. The real battleground is deception, not a guessing game about demons.",
     },
     {
       type: "h2",
-      text: "Piece by piece",
+      text: "Each piece in turn",
     },
     {
       type: "ul",
       items: [
-        "Belt of truth — integrity in speech.",
-        "Breastplate of righteousness — imputed and practiced.",
-        "Gospel shoes — readiness to announce peace.",
-        "Shield of faith — extinguish accusation.",
-        "Helmet of salvation — secure identity in Christ.",
-        "Sword of the Spirit — offensive quoting of Scripture.",
+        "The belt of truth: honesty and integrity in what we say.",
+        "The breastplate of righteousness: both credited to us and lived out.",
+        "Shoes of the gospel: a readiness to proclaim peace.",
+        "The shield of faith: quenching the enemy’s accusations.",
+        "The helmet of salvation: a settled identity in Christ.",
+        "The sword of the Spirit: Scripture spoken as our offensive weapon.",
       ],
     },
     {
       type: "h2",
-      text: "Prayer command (verse 18)",
+      text: "The call to pray in verse 18",
     },
     {
       type: "p",
-      text: "Armor culminates in all kinds of prayer for all saints—Protestant piety is corporate intercession, not solo exorcism tours. Pray for missionaries, pastors under fire, and persecuted churches, not only your anxieties.",
+      text: "The armor passage reaches its climax in prayer of every kind for all the saints. Protestant devotion centers on shared intercession rather than solo spiritual combat tours. Bring before God the missionaries, the pastors under pressure, and the persecuted church, and not merely your own worries.",
     },
     {
       type: "h2",
-      text: "Avoid extremes",
+      text: "Steering clear of extremes",
     },
     {
       type: "p",
-      text: "Charismatics and cessationists both quote Ephesians 6—focus on God's Word and moral clarity rather than novelty. Pair with [prayer for anxiety](/prayers/prayer-for-anxiety-and-peace) when fear dominates the fight.",
+      text: "Both cessationists and charismatics appeal to Ephesians 6, so keep your attention on God’s Word and moral clarity instead of the latest novelty. If fear is what dominates your struggle, pair this study with our [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace).",
     },
   ],
   "psalm-23-meaning": [
     {
       type: "h2",
-      text: "Shepherd metaphor in Israel",
+      text: "What a shepherd meant in ancient Israel",
     },
     {
       type: "p",
-      text: "David knew sheep economics—owners led, protected, and pursued strays. Yahweh as shepherd shocked nations who feared capricious gods. Protestant funerals lean on this psalm because it proclaims God's presence through valley and table, not escape from grief.",
+      text: "David understood the daily work of shepherding, in which the owner guided, guarded, and went after any sheep that wandered. Calling Yahweh a shepherd startled neighboring peoples who lived in fear of unpredictable gods. Protestant funeral services return to this psalm because it announces God’s presence in the valley and at the table rather than promising an escape from sorrow.",
     },
     {
       type: "h2",
-      text: "Verse-by-verse care",
+      text: "Attending to each verse",
     },
     {
       type: "p",
-      text: "Green pastures and still waters restore soul, not merely mood. Paths of righteousness may still run through enemies; the rod and staff comfort because discipline and guidance belong to the same Shepherd. Table in presence of foes is defiant grace—you eat while enemies watch.",
+      text: "The still waters and green pastures restore the soul itself, not just a passing mood. The paths of righteousness can still lead past enemies, and the rod and staff bring comfort because correction and guidance come from one and the same Shepherd. The table spread before foes is grace in defiance: you sit and eat while your enemies look on.",
     },
     {
       type: "h2",
-      text: "Christ the good shepherd",
+      text: "Jesus, the good shepherd",
     },
     {
       type: "p",
-      text: "Jesus claims the title in John 10; Hebrews names Him great Shepherd of the sheep. Protestants read Psalm 23 christologically without erasing David's history. Suffering members of your church are the sheep who need cups running over this week.",
+      text: "In John 10 Jesus takes this title for Himself, and Hebrews calls Him the great Shepherd of the sheep. Protestants read Psalm 23 in light of Christ without discarding David’s own history. The hurting members of your congregation are the sheep whose cups need to overflow this very week.",
     },
     {
       type: "h2",
-      text: "Memorize and pray",
+      text: "Learning it by heart and praying it",
     },
     {
       type: "p",
-      text: "Whisper it at hospital beds. Teach children to say it at night. Read [Psalm 23 online](/bible/psalms/23) in WEB alongside ESV if you journal.",
+      text: "Speak it softly beside hospital beds, and help children recite it at bedtime. If you keep a journal, read [Psalm 23 in the online Bible](/bible/psalms/23) in the WEB and compare it with the ESV.",
     },
   ],
   "philippians-4-13-meaning": [
     {
       type: "h2",
-      text: "Context beats inspirational posters",
+      text: "Context matters more than motivational posters",
     },
     {
       type: "p",
-      text: "Paul writes from chains, thanking Philippian partners who sent aid. \"I can do all things\" means contentment in hunger and abundance through Christ who strengthens—not guaranteed sports victory. Protestant teachers reclaim context before youth groups print jerseys.",
+      text: "Paul is writing as a prisoner, expressing thanks to the Philippian believers who had sent him support. When he says \"I can do all things,\" he means that through Christ who strengthens him he can be content whether hungry or well fed, not that victory on the playing field is assured. Protestant teachers work to restore that context before youth ministries put the verse on team uniforms.",
     },
     {
       type: "h2",
-      text: "Philosophy of contentment",
+      text: "A Christian view of contentment",
     },
     {
       type: "p",
-      text: "Greek-stoic slogans floated in Paul's world; Christian contentment is prayer-saturated and gift-aware (4:6–7). Anxiety replaced by peace that guards hearts, then gratitude listing, then practicing generosity. Strength is endurance in gospel mission while Caesar watches.",
+      text: "Stoic slogans circulated widely in Paul’s day, but Christian contentment is soaked in prayer and conscious of God’s gifts (4:6–7). Worry gives way to a peace that guards the heart, which leads to counting blessings and then to practicing generosity. The strength Paul describes is the endurance to keep pursuing the gospel mission under Caesar’s watchful eye.",
     },
     {
       type: "h2",
-      text: "Application for American readers",
+      text: "Applying it in American life",
     },
     {
       type: "p",
-      text: "Job loss, chronic illness, singleness, or small church life all invite this text. Preach Christ's sufficiency over prosperity. Memorize 4:19 alongside 4:13—God supplies every need of yours according to riches in glory in Christ.",
+      text: "Losing a job, living with chronic illness, remaining single, or serving in a small congregation are all situations this verse speaks into. Proclaim the sufficiency of Christ rather than a prosperity message. Memorize 4:19 together with 4:13, remembering that God will supply every need of yours according to His riches in glory in Christ.",
     },
     {
       type: "h2",
-      text: "Read the letter",
+      text: "Take in the whole letter",
     },
     {
       type: "p",
-      text: "Study all four chapters in one sitting; note joy words. Use [Philippians chapter 4](/bible/philippians/4) in the Protestant Guide reader.",
+      text: "Read all four chapters at a single sitting and mark each word related to joy. You can open [chapter 4 of Philippians](/bible/philippians/4) in the Protestant Guide reader.",
     },
   ],
 };

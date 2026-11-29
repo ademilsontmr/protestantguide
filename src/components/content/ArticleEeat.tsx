@@ -53,7 +53,7 @@ export function ArticleEditorialBox({
           className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-button-text"
           aria-hidden
         >
-          FB
+          PG
         </div>
         <div className="min-w-0 flex-1">
           <h2 id="editorial-byline" className="font-display text-lg font-semibold text-primary">

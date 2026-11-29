@@ -5,125 +5,143 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
   {
     pillar: "devotionals",
     slug: "daily-bible-verse-guide",
-    title: "Daily Bible Verse: A Guide to Today's Scripture",
+    title: "Daily Bible Verse: Your Guide to Today's Scripture",
     description:
-      "What a daily Bible verse is, why Protestants treasure it, and how to open today's passage on Protestant Guide for prayer, journaling, and family worship.",
+      "Learn what a daily Bible verse is, why Protestants value the habit, and how to use today's passage on Protestant Guide for prayer, journaling, and home worship.",
     keywords:
-      "daily bible verse, daily Bible verse today, Protestant Scripture meditation, verse of the day English",
+      "daily bible verse, Bible verse for today, Protestant daily Scripture reading, verse of the day in English",
     published: "2026-11-10",
     updated: "2026-11-10",
-    updateNote: "New pillar guide for daily Bible verse searches; links to Verse of the Day and related devotionals.",
+    updateNote: "Added a full guide for readers searching for a daily Bible verse, with links to Verse of the Day and related devotionals.",
     readMinutes: 18,
     faq: [
       {
-        q: "What is a daily Bible verse?",
-        a: "It is one Scripture passage chosen for a given day—often for meditation, memorization, or sharing. Protestant Guide rotates a verse from the Protestant canon (WEB) so you can pray with today's text and jump to the full chapter.",
+        q: "What exactly is a daily Bible verse?",
+        a: "It is one Scripture passage set aside for a given day, for meditation, memorizing, or sharing. Protestant Guide rotates verses from the Protestant canon (WEB), each linked to its full chapter so you can pray in context.",
       },
       {
-        q: "Is reading one verse enough for spiritual growth?",
-        a: "One verse can start worship, but discipleship needs context. Use the daily verse as a doorway, then read the surrounding paragraph or chapter and reflect with a short prayer.",
+        q: "Is one verse a day enough to grow spiritually?",
+        a: "One verse can open worship, but maturity needs context. Treat it as an entry point: read the surrounding paragraph or chapter, reflect, and close with a short prayer.",
       },
       {
-        q: "Where can I read today's daily Bible verse?",
-        a: "Open the Verse of the Day page on Protestant Guide. It updates each calendar day, shows the full quotation, and links you into the Holy Bible reader for the rest of the chapter.",
+        q: "Where do I find today's daily Bible verse?",
+        a: "Visit the Verse of the Day page on Protestant Guide. It changes each calendar day, shows the whole quotation, and links into the Holy Bible reader for the rest of the chapter.",
       },
       {
-        q: "How is a daily verse different from a random Bible verse?",
-        a: "A daily verse follows a calendar rhythm so communities can share the same text. A random verse surprises you for fresh discovery—both tools live in the Bible Verses hub.",
+        q: "What is the difference between a daily verse and a random Bible verse?",
+        a: "The daily verse runs on a calendar, so a church or family can all read the same passage. The random verse is built for surprise and fresh discovery. You will find both tools in the Bible Verses hub.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — 2 Timothy 3 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=2+Timothy+3&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Psalm 119 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+119&version=WEB",
+      },
+      {
+        label: "Luther's Small Catechism — BookOfConcord.org",
+        url: "https://bookofconcord.org/small-catechism/",
+      },
+      {
+        label: "World English Bible (public domain) — eBible.org",
+        url: "https://ebible.org/eng-web/",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: 'Millions search for a daily bible verse each morning—not to collect quotes, but to hear God before noise floods the day. Protestant piety has long prized short, repeatable contact with Scripture at home: Luther urged fathers to read Bible and catechism at the table; Puritan households kept a verse by the bed. A daily Bible verse is not magic; it is a gentle alarm clock for the soul, inviting you to pause, read, pray, and obey before calendars dictate your mood.',
+        text: "Each morning, huge numbers of people search “daily bible verse,” not to collect quotations but to hear from God before the inbox and the news take over. The instinct runs deep in Protestant history: Luther told households to read Scripture and catechism at the table, and Puritan homes kept a verse by the bed. A daily Bible verse is not magic. It is a quiet alarm for the soul, calling you to stop, read, pray, and obey before your schedule sets your mood.",
       },
       {
         type: "h2",
-        text: "What “daily Bible verse” means for Protestants",
+        text: "What Protestants mean by a “daily Bible verse”",
       },
       {
         type: "p",
-        text: "In evangelical and Reformed churches, a daily verse usually comes from the sixty-six-book Protestant canon—Genesis through Revelation—with translation choices like WEB, ESV, or KJV. The phrase overlaps with “verse of the day” on websites and church apps. Distinctives matter: we read Scripture as God’s breathed Word (2 Timothy 3:16), interpreted in context, not as isolated fortunes. A responsible daily verse habit always asks: Who wrote this, to whom, and how does it point to Christ?",
+        text: "In evangelical and Reformed churches, the daily verse comes from the sixty-six books of the Protestant Bible in a translation like the WEB, KJV, or ESV; apps often call it a “verse of the day.” The Protestant difference lies in how it is read: as God-breathed Word (2 Timothy 3:16), understood in its passage rather than plucked out like a fortune-cookie slip. A healthy habit keeps asking who wrote this, who first received it, and how it points to Christ.",
       },
       {
         type: "h2",
-        text: "Why a daily verse still matters in 2026",
+        text: "Why the daily verse habit still matters in 2026",
       },
       {
         type: "ul",
         items: [
-          "Attention: one verse fits a commute, nursing shift, or school drop-off.",
-          "Memory: repetition across a year hides words in the heart (Psalm 119:11).",
-          "Unity: families and small groups can discuss the same text on group chat.",
-          "Evangelism: a screenshot with context beats a vague inspirational meme.",
-          "Counseling: topical guides on hope, anxiety, or grief pair with a daily anchor verse.",
+          "Attention: a single verse fits into a bus ride, a hospital shift, or the school run.",
+          "Memory: a year of repetition stores God's words in the heart (Psalm 119:11).",
+          "Unity: a family or small group can talk through the same passage in a group chat.",
+          "Witness: a verse shared with a line of context does more good than a vague inspirational graphic.",
+          "Care: topical studies on grief, hope, or anxiety work well alongside one steady anchor verse.",
         ],
       },
       {
         type: "p",
-        text: "Digital fatigue makes printed Bibles and spoken audio valuable again. A daily verse page is the on-ramp; the highway is [how to read the Bible](/bible/how-to-read-the-bible-for-beginners) chapter by chapter in the [Holy Bible](/bible) reader.",
+        text: "Screen fatigue has made paper Bibles and audio Scripture feel fresh again. Think of the daily verse page as the on-ramp and the main road as steady reading in the [Holy Bible](/bible) reader, using a plan for [reading the Bible as a beginner](/bible/how-to-read-the-bible-for-beginners) one chapter at a time.",
       },
       {
         type: "h2",
-        text: "Open today's verse on Protestant Guide",
+        text: "Find today's verse on Protestant Guide",
       },
       {
         type: "p",
-        text: "Protestant Guide hosts a dedicated [Verse of the Day](/daily-verse) that refreshes at midnight in your local calendar sense—one Protestant passage in clear English (WEB), the date stamped on the page, and a single click into the full chapter. Bookmark it on your phone home screen the way you would any daily bible verse app, without paywalls or login walls.",
+        text: "Protestant Guide's [Verse of the Day](/daily-verse) page turns over at midnight by your local calendar: one Protestant passage in plain English (WEB), a dated page, and a one-tap link into the chapter. Save it to your home screen like any daily bible verse app, with no subscription or sign-in.",
       },
       {
         type: "h2",
-        text: "A five-minute rhythm that scales",
+        text: "A five-minute routine that grows with you",
       },
       {
         type: "ul",
         items: [
-          "Read the verse twice—aloud if possible.",
-          "Read the verses before and after in the chapter link.",
-          "Ask: What does this reveal about God, sin, grace, or my neighbor?",
-          "Pray one sentence of thanks or petition tied to the text.",
-          "Name one obedience step before lunch (text encouragement, apology, generosity).",
+          "Read the verse two times, out loud if you can.",
+          "Follow the chapter link and read what comes just before and after.",
+          "Ask what the passage shows you about God, sin, grace, or the people around you.",
+          "Pray one sentence of thanks or request that grows out of the text.",
+          "Choose one act of obedience to do before lunch, such as an apology, a gift, or a word of encouragement.",
         ],
       },
       {
         type: "p",
-        text: "When you want structure beyond a single line, stack the rhythm onto [How to Build a Daily Bible Verse Habit](/devotionals/daily-bible-verse-habit) or a [morning prayer](/prayers/morning-prayer-to-start-the-day) template.",
+        text: "If you want more scaffolding than one line can give, build this routine into the plan in [How to Build a Daily Bible Verse Habit](/devotionals/daily-bible-verse-habit) or pair it with a [morning prayer](/prayers/morning-prayer-to-start-the-day) outline.",
       },
       {
         type: "h2",
-        text: "Topic verses when the day is heavy",
+        text: "Topical verses for heavy days",
       },
       {
         type: "p",
-        text: "Some mornings the rotating verse meets your ache; other days you need a theme. Browse the [Bible Verses](/bible-verses) hub for curated articles—[Bible verses about hope](/bible/bible-verses-about-hope), [anxiety and worry](/bible/bible-verses-about-anxiety-and-worry), [healing](/bible/bible-verses-for-healing), and [God's promises](/bible/bible-verses-about-gods-promises). Return to the daily verse tomorrow; Scripture is a feast, not a single dish.",
+        text: "Some mornings the rotating verse meets your pain; other days you need a theme. The [Bible Verses](/bible-verses) hub gathers studies like [Bible verses about hope](/bible/bible-verses-about-hope), [anxiety and worry](/bible/bible-verses-about-anxiety-and-worry), [healing](/bible/bible-verses-for-healing), and [God's promises](/bible/bible-verses-about-gods-promises). Come back to the daily verse the next morning. Scripture is a full table, not a single plate.",
       },
       {
         type: "h2",
-        text: "Families, teens, and new believers",
+        text: "For families, teenagers, and new Christians",
       },
       {
         type: "p",
-        text: "Parents can read the daily verse at breakfast and let children illustrate it. Teens may prefer the [random Bible verse](/random-bible-verse) tool when they feel bored by routine. New believers should pair daily snippets with a [90-day New Testament plan](/devotionals/90-day-new-testament-devotional) so Paul and the Gospels tutor their instincts.",
+        text: "Parents can read the verse at breakfast and let younger children draw it. Teens bored by routine may prefer the [random Bible verse](/random-bible-verse) tool. New Christians should pair short daily readings with a [90-day New Testament plan](/devotionals/90-day-new-testament-devotional) so the Gospels and Paul shape their instincts.",
       },
       {
         type: "h2",
-        text: "Warnings: slogans, superstition, and skipping church",
+        text: "Cautions: slogans, superstition, and skipping church",
       },
       {
         type: "p",
-        text: "A verse torn from context can fuel prosperity hype or quiet legalism. Protestants keep daily devotion tethered to preaching, sacraments or ordinances, and community discipline. If your verse practice replaces the gathered church, rebalance. If it never leads to repentance, ask whether you are collecting stickers instead of meeting Christ.",
+        text: "Out of context, a verse can be bent into prosperity hype or quiet legalism, so Protestants tie private devotion to preaching, sacraments or ordinances, and church accountability. If your habit has begun replacing Sunday worship, rebalance. If it never leads to repentance, ask whether you are collecting stickers instead of meeting Christ.",
       },
       {
         type: "h2",
-        text: "Next steps on Protestant Guide",
+        text: "Where to go next on Protestant Guide",
       },
       {
         type: "ul",
         items: [
-          "Pin [today's daily Bible verse](/daily-verse).",
-          "Read [Bible Verse of the Day: prayer guide](/devotionals/bible-verse-of-the-day).",
-          "Compare [random vs daily verse](/devotionals/random-vs-daily-bible-verse) when you plateau.",
-          "Explore the full [Bible Verses](/bible-verses) discovery menu.",
+          "Bookmark [today's daily Bible verse](/daily-verse).",
+          "Work through the [Bible Verse of the Day prayer guide](/devotionals/bible-verse-of-the-day).",
+          "If your routine stalls, read [random vs daily verse](/devotionals/random-vs-daily-bible-verse).",
+          "Browse everything in the [Bible Verses](/bible-verses) discovery menu.",
         ],
       },
     ],
@@ -131,45 +149,63 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
   {
     pillar: "devotionals",
     slug: "bible-verse-of-the-day",
-    title: "Bible Verse of the Day: How to Pray and Meditate",
+    title: "Bible Verse of the Day: How to Pray and Meditate on It",
     description:
-      "Turn the verse of the day into real prayer—Lectio Divina lite, Protestant-style: observation, confession, thanksgiving, and sending for your morning or lunch break.",
+      "Make the verse of the day a real prayer time with a simple Protestant lectio: observe, confess, give thanks, and go out, whether at breakfast or on a lunch break.",
     keywords:
-      "bible verse of the day, verse of the day prayer, daily scripture meditation Protestant, lectio divina evangelical",
+      "bible verse of the day, praying the verse of the day, Protestant Scripture meditation, evangelical lectio divina",
     published: "2026-11-10",
     updated: "2026-11-10",
-    updateNote: "Meditation and prayer guide tied to Verse of the Day.",
+    updateNote: "Guide to meditating and praying with the Verse of the Day.",
     readMinutes: 16,
     faq: [
       {
-        q: "How do I pray with the verse of the day?",
-        a: "Read slowly, notice a phrase that catches your heart, turn it into praise or petition, then obey one concrete step. Keep it under ten minutes unless the Spirit prolongs delight.",
+        q: "How can I pray using the verse of the day?",
+        a: "Read slowly, notice the phrase that grabs you, and turn it into praise or a request, then take one concrete step of obedience. Ten minutes is enough unless delight in God keeps you longer.",
       },
       {
         q: "Is meditation biblical for Protestants?",
-        a: "Yes—meditation means filling the mind with God's Word (Joshua 1:8; Psalm 1:2), not emptying it. We chew the text, not Eastern void.",
+        a: "It is. In Scripture, meditating means filling your mind with what God has said (Joshua 1:8; Psalm 1:2) rather than trying to empty it. The goal is to chew on the text, not to reach a blank inner void.",
       },
       {
-        q: "Can I use the same verse all day?",
-        a: "Absolutely. Revisit the verse of the day at lunch and bedtime; repetition is how sheep recognize the Shepherd's voice.",
+        q: "Can I stay with the same verse all day?",
+        a: "Yes, and it helps. Come back to the verse of the day over lunch and again at bedtime. Hearing the same words repeatedly is how the sheep learn to know the Shepherd's voice.",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Joshua 1 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Joshua+1&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Psalm 1 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+1&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Psalm 119 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+119&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Philippians 4 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Philippians+4&version=WEB",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: 'The bible verse of the day movement flooded the internet with beautiful typography—and sometimes hollow spirituality. A verse wallpaper without prayer becomes decoration. Protestant meditation has always been word-filled: the Puritans spoke of “meditating” on a text until it steamed into affection and action. This guide shows how to take Protestant Guide’s [Verse of the Day](/daily-verse) and turn it into a repeatable conversation with God you can finish before your second coffee.',
+        text: "The “bible verse of the day” trend filled feeds with lovely lettering and, at times, thin spirituality; a lock-screen verse never prayed is just décor. Protestant meditation has always been full of words. The Puritans turned a text over until it warmed into love and then action. This guide shows how to make Protestant Guide's [Verse of the Day](/daily-verse) a repeatable conversation with God, finished before your second coffee.",
       },
       {
         type: "h2",
-        text: "Before you read: posture and breath",
+        text: "Before you start: posture and breathing",
       },
       {
         type: "p",
-        text: "Sit upright, phone face-down unless it displays the text. Invite the Spirit who inspired Scripture to illuminate it (Psalm 119:18). One deep breath is not mysticism—it signals your body that this minute is set apart.",
+        text: "Sit upright, phone face-down unless it shows the text. Ask the Spirit who inspired Scripture to open your eyes (Psalm 119:18). One slow breath is no mystical technique; it tells your body these minutes belong to God.",
       },
       {
         type: "h2",
-        text: "Four movements: read, reflect, respond, rest",
+        text: "Four steps: read, reflect, respond, rest",
       },
       {
         type: "h3",
@@ -177,7 +213,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Open [today's verse](/daily-verse). Read it once silently, once aloud. Tap the reference to read the whole chapter—never meditate on a sentence you have not met in context.",
+        text: "Pull up [today's verse](/daily-verse) and read it silently, then out loud. Tap the reference and go through the full chapter, because you should never meditate on a sentence before you have seen where it lives.",
       },
       {
         type: "h3",
@@ -186,10 +222,10 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "What word or phrase shines?",
-          "What sin or fear does it expose?",
-          "What promise anchors you?",
-          "How does it fit the Gospel storyline?",
+          "Which word or phrase stands out?",
+          "Which fear or sin does it bring to light?",
+          "Which promise can you hold on to?",
+          "Where does it sit in the larger story of the gospel?",
         ],
       },
       {
@@ -198,7 +234,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Speak to God in plain language. Confess if convicted; thank if comforted; intercede if inspired for another person. Borrow lines from [The Lord's Prayer](/prayers/lords-prayer-meaning) when words fail.",
+        text: "Talk to God in ordinary words. If the verse convicts you, confess; if it comforts you, give thanks; if it brings someone to mind, pray for them. When you cannot find words, lean on the phrases of [The Lord's Prayer](/prayers/lords-prayer-meaning).",
       },
       {
         type: "h3",
@@ -206,23 +242,23 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Thirty seconds of silence to savor God's character—not to chase feelings, but to let truth settle. Jot one sentence in a note app; share with a spouse if helpful.",
+        text: "Spend thirty silent seconds enjoying who God is, not producing a feeling but letting truth settle. Type one sentence in a notes app and share it with a spouse or friend if helpful.",
       },
       {
         type: "h2",
-        text: "Sample prayers tied to common themes",
+        text: "Prayers to pair with common themes",
       },
       {
         type: "p",
-        text: "When the verse of the day speaks peace, pair it with [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace). When it highlights provision, weave [prayer of gratitude](/prayers/prayer-of-gratitude-and-thanksgiving). Evening users can bridge to [evening devotional reflection](/devotionals/evening-devotional-reflection) instead of dread-scrolling.",
+        text: "If today's verse speaks of peace, follow it with the [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace). If it points to God's provision, turn it into a [prayer of gratitude](/prayers/prayer-of-gratitude-and-thanksgiving). If you meditate at night, move into an [evening devotional reflection](/devotionals/evening-devotional-reflection) rather than scrolling through bad news.",
       },
       {
         type: "h2",
-        text: "Meditation without monastic confusion",
+        text: "Meditation that is not monastic mysticism",
       },
       {
         type: "p",
-        text: "Evangelicals sometimes fear “contemplative” language. Historic Protestant practice—Calvin, Baxter, Spurgeon—encouraged prolonged thinking on a text until love for Christ grew. That is not repeating a mantra; it is arguing with your distractions until Scripture wins. Use a timer; respect your vocation.",
+        text: "The word “contemplative” makes some evangelicals nervous. Yet Calvin, Richard Baxter, and Spurgeon all urged long thought on a passage until love for Christ grew. That is no mantra; it is wrestling distractions until the text wins. Set a timer and honor the work God gives you afterward.",
       },
       {
         type: "h2",
@@ -230,44 +266,44 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Dry days train faithfulness. Stay with the text anyway, or spin the [random Bible verse](/random-bible-verse) for fresh wind, then return tomorrow. Chronic dryness may signal need for community—bring the verse to your small group or pastor.",
+        text: "Flat days train faithfulness. Stay with the passage, or try the [random Bible verse](/random-bible-verse) for a change and return tomorrow. If dryness lasts for weeks, you may need community, so bring the verse to your small group or pastor.",
       },
       {
         type: "h2",
-        text: "Link meditation to mission",
+        text: "Connect meditation to mission",
       },
       {
         type: "p",
-        text: "End with a sending question: Who needs this truth today? Text the verse with one sentence of context—not proof-texting, but invitation. Point seekers to the [daily Bible verse guide](/devotionals/daily-bible-verse-guide) if they ask where you find the text.",
+        text: "Finish with a sending question: who needs this today? Text them the verse with a sentence of context, as invitation rather than argument. If they ask where you find it, point them to the [daily Bible verse guide](/devotionals/daily-bible-verse-guide).",
       },
       {
         type: "h2",
-        text: "A five-minute walkthrough with Philippians 4:6–7",
+        text: "A five-minute example using Philippians 4:6–7",
       },
       {
         type: "p",
-        text: "Suppose today's text is Paul's command not to be anxious about anything. Read the sentence twice, then open Philippians 4 and notice that Paul wrote it from prison, which keeps the promise from sounding naive. In reflection, the phrase “with thanksgiving” might stand out, exposing how often your requests arrive without gratitude attached. Respond by naming three specific worries aloud and pairing each with one concrete thing you can thank God for this week. Rest by picturing the peace of God standing guard over your heart and mind, the military image Paul chose on purpose. Before you stand up, write the single worry you will hand back to God whenever it resurfaces before noon.",
+        text: "Say today's verse is Paul's charge to be anxious about nothing. Read it twice, then open Philippians 4 and recall that Paul wrote as a prisoner, so the promise is not naive. Reflecting, “with thanksgiving” may catch you, exposing how often your requests come with no thanks. Respond by naming three worries aloud and pairing each with something concrete from this week to thank God for. Rest by picturing God's peace standing guard over heart and mind, a soldier's image Paul chose on purpose. Before rising, write the one worry you will hand back each time it returns before noon.",
       },
       {
         type: "ul",
         items: [
-          "Minute one: read the verse slowly, then skim its surrounding paragraph.",
-          "Minutes two and three: answer the reflection questions on paper, not just in your head.",
-          "Minute four: pray the verse back to God using your own circumstances.",
-          "Minute five: sit quietly, then record one action step and one name to pray for.",
+          "First minute: read the verse slowly and scan the paragraph around it.",
+          "Second and third minutes: write out answers to the reflection questions instead of only thinking them.",
+          "Fourth minute: pray the verse back to God in terms of your own situation.",
+          "Fifth minute: be still, then note one step to take and one person to pray for.",
         ],
       },
       {
         type: "h2",
-        text: "Keep exploring",
+        text: "Keep going",
       },
       {
         type: "ul",
         items: [
-          "[Verse of the Day](/daily-verse) — today's text.",
-          "[Bible Verses hub](/bible-verses) — topics and Psalms.",
-          "[Daily Bible verse habit](/devotionals/daily-bible-verse-habit) — build consistency.",
-          "[Psalm 23 study](/bible-study/psalm-23-meaning) — when you crave a shepherd Psalm.",
+          "[Verse of the Day](/daily-verse): the passage for today.",
+          "[Bible Verses hub](/bible-verses): topical collections and the Psalms.",
+          "[Daily Bible verse habit](/devotionals/daily-bible-verse-habit): help with consistency.",
+          "[Psalm 23 study](/bible-study/psalm-23-meaning): for days you long for the Shepherd psalm.",
         ],
       },
     ],
@@ -275,62 +311,80 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
   {
     pillar: "devotionals",
     slug: "random-vs-daily-bible-verse",
-    title: "Random vs Daily Bible Verse: Which Helps More?",
+    title: "Random vs Daily Bible Verse: Which Helps You More?",
     description:
-      "Compare the random Bible verse generator and calendar verse of the day—when to use each, pitfalls of cherry-picking, and how both fit Protestant Scripture habits.",
+      "How the random Bible verse tool and the calendar verse of the day differ, when each one helps, the trap of cherry-picking, and how both serve Protestant habits.",
     keywords:
-      "random bible verse, daily bible verse comparison, verse generator Protestant, scripture discovery tool",
+      "random bible verse, random or daily Bible verse, Protestant verse generator, Scripture discovery tools",
     published: "2026-11-10",
     updated: "2026-11-10",
-    updateNote: "Pairs Random Verse tool with Verse of the Day for internal linking.",
+    updateNote: "Connects the Random Verse tool with Verse of the Day and compares the two.",
     readMinutes: 15,
     faq: [
       {
-        q: "Should I use random Bible verses or a daily verse?",
-        a: "Use both for different purposes: daily for shared rhythm and memory; random for surprise, conviction, or breaking ruts.",
+        q: "Should I read random Bible verses or a daily verse?",
+        a: "Each has its own job, so use both. The daily verse builds a shared rhythm and helps memory; the random verse brings surprise, unexpected conviction, and a way out of a rut.",
       },
       {
-        q: "Is a random verse generator biblical?",
-        a: "The Bible contains examples of discerning lots and providence, but we must not treat randomness as fortune-telling. Read intelligently in context.",
+        q: "Is it biblical to use a random verse generator?",
+        a: "Scripture does show God at work through the casting of lots and in His providence, yet randomness must never become a form of fortune-telling. Whatever verse appears, read it thoughtfully and within its context.",
       },
       {
-        q: "Can children use the random verse tool?",
-        a: "Yes—with a parent who explains the story and prays. Pair with [teaching kids the Bible](/christian-living/teaching-kids-the-bible-at-home) habits.",
+        q: "Is the random verse tool suitable for children?",
+        a: "Yes, as long as a parent is there to explain the story around the verse and pray with them. Combine it with the habits in [teaching kids the Bible](/christian-living/teaching-kids-the-bible-at-home).",
+      },
+    ],
+    sources: [
+      {
+        label: "Bible Gateway — Proverbs 16 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Proverbs+16&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Deuteronomy 18 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Deuteronomy+18&version=WEB",
+      },
+      {
+        label: "Bible Gateway — Psalm 119 (World English Bible)",
+        url: "https://www.biblegateway.com/passage/?search=Psalm+119&version=WEB",
+      },
+      {
+        label: "World English Bible (public domain) — eBible.org",
+        url: "https://ebible.org/eng-web/",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: 'Search trends bundle random bible verse and daily bible verse because both promise quick encounters with God. They are not rivals; they are different keys on the same piano. Protestant Guide offers a calendar [Verse of the Day](/daily-verse) and a Protestant [random Bible verse](/random-bible-verse) drawn from the same curated pool in the [Bible Verses](/bible-verses) hub. Choosing wisely keeps your heart from treating Scripture like a horoscope.',
+        text: "Searches for “random bible verse” and “daily bible verse” travel together, since both promise a quick moment with God's Word. They are not rivals but different keys on one piano. Protestant Guide offers a calendar [Verse of the Day](/daily-verse) and a [random Bible verse](/random-bible-verse) tool, both drawing on the curated pool behind the [Bible Verses](/bible-verses) hub. Knowing which to use keeps Scripture from becoming a horoscope.",
       },
       {
         type: "h2",
-        text: "Daily verse: rhythm, community, memory",
+        text: "The daily verse: rhythm, community, and memory",
       },
       {
         type: "p",
-        text: "A daily verse trains repetition—the same way athletes drill fundamentals. Churches that publish one text each morning unite dispersed members in prayer. Families can memorize sequentially. When you miss a day, grace says resume tomorrow; legalism says quit. Deepen the pattern in [How to Build a Daily Bible Verse Habit](/devotionals/daily-bible-verse-habit).",
+        text: "A daily verse builds repetition, the way athletes drill basics. When a church posts one passage each morning, scattered members pray from the same page, and families can memorize in sequence. Miss a day and grace says resume tomorrow; legalism says quit. For a fuller pattern, see [How to Build a Daily Bible Verse Habit](/devotionals/daily-bible-verse-habit).",
       },
       {
         type: "h2",
-        text: "Random verse: surprise, conviction, creativity",
+        text: "The random verse: surprise, conviction, and creativity",
       },
       {
         type: "p",
-        text: "Randomness shakes predictable routines. A weary believer may need Jonah when the calendar offers genealogies. Artists, writers, and counselors sometimes spin a random verse to spark a session. The danger is reading until a pleasing line appears—that is cherry-picking, not listening. Spin once, sit with what God gave, and read context.",
+        text: "Randomness breaks stale routines. When the calendar serves a genealogy, a weary believer may need Jonah. Writers, artists, and counselors sometimes open a session with a random verse. The danger is clicking until something pleasant appears, which is cherry-picking, not listening. Draw once, stay with what you received, and read its context.",
       },
       {
         type: "h2",
-        text: "Side-by-side comparison",
+        text: "Comparing the two side by side",
       },
       {
         type: "ul",
         items: [
-          "Daily verse — best for streaks, churchwide campaigns, memorization ladders.",
-          "Random verse — best for journaling prompts, breaking boredom, group icebreakers.",
-          "Daily verse — easier to discuss with friends who use the same site.",
-          "Random verse — exposes you to genres you might avoid (Law, prophecy, lament).",
-          "Both — must link to full chapters in the [Holy Bible](/bible) reader.",
+          "Daily verse: ideal for streaks, church-wide campaigns, and step-by-step memorization.",
+          "Random verse: ideal for journaling prompts, beating boredom, and opening a group discussion.",
+          "Daily verse: simpler to talk over with friends who visit the same site.",
+          "Random verse: brings you into kinds of Scripture you might skip, such as Law, prophecy, and lament.",
+          "Both: should always lead into the full chapter in the [Holy Bible](/bible) reader.",
         ],
       },
       {
@@ -339,53 +393,53 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Protestants believe God reigns over lots (Proverbs 16:33) yet forbids divination. A random verse tool is a study aid, not an oracle. If you only obey when the verse feels flattering, repent of using God's Word as a mirror for ego. Pair tough passages with [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage) so context disciplines emotion.",
+        text: "Protestants hold that God rules even the lot (Proverbs 16:33), yet Scripture forbids divination, so a random verse tool is a study aid, not an oracle. Obeying only flattering verses turns God's Word into a mirror for ego, which calls for repentance. When a hard passage appears, work through it with [how to study a Bible passage](/bible-study/how-to-study-a-bible-passage) so that context keeps your emotions in check.",
       },
       {
         type: "h2",
-        text: "Practical week plan using both tools",
+        text: "A sample week that uses both tools",
       },
       {
         type: "ul",
         items: [
-          "Monday–Friday: [Verse of the Day](/daily-verse) at breakfast.",
-          "Wednesday small group: one [random verse](/random-bible-verse) for discussion.",
-          "Saturday: topical article from [Bible Verses about hope](/bible/bible-verses-about-hope) or grief.",
-          "Sunday: hear preached Word; note one phrase to carry Monday.",
+          "Monday through Friday: read the [Verse of the Day](/daily-verse) over breakfast.",
+          "Wednesday small group: pull one [random verse](/random-bible-verse) to discuss together.",
+          "Saturday: read a topical study such as [Bible Verses about hope](/bible/bible-verses-about-hope) or one on grief.",
+          "Sunday: listen to the Word preached and carry one phrase into Monday.",
         ],
       },
       {
         type: "h2",
-        text: "When searchers land from Google",
+        text: "If you arrived here from a search engine",
       },
       {
         type: "p",
-        text: 'If you arrived hunting "random bible verse" or "daily bible verse," start with the tool, then read the matching guide: [complete daily Bible verse guide](/devotionals/daily-bible-verse-guide) or [verse of the day meditation](/devotionals/bible-verse-of-the-day). Internal links exist to help you move from snippet to discipleship—not to trap you on one page.',
+        text: "Landed here searching “random bible verse” or “daily bible verse”? Try the tool, then read its companion guide: the [complete daily Bible verse guide](/devotionals/daily-bible-verse-guide) or the [verse of the day meditation](/devotionals/bible-verse-of-the-day). The links aim to move you from snippet to discipleship, not trap you on one page.",
       },
       {
         type: "h2",
-        text: "Mistakes to avoid with either approach",
+        text: "Pitfalls with either approach",
       },
       {
         type: "p",
-        text: "Both tools can quietly drift from discipleship into habit without engagement. The most common error is collecting verses instead of obeying them: screenshots pile up in a camera roll while nothing changes at work or at home. A second error is reading a lone sentence as if it were a personal text message, ignoring who first heard it and why. Words spoken to Israel at the Exodus, or to a single church in Corinth, still teach us, but only after we understand their original setting. A third mistake is comparing streaks with friends until Scripture becomes a scoreboard.",
+        text: "Either tool can drift into a habit that never reaches the heart. The commonest mistake is hoarding verses instead of obeying them: saved images pile up while nothing changes at home or work. Another is reading one sentence as a private message, ignoring who first heard it and why. Words to Israel at the Exodus or to one church in Corinth still teach us, but only once we grasp their setting. A third is comparing streaks with friends until the Bible becomes a leaderboard.",
       },
       {
         type: "ul",
         items: [
-          "Spinning the random tool repeatedly until a comforting line appears.",
-          "Skipping the surrounding chapter because the single verse feels sufficient.",
-          "Treating a missed calendar day as failure rather than an invitation to return.",
-          "Sharing a verse online before letting it shape your own conduct first.",
+          "Clicking the random tool over and over until a soothing verse shows up.",
+          "Leaving the chapter unread because one verse seems like enough.",
+          "Seeing a missed day as a failure instead of an invitation to come back.",
+          "Posting a verse online before it has changed how you yourself behave.",
         ],
       },
       {
         type: "h2",
-        text: "Grow beyond snippets",
+        text: "Move beyond snippets",
       },
       {
         type: "p",
-        text: "Tools serve growth; plans cement it. Graduate to a [one-year Bible reading plan](/devotionals/one-year-bible-reading-plan) when daily and random verses stir hunger. Invite a friend to compare notes each week—discipleship is rarely solo.",
+        text: "Tools spark growth; plans make it last. When daily and random verses leave you hungry, move up to a [one-year Bible reading plan](/devotionals/one-year-bible-reading-plan), and swap notes weekly with a friend, since discipleship is seldom solo.",
       },
     ],
   },

@@ -9,31 +9,31 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
   {
     pillar: "bible",
     slug: "short-bible-verses",
-    title: "Short Bible Verses to Memorize, Grouped by Theme",
+    title: "Short Bible Verses to Memorize, Organized by Theme",
     description:
-      "Short, powerful Bible verses you can memorize in a minute—grouped by gospel, prayer, character, and hope, quoted from the WEB with brief Protestant notes.",
+      "Compact, memorable Bible verses arranged by theme—gospel, God’s character, prayer, daily life, and hard days—quoted from the WEB with short Protestant notes.",
     keywords:
-      "short bible verses, short scripture quotes, short powerful bible verses, short verses to memorize, one line bible verses",
+      "short bible verses, brief scripture verses, short powerful scriptures, easy bible verses to memorize, short verses for adults",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide: short memory verses for adults grouped by theme, quoted from the public-domain World English Bible.",
+    updateNote: "New guide: brief memory verses for grown-up readers, sorted by theme and quoted from the public-domain World English Bible.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is the shortest verse in the Bible?",
-        a: "In most English Bibles it is John 11:35, \"Jesus wept.\" Jesus cried at the tomb of his friend Lazarus moments before raising him, which shows that the Son of God shares human grief rather than standing above it.",
+        q: "Which verse is the shortest in the Bible?",
+        a: "Most English translations make John 11:35, \"Jesus wept,\" the shortest verse. Standing at the grave of Lazarus, just before calling him back to life, Jesus cried—proof that the Son of God enters into our sorrow instead of looking down on it from a distance.",
       },
       {
-        q: "What is a good short Bible verse to memorize first?",
-        a: "Psalm 23:1 — \"Yahweh is my shepherd: I shall lack nothing\" — is an ideal first verse for adults because it is brief, rhythmic, and opens one of the best-known chapters in Scripture. Romans 8:1 and Hebrews 13:8 are also easy starting points.",
+        q: "What short Bible verse should I memorize first?",
+        a: "Many adults begin with Psalm 23:1, \"Yahweh is my shepherd: I shall lack nothing.\" It is short, it has a natural rhythm, and it opens a chapter almost everyone recognizes. Hebrews 13:8 and Romans 8:1 make equally easy first steps.",
       },
       {
-        q: "Is it wrong to quote a short verse without its context?",
-        a: "Not if you know the context. A short verse is a doorway into a passage, not a substitute for it. Read the surrounding chapter at least once so that when you quote the line you are carrying its original meaning with it.",
+        q: "Is quoting a short verse out of context a problem?",
+        a: "It only becomes a problem when you have never read the context. Think of a short verse as the front door to a passage rather than a replacement for it. Read the whole chapter at least once, and the original meaning will travel with the line whenever you quote it.",
       },
       {
-        q: "How many short verses can I realistically memorize?",
-        a: "Most people do well with one new verse a week while reviewing the old ones daily. Over a year that builds a solid store of Scripture. Consistency and review matter far more than speed.",
+        q: "How many short verses can one person realistically learn?",
+        a: "A pace of one new verse each week, with daily review of the earlier ones, works well for most people. Kept up for a year, that adds up to a sturdy collection of memorized Scripture. Steady review counts for more than fast progress.",
       },
     ],
     sources: [
@@ -46,19 +46,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Some of the most life-changing sentences in the Bible are also the shortest. A busy parent can repeat them while buckling a car seat; a nurse can recall them between patients; a student can whisper them before an exam. Short verses fit into the cracks of an ordinary day, and that is exactly why they are worth learning. This guide collects short, powerful Bible verses for adults, arranged by theme rather than alphabet, so you can build a small mental library that covers the gospel, prayer, daily character, and hope. Every quotation comes from the public-domain World English Bible (WEB).",
+        text: "Brevity and power often go together in Scripture. Some of the sentences that have changed the most lives can be said in the time it takes to fasten a seat belt, wash your hands, or walk from the parking lot to the office. Because short verses slip easily into the gaps of a normal day, they are among the most practical passages to learn by heart. Below you will find short, weighty Bible verses for adults, sorted by subject instead of by book, so that you can assemble a small internal library on the gospel, God’s character, prayer, everyday conduct, and hope. All quotations are taken from the public-domain World English Bible (WEB).",
       },
       {
         type: "p",
-        text: "If you are teaching children, our separate list of [Bible verses for kids](/bible/bible-verses-for-kids) uses even simpler lines. The selections below assume a grown-up reader who wants compact verses with real theological weight.",
+        text: "Teaching little ones instead? Our list of [Bible verses for kids](/bible/bible-verses-for-kids) offers simpler lines. The selections on this page are chosen for adult readers looking for short passages that still carry real doctrinal depth.",
       },
       {
         type: "h2",
-        text: "Short verses that summarize the gospel",
+        text: "Short verses that sum up the gospel",
       },
       {
         type: "p",
-        text: "Christians have always valued brief statements of the good news. Before there were printed Bibles, believers carried the message in memorized lines that could be passed on in a sentence or two. These verses each capture a piece of the gospel: who Jesus is, why we need him, and what he gives.",
+        text: "Long before Bibles were printed, Christians passed the good news along in memorable phrases that fit in a single breath. The church has treasured concise gospel statements ever since. Each line below holds one facet of the message—who Jesus is, why we need rescue, and what he freely gives.",
       },
       {
         type: "ul",
@@ -74,19 +74,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Romans 8:1 — the verdict is already in",
+        text: "Romans 8:1 — a verdict already delivered",
       },
       {
         type: "p",
-        text: "Paul writes \"therefore\" because Romans 8:1 is the conclusion of a long argument about sin, law, and grace. Chapter 7 ends with a cry of frustration over his own failures; chapter 8 opens with the declaration that for those united to Christ, there is no condemnation at all. Reformation preachers loved this verse because it captures justification by faith in a single breath: the judge has spoken, and the sentence has fallen on Christ instead of on you. Memorize it for the mornings when guilt shows up before coffee.",
+        text: "That opening \"therefore\" tells you Romans 8:1 is a conclusion. Paul has spent chapters on sin, the law, and grace, and chapter 7 closes with his anguished cry over his own failures. Then comes the announcement: for everyone joined to Christ, condemnation is gone entirely. The Reformers prized the verse because it packs justification by faith into one sentence—the court has ruled, and the penalty landed on Christ rather than on you. Keep it ready for the mornings when guilt arrives before breakfast does.",
       },
       {
         type: "h2",
-        text: "Short verses about God's character",
+        text: "Short verses about who God is",
       },
       {
         type: "p",
-        text: "Much of our spiritual instability comes from forgetting who God is. These lines are anchors. Several come from the Psalms and the minor prophets, books that many readers skim, yet they contain some of the sharpest descriptions of God anywhere in Scripture.",
+        text: "A great deal of spiritual wobbling starts when we lose sight of God’s nature. The lines below work like anchors. Several are drawn from the Psalms and from minor prophets that readers often rush past, even though those books hold some of Scripture’s most vivid portraits of God.",
       },
       {
         type: "ul",
@@ -102,15 +102,15 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Notice that Nahum 1:7 sits in a book about judgment on Nineveh. Even in a prophecy of reckoning, the prophet pauses to say that God is good and personally knows those who run to him. Short verses like this one remind us that the Bible's hardest books still carry tender promises.",
+        text: "Nahum 1:7 appears in a prophecy announcing judgment on Nineveh. In the middle of that sobering message, Nahum stops to declare that the Lord is good and knows each person who takes refuge in him. Verses like this show that even Scripture’s sternest books hold gentle promises for those who run to God.",
       },
       {
         type: "h2",
-        text: "Short verses for prayer and devotion",
+        text: "Short verses to pray",
       },
       {
         type: "p",
-        text: "Some short verses are best used not as statements to remember but as prayers to pray. Many of the Psalms were written to be spoken directly to God, and their brevity makes them ideal for what older Christian writers called arrow prayers: quick, honest words sent heavenward in the middle of the day.",
+        text: "Certain short verses work better as prayers than as facts to recall. Many psalms address God directly, and their compact wording suits what older devotional writers called arrow prayers—brief, honest petitions shot toward heaven in the middle of ordinary tasks.",
       },
       {
         type: "ul",
@@ -125,19 +125,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Psalm 51:10 — a prayer after failure",
+        text: "Psalm 51:10 — praying after you have failed",
       },
       {
         type: "p",
-        text: "David prayed Psalm 51 after the prophet Nathan confronted him about his adultery with Bathsheba and the murder of her husband. Verse 10 does not ask God to tidy up a basically good heart. It asks God to create a new one—the same Hebrew verb used in Genesis 1 for God's creative work. That makes the verse a fitting prayer for anyone who knows that self-improvement is not enough. Pray it after confession, and pair it with 1 John 1:9 from the gospel list above.",
+        text: "Psalm 51 came after Nathan the prophet exposed David’s adultery with Bathsheba and the killing of her husband, Uriah. In verse 10 David does not ask for a few repairs to a decent heart; he asks God to create a new one, using the same Hebrew verb Genesis 1 uses for God’s work of creation. That is why the line suits anyone who has learned that trying harder will not fix the problem. Pray it right after confessing sin, and join it to 1 John 1:9 from the gospel verses earlier on this page.",
       },
       {
         type: "h2",
-        text: "Short verses for daily character and work",
+        text: "Short verses for character and everyday work",
       },
       {
         type: "p",
-        text: "The New Testament letters often close with rapid-fire commands, each one a compact sentence. These are perfect for memorizing because they speak to Monday-morning decisions: how to work, how to respond to wrongs, and where to set your mind when distractions multiply.",
+        text: "Many New Testament letters end with a burst of quick instructions, each a single tidy sentence. They are ideal memory material because they address the choices of an ordinary workweek—how to do your job, how to answer mistreatment, and what to focus on when distractions pile up.",
       },
       {
         type: "ul",
@@ -154,19 +154,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "John 3:30 — the motto of John the Baptist",
+        text: "John 3:30 — John the Baptist’s life motto",
       },
       {
         type: "p",
-        text: "John the Baptist said these words when his followers complained that crowds were leaving him to follow Jesus. Instead of defending his ministry, he rejoiced like the friend of a bridegroom. Six words in English sum up the posture of a healthy Christian life: less self-promotion, more of Christ. It is a useful verse for anyone tempted by comparison on social media or ambition at work, because it reframes success as making Jesus more visible.",
+        text: "John’s disciples were upset that the crowds were drifting away to Jesus. Rather than protecting his own following, John compared himself to the bridegroom’s friend who is glad simply to hear the groom’s voice. In English the reply takes just six words, yet it captures a healthy Christian posture: shrink your self-promotion and let Christ grow larger. Anyone wrestling with comparison online or with ambition at the office will find the verse redefines success as making Jesus easier to see.",
       },
       {
         type: "h2",
-        text: "Short verses for hard days",
+        text: "Short verses for difficult days",
       },
       {
         type: "p",
-        text: "When grief or exhaustion hits, long passages can feel overwhelming. A few words are easier to hold. These verses are honest about weakness and still point toward God.",
+        text: "Grief and fatigue can make a long chapter feel like too much to carry. A handful of words is easier to hold onto. The verses here admit weakness honestly while still turning the eyes toward God.",
       },
       {
         type: "ul",
@@ -181,65 +181,65 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The shortest verse in most English Bibles, John 11:35, may also be one of the most comforting. Jesus knew he was about to raise Lazarus, yet he still cried with Mary and Martha. Faith does not require you to skip sorrow. The one who weeps with his friends is the same one who will one day wipe every tear away.",
+        text: "John 11:35, the briefest verse in most English Bibles, may be among the most consoling. Jesus already knew Lazarus would walk out of the tomb, and he still wept alongside Mary and Martha. Trusting God does not mean bypassing sadness. The same Lord who cried with his friends will one day dry every tear.",
       },
       {
         type: "h2",
-        text: "How to memorize short verses this week",
+        text: "A one-week plan for memorizing short verses",
       },
       {
         type: "ul",
         items: [
-          "Choose one verse from each section above—six verses total—and write each on its own index card.",
-          "Learn one verse per day, saying the reference before and after the words so you can find it again later.",
-          "Read the whole chapter around each verse once, using the Bible reader (for example [Psalm 51](/bible/psalms/51) or [Romans 8](/bible/romans/8)), so you understand what you are memorizing.",
-          "Attach each verse to a daily routine: brushing your teeth, starting the car, or opening your laptop.",
-          "On the seventh day, recite all six from memory and keep reviewing them once a week as you add new ones.",
-          "Share one with a friend who needs it, adding a sentence about where it comes from.",
+          "Pick a single verse from each of the six themed sections—six in all—and copy each one onto a separate index card.",
+          "Add one verse a day, saying the reference at the start and the end so you can locate the passage later.",
+          "Read the full chapter surrounding each verse once in the Bible reader—[Romans 8](/bible/romans/8) or [Psalm 51](/bible/psalms/51), for instance—so you know what you are learning.",
+          "Link every verse to something you already do daily, such as making coffee, turning the ignition, or logging in to your computer.",
+          "On day seven, say all six from memory, then review them weekly as new verses join the set.",
+          "Pass one along to a friend who could use it, with a sentence explaining its context.",
         ],
       },
       {
         type: "p",
-        text: "Memorizing Scripture is not a contest, and it is not a way to earn God's favor. It is a way of storing up truth so that the Holy Spirit can bring it to mind when you need it most. Psalm 119:11 describes the psalmist hiding God's word in his heart, and generations of Christians have found that a sentence learned in a calm season becomes a lifeline in a storm. If you want a structured plan for reading longer passages, our guide on [how to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners) is a good next step.",
+        text: "Learning verses by heart is neither a competition nor a method for winning God’s approval. It is a way to stockpile truth so the Holy Spirit can recall it to your mind at the moment you need it. In Psalm 119:11 the psalmist speaks of treasuring God’s word in his heart, and believers across the centuries have discovered that a line memorized in quiet times becomes a rope to grab in a crisis. For help moving on to longer readings, try our guide on [how to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners).",
       },
       {
         type: "h2",
-        text: "A short prayer to begin",
+        text: "A brief prayer to start",
       },
       {
         type: "p",
-        text: "Lord, your word stands forever while everything else fades. Plant these short verses deep in my memory and deeper still in my heart. When I am tempted, remind me that there is no condemnation in Christ. When I am weary, call me back to your rest. When I am proud, teach me that he must increase and I must decrease. Make me a doer of your word and not only a hearer, through Jesus Christ my Lord. Amen.",
+        text: "Lord, everything around me fades, but your word stands forever. Root these short verses in my memory and root them deeper still in my heart. When temptation comes, remind me that in Christ there is no condemnation. When I grow tired, call me back to the rest you offer. When pride rises, teach me again that he must increase while I decrease. Make me someone who does your word and not just someone who hears it, through Jesus Christ my Lord. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "bible-verses-about-thankfulness",
-    title: "Bible Verses About Thankfulness and Gratitude",
+    title: "Bible Verses About Thankfulness and a Grateful Heart",
     description:
-      "Bible verses about thankfulness for Thanksgiving and every day—Psalm 100, the one leper who returned, and giving thanks in all circumstances, quoted from the WEB.",
+      "Scripture on thankfulness for Thanksgiving Day and ordinary weeks—Psalm 100, the leper who came back, and thanks in every circumstance, quoted from the WEB.",
     keywords:
-      "bible verses about thankfulness, bible verses about gratitude, thanksgiving bible verses, scripture about giving thanks, verses for thanksgiving day",
+      "bible verses about thankfulness, scripture on gratitude, bible verses for thanksgiving dinner, verses about giving thanks to god, thankful heart bible verses",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide: gratitude and thanksgiving passages for Thanksgiving week and daily life, quoted from the public-domain World English Bible.",
+    updateNote: "New guide: Scripture on gratitude for Thanksgiving week and everyday life, quoted from the public-domain World English Bible.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is the best Bible verse for Thanksgiving Day?",
-        a: "Psalm 100:4 is the classic choice: \"Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.\" Psalm 107:1 and 1 Chronicles 16:34 also work well as a table reading or a blessing before the meal.",
+        q: "Which Bible verse is best for Thanksgiving Day?",
+        a: "The traditional pick is Psalm 100:4: \"Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.\" For a reading at the table or a blessing before the meal, Psalm 107:1 and 1 Chronicles 16:34 are also excellent.",
       },
       {
-        q: "Does the Bible really say to give thanks in everything?",
-        a: "Yes. 1 Thessalonians 5:18 says, \"In everything give thanks, for this is the will of God in Christ Jesus toward you.\" Paul says in everything, not for everything. We do not thank God for evil itself, but we can thank him within every situation because he remains good and present.",
+        q: "Does Scripture actually tell us to give thanks in everything?",
+        a: "It does. 1 Thessalonians 5:18 reads, \"In everything give thanks, for this is the will of God in Christ Jesus toward you.\" Note the wording: in everything, not for everything. Christians do not thank God for evil, but they can thank him in the middle of any circumstance, since he stays good and stays near.",
       },
       {
-        q: "Why is ingratitude a serious sin in the Bible?",
-        a: "Romans 1:21 lists failing to give thanks alongside failing to glorify God as the root of humanity's darkened thinking. Ingratitude treats God's gifts as if we produced them ourselves, which quietly pushes him out of the center of life.",
+        q: "Why does the Bible treat ingratitude as so serious?",
+        a: "In Romans 1:21, refusing to give thanks sits right beside refusing to glorify God as the starting point of humanity’s darkened mind. An ungrateful heart acts as though God’s gifts were self-made, and that slowly crowds him out of the center of life.",
       },
       {
-        q: "Is there a prayer I can use with these verses?",
-        a: "Yes. This page closes with a short prayer, and Protestant Guide also has a full prayer of gratitude and thanksgiving you can pray alone or with family.",
+        q: "Is there a prayer to go with these verses?",
+        a: "Yes. A short prayer closes this page, and Protestant Guide also offers a longer prayer of gratitude and thanksgiving to use on your own or with your household.",
       },
     ],
     sources: [
@@ -252,19 +252,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Every November, millions of American households pause around a table to say what they are grateful for. Some families read a psalm, some go around the circle, and some just say a quick grace before the turkey gets cold. The holiday has a long history; in 1863 Abraham Lincoln's proclamation asked the nation to set apart a day of thanksgiving and praise to God even in the middle of the Civil War. But Scripture's call to thankfulness is far older than any national calendar. This guide gathers Bible verses about thankfulness and gratitude, quoted from the World English Bible (WEB), to use on Thanksgiving Day and on the ordinary Tuesdays that follow.",
+        text: "Each November, families across the United States gather at a table and talk about what they are thankful for. Some read a psalm aloud, some take turns around the circle, and others offer a quick blessing before the food cools. The custom has deep roots: in 1863, with the Civil War still raging, Abraham Lincoln proclaimed a national day of thanksgiving and praise to God. Yet the Bible’s summons to gratitude long predates any American holiday. Here you will find Bible verses about thankfulness and gratitude from the World English Bible (WEB), suitable for Thanksgiving Day and for the unremarkable weekdays that come after it.",
       },
       {
         type: "p",
-        text: "If you are looking for words to pray rather than verses to read, see our [prayer of gratitude and thanksgiving](/prayers/prayer-of-gratitude-and-thanksgiving). This page focuses on what the Bible itself says about giving thanks.",
+        text: "Need words to pray instead of passages to read? Visit our [prayer of gratitude and thanksgiving](/prayers/prayer-of-gratitude-and-thanksgiving). The focus here is on what Scripture itself teaches about thanking God.",
       },
       {
         type: "h2",
-        text: "Psalms of thanksgiving for the table",
+        text: "Thanksgiving psalms to read at the table",
       },
       {
         type: "p",
-        text: "The book of Psalms was Israel's hymnbook, and many of its songs were written for festivals when families gathered to eat and remember God's goodness. That makes them a natural fit for a Thanksgiving meal. Psalm 100 is only five verses long and can be read aloud in under a minute, even with restless children at the table.",
+        text: "Israel sang the Psalms at its festivals, when households came together to feast and recall God’s kindness, so these songs belong naturally at a holiday meal. Psalm 100 has just five verses; you can read it aloud in less than a minute, even with fidgety kids waiting to eat.",
       },
       {
         type: "ul",
@@ -280,19 +280,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Psalm 100 — gratitude rooted in belonging",
+        text: "Psalm 100 — thanks that grows from belonging",
       },
       {
         type: "p",
-        text: "Psalm 100 does not begin with a list of blessings. It begins with identity: \"It is he who has made us, and we are his. We are his people, and the sheep of his pasture\" (verse 3). Thankfulness flows from knowing whose we are. A harvest can fail and a job can disappear, but the relationship between the Shepherd and his flock remains. That is why the psalm can end with God's loving kindness enduring forever and his faithfulness reaching all generations—including grandparents and grandchildren seated at the same table. Read the whole chapter in the [Psalm 100](/bible/psalms/100) reader before your meal.",
+        text: "Instead of opening with a tally of blessings, Psalm 100 starts by telling us who we are: \"It is he who has made us, and we are his. We are his people, and the sheep of his pasture\" (verse 3). Gratitude springs from knowing whom we belong to. Crops may fail and paychecks may stop, yet the bond between the Shepherd and his sheep holds. So the psalm closes by declaring that God’s loving kindness lasts forever and his faithfulness extends through every generation—grandparents and grandchildren at one table included. Before you eat, read the full chapter in the [Psalm 100](/bible/psalms/100) reader.",
       },
       {
         type: "h2",
-        text: "Remembering what God has done",
+        text: "Gratitude that remembers",
       },
       {
         type: "p",
-        text: "Biblical gratitude is tied to memory. Over and over, Israel is told to remember the exodus, the wilderness, and the gift of the land. Forgetting is treated as a spiritual danger because people who forget God's past kindness soon assume they provided everything for themselves.",
+        text: "In the Bible, thankfulness and memory belong together. Israel hears again and again to recall the exodus, the desert years, and the gift of the promised land. Scripture treats forgetfulness as dangerous, because those who lose track of God’s past goodness quickly start believing they supplied it all themselves.",
       },
       {
         type: "ul",
@@ -306,15 +306,15 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Deuteronomy 8 is especially fitting for a feast. Moses tells the people that when they eat and are satisfied, that very moment is the time to bless God—and the time of greatest risk of forgetting him. A full stomach can make the heart forgetful. Saying grace before a meal is a small, ancient practice that pushes back against that drift; our guide to the [prayer before meals](/prayers/prayer-before-meals) has simple words for it.",
+        text: "Deuteronomy 8 suits a holiday feast especially well. Moses warns that the moment of eating and feeling satisfied is both the right time to bless God and the moment we are most likely to forget him. Contentment at the table can breed forgetfulness in the soul. Pausing to say grace is a modest, ancient habit that resists that slide; our page on the [prayer before meals](/prayers/prayer-before-meals) supplies simple words.",
       },
       {
         type: "h2",
-        text: "The one who came back: Jesus and gratitude",
+        text: "The man who returned: gratitude in the ministry of Jesus",
       },
       {
         type: "p",
-        text: "In Luke 17, ten men with leprosy cry out to Jesus from a distance. He tells them to show themselves to the priests, and on the way they are healed. Only one turns back. Luke adds a detail that would have startled his first readers: the grateful man was a Samaritan, an outsider.",
+        text: "Luke 17 tells of ten lepers who call to Jesus from a distance. He sends them to show themselves to the priests, and as they go they are cleansed. Just one comes back. Luke then notes something that would have surprised his original audience: the thankful man was a Samaritan, an outsider to Israel.",
       },
       {
         type: "ul",
@@ -327,19 +327,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Luke 17 — gratitude that turns around",
+        text: "Luke 17 — thankfulness that turns back",
       },
       {
         type: "p",
-        text: "All ten received the same miracle; only one received Jesus. The nine were not wicked—they were doing exactly what they had been told. But they were so focused on the next step that they never went back to the Giver. Many of us live like the nine, moving from answered prayer to the next request without pausing. Gratitude in this story is physical: the man turns around, raises his voice, and falls at Jesus's feet. Thankfulness is meant to be expressed, not just felt. Notice too that Jesus himself gave thanks before feeding the five thousand and on the night he was betrayed. If the Son of God gave thanks for bread and a cup, we can surely do the same.",
+        text: "Ten men got the same healing, yet only one got Jesus. The other nine were not villains; they were following instructions to the letter. Their eyes were simply fixed on the next task, so they never returned to the One who gave the gift. Plenty of us behave the same way, hurrying from one answered prayer to the next request without stopping. In Luke’s account gratitude is something the body does: the Samaritan turns, shouts praise, and drops at Jesus’s feet. Thanks is meant to be spoken and shown, not merely felt. Jesus himself gave thanks before feeding the five thousand and again on the night of his betrayal. If the Son of God thanked the Father for bread and a cup, we have every reason to follow.",
       },
       {
         type: "h2",
-        text: "Giving thanks in every circumstance",
+        text: "Thanks in every situation",
       },
       {
         type: "p",
-        text: "The New Testament letters push thankfulness beyond holidays and good news. Paul, who wrote some of these words from prison, describes gratitude as a constant posture of the Christian life—woven into prayer, work, worship, and relationships.",
+        text: "The apostolic letters stretch gratitude well past holidays and happy news. Paul, writing some of these lines as a prisoner, presents thankfulness as the steady stance of Christian living, threaded through prayer, labor, worship, and friendship.",
       },
       {
         type: "ul",
@@ -355,15 +355,15 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Colossians alone mentions thankfulness in every chapter. Paul seems to treat it as the soil in which the whole Christian life grows. A grateful believer is harder to discourage, slower to complain, and quicker to notice God's hand in the details. Philippians 1:3 shows that gratitude also extends to people: Paul thanked God for his friends every time he thought of them. A Thanksgiving week practice could be as simple as writing to one person whose faith has helped yours.",
+        text: "Every chapter of Colossians mentions giving thanks, as if Paul sees gratitude as the ground from which all of discipleship sprouts. Thankful Christians are slower to grumble, harder to discourage, and quicker to spot God at work in small things. Philippians 1:3 adds that thanks reaches people too—Paul thanked God for his friends whenever they came to mind. One simple practice for Thanksgiving week is to write a note to someone whose faith has strengthened your own.",
       },
       {
         type: "h2",
-        text: "Thankfulness when life is hard",
+        text: "Gratitude in seasons of hardship",
       },
       {
         type: "p",
-        text: "Not everyone comes to the Thanksgiving table happy. Some face an empty chair, a diagnosis, or a lost job. The Bible does not ask grieving people to pretend. It shows believers giving thanks with tears still on their faces.",
+        text: "Some people arrive at the holiday table carrying heavy news—an empty seat, a medical report, a job that ended. Scripture never demands that the grieving put on a show. Instead it pictures believers offering thanks while their eyes are still wet.",
       },
       {
         type: "ul",
@@ -377,65 +377,65 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Habakkuk describes a total agricultural collapse—exactly the opposite of a harvest festival—and still chooses joy in God. Daniel gave thanks on the day a law was signed that could send him to the lions. Jonah gave thanks from inside the fish. Scripture calls this kind of gratitude a sacrifice because it costs something. When nothing else feels like cause for celebration, 2 Corinthians 9:15 points to the one gift that cannot be taken away: Christ himself. For those carrying loss this season, our [Bible verses for grief](/christian-living/bible-verses-for-grief) may also help.",
+        text: "Habakkuk pictures a harvest that has completely collapsed—the reverse of a festival—and still resolves to rejoice in God. Daniel gave thanks the very day a decree was signed that could feed him to lions, and Jonah offered thanks from the belly of the fish. The Bible names this gratitude a sacrifice precisely because it is costly. When nothing else seems worth celebrating, 2 Corinthians 9:15 directs us to the gift no loss can remove: Christ himself. If you are grieving this season, our [Bible verses for grief](/christian-living/bible-verses-for-grief) may offer additional comfort.",
       },
       {
         type: "h2",
-        text: "How to practice gratitude this Thanksgiving week",
+        text: "Ways to practice gratitude during Thanksgiving week",
       },
       {
         type: "ul",
         items: [
-          "Read Psalm 100 aloud before the Thanksgiving meal, and ask each person to name one specific gift from God this year.",
-          "Keep a written list for seven days, adding three things each evening; Psalm 103:2 warns us not to forget his benefits.",
-          "Send one note of thanks to someone who has shaped your faith, following Paul's example in Philippians 1:3.",
-          "Pray Colossians 4:2 each morning: ask God to keep you watchful and thankful in prayer.",
-          "If the season is painful, read Habakkuk 3:17–19 slowly and tell God honestly what has failed, then what remains.",
-          "Before every meal this week, pause to thank God, remembering Deuteronomy 8:10.",
+          "Before the holiday meal, read Psalm 100 out loud and invite everyone to name one concrete gift God gave them this year.",
+          "For seven evenings, jot down three things to thank God for, heeding Psalm 103:2’s warning not to forget his benefits.",
+          "Like Paul in Philippians 1:3, write a thank-you note to a person who has helped shape your faith.",
+          "Each morning, pray Colossians 4:2, asking God to make you alert and grateful as you pray.",
+          "If this season hurts, read Habakkuk 3:17–19 slowly, tell God plainly what has failed, and then name what still remains.",
+          "Stop before each meal this week to thank God, with Deuteronomy 8:10 in mind.",
         ],
       },
       {
         type: "p",
-        text: "Gratitude is not a personality trait reserved for naturally cheerful people. In Scripture it is a response to grace, and grace is given to the weary, the grieving, and the overlooked as much as to anyone. The more clearly we see what God has done in Christ, the more naturally thankfulness grows. Romans 1:21 traces humanity's spiritual decline to people who knew God but did not give thanks; the Christian life reverses that pattern, one thank-you at a time.",
+        text: "Thankfulness is not a temperament that only sunny personalities possess. Scripture presents it as an answer to grace, and grace comes to the exhausted, the mourning, and the forgotten just as freely as to anyone else. The better we grasp what God has accomplished in Christ, the more readily gratitude rises. Romans 1:21 locates the start of humanity’s spiritual decay in people who knew God yet refused to thank him; following Jesus turns that story around, one grateful word after another.",
       },
       {
         type: "h2",
-        text: "A prayer of thanksgiving from Scripture",
+        text: "A Scripture-shaped prayer of thanks",
       },
       {
         type: "p",
-        text: "Father of lights, every good and perfect gift in my life has come from you. Thank you for food on this table, for the people around it, and for those we miss. Above all, thank you for your unspeakable gift, Jesus Christ, who gave thanks for bread and wine on the night he gave himself for us. Forgive me for the times I have received your blessings and walked on like the nine. Turn me around to worship you. Make me thankful in plenty and in want, until my whole life says that you are good and your loving kindness endures forever. Amen.",
+        text: "Father of lights, you are the source of every good and perfect gift I have. Thank you for the food before me, for the people gathered here, and for the ones we are missing. Most of all, thank you for your indescribable gift, Jesus Christ, who gave thanks over bread and wine on the night he offered himself for us. Forgive me for every time I took your blessings and kept walking like the nine. Turn me back to worship. Teach me gratitude in abundance and in need, until my whole life declares that you are good and that your loving kindness endures forever. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "bible-verses-about-fear",
-    title: "Bible Verses About Fear: When God Says Fear Not",
+    title: "Bible Verses About Fear: God’s Repeated “Fear Not”",
     description:
-      "Bible verses about fear and courage—God's fear not promises from Genesis to Revelation, fear of man, and the fear of the Lord—quoted from the WEB with context.",
+      "Scripture on fear and courage—God’s “don’t be afraid” from Genesis to Revelation, the fear of man, and the fear of the Lord—quoted from the WEB in context.",
     keywords:
-      "bible verses about fear, fear not bible verses, scripture about fear and courage, do not be afraid verses, overcoming fear bible",
+      "bible verses about fear, do not fear scriptures, bible verses for courage and fear, fear of man bible verses, verses about not being afraid",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide: fear not passages, fear of man, and the fear of the Lord, quoted from the public-domain World English Bible.",
+    updateNote: "New guide: “don’t be afraid” passages, the fear of man, and the fear of the Lord, quoted from the public-domain World English Bible.",
     readMinutes: 10,
     faq: [
       {
-        q: "How many times does the Bible say \"fear not\"?",
-        a: "You will see different numbers online, some claiming one for every day of the year, but the count depends on the translation and on which phrases you include. What is certain is that \"don't be afraid\" is one of the most frequent commands God and his messengers give, from Genesis 15:1 to Revelation 1:17.",
+        q: "How often does the Bible say \"fear not\"?",
+        a: "Online claims vary, and some say there is one for each day of the year, but any total depends on which translation you use and which wordings you count. What nobody disputes is that \"don't be afraid\" ranks among the commands God and his messengers repeat most, beginning in Genesis 15:1 and reaching all the way to Revelation 1:17.",
       },
       {
-        q: "Is it a sin to feel afraid?",
-        a: "Feeling fear is part of being human; Jesus himself was deeply distressed in Gethsemane. Scripture addresses fear not by shaming it but by giving reasons not to be ruled by it: God's presence, his promises, and his power. The sin is not the feeling but letting fear push us away from trusting and obeying God.",
+        q: "Is feeling afraid sinful?",
+        a: "Fear is a normal human emotion—Jesus himself was in deep anguish in Gethsemane. The Bible does not shame frightened people; it gives them reasons not to be governed by fear, namely God’s presence, promises, and power. What goes wrong is not the emotion itself but allowing it to drive us away from trusting and obeying God.",
       },
       {
-        q: "What does \"the fear of the Lord\" mean if God tells us not to be afraid?",
-        a: "The fear of the Lord is reverent awe and submission toward God, the beginning of wisdom (Proverbs 1:7). It actually frees us from other fears. Isaiah 8:12–13 contrasts fearing people's threats with honoring God as holy.",
+        q: "If God says not to be afraid, what is \"the fear of the Lord\"?",
+        a: "It means reverent awe and humble submission before God, which Proverbs 1:7 calls the beginning of knowledge. Far from adding anxiety, it loosens the grip of lesser fears. Isaiah 8:12–13 sets the dread of human threats against honoring the Lord as holy.",
       },
       {
-        q: "Which Bible verse helps with fear at night?",
-        a: "Psalm 3:5–6 and Psalm 91:5 speak directly to nighttime fear. David wrote that he lay down, slept, and woke because the Lord sustained him, even with enemies around him.",
+        q: "What Bible verse helps with fear at night?",
+        a: "Psalm 3:5–6 and Psalm 91:5 address nighttime fear head-on. Surrounded by enemies, David still lay down, slept, and woke again, because the Lord was holding him up.",
       },
     ],
     sources: [
@@ -448,19 +448,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Fear wears many faces. It is the jolt of a phone ringing at two in the morning, the dread before a hard conversation, the pressure to stay silent when friends mock your faith, and the quiet terror of death. The Bible does not treat fear as a minor issue. God addresses it again and again, often with the same two words spoken by angels, prophets, and Jesus himself: \"Don't be afraid.\" This guide gathers Bible verses about fear and courage from the World English Bible (WEB), organized by who is speaking and what kind of fear is in view, so you can see the shape of the whole biblical answer.",
+        text: "Fear comes in many forms: the jolt when the phone rings at 2 a.m., the knot in your stomach before a difficult talk, the urge to keep quiet when coworkers ridicule your faith, and the deep dread of dying. Scripture takes fear seriously. Over and over God speaks to it, and the words are often identical whether an angel, a prophet, or Jesus delivers them: \"Don't be afraid.\" Below you will find Bible verses about fear and courage from the World English Bible (WEB), grouped by speaker and by the type of fear involved, so the full contour of the Bible’s response comes into view.",
       },
       {
         type: "p",
-        text: "Two of the best-known fear passages already have their own in-depth pages: see our explanations of [Isaiah 41:10](/bible/isaiah-41-10-meaning) and [Joshua 1:9](/bible/joshua-1-9-meaning). If your fear shows up mainly as ongoing worry, our [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) may fit better. This page focuses on the many other places God speaks to the frightened.",
+        text: "Two famous passages on fear have dedicated pages of their own—read our studies of [Joshua 1:9](/bible/joshua-1-9-meaning) and [Isaiah 41:10](/bible/isaiah-41-10-meaning). If what you face is mostly persistent worry, our [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) may be a better match. Here we concentrate on the many other moments when God addresses frightened people.",
       },
       {
         type: "h2",
-        text: "\"Don't be afraid\" from Genesis to Revelation",
+        text: "\"Don't be afraid\" from the first book to the last",
       },
       {
         type: "p",
-        text: "One of the most striking patterns in Scripture is how often a divine encounter begins with reassurance. When God or his messengers appear, human beings tend to be terrified, and the first words they hear are an invitation to stop trembling. Tracing these moments through the Bible reveals the same God, with the same heart, across thousands of years.",
+        text: "A remarkable thread runs through Scripture: encounters with God frequently open with comfort. People who meet God or his messengers usually shake with terror, and the first thing they are told is to stop. Following these scenes across the canon shows one God with one unchanging heart over thousands of years.",
       },
       {
         type: "ul",
@@ -477,27 +477,27 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Genesis 15:1 — the first \"fear not\"",
+        text: "Genesis 15:1 — the Bible’s first \"fear not\"",
       },
       {
         type: "p",
-        text: "Abram had just won a risky battle to rescue his nephew Lot, and he had refused the spoils offered by the king of Sodom. He was exposed to revenge and still had no son to carry God's promise forward. Into that vulnerability God says, \"I am your shield, your exceedingly great reward.\" God does not first promise a safer situation; he promises himself. The cure for Abram's fear was not a change of circumstances but a deeper grasp of who stood beside him. That pattern repeats throughout the Bible.",
+        text: "Abram had just fought a dangerous battle to free his nephew Lot and then turned down the plunder the king of Sodom offered him. Enemies might retaliate, and he still had no heir for God’s promise. Into that exposed moment God declares, \"I am your shield, your exceedingly great reward.\" Notice what is promised: not a safer setting but God himself. Abram’s fear was answered by a clearer sight of who stood with him rather than by different circumstances—a pattern Scripture repeats again and again.",
       },
       {
         type: "h3",
-        text: "Revelation 1:17–18 — the last word on fear",
+        text: "Revelation 1:17–18 — the final word on fear",
       },
       {
         type: "p",
-        text: "At the other end of Scripture, the apostle John sees the risen Christ in overwhelming glory and falls down like a dead man. Jesus lays his right hand on him and gives the same command Abram heard. This time the reason is resurrection: the one speaking has died, lives forever, and holds the keys of Death and Hades. For Christians, the deepest fear—death itself—has been confronted by someone who walked through it and came back. The Heidelberg Catechism begins on this note, confessing that our only comfort in life and in death is that we belong to our faithful Savior Jesus Christ.",
+        text: "On the Bible’s last pages, John beholds the risen Christ in blazing glory and collapses as though dead. Jesus places his right hand on him and repeats the command once given to Abram, this time grounding it in resurrection: the speaker died, now lives forever, and holds the keys of Death and Hades. For believers, the greatest fear of all has been faced by someone who passed through death and returned. The Heidelberg Catechism opens with this same note, confessing that our only comfort in life and death is belonging to our faithful Savior Jesus Christ.",
       },
       {
         type: "h2",
-        text: "Jesus speaks to frightened disciples",
+        text: "Jesus and his frightened followers",
       },
       {
         type: "p",
-        text: "The Gospels show Jesus repeatedly meeting people at the edge of panic: fishermen in a storm, a father whose daughter had just died, followers facing persecution. His words are tender, but they are also direct. He asks probing questions and gives reasons rooted in the Father's care.",
+        text: "Throughout the Gospels, Jesus meets people on the brink of panic—fishermen in a gale, a father just told his daughter is dead, disciples facing hostility. He speaks gently but plainly, asks searching questions, and anchors his reassurance in the Father’s care.",
       },
       {
         type: "ul",
@@ -511,15 +511,15 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Mark 5:36 is spoken to Jairus right after messengers announce that his daughter has died. Jesus does not deny the news; he simply tells the grieving father to keep trusting. Minutes later he takes the girl by the hand and raises her. Luke 12:32 is equally gentle. Jesus calls his followers a \"little flock\"—small, vulnerable, easily scattered—and then reminds them that the Father delights to give them the Kingdom. Fear shrinks when we remember that we are loved children, not anxious orphans.",
+        text: "Jesus says Mark 5:36 to Jairus the moment messengers report that the little girl has died. He does not contradict the report; he simply urges the father to keep believing, and shortly afterward he takes the child’s hand and raises her. Luke 12:32 carries similar tenderness. Calling his disciples a \"little flock\"—tiny, defenseless, easily scattered—Jesus assures them that the Father is pleased to give them the Kingdom. Fear loses its size when we recall that we are beloved children rather than frightened orphans.",
       },
       {
         type: "h2",
-        text: "Courage when you are outnumbered",
+        text: "Courage when the odds are against you",
       },
       {
         type: "p",
-        text: "Some fear is about real enemies and real opposition. The Bible is honest that God's people often face hostile crowds, powerful rulers, and overwhelming odds. These verses teach a courage that does not depend on being the strongest person in the room.",
+        text: "Not all fear is imagined; sometimes the opposition is real and hostile. Scripture openly admits that God’s people regularly face angry crowds, mighty rulers, and impossible odds. These passages train a courage that does not rely on being the strongest one present.",
       },
       {
         type: "ul",
@@ -534,19 +534,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "2 Kings 6:16–17 — seeing the unseen army",
+        text: "2 Kings 6:16–17 — the army no one could see",
       },
       {
         type: "p",
-        text: "When the king of Aram surrounded the town of Dothan to capture the prophet Elisha, Elisha's servant woke up to see horses and chariots everywhere. Elisha's answer sounds impossible until he prays for the young man's eyes to be opened, and the servant sees the hills full of horses and chariots of fire. The point is not that believers will always see angels, but that reality is larger than what we can see. Courage often begins with a prayer like Elisha's: Lord, open my eyes to what is really true about my situation.",
+        text: "The king of Aram ringed the town of Dothan with troops to seize Elisha, and the prophet’s servant woke to find horses and chariots on every side. Elisha’s calm words seem absurd until he asks God to open the young man’s eyes—and suddenly the servant sees the hills filled with fiery horses and chariots. The lesson is not a promise that every believer will see angels; it is that reality extends far beyond our field of vision. Courage frequently starts with Elisha’s kind of prayer: Lord, show me what is actually true about where I stand.",
       },
       {
         type: "h2",
-        text: "The fear of man and the fear of the Lord",
+        text: "Fearing people versus fearing God",
       },
       {
         type: "p",
-        text: "Scripture distinguishes between fears that enslave and a fear that frees. The fear of man—craving approval or dreading disapproval—quietly controls countless decisions. The Bible's remedy is not fearlessness in general but a right fear: reverent awe toward God that puts every other threat in proportion.",
+        text: "The Bible separates fears that imprison from one fear that liberates. Fear of man—hungering for approval or dreading rejection—silently steers a huge number of choices. God’s answer is not to become fearless about everything but to fear rightly: a reverent awe of him that shrinks every other threat to its proper size.",
       },
       {
         type: "ul",
@@ -561,15 +561,15 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Isaiah 51:12 asks a pointed question: why tremble before mortals who will wither like grass when the eternal God is your comforter? The fear of man is a snare because it makes other people's opinions the final court. The fear of the Lord replaces that court with a holy and loving Judge who has already welcomed us in Christ. Psalm 115:11 shows that this fear is not cringing terror; those who fear the Lord are told to trust him, and he becomes their help and shield.",
+        text: "Isaiah 51:12 presses a sharp question: with the everlasting God as your comforter, why cower before mortals who dry up like grass? Fear of man traps us because it turns human opinion into the supreme court of our lives. Fear of the Lord dissolves that court and puts in its place a holy, loving Judge who has already received us in Christ. Psalm 115:11 makes clear this is not groveling dread—those who fear the Lord are called to trust him, and he becomes their shield and help.",
       },
       {
         type: "h2",
-        text: "Love, adoption, and freedom from fear",
+        text: "Adoption, love, and release from fear",
       },
       {
         type: "p",
-        text: "The New Testament adds a final layer. Fear of punishment is answered by the gospel itself. Those who belong to Christ are not servants waiting to be punished but sons and daughters who can call God Father.",
+        text: "The New Testament adds one more layer: the gospel itself answers the fear of punishment. People who belong to Christ are not slaves bracing for a beating but sons and daughters free to call God Father.",
       },
       {
         type: "ul",
@@ -583,65 +583,65 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "If fear has become constant or overwhelming—panic attacks, trauma responses, or anxiety that disrupts sleep and work—these verses are not meant to replace wise help. Many faithful Christians benefit from talking with a pastor, a counselor, or a doctor. Our article on [faith and mental health](/christian-living/faith-and-mental-health) discusses how prayer and professional care can work together.",
+        text: "When fear becomes constant or crushing—panic attacks, trauma reactions, or anxiety that wrecks sleep and work—these passages are not a substitute for wise care. Many devoted believers are helped by conversations with a pastor, counselor, or physician. Our article on [faith and mental health](/christian-living/faith-and-mental-health) explains how prayer and professional treatment can go hand in hand.",
       },
       {
         type: "h2",
-        text: "How to face fear with Scripture this week",
+        text: "Facing fear with Scripture this week",
       },
       {
         type: "ul",
         items: [
-          "Name your fear specifically in prayer, the way Psalm 34:4 describes seeking the Lord and being answered.",
-          "Pick one \"don't be afraid\" verse from the first list and read its full chapter to see what situation it addressed.",
-          "Before sleep, read Psalm 3 slowly; it was written by a king fleeing his own son and still ends in rest.",
-          "When you feel pressure to stay silent about your faith, recall Proverbs 29:25 and ask whose approval you are seeking.",
-          "Pray Elisha's prayer from 2 Kings 6:17 for yourself or a frightened friend: open my eyes, Lord.",
-          "Memorize Revelation 1:18 as your answer to the fear of death.",
+          "Tell God exactly what you fear, following Psalm 34:4’s pattern of seeking the Lord and receiving an answer.",
+          "Choose one \"don't be afraid\" verse from the first list and read its whole chapter to learn what crisis it spoke into.",
+          "Read Psalm 3 slowly at bedtime; a king on the run from his own son wrote it, and it still closes in rest.",
+          "When you are tempted to hide your faith, remember Proverbs 29:25 and ask yourself whose approval you are chasing.",
+          "Pray Elisha’s request from 2 Kings 6:17 for yourself or a fearful friend: Lord, open my eyes.",
+          "Learn Revelation 1:18 by heart as your reply to the fear of death.",
         ],
       },
       {
         type: "p",
-        text: "Courage in the Bible is not the absence of fear but faithful action in its presence. Abram still had no son, Mary still faced scandal, and the disciples still had to row through the storm. What changed was not the danger but their confidence in the one who spoke to them. That same voice speaks through Scripture today.",
+        text: "Biblical courage does not mean feeling no fear; it means acting faithfully while fear is present. Abram remained childless, Mary still faced gossip, and the disciples still had to pull their oars against the wind. The danger stayed; what grew was their trust in the One speaking to them. That same voice still speaks through the pages of Scripture.",
       },
       {
         type: "h2",
-        text: "A prayer when you are afraid",
+        text: "A prayer for when fear takes hold",
       },
       {
         type: "p",
-        text: "Lord Jesus, you are the first and the last, the Living One who was dead and is alive forever. You hold the keys I fear most. When my heart races and my mind runs ahead to every bad outcome, speak your word to me: don't be afraid. Open my eyes to see that those who are with me are more than those against me. Free me from the fear of other people's opinions, and teach me the holy fear that leads to wisdom and trust. By your Spirit of adoption, let me cry Abba, Father, and rest in your care. Amen.",
+        text: "Lord Jesus, first and last, Living One who died and now lives forever, you hold the very keys I dread. When my pulse pounds and my thoughts rush toward every worst case, speak to me again: don't be afraid. Open my eyes to see that those with me outnumber those against me. Release me from the fear of what others think, and teach me the holy fear that leads to wisdom and trust. By your Spirit of adoption, let me cry Abba, Father, and rest in your keeping. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "bible-verses-for-women",
-    title: "Bible Verses for Women: Identity, Strength, Hope",
+    title: "Bible Verses for Women: Identity, Courage, and Hope",
     description:
-      "Bible verses for women on identity in Christ, courage, wisdom, and faithful service—drawn from Hannah, Ruth, Esther, Mary, and more, quoted from the WEB.",
+      "Scripture for women about identity in Christ, courage, wisdom, and service—drawn from Hagar, Hannah, Ruth, Esther, Mary, Lydia, and others, quoted from the WEB.",
     keywords:
-      "bible verses for women, scripture for women, encouraging bible verses for women, women in the bible verses, bible verses about women of faith",
+      "bible verses for women, encouraging scripture for women, bible verses about women's identity in christ, women of faith in scripture, bible verses for christian women",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide: verses for women grouped by identity, courage, wisdom, and the women who followed Jesus, quoted from the public-domain World English Bible.",
+    updateNote: "New guide: Scripture for women arranged by identity, courage, wisdom, and the women around Jesus, quoted from the public-domain World English Bible.",
     readMinutes: 10,
     faq: [
       {
-        q: "What is the best Bible verse for a woman's identity?",
-        a: "Genesis 1:27 is foundational: God created humanity in his own image, \"male and female he created them.\" Ephesians 2:10 adds that believers are God's workmanship, created in Christ Jesus for good works he prepared in advance.",
+        q: "Which Bible verse speaks best to a woman’s identity?",
+        a: "Start with Genesis 1:27, where God makes humanity in his image, \"male and female he created them.\" Then add Ephesians 2:10: every believer is God’s workmanship, created in Christ Jesus for good works that he prepared beforehand.",
       },
       {
-        q: "Who are the most encouraging women in the Bible to study?",
-        a: "Hannah, Ruth, Esther, Deborah, Mary the mother of Jesus, Mary Magdalene, Lydia, and Phoebe are good starting points. Each shows a different side of faith—persistent prayer, loyalty, courage, leadership, trust, devotion, hospitality, and service.",
+        q: "Which women in the Bible are most encouraging to study?",
+        a: "Good places to begin include Hannah, Ruth, Esther, Deborah, Mary the mother of Jesus, Mary Magdalene, Lydia, and Phoebe. Each one displays a different facet of faith: persevering prayer, loyalty, bravery, leadership, trust, devotion, hospitality, and service.",
       },
       {
-        q: "Is Proverbs 31 a standard women must meet?",
-        a: "Proverbs 31:10–31 is a poem celebrating wisdom lived out, not a checklist to achieve in a single season. Its climax is that a woman who fears the Lord will be praised. See the Protestant Guide guide to the Proverbs 31 woman for a fuller explanation.",
+        q: "Must women live up to Proverbs 31?",
+        a: "Proverbs 31:10–31 is a poem honoring wisdom put into practice, not a to-do list to finish in one season of life. It builds toward the line that a woman who fears the Lord will be praised. For more detail, see the Protestant Guide article on the Proverbs 31 woman.",
       },
       {
-        q: "Are there Bible verses for women going through hard times?",
-        a: "Yes. Genesis 16:13 records Hagar calling God \"a God who sees\" when she was alone in the wilderness, and Mark 5:34 shows Jesus calling a suffering woman \"Daughter\" and sending her away in peace.",
+        q: "What Bible verses help women in hard seasons?",
+        a: "Genesis 16:13 shows Hagar, alone in the wilderness, naming the Lord \"a God who sees.\" In Mark 5:34, Jesus addresses a long-suffering woman as \"Daughter\" and sends her home in peace.",
       },
     ],
     sources: [
@@ -654,15 +654,15 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Women are not on the margins of the Bible's story. They pray prayers that shape history, make courageous choices that save nations, prophesy, lead, give generously, and are the first witnesses of the empty tomb. Yet many women read Scripture wondering where they fit, or carry a vague sense that they must measure up to an impossible ideal. This guide gathers Bible verses for women from the World English Bible (WEB), organized around identity, the women of Scripture, courage, wisdom, and Jesus's own interactions with women. Each verse is offered as encouragement grounded in the gospel, not as pressure to perform.",
+        text: "Far from standing at the edges of the biblical story, women pray prayers that change history, make brave decisions that rescue whole peoples, prophesy, lead, give lavishly, and become the first to see the empty tomb. Even so, plenty of women open the Bible unsure where they belong, or with a nagging feeling that some unreachable standard hangs over them. This guide collects Bible verses for women from the World English Bible (WEB), grouped around identity, the women of Scripture, courage, wisdom, and the way Jesus treated women. Every verse is meant as gospel-rooted encouragement rather than a demand to perform.",
       },
       {
         type: "h2",
-        text: "Identity: made by God and made new in Christ",
+        text: "Identity: created by God, renewed in Christ",
       },
       {
         type: "p",
-        text: "Before Scripture says anything about roles or callings, it says something about worth. Women and men alike bear God's image. In Christ, every believer—woman or man—receives the same adoption, forgiveness, and inheritance. These verses are a place to start when comparison, criticism, or past wounds whisper that you are not enough.",
+        text: "The Bible speaks about worth before it speaks about roles or callings. Women share God’s image equally with men, and in Christ every believer receives the same forgiveness, adoption, and inheritance. When comparison, harsh words, or old wounds suggest that you fall short, these verses are a good place to begin.",
       },
       {
         type: "ul",
@@ -677,19 +677,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Genesis 1:27 — image-bearers from the beginning",
+        text: "Genesis 1:27 — bearing God’s image from the start",
       },
       {
         type: "p",
-        text: "The first chapter of the Bible places women at the summit of creation alongside men. Both are made in God's image; both receive the blessing and the commission to fill and care for the earth. Christians have sometimes forgotten this, but the text is plain. A woman's dignity does not come from her marital status, her productivity, or her appearance. It comes from the God who made her to reflect his glory. Galatians 3:28 echoes this in the language of redemption: in Christ, women stand on the same ground at the foot of the cross and share fully in the family of God.",
+        text: "In the Bible’s opening chapter, women stand with men at the high point of creation. Both reflect God’s image, and both receive his blessing along with the charge to fill the earth and care for it. The church has not always remembered this, yet the text could hardly be clearer. A woman’s worth is not earned by being married, by how much she accomplishes, or by how she looks; it is given by the God who formed her to display his glory. Galatians 3:28 restates the point in the vocabulary of salvation: at the cross, women stand on level ground and belong fully to God’s family.",
       },
       {
         type: "h2",
-        text: "Women of faith in the Old Testament",
+        text: "Faithful women of the Old Testament",
       },
       {
         type: "p",
-        text: "The Old Testament contains stories of women whose faith became turning points in Israel's history. Some were powerful, like Deborah and Esther. Others were overlooked, like Hagar and Hannah. Their words are worth memorizing because they were spoken in real situations of pressure, grief, and risk.",
+        text: "Israel’s history pivots more than once on the faith of a woman. Some held power, as Deborah and Esther did; others, like Hagar and Hannah, were easy to overlook. Their recorded words reward memorization because they were spoken under real pressure, real sorrow, and real danger.",
       },
       {
         type: "ul",
@@ -705,23 +705,23 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Hagar and Hannah — seen by God in their pain",
+        text: "Hagar and Hannah — noticed by God in their sorrow",
       },
       {
         type: "p",
-        text: "Hagar was an Egyptian servant who had been used and then mistreated. She fled into the desert, pregnant and alone, and there the angel of the Lord found her. She gave the Lord a name of her own: the God who sees. Hannah, centuries later, was childless and taunted year after year. She poured out her soul so intensely in prayer that the priest Eli thought she was drunk. Her song in 1 Samuel 2 later influenced Mary's song in Luke 1. Both women teach that God notices those whom others dismiss, and that honest, persistent prayer is never wasted.",
+        text: "Hagar, an Egyptian slave, was exploited and then treated harshly. Pregnant and on her own, she ran into the desert, where the angel of the Lord met her—and she gave God a name of her own choosing: the God who sees. Generations later, Hannah endured years of childlessness and mockery. She prayed with such raw intensity that Eli the priest mistook her for a drunk woman, and the song she later sang in 1 Samuel 2 echoes in Mary’s song in Luke 1. Together these women show that God pays attention to people others brush aside, and that honest, persevering prayer is never lost.",
       },
       {
         type: "p",
-        text: "Ruth and Esther show two forms of courage. Ruth, a widowed Moabite, chose loyalty to her mother-in-law and to Israel's God when returning home would have been easier. Esther risked her life by approaching the Persian king uninvited to plead for her people. Ruth's faithfulness placed her in the family line of King David and ultimately of Jesus, and Esther's courage preserved the Jewish people from destruction. You can read Ruth's story in a single sitting in the [Ruth 1](/bible/ruth/1) reader.",
+        text: "Ruth and Esther model two kinds of bravery. Ruth, a Moabite widow, bound herself to her mother-in-law and to Israel’s God when going back home would have been far simpler. Esther put her life on the line by entering the Persian king’s presence without being summoned so she could plead for her people. Ruth’s loyalty brought her into the ancestry of King David and, in time, of Jesus; Esther’s boldness spared the Jews from annihilation. Ruth’s whole story can be read at one sitting, starting with [Ruth 1](/bible/ruth/1) in the reader.",
       },
       {
         type: "h2",
-        text: "Strength and wisdom: the Proverbs 31 picture",
+        text: "Wisdom and strength: the portrait in Proverbs 31",
       },
       {
         type: "p",
-        text: "Proverbs ends with a poem in praise of a woman of strength. It is often read at Mother's Day services and women's retreats, and it can encourage or discourage depending on how it is read. Taken as a portrait of wisdom lived out over a lifetime, it is beautiful. We have a full explanation in our guide to the [Proverbs 31 woman](/bible/proverbs-31-woman); here are a few key lines alongside related wisdom verses.",
+        text: "The book of Proverbs closes with a poem honoring a woman of valor. It is a staple of Mother’s Day sermons and women’s retreats, and depending on how it is handled it can either lift women up or weigh them down. Read as a lifetime portrait of wisdom in action, it is lovely. Our [Proverbs 31 woman](/bible/proverbs-31-woman) guide explains it in full; below are several of its key lines together with related verses on wisdom.",
       },
       {
         type: "ul",
@@ -736,15 +736,15 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Proverbs 31:25 is a favorite for good reason. The woman \"laughs at the time to come\"—not because she controls the future, but because she trusts the God who does. And 2 Timothy 1:5 is a quiet tribute to two women whose faith shaped Timothy, one of Paul's most trusted co-workers. Many Christians today can trace their faith to a mother, grandmother, aunt, or Sunday school teacher who taught them Scripture. That kind of influence rarely makes headlines, but the New Testament records it with honor.",
+        text: "It is easy to see why Proverbs 31:25 is so loved. This woman \"laughs at the time to come\"—not because she has the future under control, but because she trusts the God who does. Meanwhile, 2 Timothy 1:5 quietly honors the grandmother and mother whose faith formed Timothy, among Paul’s most dependable partners. Countless believers today owe their faith to a mother, grandmother, aunt, or Sunday school teacher who opened the Bible with them. Such influence seldom draws attention, yet the New Testament preserves it as worthy of honor.",
       },
       {
         type: "h2",
-        text: "Women who followed Jesus",
+        text: "The women who followed Jesus",
       },
       {
         type: "p",
-        text: "In a culture where women's testimony was often discounted, the Gospels go out of their way to name women who traveled with Jesus, supported his ministry, and stayed near the cross when many others fled. Jesus spoke to women directly, taught them as disciples, defended them against critics, and appeared first to a woman after his resurrection.",
+        text: "In a world that often gave little weight to a woman’s testimony, the Gospel writers deliberately name the women who journeyed with Jesus, funded his work, and remained close to the cross after most others had scattered. Jesus addressed women personally, taught them as his disciples, defended them against their critics, and chose a woman as the first witness of his resurrection.",
       },
       {
         type: "ul",
@@ -760,19 +760,19 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Mary and Martha — two sisters, one Lord",
+        text: "Mary and Martha — two sisters who loved one Lord",
       },
       {
         type: "p",
-        text: "Luke 10 is sometimes used to pit busy women against contemplative ones, but the story is more nuanced. Jesus gently tells Martha that she is anxious about many things and that Mary has chosen the one thing needed: sitting at his feet to listen. In that culture, sitting at a teacher's feet was the posture of a disciple. Later, in John 11, it is Martha who makes one of the clearest confessions of faith in the Gospels, declaring Jesus to be the Christ, the Son of God. Both sisters loved him; both grew. The lesson is not that service is bad, but that it must flow from time with Jesus.",
+        text: "People sometimes use Luke 10 to set active women against reflective ones, but the passage is subtler than that. Jesus kindly tells Martha she is troubled about many things, while Mary has chosen the single necessary thing—sitting at his feet and listening. In first-century culture, sitting at a rabbi’s feet was what disciples did. And in John 11 it is Martha who voices one of the Gospels’ sharpest confessions, naming Jesus as the Christ, God’s Son. Both sisters loved him, and both matured. Service is not the problem; the point is that serving should grow out of time spent with Jesus.",
       },
       {
         type: "h2",
-        text: "Women in the early church",
+        text: "Women in the first churches",
       },
       {
         type: "p",
-        text: "The book of Acts and Paul's letters name women who opened their homes, served the churches, and spread the gospel. Christians hold different convictions about some questions of church office, but every tradition can honor how gladly Paul commended these sisters by name.",
+        text: "Acts and the Pauline letters name women who hosted congregations in their homes, served the churches, and helped the gospel spread. Believers disagree on certain questions about church office, yet every tradition can celebrate how warmly Paul honored these sisters by name.",
       },
       {
         type: "ul",
@@ -785,34 +785,34 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Lydia became the first recorded convert in Europe, and her home became a base for the church at Philippi. Phoebe likely carried Paul's letter to the Romans, and he asked the church to welcome her and help her in whatever she needed. These are not footnotes. They show that from the beginning the church depended on the faith, generosity, and gifts of women.",
+        text: "Lydia is the first convert in Europe that Acts records, and her household became a home base for the Philippian church. Phoebe very likely delivered Paul’s letter to Rome, and he urged the believers there to receive her and assist her with anything she required. Far from incidental details, these names show that the church relied from its earliest days on women’s faith, generosity, and gifts.",
       },
       {
         type: "h2",
-        text: "How to use these verses this week",
+        text: "Putting these verses to work this week",
       },
       {
         type: "ul",
         items: [
-          "Memorize Genesis 16:13 for days when you feel invisible, and Ephesians 2:10 for days when you wonder if your work matters.",
-          "Read one woman's story each day: Hagar, Hannah, Ruth, Esther, Mary, Martha, and Lydia.",
-          "Pray Mary's words from Luke 1:38 over a decision you are facing.",
-          "Write a note to an older woman whose faith has shaped yours, as Paul honored Lois and Eunice.",
-          "Read Proverbs 31 slowly as a description of wisdom over a lifetime, not a daily to-do list.",
-          "Study more of these lives with our [major Bible characters study guide](/bible-study/major-bible-characters-study-guide).",
+          "Learn Genesis 16:13 for the days you feel unseen, and Ephesians 2:10 for the days you doubt that your work counts.",
+          "Spend each day with one woman’s story—Hagar, Hannah, Ruth, Esther, Mary, Martha, and Lydia.",
+          "Bring a decision before God using Mary’s words in Luke 1:38.",
+          "Following Paul’s tribute to Lois and Eunice, write to an older woman whose faith has helped form yours.",
+          "Read Proverbs 31 unhurriedly as a picture of lifelong wisdom rather than a checklist for one day.",
+          "Explore more of these lives in our [major Bible characters study guide](/bible-study/major-bible-characters-study-guide).",
         ],
       },
       {
         type: "p",
-        text: "Whatever season you are in—single, married, widowed, raising children, caring for parents, building a career, or recovering from loss—Scripture speaks to you as someone made in God's image and loved in Christ. The women of the Bible were not flawless heroines; they doubted, wept, and made mistakes. What made them remarkable was the God they trusted.",
+        text: "Whether you are single, married, or widowed, raising kids or caring for aging parents, launching a career or healing from loss, the Bible addresses you as a woman made in God’s image and loved in Christ. The women of Scripture were not spotless heroines; they had doubts, shed tears, and got things wrong. What set them apart was the God in whom they placed their trust.",
       },
       {
         type: "h2",
-        text: "A prayer for women of faith",
+        text: "A prayer for women who trust God",
       },
       {
         type: "p",
-        text: "God who sees, thank you for making me in your image and for knitting me together with care. When I feel overlooked, remind me that you saw Hagar in the desert and heard Hannah in the temple. Give me Ruth's loyalty, Esther's courage, and Mary's willingness to say, let it be according to your word. Clothe me with strength and dignity so that I can face the future without fear. Help me choose the good part, sitting at Jesus's feet, and then serve with joy wherever you send me. In Christ my Savior, Amen.",
+        text: "God who sees, thank you for creating me in your image and knitting me together so carefully. On the days I feel unnoticed, remind me that you found Hagar in the wilderness and heard Hannah in your house. Give me the loyalty of Ruth, the courage of Esther, and the readiness of Mary to say, let it be done according to your word. Dress me in strength and dignity so I can meet the future unafraid. Help me choose the better part at Jesus’s feet, and then send me out to serve gladly wherever you lead. Through Christ my Savior, Amen.",
       },
     ],
   },

@@ -15,31 +15,31 @@ export const greatChapterArticles: ProtestantArticle[] = [
   {
     pillar: "bible",
     slug: "1-corinthians-13-meaning",
-    title: "1 Corinthians 13 Meaning: Love Is Patient and Kind",
+    title: "1 Corinthians 13 Meaning: What “Love Is Patient” Really Says",
     description:
-      "1 Corinthians 13 explained: the love chapter in its Corinth setting, each quality of love unpacked, why it is read at weddings, and how to live it this week.",
+      "A guide to 1 Corinthians 13: Paul’s love chapter read against the Corinthian church, each trait of love explained, its place at weddings, and how to practice it.",
     keywords:
-      "1 corinthians 13 meaning, love is patient love is kind, the love chapter, 1 corinthians 13 explained, love never fails meaning",
+      "1 corinthians 13 meaning, love is patient and kind meaning, paul's love chapter, 1 corinthians 13 commentary, love never fails 1 corinthians 13:8",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New chapter guide to the love chapter, read in its Corinthian context.",
+    updateNote: "Added a full chapter guide to 1 Corinthians 13, read against the situation in Corinth.",
     readMinutes: 10,
     faq: [
       {
         q: "What is the main point of 1 Corinthians 13?",
-        a: "That love is the indispensable way every spiritual gift must be used. Without love, even tongues, prophecy, knowledge, faith, and generosity count for nothing, and love alone outlasts this age.",
+        a: "Paul’s central claim is that love is the necessary path for exercising every spiritual gift. Prophecy, tongues, knowledge, faith, and even sacrificial giving amount to nothing when love is missing, and love is the only one of them that survives past this present age.",
       },
       {
-        q: "Is 1 Corinthians 13 about marriage?",
-        a: "Paul wrote it to a divided church, not to a couple. It fits weddings well because marriage needs exactly this kind of self-giving love, but its first application is to life together in a congregation.",
+        q: "Was 1 Corinthians 13 written about marriage?",
+        a: "No. Paul addressed it to a congregation torn by rivalry, not to a bride and groom. It suits wedding ceremonies because marriage demands precisely this self-giving love, yet its primary setting is the shared life of a local church.",
       },
       {
         q: "What does \"love never fails\" mean?",
-        a: "It means love never falls away or comes to an end. Prophecy, tongues, and partial knowledge belong to the present age and will cease when Christ returns, but love continues into eternity.",
+        a: "The phrase says that love will never collapse or reach an end. Tongues, prophecy, and our partial knowledge are tools for the current age and will stop when Christ comes again, while love carries on forever.",
       },
       {
-        q: "Why is love greater than faith and hope?",
-        a: "Faith will become sight and hope will be fulfilled when we see God face to face, but love will not be replaced. It is the very life of God himself, who is love (1 John 4:8).",
+        q: "Why does Paul call love greater than faith and hope?",
+        a: "When we see God face to face, faith will turn into sight and hope will be fulfilled, so neither will be needed in the same way. Love is never replaced, because it is the life of God himself, who is love (1 John 4:8).",
       },
     ],
     sources: [
@@ -52,168 +52,168 @@ export const greatChapterArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Few chapters of the Bible are heard by more people who never open a Bible than 1 Corinthians 13. It is read at weddings in churches, on beaches, and in courthouses. Its line \"love is patient and is kind\" is printed on cards and stitched on pillows. Yet Paul did not write it as wedding poetry. He wrote it to a gifted, proud, and quarrelling church that had confused spiritual power with spiritual maturity. Once you see that setting, the chapter stops being a pleasant reading and becomes a mirror.",
+        text: "Plenty of people who rarely read Scripture can still recite pieces of 1 Corinthians 13. The chapter is spoken at weddings in sanctuaries, at seaside ceremonies, and in county clerk offices, and its words \"love is patient and is kind\" decorate greeting cards and throw pillows. Paul, however, never intended it as romantic verse. He sent it to a richly gifted church that was arrogant and divided, a congregation that mistook spiritual power for spiritual maturity. Read with that background in mind, the chapter turns from a lovely recital into a searching mirror.",
       },
       {
         type: "h2",
-        text: "The love chapter in the World English Bible",
+        text: "The text of the love chapter (World English Bible)",
       },
       {
         type: "p",
-        text: "Verses 4–8a, the heart of the chapter, read: \"Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things. Love never fails.\"",
+        text: "At the center of the chapter, verses 4–8a say: \"Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things. Love never fails.\"",
       },
       {
         type: "p",
-        text: "The chapter closes with verse 13: \"But now faith, hope, and love remain—these three. The greatest of these is love.\" You can read all thirteen verses together in [1 Corinthians 13](/bible/1-corinthians/13).",
+        text: "Paul finishes in verse 13 with this summary: \"But now faith, hope, and love remain—these three. The greatest of these is love.\" The whole thirteen-verse passage is available to read in [1 Corinthians chapter 13](/bible/1-corinthians/13).",
       },
       {
         type: "h2",
-        text: "Why Paul wrote it: a gifted church without love",
+        text: "The occasion: spiritual gifts without love",
       },
       {
         type: "p",
-        text: "Corinth was a wealthy port city in Greece, proud of its status and full of competing teachers. The church Paul planted there had real gifts. Chapter 1 says they lacked no spiritual gift. But they also had factions loyal to different leaders, lawsuits between members, sexual immorality they tolerated, and a Lord's Supper where the rich ate well while the poor went hungry. In chapters 12–14 Paul addresses their worship services, where speaking in tongues had become a badge of status and meetings had turned noisy and self-centered.",
+        text: "Corinth was a prosperous Greek harbor city, conscious of its prestige and crowded with rival teachers. The congregation Paul founded there was genuinely gifted; according to chapter 1, it lacked no spiritual gift at all. Alongside those gifts, though, it had cliques devoted to particular leaders, believers taking one another to court, sexual sin left unaddressed, and a Lord’s Supper at which wealthy members feasted while poorer ones went without. Chapters 12–14 deal with the church’s gatherings for worship, where tongues had turned into a status symbol and services had grown chaotic and self-absorbed.",
       },
       {
         type: "p",
-        text: "Chapter 13 sits right in the middle of that discussion. Chapter 12 explains that the church is one body with many members, and that every gift is given for the common good. Chapter 14 gives practical instructions for orderly worship. Between them Paul sets out what he calls \"a most excellent way\" (12:31). Love is not one more gift to compete for. It is the way all the gifts must be used.",
+        text: "Chapter 13 is placed at the very center of that discussion. Before it, chapter 12 teaches that the church is a single body made of many parts and that each gift serves the good of all. After it, chapter 14 lays out concrete directions for orderly worship. In between, Paul describes what he calls \"a most excellent way\" (12:31). Love is not another gift for believers to compete over; it is the manner in which every gift is meant to be exercised.",
       },
       {
         type: "h2",
-        text: "Section by section through the chapter",
+        text: "Moving through the chapter section by section",
       },
       {
         type: "h3",
-        text: "Verses 1–3: gifts without love are empty",
+        text: "Verses 1–3: impressive gifts that amount to nothing",
       },
       {
         type: "p",
-        text: "Paul begins with the things the Corinthians admired most and pushes each to its limit. Speaking with the languages of men and of angels, without love, is like \"sounding brass, or a clanging cymbal\"—the loud, hollow noise of pagan temple worship that the city knew well. Prophecy, deep knowledge, and mountain-moving faith without love leave a person \"nothing.\" Even radical generosity and martyrdom, without love, profit nothing. The point is startling: it is possible to do impressive religious things for the sake of your own reputation. God weighs the heart behind the gift.",
+        text: "Paul opens by taking the abilities Corinth prized most and stretching each to an extreme. Someone might speak every human and angelic language, but without love they become \"sounding brass, or a clanging cymbal,\" the empty clatter familiar from the city’s pagan temples. Someone might prophesy, grasp every mystery, and have faith enough to move mountains, yet without love they are \"nothing.\" Even giving away all one owns, or surrendering one’s body, gains nothing if love is absent. The surprise is that a person can perform remarkable religious acts purely to build a reputation, and God looks past the gift to the motive.",
       },
       {
         type: "h3",
-        text: "Verses 4–7: what love does",
+        text: "Verses 4–7: love in action",
       },
       {
         type: "p",
-        text: "In Greek most of these descriptions are verbs, not adjectives. Paul is describing love in action. Each phrase also lands on a specific Corinthian failure. They were impatient with one another, so love is patient. They were jealous of others' gifts, so love does not envy. They were boasting about leaders and knowledge, so love does not brag and is not proud. Their worship was disorderly, so love does not behave inappropriately. They sued one another for advantage, so love does not seek its own way.",
+        text: "In the original Greek, most of these phrases are verbs rather than adjectives, so Paul is showing what love does. Each one also targets a particular weakness in Corinth. The believers were envious of one another’s gifts, so love does not envy. They had little patience with each other, so love is patient. They bragged about their favorite leaders and their superior knowledge, so love does not boast and is not proud. They pursued lawsuits to gain an edge, so love does not insist on its own way. Their gatherings were unruly, so love does not act improperly.",
       },
       {
         type: "ul",
         items: [
-          "Patient — slow to anger; love absorbs offense instead of retaliating at once.",
-          "Kind — love is actively useful and generous, not merely polite.",
-          "Doesn’t envy or brag — love is not threatened by another person's gifts, and does not need to advertise its own.",
-          "Not provoked — love is not touchy or easily irritated.",
-          "Takes no account of evil — love does not keep a running ledger of wrongs to bring up later.",
-          "Rejoices with the truth — love never celebrates sin, even when it is popular, and is glad when what is right prevails.",
-          "Bears, believes, hopes, endures all things — love keeps going; it is not gullible, but it refuses to give up on people.",
+          "Patient — love is slow to anger and takes in an offense instead of striking back immediately.",
+          "Kind — love goes beyond good manners to be practically helpful and generous.",
+          "Doesn’t envy or brag — love feels no threat from someone else’s gifts and has no need to promote its own.",
+          "Not provoked — love is not irritable or quick to take offense.",
+          "Takes no account of evil — love refuses to keep a record of wrongs to produce at the next argument.",
+          "Rejoices with the truth — love takes no pleasure in sin, however fashionable, and is glad when right wins out.",
+          "Bears, believes, hopes, endures all things — love perseveres; it is not naive, yet it will not write people off.",
         ],
       },
       {
         type: "p",
-        text: "Many readers notice that this portrait describes Jesus perfectly. He was patient with slow disciples, kind to outcasts, never boastful, and he endured the cross. That is not an accident. The love Paul describes is the love God showed us first, and it is the love the Holy Spirit produces in believers, the same fruit Paul lists in Galatians 5:22–23.",
+        text: "Readers often observe that the description fits Jesus exactly. He bore patiently with disciples who were slow to understand, showed kindness to outsiders, never boasted, and endured the cross. That match is deliberate. The love Paul portrays is the love God first showed to us, and it is the love the Holy Spirit grows in those who believe, the same fruit named in Galatians 5:22–23.",
       },
       {
         type: "h3",
-        text: "Verses 8–13: love outlasts everything",
+        text: "Verses 8–13: love that outlives all else",
       },
       {
         type: "p",
-        text: "\"Love never fails.\" Paul now looks forward to the end of history. Prophecies, languages, and knowledge are partial tools for this present age. When \"that which is complete\" comes, which most Protestant interpreters understand as the return of Christ and the new creation, those partial gifts will no longer be needed. Paul uses two pictures: a child growing up and putting away childish things, and a person looking into an ancient bronze mirror that gave only a dim reflection. \"For now we see in a mirror, dimly, but then face to face.\" Our present knowledge of God is real but blurry. One day we will know him as fully as he already knows us.",
+        text: "\"Love never fails.\" Here Paul turns his gaze toward the close of history. Prophecy, tongues, and knowledge are incomplete instruments suited to the present age. Once \"that which is complete\" arrives, which the majority of Protestant interpreters take to mean Christ’s return and the new creation, those partial gifts will have served their purpose. Paul offers two images: a child who matures and sets aside childish ways, and someone peering into an ancient polished-bronze mirror that showed only a faint image. \"For now we see in a mirror, dimly, but then face to face.\" What we know of God now is true yet hazy, and one day we will know him as completely as he already knows us.",
       },
       {
         type: "p",
-        text: "Faith, hope, and love all \"remain\" now. But love is the greatest because faith will one day give way to sight and hope will be fulfilled. Love will never be retired. It is the atmosphere of heaven.",
+        text: "For now, faith, hope, and love each \"remain.\" Love ranks highest, though, because faith will eventually become sight and hope will reach its fulfillment. Love never goes out of use; it is the very air of heaven.",
       },
       {
         type: "h2",
-        text: "Common misreadings of 1 Corinthians 13",
+        text: "Ways 1 Corinthians 13 is often misread",
       },
       {
         type: "ul",
         items: [
-          "Treating love as a feeling. Paul defines love by what it does and refuses to do, not by romantic emotion.",
-          "Reading \"bears all things\" as a command to stay silent about abuse. Love rejoices with the truth and does not rejoice in unrighteousness; protecting the vulnerable is itself an act of love.",
-          "Using the chapter to set love against truth. The same letter confronts sin directly, because real love wants what is good for the other person.",
-          "Reading it as a checklist that proves you are already loving. It is better read as a diagnosis that sends us to Christ for forgiveness and to the Spirit for change.",
+          "Reducing love to an emotion. Paul defines it by its actions and its refusals, not by romantic feelings.",
+          "Taking \"bears all things\" as a demand to keep quiet about abuse. Love rejoices with the truth rather than with wrongdoing, and shielding the vulnerable is one of love’s own works.",
+          "Pitting love against truth. This very letter tackles sin head-on, because genuine love seeks the other person’s good.",
+          "Using the passage as a checklist to prove you already love well. It works better as a diagnosis that drives us to Christ for pardon and to the Spirit for transformation.",
         ],
       },
       {
         type: "h2",
-        text: "Why the love chapter is read at weddings",
+        text: "Why couples choose the love chapter for weddings",
       },
       {
         type: "p",
-        text: "Even though Paul addressed a church, the chapter belongs at weddings for a good reason. Marriage brings two sinners into the closest possible life together, and every phrase of verses 4–7 will be tested within the first year. A wise couple hears this reading as a set of vows before the vows: we will be patient with each other, we will not keep score, we will not insist on our own way. If you are preparing for a wedding, pair this chapter with our collection of [Bible verses about marriage and love](/christian-living/bible-verses-about-marriage-and-love) and the deeper principles in [Christian marriage](/christian-living/christian-marriage-biblical-principles).",
+        text: "Although Paul was writing to a congregation, the chapter has earned its place in wedding ceremonies. Marriage joins two sinful people in the most intimate shared life there is, and within the first year every line of verses 4–7 will be put to the test. Wise couples treat the reading as a kind of vow before the vows: we will bear patiently with one another, we will stop keeping score, and we will give up demanding our own way. If your wedding is approaching, read this chapter alongside our list of [Bible verses on marriage and love](/christian-living/bible-verses-about-marriage-and-love) and the fuller teaching in [biblical principles for Christian marriage](/christian-living/christian-marriage-biblical-principles).",
       },
       {
         type: "h2",
-        text: "Passages that stand beside the love chapter",
+        text: "Related passages on love",
       },
       {
         type: "ul",
         items: [
-          "John 13:34–35 — Jesus gives a new commandment: love one another as I have loved you.",
-          "Romans 12:9–10 — let love be without hypocrisy, in honor preferring one another.",
-          "Galatians 5:22–23 — love heads the list of the fruit of the Spirit.",
-          "1 John 4:7–12 — God is love, and his love is completed in us when we love one another.",
+          "John 13:34–35 — Jesus’ new commandment to love one another just as he has loved us.",
+          "Romans 12:9–10 — love that is sincere, with believers outdoing one another in showing honor.",
+          "Galatians 5:22–23 — love stands first among the fruit of the Spirit.",
+          "1 John 4:7–12 — because God is love, his love reaches completion in us as we love each other.",
         ],
       },
       {
         type: "p",
-        text: "For a wider collection on this theme, see our guide to [Bible verses about love](/bible/bible-verses-about-love), and for a study of how the Spirit produces these qualities, read the [fruit of the Spirit study](/bible-study/fruit-of-the-spirit-study).",
+        text: "To explore the theme more widely, browse our collection of [Bible verses on love](/bible/bible-verses-about-love), and to see how the Spirit cultivates these traits, work through our [study of the fruit of the Spirit](/bible-study/fruit-of-the-spirit-study).",
       },
       {
         type: "h2",
-        text: "Putting 1 Corinthians 13 into practice",
+        text: "Living out 1 Corinthians 13",
       },
       {
         type: "p",
-        text: "Try a simple exercise many pastors recommend. Read verses 4–7 aloud and replace the word \"love\" with your own name. \"Sarah is patient and is kind. Sarah doesn’t envy...\" Most of us cannot get past the second line without wincing. That honesty is the point. Then read the same verses again with the name of Jesus, and you will find a portrait that fits without strain. The gospel is that this Jesus loved you this way when you were unlovable, and that his Spirit now forms the same love in you.",
+        text: "Many pastors suggest a simple test. Read verses 4–7 out loud, substituting your own name wherever the word \"love\" appears: \"Sarah is patient and is kind. Sarah doesn’t envy...\" Few of us make it past the second phrase without flinching, and that honest discomfort is exactly the purpose. Next, read the verses once more using the name of Jesus, and the description fits him without any strain. The good news is that Jesus loved you in just this way while you were unlovely, and his Spirit is now shaping that same love in you.",
       },
       {
         type: "p",
-        text: "This week, choose one phrase and practice it in one relationship. If you keep a mental record of a spouse's or coworker's mistakes, ask God to help you tear up the ledger. If you are quick to be irritated, pause before replying. If someone else's success stings, pray for them by name. Love grows through small, repeated choices made in dependence on God.",
+        text: "Over the coming week, pick a single phrase and put it into practice in one relationship. If you have been tallying a coworker’s or spouse’s failures, ask God for help to throw away the tally. If irritation comes quickly, wait a moment before you answer. If another person’s success hurts, pray for that person by name. Love matures through small choices repeated again and again in reliance on God.",
       },
       {
         type: "h2",
-        text: "A prayer from the love chapter",
+        text: "Praying the love chapter",
       },
       {
         type: "p",
-        text: "Lord Jesus, you are patient and kind with me every day. Forgive me for the gifts I have used to make myself look good, and for the wrongs I have counted against others. Fill me with your Spirit so that I bear, believe, hope, and endure with the people you have given me. Until I see you face to face, let love be the greatest thing in my life. Amen.",
+        text: "Lord Jesus, day after day you are patient and kind toward me. Forgive me for using your gifts to make myself look impressive and for keeping count of what others have done against me. Fill me with your Spirit, so that I bear all things, believe all things, hope all things, and endure all things with the people you have placed around me. Until the day I see you face to face, make love the greatest thing in my life. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "proverbs-31-woman",
-    title: "Proverbs 31 Woman: Meaning of the Woman of Valor",
+    title: "Proverbs 31 Woman: The Woman of Valor Explained",
     description:
-      "Who is the Proverbs 31 woman? The woman of valor explained: the acrostic poem, wisdom in everyday life, why it is not a checklist, and lessons for women and men.",
+      "Who is the Proverbs 31 woman? The woman of valor, the Hebrew acrostic, wisdom lived out daily, why it is no checklist, and what it teaches women and men.",
     keywords:
-      "proverbs 31 woman, proverbs 31 meaning, woman of valor, proverbs 31:10-31 explained, virtuous woman bible, worthy woman proverbs",
+      "proverbs 31 woman, woman of valor meaning, eshet chayil, proverbs 31:10-31 commentary, wife of noble character, proverbs 31:30 fear the lord",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New chapter guide to the poem of the worthy woman in Proverbs 31:10–31.",
+    updateNote: "Added a full chapter guide to the poem of the worthy woman, Proverbs 31:10–31.",
     readMinutes: 10,
     faq: [
       {
         q: "Who wrote Proverbs 31?",
-        a: "Proverbs 31:1 says the chapter contains the words King Lemuel's mother taught him. Many interpreters treat verses 10–31 as a separate poem placed at the end of Proverbs, but either way it presents wisdom handed down to the next generation.",
+        a: "According to Proverbs 31:1, the chapter records what King Lemuel’s mother taught him. Many scholars read verses 10–31 as a distinct poem set at the close of the book, but on either view it is wisdom passed from one generation to the next.",
       },
       {
-        q: "What does \"woman of valor\" mean?",
-        a: "The Hebrew phrase eshet chayil uses a word often linked with strength, capability, and even military courage. Translations render it \"worthy,\" \"virtuous,\" \"excellent,\" or \"capable\" woman.",
+        q: "What does the phrase \"woman of valor\" mean?",
+        a: "It renders the Hebrew eshet chayil, built on a word frequently associated with strength, ability, and even courage in battle. English versions translate it as a \"worthy,\" \"virtuous,\" \"excellent,\" or \"capable\" woman.",
       },
       {
-        q: "Is the Proverbs 31 woman a real person?",
-        a: "The poem is an idealized portrait rather than a biography. It gathers wisdom into the shape of a life, which is why it closes the book that began by picturing Wisdom as a woman calling in the streets.",
+        q: "Was the Proverbs 31 woman a real historical person?",
+        a: "The poem paints an ideal rather than telling one woman’s life story. It shapes wisdom into the form of a life, which explains why it concludes a book that opened by portraying Wisdom as a woman crying out in the streets.",
       },
       {
-        q: "What is the most important verse in Proverbs 31?",
-        a: "Verse 30 is the key: charm is deceitful and beauty is vain, but a woman who fears Yahweh shall be praised. It ties the poem back to the theme of the whole book in Proverbs 1:7.",
+        q: "Which verse in Proverbs 31 matters most?",
+        a: "Verse 30 unlocks the poem: charm deceives and beauty is fleeting, but the woman who fears Yahweh will be praised. That line connects the portrait to the theme of the entire book stated in Proverbs 1:7.",
       },
     ],
     sources: [
@@ -226,157 +226,157 @@ export const greatChapterArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "For many Christian women, Proverbs 31 is the most intimidating chapter in the Bible. She rises before dawn, runs a textile business, buys real estate, plants a vineyard, cares for the poor, and never seems to sit down. Some women have been handed this passage as a job description they could never meet. Others have quietly decided to avoid it. Both responses miss what the poem actually is: a celebration of wisdom made visible in ordinary life, written to close the entire book of Proverbs.",
+        text: "Ask Christian women which chapter of Scripture makes them most anxious, and Proverbs 31 often tops the list. The woman it describes is up before sunrise, manages a cloth business, purchases a field, plants a vineyard, helps the poor, and apparently never rests. Some have received the passage as a job description no one could fulfill, while others have simply learned to skip it. Both reactions overlook its real nature: a poem celebrating wisdom as it shows up in everyday life, composed as the closing word of the whole book of Proverbs.",
       },
       {
         type: "h2",
-        text: "The passage in the World English Bible",
+        text: "Key verses in the World English Bible",
       },
       {
         type: "p",
-        text: "The poem opens with a question: \"Who can find a worthy woman? For her price is far above rubies. The heart of her husband trusts in her. He shall have no lack of gain. She does him good, and not harm, all the days of her life\" (31:10–12).",
+        text: "The poem begins by asking a question: \"Who can find a worthy woman? For her price is far above rubies. The heart of her husband trusts in her. He shall have no lack of gain. She does him good, and not harm, all the days of her life\" (31:10–12).",
       },
       {
         type: "p",
-        text: "Its climax comes near the end: \"Strength and dignity are her clothing. She laughs at the time to come. She opens her mouth with wisdom. Kind instruction is on her tongue\" (31:25–26). And it concludes: \"Charm is deceitful, and beauty is vain; but a woman who fears Yahweh, she shall be praised. Give her of the fruit of her hands! Let her works praise her in the gates!\" (31:30–31). Read the full poem in [Proverbs 31](/bible/proverbs/31).",
+        text: "Toward the end it rises to its high point: \"Strength and dignity are her clothing. She laughs at the time to come. She opens her mouth with wisdom. Kind instruction is on her tongue\" (31:25–26). Its final lines say: \"Charm is deceitful, and beauty is vain; but a woman who fears Yahweh, she shall be praised. Give her of the fruit of her hands! Let her works praise her in the gates!\" (31:30–31). The complete poem can be read in [Proverbs chapter 31](/bible/proverbs/31).",
       },
       {
         type: "h2",
-        text: "Literary context: an acrostic that ends a book",
+        text: "Literary setting: an alphabet poem that closes the book",
       },
       {
         type: "p",
-        text: "Verses 10–31 form an acrostic. Each of the twenty-two verses begins with the next letter of the Hebrew alphabet, from aleph to tav. Acrostics were a way of saying \"this is the complete picture, from A to Z.\" Psalm 119 and Lamentations 1–4 use the same device. The form tells us we are reading carefully crafted poetry, not a list of daily chores.",
+        text: "Verses 10–31 are an acrostic: each of the twenty-two verses opens with the following letter of the Hebrew alphabet, running from aleph through tav. Writers used this pattern to signal completeness, the whole picture from A to Z. The same technique appears in Psalm 119 and in Lamentations 1–4. Recognizing the form reminds us that this is artful poetry, not a to-do list for each day.",
       },
       {
         type: "p",
-        text: "The placement matters too. Proverbs opens with Lady Wisdom, personified as a woman who calls out in the city streets and builds her house (chapters 1, 8, and 9). The young reader is urged to embrace her and to avoid the seductive foolish woman. The book then ends with a portrait of a real-life woman who embodies that same wisdom in her home, her trade, and her community. The first readers would have heard the echo: what wisdom looks like when it moves into a household.",
+        text: "Where the poem sits is significant as well. Proverbs begins with Lady Wisdom, pictured as a woman who cries out in the public squares and builds her house (chapters 1, 8, and 9). The young reader is told to welcome her and to resist the alluring woman of folly. The book then closes by portraying a flesh-and-blood woman who lives out that very wisdom in her household, her business, and her town. Original hearers would have caught the connection: this is wisdom taking up residence in a home.",
       },
       {
         type: "p",
-        text: "Verse 1 also frames the chapter as the teaching of King Lemuel's mother. A mother is instructing her son about what kind of wife to look for and what kind of character to value. The poem was first addressed to a young man, which is worth remembering before treating it only as instruction for women.",
+        text: "The first verse also presents the chapter as instruction from King Lemuel’s mother. She is teaching her son which qualities to seek in a wife and which kind of character deserves honor. Because the poem was originally spoken to a young man, it should not be treated as a lesson for women alone.",
       },
       {
         type: "h2",
-        text: "What the poem says, section by section",
+        text: "Walking through the poem",
       },
       {
         type: "h3",
-        text: "Verses 10–12: a rare and trustworthy treasure",
+        text: "Verses 10–12: a rare treasure worthy of trust",
       },
       {
         type: "p",
-        text: "The Hebrew phrase behind \"worthy woman\" is eshet chayil. The word chayil is used elsewhere for strength, wealth, and the valor of warriors. Ruth is called by the same phrase in Ruth 3:11, and she was a poor widow from Moab, not a wealthy estate manager. The idea is strength of character. Her husband trusts her completely, and her influence on him is good every day of her life.",
+        text: "Behind the English \"worthy woman\" stands the Hebrew eshet chayil. Elsewhere chayil describes might, wealth, and the bravery of soldiers. Ruth 3:11 applies the identical phrase to Ruth, a poor Moabite widow rather than a prosperous household manager, which shows the term is about strength of character. Her husband places full confidence in her, and she brings him good throughout her life.",
       },
       {
         type: "h3",
-        text: "Verses 13–24: wisdom at work",
+        text: "Verses 13–24: wisdom put to work",
       },
       {
         type: "p",
-        text: "This long central section is full of hands. She works eagerly with her hands, lays her hands to the distaff, and extends her hands to the needy. She is industrious and shrewd: she seeks wool and flax, trades like merchant ships, evaluates a field before buying it, and checks that her merchandise is profitable. She plans ahead, so snow holds no fear for her household. Yet the same hands that hold the spindle open to the poor. Her diligence serves others, not just her own success. Verse 23 mentions that her husband is respected at the city gates, suggesting that her faithful work strengthens his public standing.",
+        text: "Hands appear again and again in this extended middle section. She works willingly with her hands, sets them to the distaff, and reaches them out to the poor. She is hardworking and astute: she obtains wool and flax, brings in goods like trading ships, inspects a field before purchasing it, and makes sure her trade turns a profit. Because she prepares in advance, winter snow does not frighten her household. The very hands that grip the spindle also open to those in need, so her diligence benefits others rather than serving only herself. Verse 23 notes that her husband is well known at the city gates, hinting that her faithful labor supports his public reputation.",
       },
       {
         type: "h3",
-        text: "Verses 25–27: strength, dignity, and wise speech",
+        text: "Verses 25–27: strength, dignity, and wise words",
       },
       {
         type: "p",
-        text: "\"She laughs at the time to come.\" This is not denial about the future but confidence rooted in preparation and faith. Her words are wise, and \"kind instruction\" is on her tongue. The Hebrew phrase is literally the torah of chesed, the teaching of steadfast love. Her speech carries the covenant kindness that marks God himself.",
+        text: "\"She laughs at the time to come.\" Her laughter is not a refusal to face what lies ahead; it is confidence grounded in faith and careful preparation. She speaks with wisdom, and \"kind instruction\" is on her tongue. In Hebrew this is literally the torah of chesed, the instruction of steadfast love, so her words reflect the covenant faithfulness that characterizes God himself.",
       },
       {
         type: "h3",
-        text: "Verses 28–31: praise in the gates",
+        text: "Verses 28–31: honored at the gates",
       },
       {
         type: "p",
-        text: "Her children and husband speak her blessing. Then verse 30 gives the key to the whole poem: charm and beauty fade, but the fear of Yahweh lasts. This brings us back to Proverbs 1:7, where the fear of Yahweh is the beginning of knowledge. The book begins and ends in the same place. Her real secret is not efficiency but reverence for God.",
+        text: "Her husband and children rise up to bless her. Verse 30 then supplies the key to everything: charm and beauty pass away, while the fear of Yahweh endures. That returns us to Proverbs 1:7, which calls the fear of Yahweh the beginning of knowledge, so the book starts and finishes at the same point. What sets her apart is not productivity but reverence toward God.",
       },
       {
         type: "h2",
-        text: "Common misreadings of Proverbs 31",
+        text: "Frequent misunderstandings of Proverbs 31",
       },
       {
         type: "ul",
         items: [
-          "Reading it as a daily checklist. The poem compresses a lifetime of wise choices into twenty-two lines; no woman was expected to do every task every day.",
-          "Treating it as only for married women with children. Its central quality, the fear of the Lord, is available to every believer, single or married.",
-          "Using it to confine women to the kitchen. She buys land, trades goods, and is praised publicly in the city gates.",
-          "Making it about outward appearance or productivity. Verse 30 explicitly ranks reverence for God above charm and beauty.",
-          "Assuming the poem says nothing to men. It was first spoken to a son, teaching him what to honor and how to praise.",
+          "Treating it as a daily task list. The poem condenses a lifetime of wise decisions into twenty-two lines; no woman was meant to accomplish every item every day.",
+          "Assuming it applies only to wives and mothers. Its core trait, fearing the Lord, belongs to every believer, whether married or single.",
+          "Citing it to restrict women to domestic chores. This woman purchases property, conducts trade, and receives public praise at the city gates.",
+          "Focusing on looks or output. Verse 30 plainly places reverence for God above both beauty and charm.",
+          "Thinking it has no message for men. A mother first spoke it to her son, teaching him what deserves honor and how to give praise.",
         ],
       },
       {
         type: "h2",
-        text: "Related passages",
+        text: "Connected passages",
       },
       {
         type: "ul",
         items: [
-          "Proverbs 8 — Wisdom calls out and describes her own value as better than rubies.",
-          "Ruth 3:11 — Boaz calls Ruth a \"worthy woman,\" the same phrase used in Proverbs 31:10.",
-          "1 Peter 3:3–4 — the lasting beauty of a gentle and quiet spirit, precious to God.",
-          "Titus 2:3–5 — older women teaching younger women what is good.",
+          "Proverbs 8 — Wisdom speaks for herself and declares that her worth surpasses rubies.",
+          "Ruth 3:11 — Boaz describes Ruth as a \"worthy woman,\" the very phrase found in Proverbs 31:10.",
+          "1 Peter 3:3–4 — the enduring beauty of a gentle and quiet spirit, which God treasures.",
+          "Titus 2:3–5 — mature women training younger women in what is good.",
         ],
       },
       {
         type: "p",
-        text: "For more of the wisdom tradition, read our explanation of [Proverbs 3:5–6](/bible/proverbs-3-5-6-meaning), and for how these values shape a home, see [biblical wisdom for relationships](/christian-living/biblical-wisdom-for-relationships).",
+        text: "To go further into Israel’s wisdom literature, read our guide to the [meaning of Proverbs 3:5–6](/bible/proverbs-3-5-6-meaning), and to see how these values shape family life, visit our page on [biblical wisdom in relationships](/christian-living/biblical-wisdom-for-relationships).",
       },
       {
         type: "h2",
-        text: "Living the Proverbs 31 poem today",
+        text: "Applying the woman of valor poem now",
       },
       {
         type: "p",
-        text: "For women, the poem is an invitation rather than a verdict. Your seasons may look very different from hers. You may work in an office, care for aging parents, be single, or be raising small children with little sleep. The question the poem asks is not whether you can match her schedule, but whether your strength flows from the fear of the Lord. Diligence, generosity to the needy, wise and kind speech, and calm confidence about the future can grow in any season.",
+        text: "Women can receive this poem as an invitation instead of a judgment. Your circumstances may differ greatly from hers: you might be single, work in an office, look after elderly parents, or be raising toddlers on very little sleep. The poem does not ask whether you can keep pace with her calendar. It asks whether your strength comes from fearing the Lord. Hard work, generosity toward the poor, speech that is wise and kind, and quiet confidence about tomorrow can flourish in every stage of life.",
       },
       {
         type: "p",
-        text: "For men, the chapter has two clear lessons. First, value character over charm when you think about a spouse; the poem says beauty is fleeting. Second, follow the husband in verses 28–29 and speak praise out loud. Many wives and mothers labor faithfully and rarely hear it named. \"Let her works praise her in the gates\" is a call for public honor, not private assumption.",
+        text: "Men can draw two plain lessons from the chapter. The first is to prize character above charm when considering a spouse, since the poem warns that beauty does not last. The second is to imitate the husband of verses 28–29 by voicing praise aloud. Countless wives and mothers work faithfully without ever hearing their labor acknowledged. \"Let her works praise her in the gates\" calls for honor given openly rather than appreciation silently assumed.",
       },
       {
         type: "p",
-        text: "For the whole church, the poem shows what wisdom looks like in work and home. Christ is the true wisdom of God (1 Corinthians 1:30), and every believer, man or woman, grows into this kind of strength by walking with him.",
+        text: "For the church as a whole, the poem pictures wisdom at work in the household and the marketplace. Christ himself is the wisdom of God (1 Corinthians 1:30), and every believer, male or female, grows into this kind of strength by walking closely with him.",
       },
       {
         type: "h2",
-        text: "A prayer from Proverbs 31",
+        text: "Praying from Proverbs 31",
       },
       {
         type: "p",
-        text: "Lord, thank you for the strong and faithful women you have placed in my life. Teach me to fear you above every other concern, to work with diligence, to open my hands to the needy, and to speak with kindness and wisdom. Free me from comparing myself with an impossible standard, and clothe me with the strength and dignity that come from you. Help me to praise what is good in others out loud. In Jesus's name, amen.",
+        text: "Father, I thank you for the faithful, strong women you have brought into my life. Teach me to revere you more than anything else, to labor diligently, to open my hands to the poor, and to speak with wisdom and kindness. Release me from measuring myself against an impossible ideal, and clothe me instead with the strength and dignity you give. Help me to name and praise the good I see in others. In the name of Jesus, amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "ecclesiastes-3-meaning",
-    title: "Ecclesiastes 3 Meaning: A Time for Everything",
+    title: "Ecclesiastes 3 Meaning: A Time for Everything Under Heaven",
     description:
-      "Ecclesiastes 3 meaning: \"a time for everything\" in verses 1–8, eternity set in our hearts, why it is read at funerals, and what the Teacher wants us to learn.",
+      "What Ecclesiastes 3 means: the “time for everything” poem of verses 1–8, eternity placed in our hearts, its use at funerals, and the lesson the Teacher draws.",
     keywords:
-      "ecclesiastes 3 meaning, a time for everything, to everything there is a season, eternity in their hearts, ecclesiastes 3:11 meaning",
+      "ecclesiastes 3 meaning, a time for everything bible, a season for every purpose under heaven, set eternity in the human heart, ecclesiastes 3:1-8 explained",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New chapter guide to the seasons poem and Qoheleth's argument in Ecclesiastes 3.",
+    updateNote: "Added a full chapter guide to the poem of seasons and Qoheleth’s reasoning in Ecclesiastes 3.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is the meaning of Ecclesiastes 3:1?",
-        a: "\"For everything there is a season, and a time for every purpose under heaven.\" Human life moves through appointed times that we do not control. God governs the seasons; our task is to recognize them and live faithfully in each one.",
+        q: "What does Ecclesiastes 3:1 mean?",
+        a: "\"For everything there is a season, and a time for every purpose under heaven.\" Our lives pass through set times that lie outside our control. God rules over those seasons, and our calling is to discern which one we are in and to live faithfully within it.",
       },
       {
-        q: "What does \"eternity in their hearts\" mean?",
-        a: "Ecclesiastes 3:11 says God has set eternity in human hearts. We sense that life should mean more than the passing moment, yet we cannot grasp God's whole plan from beginning to end. That longing points us toward God.",
+        q: "What does it mean that God set \"eternity in their hearts\"?",
+        a: "According to Ecclesiastes 3:11, God has placed a sense of eternity within human beings. We feel that life ought to amount to more than the present moment, yet we are unable to comprehend God’s full plan from start to finish. That ache directs us to him.",
       },
       {
-        q: "Does Ecclesiastes 3 say there is a time to hate and kill?",
-        a: "It describes the realities of a fallen world, not a list of commands. There are seasons when justice requires opposing evil and when war or death comes. The poem observes life as it is under God's sovereignty.",
+        q: "Is Ecclesiastes 3 saying there is a time to kill and to hate?",
+        a: "The poem describes how life actually unfolds in a fallen world; it is not issuing commands. Some seasons call for resisting evil for the sake of justice, and war and death do arrive. The Teacher is observing reality under God’s rule.",
       },
       {
-        q: "Why is Ecclesiastes 3 read at funerals?",
-        a: "Because it names both birth and death as appointed times, gives permission to weep and mourn, and reminds mourners that God makes everything beautiful in its time, even when we cannot yet see how.",
+        q: "Why do people read Ecclesiastes 3 at funerals?",
+        a: "It treats both birth and death as appointed moments, allows space to weep and grieve, and assures mourners that God makes everything beautiful in its time, even when they cannot yet see how that could be so.",
       },
     ],
     sources: [
@@ -389,160 +389,160 @@ export const greatChapterArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "You may know Ecclesiastes 3 without realizing it. Its opening lines became a folk-rock hit in the 1960s, and they are read at funerals, graduations, and retirements. \"For everything there is a season\" has a calming rhythm. But the poem sits inside one of the most honest and unsettling books in the Bible. The Teacher who wrote it is not offering a soothing slogan. He is wrestling with how to live when we do not control our times, and he points us to a God who does.",
+        text: "Even people who have never opened Ecclesiastes have probably heard chapter 3. A 1960s folk-rock song borrowed its opening, and the lines show up at graduations, retirement parties, and memorial services. The cadence of \"For everything there is a season\" feels soothing. Yet the poem belongs to one of Scripture’s most candid and disturbing books. Its author is not handing out comforting slogans; he is struggling with how to live when our times are not ours to command, and he directs us to the God who does command them.",
       },
       {
         type: "h2",
-        text: "The seasons poem in the World English Bible",
+        text: "The poem of seasons (World English Bible)",
       },
       {
         type: "p",
-        text: "Verses 1–4 read: \"For everything there is a season, and a time for every purpose under heaven: a time to be born, and a time to die; a time to plant, and a time to pluck up that which is planted; a time to kill, and a time to heal; a time to break down, and a time to build up; a time to weep, and a time to laugh; a time to mourn, and a time to dance.\"",
+        text: "The first four verses say: \"For everything there is a season, and a time for every purpose under heaven: a time to be born, and a time to die; a time to plant, and a time to pluck up that which is planted; a time to kill, and a time to heal; a time to break down, and a time to build up; a time to weep, and a time to laugh; a time to mourn, and a time to dance.\"",
       },
       {
         type: "p",
-        text: "The poem continues through verse 8, ending: \"a time to love, and a time to hate; a time for war, and a time for peace.\" Then comes the line many consider the key to the chapter, verse 11: \"He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end.\" You can read the whole chapter in [Ecclesiastes 3](/bible/ecclesiastes/3).",
+        text: "The list runs on to verse 8 and concludes: \"a time to love, and a time to hate; a time for war, and a time for peace.\" After it comes verse 11, which many readers regard as the chapter’s key: \"He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end.\" The full text is available in [Ecclesiastes chapter 3](/bible/ecclesiastes/3).",
       },
       {
         type: "h2",
-        text: "Who is the Teacher, and what is his argument?",
+        text: "The Teacher and the case he is making",
       },
       {
         type: "p",
-        text: "Ecclesiastes is the voice of Qoheleth, a Hebrew word meaning \"one who gathers\" an assembly, usually translated \"the Preacher\" or \"the Teacher.\" He is described as a son of David and king in Jerusalem, and Christian tradition has long linked the book with Solomon, though many evangelical scholars think the author adopted a Solomon-like persona. Either way, he writes as someone who had every advantage: wisdom, wealth, building projects, and pleasure.",
+        text: "The book speaks in the voice of Qoheleth, a Hebrew term for someone who \"gathers\" an assembly, commonly rendered \"the Preacher\" or \"the Teacher.\" He is introduced as David’s son and king in Jerusalem. Christian tradition has long associated the book with Solomon, although many evangelical scholars believe the writer took on a Solomon-like persona. In either case, he speaks as a man who enjoyed every advantage, including wisdom, riches, great building projects, and every pleasure.",
       },
       {
         type: "p",
-        text: "His repeated verdict is that everything \"under the sun\" is hevel, translated \"vanity\" or \"meaningless.\" The word literally means breath or vapor. Life is brief, slippery, and hard to hold. Work, wisdom, and riches cannot secure lasting gain, because death comes to the wise and the foolish alike. Ecclesiastes is not a book of despair, though. Again and again the Teacher returns to a better answer: fear God, keep his commandments, and receive daily food, work, and companionship as gifts from his hand.",
+        text: "Again and again he concludes that everything \"under the sun\" is hevel, a word translated \"vanity\" or \"meaningless\" that literally means vapor or breath. Life is short, elusive, and impossible to grip. Neither labor nor wisdom nor wealth guarantees lasting profit, since the fool and the wise man both die. Still, Ecclesiastes is no book of hopelessness. The Teacher keeps circling back to a better answer: fear God, obey his commands, and accept daily bread, meaningful work, and companionship as gifts from his hand.",
       },
       {
         type: "p",
-        text: "Chapter 3 fits this argument. After the poem the Teacher asks, \"What profit has he who works in that in which he labors?\" (3:9). If our times are set by Another, what can our striving add? His answer is not to stop working, but to trust God's timing and enjoy the gifts he gives.",
+        text: "Chapter 3 advances that same case. Right after the poem, the Teacher asks, \"What profit has he who works in that in which he labors?\" (3:9). If Someone else has fixed our times, what can all our effort accomplish? His conclusion is not to quit working but to rely on God’s timing and delight in what God provides.",
       },
       {
         type: "h2",
-        text: "Walking through the chapter",
+        text: "A walk through Ecclesiastes 3",
       },
       {
         type: "h3",
-        text: "Verses 1–8: fourteen pairs of opposites",
+        text: "Verses 1–8: fourteen pairs of contrasts",
       },
       {
         type: "p",
-        text: "The poem lists fourteen pairs, twenty-eight times in all. Hebrew poetry often uses opposites to express totality, so these pairs stand for the whole range of human experience. They move from the biggest boundaries of life—birth and death—through farming, building, grief, celebration, relationships, speech, and conflict. Some lines are hard to interpret. \"A time to cast away stones\" may refer to clearing a field or to an enemy ruining it; ancient readers proposed several meanings. The overall point is clear: no single season lasts, and no human being chooses which season arrives.",
+        text: "The poem sets out fourteen pairs, twenty-eight times altogether. Hebrew poets often paired opposites to express completeness, so the list represents the entire span of human life. It travels from life’s outermost limits, birth and death, through agriculture, construction, sorrow, festivity, friendship, speech, and strife. Certain lines are puzzling; \"a time to cast away stones\" might describe clearing a field for planting or an enemy spoiling it, and early interpreters suggested a range of explanations. The main message is plain enough: no season stays forever, and no person decides which season comes next.",
       },
       {
         type: "p",
-        text: "This poem gives real permission. There is a time to weep and a time to mourn. Christians are not required to put on a cheerful face when grief comes. There is also a time to keep silence and a time to speak, which is wisdom every friend of a grieving person needs. And there is a time to laugh and dance again, even if that time feels far away.",
+        text: "The poem also grants genuine permission. Weeping and mourning have their proper time, so believers need not fake cheerfulness when sorrow arrives. Silence and speech each have a time as well, a piece of wisdom every friend of the bereaved should take to heart. And laughter and dancing will have their time again, however distant that may feel right now.",
       },
       {
         type: "h3",
-        text: "Verses 9–11: the burden and the beauty",
+        text: "Verses 9–11: burden and beauty together",
       },
       {
         type: "p",
-        text: "The Teacher admits that the shifting seasons feel like a burden God has given humanity. Yet he says God \"has made everything beautiful in its time.\" The word can also mean fitting or appropriate. In God's hands each season has its place. Then the profound line: God has \"set eternity in their hearts.\" Unlike animals, we sense that there must be more than the present moment. We long for permanence, meaning, and justice. Yet we cannot see the whole of God's work from beginning to end. We live with a deep longing and a limited view.",
+        text: "The Teacher concedes that the changing seasons feel like a weight God has laid on humankind. Even so, he declares that God \"has made everything beautiful in its time,\" using a word that can also mean suitable or fitting, so that each season has its proper place under God’s hand. Then comes the remarkable statement that God has \"set eternity in their hearts.\" Unlike the animals, human beings sense there must be something beyond this moment; we crave permanence, purpose, and justice. Yet we cannot survey God’s work from first to last, and so we live with a profound yearning and a narrow field of vision.",
       },
       {
         type: "h3",
-        text: "Verses 12–15: receiving life as a gift",
+        text: "Verses 12–15: accepting life as God’s gift",
       },
       {
         type: "p",
-        text: "Because we cannot master time, the Teacher commends a humble joy: to rejoice, to do good, to eat and drink and find satisfaction in work, which he calls \"the gift of God.\" Whatever God does lasts forever, and he does it \"that men should fear before him.\" The right response to God's sovereignty is reverence, not anxiety.",
+        text: "Since we cannot control time, the Teacher recommends a modest kind of joy: to be glad, to do good, and to eat, drink, and find contentment in one’s labor, all of which he calls \"the gift of God.\" What God does endures forever, and he acts \"that men should fear before him.\" The fitting response to his sovereign rule is reverent awe rather than worry.",
       },
       {
         type: "h3",
-        text: "Verses 16–22: injustice and death",
+        text: "Verses 16–22: injustice and the grave",
       },
       {
         type: "p",
-        text: "The chapter ends on harder ground. The Teacher sees wickedness in the very places where justice should be, and he trusts that God will judge in his own time. He also notes that humans and animals both die and return to dust, and asks who knows what happens to the human spirit. This is an honest observation from \"under the sun,\" from the limited view of human experience alone. Later Scripture brings far more light: Ecclesiastes 12:7 says the spirit returns to God who gave it, and the New Testament proclaims Christ's resurrection as the firstfruits of ours.",
+        text: "The final section moves onto rougher terrain. The Teacher notices wickedness exactly where justice ought to reign, and he trusts God to judge when the time comes. He observes that people and animals alike die and go back to the dust, and he wonders who can say what becomes of the human spirit. This is a frank report from \"under the sun,\" the narrow perspective of human experience on its own. Later Scripture sheds much more light: Ecclesiastes 12:7 states that the spirit returns to the God who gave it, and the New Testament announces Christ’s resurrection as the firstfruits of our own.",
       },
       {
         type: "h2",
-        text: "Common misreadings of Ecclesiastes 3",
+        text: "Mistaken readings of Ecclesiastes 3",
       },
       {
         type: "ul",
         items: [
-          "Fatalism: thinking that because times are appointed, our choices do not matter. The Teacher still calls us to do good and fear God.",
-          "Moral permission: reading \"a time to kill\" or \"a time to hate\" as encouragement. The poem observes the realities of a broken world; it is not a list of instructions.",
-          "Treating verses 19–21 as the Bible's final word on life after death. The Teacher speaks deliberately from a limited, under-the-sun viewpoint.",
-          "Using the poem as a cliché to hurry someone through grief. It honors the time to mourn instead of skipping it.",
+          "Fatalism: concluding that since times are appointed, nothing we choose makes a difference. The Teacher still urges us to fear God and do good.",
+          "Moral license: hearing \"a time to kill\" or \"a time to hate\" as an endorsement. The poem describes life in a fractured world rather than giving instructions.",
+          "Taking verses 19–21 as Scripture’s last word on the afterlife. The Teacher intentionally speaks from a restricted, under-the-sun perspective.",
+          "Quoting the poem as a platitude to rush someone past their grief. The text honors the time to mourn rather than skipping over it.",
         ],
       },
       {
         type: "h2",
-        text: "Ecclesiastes 3 at funerals",
+        text: "Reading Ecclesiastes 3 at a funeral",
       },
       {
         type: "p",
-        text: "Pastors often read this chapter at memorial services because it holds together what mourners feel. A time to be born and a time to die frames a whole life between two appointed moments, both known to God. The time to weep tells grieving families that their tears are not a lack of faith. And verse 11 offers a quiet hope: even this season, which feels anything but beautiful, is held by a God who makes everything fitting in its time. If you are walking through loss, our pages of [Bible verses for grief](/christian-living/bible-verses-for-grief) and [Bible verses about death and heaven](/bible/bible-verses-about-death-and-heaven) carry that hope further.",
+        text: "Ministers frequently choose this chapter for memorial services because it gives words to what grieving people experience. A time to be born and a time to die frames an entire life between two moments that God has appointed and knows. The time to weep assures families that tears are not a failure of faith. Verse 11 holds out a gentle hope: even this season, which seems anything but beautiful, rests in the hands of a God who makes everything fitting in its time. If you are grieving, our collections of [Scripture for times of grief](/christian-living/bible-verses-for-grief) and [verses about death and heaven](/bible/bible-verses-about-death-and-heaven) extend that hope.",
       },
       {
         type: "h2",
-        text: "Passages that speak to the same questions",
+        text: "Other passages on time and trust",
       },
       {
         type: "ul",
         items: [
-          "Psalm 31:15 — \"My times are in your hand,\" a prayer of trust in God's timing.",
-          "Psalm 90:12 — teach us to number our days, that we may gain a heart of wisdom.",
-          "Romans 8:28 — God works all things together for good for those who love him.",
-          "2 Corinthians 4:17–18 — light and momentary affliction compared with an eternal weight of glory.",
+          "Psalm 31:15 — \"My times are in your hand,\" a prayer that rests in God’s timing.",
+          "Psalm 90:12 — a request that God teach us to count our days so we may gain a wise heart.",
+          "Romans 8:28 — God works all things together for the good of those who love him.",
+          "2 Corinthians 4:17–18 — brief, light affliction set beside an eternal weight of glory.",
         ],
       },
       {
         type: "h2",
-        text: "Living wisely in your current season",
+        text: "Wisdom for the season you are in",
       },
       {
         type: "p",
-        text: "Start by naming the season you are in. Is it a time to build or to break down, to keep or to let go, to speak or to stay quiet? Many of our struggles come from fighting the season God has allowed. A young parent may need to accept a time of fewer personal goals. Someone recently retired may be entering a time to plant in new ways. A person who has lost a spouse is in a time to mourn, and the church should give room for it.",
+        text: "Begin by identifying your present season. Is this a time for building or tearing down, for holding on or releasing, for speaking up or keeping quiet? Much of our frustration comes from resisting the season God has permitted. A new parent may have to accept a stretch with fewer personal ambitions. A recent retiree may be stepping into a time to plant in fresh ways. Someone who has buried a spouse is in a time to mourn, and the church ought to make space for that.",
       },
       {
         type: "p",
-        text: "Then let the eternity in your heart drive you toward God. That restless longing is not a defect; it is a signpost. Augustine famously prayed that our hearts are restless until they rest in God. Ecclesiastes shows the hunger, and the gospel shows the bread: Jesus Christ, who entered our time and rose from the dead so that our times would end not in dust but in resurrection.",
+        text: "Next, allow the eternity in your heart to push you toward God. That restlessness is not a flaw but a road sign. Augustine famously confessed that our hearts remain restless until they find their rest in God. Ecclesiastes exposes the hunger, and the gospel supplies the bread: Jesus Christ, who stepped into our time and rose from the grave so that our days would end not in dust but in resurrection.",
       },
       {
         type: "h2",
-        text: "A prayer from Ecclesiastes 3",
+        text: "Praying Ecclesiastes 3",
       },
       {
         type: "p",
-        text: "Eternal God, my times are in your hand. Help me to recognize the season I am in and to live faithfully within it. When it is a time to weep, stay near me. When it is a time to laugh, keep me grateful. Thank you for setting eternity in my heart, and for answering that longing in Jesus. Make this season beautiful in your time, even when I cannot see how. Amen.",
+        text: "Everlasting God, my times rest in your hands. Teach me to discern the season I am living in and to walk faithfully through it. In the time to weep, stay close beside me, and in the time to laugh, keep my heart thankful. Thank you for placing eternity in my heart and for satisfying that longing in Jesus. Make this season beautiful in your own time, even when I cannot see the way. Amen.",
       },
     ],
   },
   {
     pillar: "bible",
     slug: "psalm-139-meaning",
-    title: "Psalm 139 Meaning: Fearfully and Wonderfully Made",
+    title: "Psalm 139 Meaning: Fearfully and Wonderfully Made by God",
     description:
-      "Psalm 139 meaning: God knows you completely, is present everywhere, formed you in the womb, and why David prays the hard verses 19–22 before \"search me, God.\"",
+      "Psalm 139 explained: God knows you fully, is present everywhere, and formed you in the womb, and why David prays hard verses 19–22 before “search me, God.”",
     keywords:
-      "psalm 139 meaning, fearfully and wonderfully made, psalm 139 explained, search me o god, psalm 139:13-14, you knit me together",
+      "psalm 139 meaning, i am fearfully and wonderfully made meaning, psalm 139 commentary, search me o god and know my heart, psalm 139:13-16, knit together in my mother's womb",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New chapter guide to Psalm 139, including its difficult closing verses.",
+    updateNote: "Added a full chapter guide to Psalm 139 that also addresses its hard final verses.",
     readMinutes: 10,
     faq: [
       {
         q: "What does \"fearfully and wonderfully made\" mean?",
-        a: "In Psalm 139:14 David praises God for the awe-inspiring, distinctive way he formed him. \"Fearfully\" points to awe and reverence; \"wonderfully\" to being set apart and marvelous. The focus is on God's skill as Creator.",
+        a: "In Psalm 139:14 David worships God for the astonishing and distinctive way he was formed. \"Fearfully\" conveys awe and reverence, while \"wonderfully\" conveys being marvelous and set apart. The spotlight falls on the Creator’s craftsmanship.",
       },
       {
-        q: "Who wrote Psalm 139?",
-        a: "The heading attributes it to David and addresses it to the chief musician, meaning it was intended for Israel's public worship as well as private prayer.",
+        q: "Who is the author of Psalm 139?",
+        a: "Its heading credits David and directs it to the chief musician, which indicates the psalm was meant for Israel’s gathered worship and not only for private devotion.",
       },
       {
-        q: "Why does Psalm 139 talk about hating the wicked?",
-        a: "Verses 19–22 express David's loyalty to God against those who openly defy him and shed blood. He hands judgment to God, then immediately asks God to search his own heart, which keeps the prayer from becoming self-righteous.",
+        q: "Why does Psalm 139 speak of hating the wicked?",
+        a: "In verses 19–22 David declares his allegiance to God against violent people who openly defy him. He leaves the judging to God and then at once asks God to examine his own heart, which keeps the prayer from turning self-righteous.",
       },
       {
-        q: "What does Psalm 139 teach about God?",
-        a: "It teaches God's omniscience (he knows everything), omnipresence (he is everywhere), and his role as Creator of each person. These truths are presented not as abstract doctrine but as personal comfort.",
+        q: "What does Psalm 139 reveal about God?",
+        a: "It shows that God knows all things (omniscience), is present everywhere (omnipresence), and personally creates each human being. The psalm offers these truths as personal reassurance rather than detached theology.",
       },
     ],
     sources: [
@@ -555,129 +555,129 @@ export const greatChapterArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Being fully known can feel like the most frightening thing in the world. Most of us manage what others see. We share the parts of ourselves that are presentable and hide the rest. Psalm 139 begins with a God who sees all of it—every thought, every word before it is spoken, every place we try to run—and somehow the psalm ends not in terror but in trust. That is why it is one of the most loved psalms for people struggling with identity, loneliness, or shame.",
+        text: "Few things scare us like the thought of being completely known. We curate what others see, offering the presentable parts of ourselves and concealing everything else. Psalm 139 starts with a God who sees it all, including every thought, every word before it reaches the tongue, and every hiding place we flee to, and yet the psalm closes with trust rather than dread. That is why it has become so precious to people wrestling with shame, loneliness, or questions of identity.",
       },
       {
         type: "h2",
-        text: "Psalm 139 in the World English Bible",
+        text: "Key lines of Psalm 139 (World English Bible)",
       },
       {
         type: "p",
-        text: "The psalm opens: \"Yahweh, you have searched me, and you know me. You know my sitting down and my rising up. You perceive my thoughts from afar\" (139:1–2).",
+        text: "David begins with these words: \"Yahweh, you have searched me, and you know me. You know my sitting down and my rising up. You perceive my thoughts from afar\" (139:1–2).",
       },
       {
         type: "p",
-        text: "Its best-known lines are verses 13–14: \"For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.\" It closes with verses 23–24: \"Search me, God, and know my heart. Try me, and know my thoughts. See if there is any wicked way in me, and lead me in the everlasting way.\" Read all twenty-four verses in [Psalm 139](/bible/psalms/139).",
+        text: "The most familiar verses are 13–14: \"For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.\" The psalm ends with verses 23–24: \"Search me, God, and know my heart. Try me, and know my thoughts. See if there is any wicked way in me, and lead me in the everlasting way.\" All twenty-four verses can be read in [Psalm chapter 139](/bible/psalms/139).",
       },
       {
         type: "h2",
-        text: "Context: a prayer of David for public worship",
+        text: "Setting: David’s prayer for the worshiping community",
       },
       {
         type: "p",
-        text: "The heading attributes the psalm to David and directs it \"for the chief musician.\" It belongs to a late collection of Davidic psalms (138–145) near the end of the Psalter. Although deeply personal, it was meant to be sung by God's people together. The structure is often divided into four stanzas of roughly six verses each: God knows me (1–6), God is with me (7–12), God made me (13–18), and God, judge and search me (19–24). Each stanza builds on the last, moving from wonder toward commitment.",
+        text: "The superscription credits David and marks the psalm \"for the chief musician.\" It falls within a final group of Davidic psalms (138–145) near the close of the Psalter, so although it is intensely personal, it was written for God’s people to sing together. Interpreters commonly divide it into four stanzas of about six verses apiece: God knows me (1–6), God is with me (7–12), God made me (13–18), and God, judge and search me (19–24). Each stanza grows out of the one before, carrying the reader from amazement toward commitment.",
       },
       {
         type: "p",
-        text: "Some scholars suggest that the psalm may come from a setting where David faced false accusations. The final request, \"search me,\" sounds like someone opening his life to the only Judge who sees truly. Whether or not that is the background, the psalm shows how knowing God's complete knowledge of us can become a refuge rather than a threat.",
+        text: "Some scholars propose that David wrote it while facing false charges. The closing plea, \"search me,\" reads like a man laying his life open before the only Judge whose sight is perfect. Whether or not that was the occasion, the psalm demonstrates how God’s total knowledge of us can turn into a shelter instead of a menace.",
       },
       {
         type: "h2",
-        text: "Stanza by stanza",
+        text: "Working through the four stanzas",
       },
       {
         type: "h3",
-        text: "Verses 1–6: you know me",
+        text: "Verses 1–6: God knows me",
       },
       {
         type: "p",
-        text: "David piles up verbs of knowing: searched, know, perceive, search out, acquainted. God knows his ordinary routines—sitting, rising, walking, lying down—and his inner life, including thoughts and words not yet spoken. \"You hem me in behind and before.\" That phrase could sound like being trapped, but the next line shows the tone: \"You laid your hand on me.\" It is the hand of a protector. David's response is humility: \"This knowledge is beyond me.\" God's omniscience is not a doctrine he masters; it is a reality that masters him.",
+        text: "David stacks up words for knowing: searched, know, perceive, search out, and acquainted. God is familiar with the ordinary rhythms of his day, such as sitting, getting up, walking, and lying down, and also with his inner world, down to thoughts and words still unspoken. \"You hem me in behind and before\" might sound like confinement, but the following phrase sets the tone: \"You laid your hand on me.\" This is a guardian’s hand. David responds with humility, confessing \"This knowledge is beyond me.\" God’s omniscience is not a doctrine David masters but a reality that masters him.",
       },
       {
         type: "h3",
-        text: "Verses 7–12: you are with me",
+        text: "Verses 7–12: God is with me",
       },
       {
         type: "p",
-        text: "\"Where could I go from your Spirit?\" David imagines the farthest places possible: up to heaven, down to Sheol (the realm of the dead), east to the dawn, west to the edge of the sea. In every direction, God is already there. For someone trying to flee God, as Jonah did, this is sobering. For someone afraid of being abandoned, it is an immense comfort: \"even there your hand will lead me, and your right hand will hold me.\" Even darkness, the classic picture of fear and hiddenness, is \"like light\" to God. There is no night of the soul so deep that God cannot see in it.",
+        text: "\"Where could I go from your Spirit?\" David pictures the most remote places imaginable: heaven above, Sheol below (the place of the dead), the sunrise in the east, and the farthest western sea. Wherever he turns, God is already present. For someone attempting to run from God, as Jonah once did, that is a sobering thought, but for someone who fears being deserted it brings enormous comfort: \"even there your hand will lead me, and your right hand will hold me.\" Darkness, the age-old image of fear and concealment, is \"like light\" to God, and no midnight of the soul is too black for his eyes.",
       },
       {
         type: "h3",
-        text: "Verses 13–18: you made me",
+        text: "Verses 13–18: God made me",
       },
       {
         type: "p",
-        text: "Now David explains why God knows him so thoroughly: God made him. \"You knit me together in my mother’s womb.\" The image is of weaving or embroidery, careful handiwork. David was \"woven together in the depths of the earth,\" a poetic way of describing the hidden place of formation. God saw his unformed body, and all his days were written in God's book before one of them came to be.",
+        text: "David now gives the reason God knows him so completely: God is his maker. \"You knit me together in my mother’s womb\" evokes weaving or embroidery, painstaking handwork. He was \"woven together in the depths of the earth,\" a poetic description of the hidden place where he was formed. God saw his body before it had taken shape, and every one of his days was recorded in God’s book before the first of them began.",
       },
       {
         type: "p",
-        text: "\"Fearfully and wonderfully made\" does not mean that every person is flawless or that our bodies never suffer. It means that each human being is the deliberate, awe-inspiring work of God. Christians have long drawn from these verses the conviction that human life has dignity from the womb, because God is already at work there. David ends the stanza amazed not at himself but at God's thoughts: more numerous than the sand. \"When I wake up, I am still with you.\"",
+        text: "Being \"fearfully and wonderfully made\" does not mean people are without flaws or that our bodies are spared suffering. It means every human being is God’s intentional and awe-inspiring workmanship. From these verses Christians have long concluded that human life carries dignity from the womb, since God is already at work there. David closes the stanza marveling not at himself but at God’s thoughts, which outnumber the grains of sand: \"When I wake up, I am still with you.\"",
       },
       {
         type: "h3",
-        text: "Verses 19–24: the hard verses and the humble prayer",
+        text: "Verses 19–24: the difficult verses and the humble request",
       },
       {
         type: "p",
-        text: "Many readers are jolted by verse 19: \"If only you, God, would kill the wicked. Get away from me, you bloodthirsty men!\" David continues, \"I hate them with perfect hatred.\" How can such words sit beside the tender verses before them?",
+        text: "Verse 19 startles many readers: \"If only you, God, would kill the wicked. Get away from me, you bloodthirsty men!\" Then David adds, \"I hate them with perfect hatred.\" How do such lines belong next to the gentle words that precede them?",
       },
       {
         type: "p",
-        text: "First, these are not people David simply dislikes. They are \"bloodthirsty,\" violent men who speak against God and misuse his name. David is siding with God against open rebellion and murderous evil. Second, David does not take revenge himself. He asks God to act, leaving judgment in God's hands, which is exactly what Romans 12:19 later commands. Third, \"perfect hatred\" here means complete loyalty: David refuses to be neutral about what God opposes. Finally, and most importantly, he immediately turns the searchlight on himself. \"Search me, God... See if there is any wicked way in me.\" He knows the line between good and evil runs through his own heart too. Jesus, who told us to love our enemies and pray for those who persecute us (Matthew 5:44), calls Christians to hate evil while seeking the good of every person, even those who do wrong.",
+        text: "To begin with, David is not talking about people who merely annoy him; these are \"bloodthirsty\" men, violent people who speak against God and abuse his name, and David stands with God against open rebellion and murderous wickedness. In addition, David does not avenge himself but asks God to act, leaving judgment with God exactly as Romans 12:19 would later instruct. \"Perfect hatred\" here signals total loyalty, a refusal to stay neutral toward what God opposes. Most important of all, David immediately points the searchlight at his own heart: \"Search me, God... See if there is any wicked way in me.\" He understands that the boundary between good and evil runs through him as well. Jesus, who commanded us to love our enemies and pray for our persecutors (Matthew 5:44), calls his followers to hate evil while pursuing the good of every person, including wrongdoers.",
       },
       {
         type: "h2",
-        text: "Common misreadings of Psalm 139",
+        text: "Misreadings of Psalm 139 to avoid",
       },
       {
         type: "ul",
         items: [
-          "Turning \"fearfully and wonderfully made\" into self-esteem talk. The verse praises God's craftsmanship; our worth flows from his work, not our performance.",
-          "Assuming that days \"ordained for me\" in verse 16 means God causes every evil we suffer. Scripture teaches God's sovereignty without making him the author of sin.",
-          "Skipping verses 19–22 as embarrassing, or using them to justify personal grudges. They are a prayer that hands justice to God and then asks for self-examination.",
-          "Hearing God's knowledge as surveillance. David experiences it as the closeness of a faithful Father who leads and holds.",
+          "Reducing \"fearfully and wonderfully made\" to a self-esteem slogan. The verse celebrates God’s workmanship, and our value comes from his work rather than our achievements.",
+          "Concluding from the days \"ordained for me\" in verse 16 that God causes every evil we endure. The Bible affirms God’s sovereignty without making him the author of sin.",
+          "Passing over verses 19–22 as an embarrassment, or using them to excuse personal resentment. They form a prayer that entrusts justice to God and then invites self-examination.",
+          "Experiencing God’s knowledge as spying. David receives it as the nearness of a faithful Father who guides and holds him.",
         ],
       },
       {
         type: "h2",
-        text: "Passages that echo Psalm 139",
+        text: "Passages that resonate with Psalm 139",
       },
       {
         type: "ul",
         items: [
-          "Jeremiah 1:5 — before I formed you in the womb, I knew you.",
-          "Hebrews 4:13 — no creature is hidden from God's sight.",
-          "Romans 8:38–39 — nothing in all creation can separate us from God's love in Christ.",
-          "Matthew 10:29–31 — even the hairs of your head are all numbered.",
+          "Jeremiah 1:5 — God knew Jeremiah before forming him in the womb.",
+          "Hebrews 4:13 — no created thing is concealed from God’s sight.",
+          "Romans 8:38–39 — nothing in all creation can cut us off from God’s love in Christ.",
+          "Matthew 10:29–31 — every hair on your head has been counted.",
         ],
       },
       {
         type: "p",
-        text: "If this psalm comforts you, you may also find strength in our guides to [Psalm 23](/bible-study/psalm-23-meaning) and [Psalm 121](/bible/psalm-121-meaning), and in our collection of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry).",
+        text: "If Psalm 139 encourages you, you may also draw strength from our studies of [the meaning of Psalm 23](/bible-study/psalm-23-meaning) and [the meaning of Psalm 121](/bible/psalm-121-meaning), as well as our list of [Scripture for anxiety and worry](/bible/bible-verses-about-anxiety-and-worry).",
       },
       {
         type: "h2",
-        text: "Identity and comfort from Psalm 139",
+        text: "Finding identity and comfort in Psalm 139",
       },
       {
         type: "p",
-        text: "Our culture often tells us that identity is something we must create and defend. Psalm 139 tells a different story. Your identity begins with being known and made by God. That truth answers several common struggles. If you feel invisible, God knows your sitting down and rising up. If you feel unlovable because of what you have hidden, God already knows it all and has not withdrawn his hand. If you are ashamed of your body or your story, God was present when you were formed and has written your days in his book.",
+        text: "Modern culture frequently insists that we must construct and protect our own identity. Psalm 139 tells another story, in which who you are starts with being known and formed by God. That truth speaks to several familiar struggles. When you feel overlooked, remember that God knows your sitting down and your rising up. When you feel unlovable because of what you have kept hidden, remember that God already knows all of it and has not taken his hand away. When you feel ashamed of your body or your history, remember that God was there as you were being formed and has recorded your days in his book.",
       },
       {
         type: "p",
-        text: "For Christians, this comfort is deepened by the gospel. The God who knows the worst about us sent his Son to bear it on the cross. To be fully known and still fully loved is what every heart longs for, and in Christ it is true.",
+        text: "The gospel deepens this comfort for Christians. The God who sees the very worst in us sent his Son to carry it to the cross. Every heart longs to be completely known and still completely loved, and in Christ that longing is met.",
       },
       {
         type: "p",
-        text: "One practical way to use this psalm is to pray verses 23–24 at the end of each day for a week. Ask God to show you any wicked way, confess what he brings to mind, and receive his forgiveness. Then read verses 17–18 and fall asleep remembering that when you wake, you are still with him.",
+        text: "A practical way to pray this psalm is to close each day for a week with verses 23–24. Invite God to reveal any wicked way in you, confess whatever he brings to mind, and accept his forgiveness. Then read verses 17–18 and drift off to sleep remembering that when you wake, you are still with him.",
       },
       {
         type: "h2",
-        text: "A prayer from Psalm 139",
+        text: "Praying Psalm 139",
       },
       {
         type: "p",
-        text: "Lord, you have searched me and you know me. Thank you that there is nowhere I can go where you are not, and no darkness too deep for you. Thank you for forming me with care and writing my days in your book. Where I am tempted to hide, help me trust your love. Search my heart, show me what grieves you, and lead me in the everlasting way, through Jesus Christ my Savior. Amen.",
+        text: "Lord, you have searched me and you know me completely. Thank you that I can go nowhere you are absent and that no darkness is too deep for your sight. Thank you for shaping me with such care and for writing every one of my days in your book. When I am tempted to hide from you, help me rest in your love. Search my heart, reveal what grieves you, and lead me in the everlasting way, through Jesus Christ my Savior. Amen.",
       },
     ],
   },
