@@ -335,6 +335,41 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       description: "Luther, Calvin, Zwingli, Knox, and the women and laypeople who spread Reformation fire.",
       articleSlugs: ["who-founded-protestantism", "key-reformation-leaders-beyond-luther", "martin-luther-reformation-timeline"],
     },
+    {
+      id: "reformer-biographies",
+      title: "Biographies: Reformers & Bible translators",
+      description: "Wycliffe, Hus, Tyndale, Zwingli, Calvin, Knox, and the translators of the Reina-Valera Bible.",
+      articleSlugs: [
+        "john-wycliffe-biography",
+        "jan-hus-biography",
+        "ulrich-zwingli-biography",
+        "william-tyndale-biography",
+        "john-calvin-biography",
+        "john-knox-biography",
+        "casiodoro-de-reina-biography",
+        "cipriano-de-valera-biography",
+      ],
+    },
+    {
+      id: "revival-biographies",
+      title: "Biographies: Revival preachers & missionaries",
+      description: "Edwards, Whitefield, Wesley, Carey, Spurgeon, Hudson Taylor, and Moody—awakening and the gospel to the nations.",
+      articleSlugs: [
+        "jonathan-edwards-biography",
+        "george-whitefield-biography",
+        "john-wesley-biography",
+        "william-carey-biography",
+        "charles-spurgeon-biography",
+        "hudson-taylor-biography",
+        "dwight-l-moody-biography",
+      ],
+    },
+    {
+      id: "modern-biographies",
+      title: "Biographies: Twentieth-century voices",
+      description: "Bonhoeffer, C. S. Lewis, and Billy Graham—costly discipleship, reasoned faith, and mass evangelism.",
+      articleSlugs: ["dietrich-bonhoeffer-biography", "c-s-lewis-biography", "billy-graham-biography"],
+    },
   ],
   "christian-living": [
     {

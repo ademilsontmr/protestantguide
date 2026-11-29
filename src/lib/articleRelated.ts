@@ -5,6 +5,25 @@ import type { PillarId } from "@/lib/pillars";
 
 /** Curated “read next” graph per article (same pillar). */
 const RELATED_SLUGS: Partial<Record<string, string[]>> = {
+  // Biographies: chronological neighbors plus a context guide.
+  "protestantism/john-wycliffe-biography": ["jan-hus-biography", "ulrich-zwingli-biography", "key-reformation-leaders-beyond-luther"],
+  "protestantism/jan-hus-biography": ["john-wycliffe-biography", "ulrich-zwingli-biography", "william-tyndale-biography", "key-reformation-leaders-beyond-luther"],
+  "protestantism/ulrich-zwingli-biography": ["jan-hus-biography", "william-tyndale-biography", "john-wycliffe-biography", "john-calvin-biography", "key-reformation-leaders-beyond-luther"],
+  "protestantism/william-tyndale-biography": ["ulrich-zwingli-biography", "john-calvin-biography", "jan-hus-biography", "john-knox-biography", "key-reformation-leaders-beyond-luther"],
+  "protestantism/john-calvin-biography": ["william-tyndale-biography", "john-knox-biography", "ulrich-zwingli-biography", "casiodoro-de-reina-biography", "key-reformation-leaders-beyond-luther"],
+  "protestantism/john-knox-biography": ["john-calvin-biography", "casiodoro-de-reina-biography", "william-tyndale-biography", "cipriano-de-valera-biography", "key-reformation-leaders-beyond-luther"],
+  "protestantism/casiodoro-de-reina-biography": ["john-knox-biography", "cipriano-de-valera-biography", "john-calvin-biography", "jonathan-edwards-biography", "key-reformation-leaders-beyond-luther"],
+  "protestantism/cipriano-de-valera-biography": ["casiodoro-de-reina-biography", "jonathan-edwards-biography", "john-knox-biography", "john-wesley-biography", "key-reformation-leaders-beyond-luther"],
+  "protestantism/jonathan-edwards-biography": ["cipriano-de-valera-biography", "john-wesley-biography", "casiodoro-de-reina-biography", "george-whitefield-biography", "what-is-the-gospel"],
+  "protestantism/john-wesley-biography": ["jonathan-edwards-biography", "george-whitefield-biography", "cipriano-de-valera-biography", "william-carey-biography", "what-is-the-gospel"],
+  "protestantism/george-whitefield-biography": ["john-wesley-biography", "william-carey-biography", "jonathan-edwards-biography", "charles-spurgeon-biography", "what-is-the-gospel"],
+  "protestantism/william-carey-biography": ["george-whitefield-biography", "charles-spurgeon-biography", "john-wesley-biography", "hudson-taylor-biography", "what-is-the-gospel"],
+  "protestantism/charles-spurgeon-biography": ["william-carey-biography", "hudson-taylor-biography", "george-whitefield-biography", "dwight-l-moody-biography", "what-is-the-gospel"],
+  "protestantism/hudson-taylor-biography": ["charles-spurgeon-biography", "dwight-l-moody-biography", "william-carey-biography", "dietrich-bonhoeffer-biography", "what-is-the-gospel"],
+  "protestantism/dwight-l-moody-biography": ["hudson-taylor-biography", "dietrich-bonhoeffer-biography", "charles-spurgeon-biography", "c-s-lewis-biography", "what-is-the-gospel"],
+  "protestantism/dietrich-bonhoeffer-biography": ["dwight-l-moody-biography", "c-s-lewis-biography", "hudson-taylor-biography", "billy-graham-biography", "what-is-the-gospel"],
+  "protestantism/c-s-lewis-biography": ["dietrich-bonhoeffer-biography", "billy-graham-biography", "dwight-l-moody-biography", "what-is-the-gospel"],
+  "protestantism/billy-graham-biography": ["c-s-lewis-biography", "dietrich-bonhoeffer-biography", "what-is-the-gospel"],
   "protestantism/protestant-reformation-history-guide": [
     "counter-reformation-council-of-trent",
     "martin-luther-reformation-timeline",
