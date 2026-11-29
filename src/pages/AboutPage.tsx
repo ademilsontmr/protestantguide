@@ -3,6 +3,7 @@ import { linkTo } from "@/lib/site";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { aboutPageJsonLd } from "@/lib/structuredData";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { PILLARS } from "@/lib/pillars";
 
@@ -14,6 +15,11 @@ export default function AboutPage() {
         description="Protestant Guide helps English-speaking Protestants read Scripture, pray, study, and live as disciples—with free guides and tools."
         path="/about"
         keywords={getStaticPageKeywords("/about")}
+        jsonLd={aboutPageJsonLd(
+          "/about",
+          "About Protestant Guide",
+          "Protestant Guide helps English-speaking Protestants read Scripture, pray, study, and live as disciples—with free guides and tools."
+        )}
       />
       <div className="min-h-screen bg-background">
         <Navbar />

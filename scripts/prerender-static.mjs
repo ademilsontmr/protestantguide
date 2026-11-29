@@ -130,7 +130,12 @@ function routeToFile(routePath) {
 for (const route of CLIENT_ONLY_ROUTES) {
   const out = routeToFile(route);
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, template, "utf8");
+  // Private pages (checkout, payment return, quiz results): never indexable, even before hydration.
+  const noindexShell = template.replace(
+    /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/,
+    '<meta name="robots" content="noindex, nofollow" />'
+  );
+  fs.writeFileSync(out, noindexShell, "utf8");
 }
 
 function writeHtml(routePath, headApplied, bodyHtml) {

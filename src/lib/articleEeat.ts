@@ -156,7 +156,7 @@ export function withCatholicContext(blocks: ProtestantArticle["blocks"], article
 export function getArticleFaq(article: ProtestantArticle): ArticleFaqItem[] {
   const pillarFaqs = PILLAR_FAQ[article.pillar] ?? [];
   const custom = article.faq?.map((f) => ({ question: f.q, answer: f.a })) ?? [];
-  if (custom.length) return [...custom, ...GLOBAL_FAQ.slice(0, 1)];
+  if (custom.length) return custom;
   return [...pillarFaqs, ...GLOBAL_FAQ];
 }
 

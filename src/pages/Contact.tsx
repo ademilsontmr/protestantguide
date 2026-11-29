@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { contactPageJsonLd } from "@/lib/structuredData";
 import { SITE_EMAIL } from "@/lib/site";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
@@ -15,6 +16,11 @@ export default function Contact() {
         description="Contact the Protestant Guide team—questions about Protestant Bible resources, prayers, devotionals, and study guides."
         keywords={getStaticPageKeywords("/contact")}
         path="/contact"
+        jsonLd={contactPageJsonLd(
+          "/contact",
+          "Contact Protestant Guide",
+          "Contact the Protestant Guide team—questions about Protestant Bible resources, prayers, devotionals, and study guides."
+        )}
       />
 
       <div className="min-h-screen bg-background">

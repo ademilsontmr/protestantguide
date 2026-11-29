@@ -75,7 +75,7 @@ export const PILLARS: Pillar[] = [
     navLabel: "Protestantism",
     seoTitle: "Protestant Faith, Reformation & Denominations | Protestant Guide",
     seoDescription:
-      "Protestant Christianity explained: Reformation timeline, Five Solas, gospel clarity, denominations (Baptist, Lutheran, Methodist), and Protestant vs Catholic differences.",
+      "Protestant Christianity explained: the Reformation, the Five Solas, the gospel, major denominations, and how Protestants differ from Catholics.",
     h1: "Protestantism",
     intro:
       "Eleven in-depth guides on the Reformation, Counter-Reformation, Luther's timeline, denominations, Five Solas, gospel clarity, and Protestant vs Catholic questions tuned to U.S. search trends.",

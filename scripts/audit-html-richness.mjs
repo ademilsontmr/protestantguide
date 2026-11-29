@@ -9,6 +9,7 @@ import { articlePath } from "../src/data/articleTypes.ts";
 import { countWordsInBlocks, computeReadMinutes } from "../src/lib/readMinutes.ts";
 import { getArticleFaq, getArticleSources } from "../src/lib/articleEeat.ts";
 import { PILLARS } from "../src/lib/pillars.ts";
+import { pageTitle } from "../src/lib/site.ts";
 import { collectAllPageKeywordEntries } from "../src/lib/sitePageKeywords.ts";
 
 const root = process.cwd();
@@ -44,7 +45,7 @@ const articleMetrics = PROTESTANT_ARTICLES.map((a) => {
   const p = articlePath(a);
   const titleLen = a.title.length;
   const descLen = a.description.length;
-  const titleWithBrand = `${a.title} | Protestant Guide`.length;
+  const titleWithBrand = pageTitle(a.title).length;
 
   if (h2 < 3) warnings.push({ path: p, code: "few_h2", detail: `${h2} h2 (recommend ≥3)` });
   if (paragraphs < 4) warnings.push({ path: p, code: "few_paragraphs", detail: `${paragraphs} paragraphs` });

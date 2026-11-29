@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
 import { articlePath } from "../src/data/articleTypes.ts";
+import { BIBLE_TEXT_DATE } from "../src/lib/site.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 
 const root = path.resolve(process.cwd());
@@ -52,7 +53,7 @@ const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...a
  * lastmod must reflect real content changes, not the build date: search engines stop trusting a sitemap
  * whose dates all move on every deploy. Bump these constants when that content actually changes.
  */
-const BIBLE_TEXT_LASTMOD = "2026-11-16"; // vendored WEB chapter text
+const BIBLE_TEXT_LASTMOD = BIBLE_TEXT_DATE; // vendored WEB chapter text
 const STATIC_PAGES_LASTMOD = "2026-11-29"; // about, terms, privacy, contact, donate, quiz
 const VERSE_TOOLS_LASTMOD = "2026-11-29"; // daily verse and random verse tools
 

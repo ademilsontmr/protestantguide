@@ -3,6 +3,18 @@ export const SITE_DOMAIN = "protestantguide.com";
 export const SITE_URL = "https://protestantguide.com";
 export const SITE_EMAIL = "smartxdigitalx@gmail.com";
 
+/** Last change to the vendored WEB chapter text (sitemap lastmod and chapter schema dates). */
+export const BIBLE_TEXT_DATE = "2026-11-16";
+
+/** Longest `<title>` that still shows in full in most search results. */
+export const MAX_TITLE_LENGTH = 65;
+
+/** Append the brand only when the full title stays within MAX_TITLE_LENGTH. */
+export function pageTitle(title: string): string {
+  const branded = `${title} | ${SITE_NAME}`;
+  return branded.length <= MAX_TITLE_LENGTH ? branded : title;
+}
+
 /** True for asset paths like `/favicon.svg` (no trailing slash in canonical URLs). */
 function pathLooksLikeFile(pathname: string): boolean {
   return /\.[a-zA-Z0-9]+$/.test(pathname);

@@ -5,13 +5,13 @@ import type { Pillar } from "@/lib/pillars";
 import { PILLARS } from "@/lib/pillars";
 import { PILLAR_TOPICS } from "@/data/pillarTopics";
 import { getArticleFaq, withCatholicContext, getArticleUpdated } from "@/lib/articleEeat";
-import { articleJsonLd, faqPageJsonLd } from "@/lib/structuredData";
+import { articleJsonLd, articleWithPersonJsonLd, faqPageJsonLd } from "@/lib/structuredData";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
 import { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";
 import type { BibleChapterResponse } from "@/lib/bibleApi";
 import type { BibleBookMeta } from "@/data/bibleIndex";
 import { testamentLabel } from "@/lib/bibleBooks";
-import { absoluteUrl, linkTo, SITE_NAME } from "@/lib/site";
+import { BIBLE_TEXT_DATE, absoluteUrl, linkTo, pageTitle, SITE_NAME } from "@/lib/site";
 import { bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { blocksToHtml } from "./blocksToHtml";
 import type { PrerenderHead } from "./head";
@@ -81,7 +81,8 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
 
   const jsonLd: Record<string, unknown>[] = [
     breadcrumbJsonLd(crumbs),
-    articleJsonLd({
+    ...articleWithPersonJsonLd({
+      slug: article.slug,
       headline: article.title,
       description: article.description,
       path,
@@ -121,7 +122,7 @@ ${crossHtml}
 
   return {
     head: {
-      title: `${article.title} | Protestant Guide`,
+      title: pageTitle(article.title),
       description: article.description,
       keywords: article.keywords,
       path,
@@ -268,14 +269,13 @@ ${chapterNav}
       description,
       path,
       jsonLd: [
-        {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: `${book.name} ${chapter}`,
+        articleJsonLd({
+          headline: `${book.name} ${chapter} (World English Bible)`,
           description,
-          mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(path) },
-          inLanguage: "en-US",
-        },
+          path,
+          datePublished: BIBLE_TEXT_DATE,
+          dateModified: BIBLE_TEXT_DATE,
+        }),
         breadcrumbJsonLd(crumbs),
       ],
     },
@@ -312,7 +312,7 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
     },
     {
       path: "/bible-verses",
-      title: "Bible Verses: Verse of the Day, Random Verse & Topics | Protestant Guide",
+      title: pageTitle("Bible Verses: Verse of the Day, Random Verse & Topics"),
       description:
         "Verse of the day, random Bible verse generator, and curated Protestant guides—hope, strength, anxiety, healing, promises, and Psalms.",
       h1: "Bible Verses",

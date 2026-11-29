@@ -2,7 +2,8 @@ import { Link, useLocation, useParams } from "react-router-dom";
 import { Calendar, Clock } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
-import { PageSEO, articleJsonLd, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { articleWithPersonJsonLd } from "@/lib/structuredData";
 import { PILLARS } from "@/lib/pillars";
 import { getArticleMeta } from "@/data/articleCatalog";
 import { useArticleBody } from "@/lib/articleBody";
@@ -27,7 +28,7 @@ import {
   withCatholicContext,
 } from "@/lib/articleEeat";
 import NotFound from "@/pages/NotFound";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, pageTitle } from "@/lib/site";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
 import {
   ProtestantDenominationsHub,
@@ -60,7 +61,8 @@ export default function ProtestantArticlePage() {
   const isDenominationsHub = pillar === "protestantism" && slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
 
   const jsonLd = [
-    articleJsonLd({
+    ...articleWithPersonJsonLd({
+      slug: article.slug,
       headline: article.title,
       description: article.description,
       path,
@@ -86,7 +88,7 @@ export default function ProtestantArticlePage() {
   return (
     <>
       <PageSEO
-        title={`${article.title} | Protestant Guide`}
+        title={pageTitle(article.title)}
         description={article.description}
         keywords={article.keywords}
         path={path}
