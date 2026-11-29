@@ -41,7 +41,7 @@ export function BenefitsSection() {
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
-            Why Faith&amp;Bible?
+            Why Protestant Guide?
           </h2>
           <p className="mt-4 text-text-muted">
             A Protestant, English-first site organized for discovery, discipleship, and search visibility.

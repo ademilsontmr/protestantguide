@@ -81,7 +81,7 @@ export const DENOM_BATCH_5: FamilySpec[] = [
       { type: "h2", text: "Not one denomination" },
       {
         type: "p",
-        text: "Faith&Bible follows Pew's appendix: Historically Black Protestant describes a sociological and theological stream spanning families. Richard Allen's AME exit from segregated Methodist pews (1816) illustrates how racism shaped separate institutions with shared gospel faith.",
+        text: "Protestant Guide follows Pew's appendix: Historically Black Protestant describes a sociological and theological stream spanning families. Richard Allen's AME exit from segregated Methodist pews (1816) illustrates how racism shaped separate institutions with shared gospel faith.",
       },
       { type: "h2", text: "Methodist-related bodies" },
       {

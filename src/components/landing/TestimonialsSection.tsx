@@ -43,7 +43,7 @@ export function TestimonialsSection() {
             What visitors are saying
           </h2>
           <p className="mt-3 text-button-text/75">
-            Protestant believers using Faith&amp;Bible for Bible search and daily growth.
+            Protestant believers using Protestant Guide for Bible search and daily growth.
           </p>
         </div>
 

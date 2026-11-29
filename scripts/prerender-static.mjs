@@ -92,7 +92,7 @@ async function fetchChapterFromNetwork(book, chapter) {
       try {
         if (attempt > 0) await sleep(RETRY_BASE_MS * 2 ** (attempt - 1));
         const res = await fetch(url, {
-          headers: { "User-Agent": "FaithAndBiblePrerender/1.0 (WEB public domain)" },
+          headers: { "User-Agent": "ProtestantGuidePrerender/1.0 (WEB public domain)" },
         });
         if (res.status === 403 || res.status === 429) {
           lastErr = new Error(`HTTP ${res.status} ${book.name} ${chapter}`);

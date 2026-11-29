@@ -32,7 +32,7 @@ export const ARTICLE_DEPTH_MICRO6: Record<string, ContentBlock[]> = {
     { type: "p", text: "Men's ministry names books quarterly; finishing Galatians together beats never finishing Genesis alone on January regret." },
   ],
   "chapter-by-chapter-bible-study-method": [
-    { type: "p", text: "Bible study app notifications link here when users enable chapter reminders after installing Faith&Bible bookmark." },
+    { type: "p", text: "Bible study app notifications link here when users enable chapter reminders after installing Protestant Guide bookmark." },
   ],
   "major-bible-characters-study-guide": [
     { type: "p", text: "Sunday school quarterly selects six characters from this guide rather than cartoon generics lacking Scripture weight." },

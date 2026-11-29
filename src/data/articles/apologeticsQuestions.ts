@@ -634,7 +634,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Because the Bible was written in ancient languages, most people read it in translation. Some versions aim for word-for-word accuracy, like the ESV, NASB, or the King James Version, while others aim for thought-for-thought clarity, like the NIV or NLT. Faith&Bible uses the World English Bible, a modern public-domain translation that anyone can read and share freely. According to Wycliffe Global Alliance, the full Bible is now available in more than 700 languages, and portions in thousands more.",
+        text: "Because the Bible was written in ancient languages, most people read it in translation. Some versions aim for word-for-word accuracy, like the ESV, NASB, or the King James Version, while others aim for thought-for-thought clarity, like the NIV or NLT. Protestant Guide uses the World English Bible, a modern public-domain translation that anyone can read and share freely. According to Wycliffe Global Alliance, the full Bible is now available in more than 700 languages, and portions in thousands more.",
       },
       {
         type: "h2",

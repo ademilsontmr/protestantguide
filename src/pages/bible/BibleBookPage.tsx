@@ -19,7 +19,7 @@ export default function BibleBookPage() {
   return (
     <>
       <PageSEO
-        title={`${book.name} — All Chapters | Faith&Bible`}
+        title={`${book.name} — All Chapters | Protestant Guide`}
         description={`Read the book of ${book.name} online. ${book.chapters} chapters in the Protestant Bible (WEB).`}
         path={bibleBookPath(book.slug)}
         keywords={bibleBookPageKeywords(book)}

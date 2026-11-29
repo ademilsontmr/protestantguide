@@ -44,7 +44,7 @@ const articleMetrics = PROTESTANT_ARTICLES.map((a) => {
   const p = articlePath(a);
   const titleLen = a.title.length;
   const descLen = a.description.length;
-  const titleWithBrand = `${a.title} | Faith&Bible`.length;
+  const titleWithBrand = `${a.title} | Protestant Guide`.length;
 
   if (h2 < 3) warnings.push({ path: p, code: "few_h2", detail: `${h2} h2 (recommend ≥3)` });
   if (paragraphs < 4) warnings.push({ path: p, code: "few_paragraphs", detail: `${paragraphs} paragraphs` });

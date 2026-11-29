@@ -239,7 +239,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         q: "Is there a prayer I can use with these verses?",
-        a: "Yes. This page closes with a short prayer, and Faith&Bible also has a full prayer of gratitude and thanksgiving you can pray alone or with family.",
+        a: "Yes. This page closes with a short prayer, and Protestant Guide also has a full prayer of gratitude and thanksgiving you can pray alone or with family.",
       },
     ],
     sources: [
@@ -637,7 +637,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         q: "Is Proverbs 31 a standard women must meet?",
-        a: "Proverbs 31:10–31 is a poem celebrating wisdom lived out, not a checklist to achieve in a single season. Its climax is that a woman who fears the Lord will be praised. See the Faith&Bible guide to the Proverbs 31 woman for a fuller explanation.",
+        a: "Proverbs 31:10–31 is a poem celebrating wisdom lived out, not a checklist to achieve in a single season. Its climax is that a woman who fears the Lord will be praised. See the Protestant Guide guide to the Proverbs 31 woman for a fuller explanation.",
       },
       {
         q: "Are there Bible verses for women going through hard times?",

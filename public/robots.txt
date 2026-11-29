@@ -6,4 +6,4 @@ Disallow: /payment-success
 Disallow: /quiz-results
 Disallow: /resultado
 
-Sitemap: https://faithandbible.com/sitemap.xml
+Sitemap: https://protestantguide.com/sitemap.xml

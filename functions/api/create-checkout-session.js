@@ -1,4 +1,4 @@
-const SITE = "https://faithandbible.com";
+const SITE = "https://protestantguide.com";
 const DEFAULT_PRODUCT_ID = "prod_VblEn14tSrZoWi";
 const DEFAULT_PRICE_ID = "price_1Ua5e8QVTLesvEF7QS0hyY6x";
 

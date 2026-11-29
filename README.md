@@ -60,7 +60,7 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## Faith&Bible — runtime architecture
+## Protestant Guide — runtime architecture
 
 The public site is **English-only** and **does not use Supabase or a server database**.
 

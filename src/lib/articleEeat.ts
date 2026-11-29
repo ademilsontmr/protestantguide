@@ -4,10 +4,10 @@ import type { Pillar } from "@/lib/pillars";
 export type ArticleSource = { label: string; url: string };
 export type ArticleFaqItem = { question: string; answer: string };
 
-export const EDITORIAL_TEAM_NAME = "Faith&Bible Editorial Team";
+export const EDITORIAL_TEAM_NAME = "Protestant Guide Editorial Team";
 
 export const EDITORIAL_MISSION =
-  "The Faith&Bible editorial team researches Protestant Bible teaching, prayer, devotion, and church life. Guides are reviewed for Scripture alignment, plain-language clarity, and usefulness for everyday discipleship before publication.";
+  "The Protestant Guide editorial team researches Protestant Bible teaching, prayer, devotion, and church life. Guides are reviewed for Scripture alignment, plain-language clarity, and usefulness for everyday discipleship before publication.";
 
 /** Default content review stamp when an article has no custom `updated` field. */
 export const DEFAULT_CONTENT_REVIEWED = "2026-11-09";
@@ -33,7 +33,7 @@ export const DEFAULT_SOURCES: ArticleSource[] = [
 const PILLAR_FAQ: Record<string, ArticleFaqItem[]> = {
   bible: [
     {
-      question: "Which Bible translation does Faith&Bible recommend?",
+      question: "Which Bible translation does Protestant Guide recommend?",
       answer:
         "We quote Scripture in widely used Protestant translations (ESV, CSB, NIV). For deep study, compare a formal translation with a clear modern one.",
     },
@@ -81,7 +81,7 @@ const PILLAR_FAQ: Record<string, ArticleFaqItem[]> = {
   ],
   protestantism: [
     {
-      question: "Is Faith&Bible neutral on Catholic teaching?",
+      question: "Is Protestant Guide neutral on Catholic teaching?",
       answer:
         "We explain Protestant convictions clearly—including differences on authority and salvation—without hostility toward individuals.",
     },
@@ -107,9 +107,9 @@ const PILLAR_FAQ: Record<string, ArticleFaqItem[]> = {
 
 const GLOBAL_FAQ: ArticleFaqItem[] = [
   {
-    question: "Who writes Faith&Bible articles?",
+    question: "Who writes Protestant Guide articles?",
     answer:
-      "Guides are researched and edited by the Faith&Bible editorial team, with review for theological accuracy and readability.",
+      "Guides are researched and edited by the Protestant Guide editorial team, with review for theological accuracy and readability.",
   },
   {
     question: "How often are articles updated?",
@@ -131,7 +131,7 @@ export function getArticleSources(article: ProtestantArticle): ArticleSource[] {
 }
 
 export const CATHOLIC_CONTEXT_PARAGRAPH =
-  "Faith&Bible explains this from a Protestant point of view. Catholic Christians answer the same questions in their own teaching: [Guide Catholic](https://guidecatholic.com/) walks through Catholic faith and practice, and [Catholic Bible Online](https://catholicbibleonline.com/) lets you read the Catholic Bible, including the books Protestant churches do not treat as doctrine.";
+  "Protestant Guide explains this from a Protestant point of view. Catholic Christians answer the same questions in their own teaching: [Guide Catholic](https://guidecatholic.com/) walks through Catholic faith and practice, and [Catholic Bible Online](https://catholicbibleonline.com/) lets you read the Catholic Bible, including the books Protestant churches do not treat as doctrine.";
 
 /** Roman Catholic topics. The creed phrase "holy catholic" means universal, not Rome. */
 export function articleMentionsCatholicism(article: ProtestantArticle): boolean {

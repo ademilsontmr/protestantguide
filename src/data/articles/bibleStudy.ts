@@ -6,7 +6,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     slug: "how-to-study-bible-by-book",
     title: "How to Study the Bible Book by Book",
     description:
-      "Context, outline, repeated words, and Christ-centered themes when you commit to one whole biblical book. Read free on Faith&Bible.",
+      "Context, outline, repeated words, and Christ-centered themes when you commit to one whole biblical book. Read free on Protestant Guide.",
     keywords: "Bible study by book, how to study a book of the Bible, inductive Bible study book",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -95,7 +95,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Faith&Bible reader for quick re-reads.",
+          "Protestant Guide reader for quick re-reads.",
           "Cross-reference column in your Bible.",
           "One themed study Bible (Reformation Study Bible, ESV Study Bible, etc.).",
         ],
@@ -115,7 +115,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     slug: "chapter-by-chapter-bible-study-method",
     title: "Chapter-by-Chapter Bible Study Method",
     description:
-      "Observation, interpretation, application (OIA) for one chapter a day—ideal for small groups and solo readers. Read free on Faith&Bible.",
+      "Observation, interpretation, application (OIA) for one chapter a day—ideal for small groups and solo readers. Read free on Protestant Guide.",
     keywords: "chapter by chapter Bible study, OIA Bible study method, Protestant study guide",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -137,7 +137,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Chapter studies slow the heart. Use Faith&Bible's reader, highlight repeated phrases, and write one application before closing the tab.",
+        text: "Chapter studies slow the heart. Use Protestant Guide's reader, highlight repeated phrases, and write one application before closing the tab.",
       },
       {
         type: "h2",
@@ -223,7 +223,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     slug: "major-bible-characters-study-guide",
     title: "Major Bible Characters: Study Guide",
     description:
-      "Abraham, Moses, David, Esther, Paul, Mary, Peter—faith, failure, and pointing to Christ across Scripture. Read free on Faith&Bible.",
+      "Abraham, Moses, David, Esther, Paul, Mary, Peter—faith, failure, and pointing to Christ across Scripture. Read free on Protestant Guide.",
     keywords: "Bible character study, famous Bible characters Protestant, biography Bible study",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -327,7 +327,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     slug: "how-to-study-a-bible-passage",
     title: "How to Study a Single Bible Passage",
     description:
-      "Dig into one paragraph: context, structure, cross-references, and gospel application without misusing verses. Read free on Faith&Bible.",
+      "Dig into one paragraph: context, structure, cross-references, and gospel application without misusing verses. Read free on Protestant Guide.",
     keywords: "how to study a Bible passage, verse in context Protestant, expository study",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -424,7 +424,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     slug: "topical-bible-study-themes",
     title: "Topical Bible Study Themes",
     description:
-      "Trace prayer, justice, money, holiness, and the Spirit across the Protestant canon with discipline. Read free on Faith&Bible.",
+      "Trace prayer, justice, money, holiness, and the Spirit across the Protestant canon with discipline. Read free on Protestant Guide.",
     keywords: "topical Bible study, Bible themes list Protestant, thematic Scripture study",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -521,7 +521,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     slug: "book-of-john-study-guide",
     title: "Gospel of John Study Guide",
     description:
-      "Key themes, outline, and discussion questions for the Gospel of John—ideal for small groups and new believers. Read free on Faith&Bible.",
+      "Key themes, outline, and discussion questions for the Gospel of John—ideal for small groups and new believers. Read free on Protestant Guide.",
     keywords: "Gospel of John study guide, John Bible study, I am statements John",
     published: "2026-02-02",
     updated: "2026-11-09",
@@ -624,7 +624,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Americans search \"gospel of john study guide\" for evangelism and new believers. Month one: chapters 1–7 (signs). Month two: 8–12 (conflict). Month three: 13–21 (passion and commission). Read each chapter on Faith&Bible before group discussion.",
+        text: "Americans search \"gospel of john study guide\" for evangelism and new believers. Month one: chapters 1–7 (signs). Month two: 8–12 (conflict). Month three: 13–21 (passion and commission). Read each chapter on Protestant Guide before group discussion.",
       },
     ],
   },
@@ -731,7 +731,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     slug: "fruit-of-the-spirit-study",
     title: "Fruit of the Spirit Bible Study (Galatians 5)",
     description:
-      "A topical study on love, joy, peace, and the other fruit produced by the Holy Spirit in believers. Read free on Faith&Bible.",
+      "A topical study on love, joy, peace, and the other fruit produced by the Holy Spirit in believers. Read free on Protestant Guide.",
     keywords: "fruit of the Spirit study, Galatians 5 Bible study, Holy Spirit fruit",
     published: "2026-02-07",
     updated: "2026-11-09",

@@ -122,7 +122,7 @@ const urls = [...new Set(routes)]
   .sort((a, b) => a.localeCompare(b))
   .map(
     (routePath) => `  <url>
-    <loc>https://faithandbible.com${sitemapLocPath(routePath)}</loc>
+    <loc>https://protestantguide.com${sitemapLocPath(routePath)}</loc>
     <lastmod>${lastmodForRoute(routePath)}</lastmod>
     <changefreq>${changefreq(routePath)}</changefreq>
     <priority>${priority(routePath)}</priority>

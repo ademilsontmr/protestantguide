@@ -1,4 +1,4 @@
-/** Stripe catalog — Protestant Faith Assessment (SmartX Digital / Faith&Bible). */
+/** Stripe catalog — Protestant Faith Assessment (SmartX Digital / Protestant Guide). */
 export const STRIPE_FAITH_QUIZ = {
   productId: import.meta.env.VITE_STRIPE_PRODUCT_ID ?? "prod_VblEn14tSrZoWi",
   priceId: import.meta.env.VITE_STRIPE_PRICE_ID ?? "price_1Ua5e8QVTLesvEF7QS0hyY6x",

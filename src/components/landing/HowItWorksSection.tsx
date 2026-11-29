@@ -31,7 +31,7 @@ export function HowItWorksSection() {
             Simple path
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-primary md:text-4xl">
-            How Faith&amp;Bible works
+            How Protestant Guide works
           </h2>
           <p className="mt-3 text-text-muted">
             Built for discovery in Google and Bing—and for growing in Christ through the Bible.

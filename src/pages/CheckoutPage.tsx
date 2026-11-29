@@ -90,8 +90,8 @@ const CheckoutPage = () => {
     return (
       <>
         <PageSEO
-          title="Checkout | Faith&Bible"
-          description="Complete your Protestant faith quiz purchase on Faith&Bible."
+          title="Checkout | Protestant Guide"
+          description="Complete your Protestant faith quiz purchase on Protestant Guide."
           path="/checkout"
           noindex
           keywords={getStaticPageKeywords("/checkout")}
@@ -109,8 +109,8 @@ const CheckoutPage = () => {
   return (
     <>
       <PageSEO
-        title="Checkout | Faith&Bible"
-        description="Complete your Protestant faith quiz purchase on Faith&Bible."
+        title="Checkout | Protestant Guide"
+        description="Complete your Protestant faith quiz purchase on Protestant Guide."
         path="/checkout"
         noindex
         keywords={getStaticPageKeywords("/checkout")}

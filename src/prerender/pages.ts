@@ -121,7 +121,7 @@ ${crossHtml}
 
   return {
     head: {
-      title: `${article.title} | Faith&Bible`,
+      title: `${article.title} | Protestant Guide`,
       description: article.description,
       keywords: article.keywords,
       path,
@@ -264,7 +264,7 @@ ${chapterNav}
 
   return {
     head: {
-      title: `${book.name} ${chapter} — WEB | Faith&Bible`,
+      title: `${book.name} ${chapter} — WEB | Protestant Guide`,
       description,
       path,
       jsonLd: [
@@ -295,7 +295,7 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
   }[] = [
     {
       path: "/daily-verse",
-      title: "Daily Bible Verse | Faith&Bible",
+      title: "Daily Bible Verse | Protestant Guide",
       description:
         "Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub.",
       h1: "Today's Bible verse",
@@ -304,7 +304,7 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
     },
     {
       path: "/random-bible-verse",
-      title: "Random Bible Verse | Faith&Bible",
+      title: "Random Bible Verse | Protestant Guide",
       description: "Discover a random Scripture verse from the Protestant Bible for prayer, meditation, or memorization.",
       h1: "Random Bible verse",
       lead: "Draw another passage from the Protestant canon when you want a fresh text for prayer or memorization.",
@@ -312,7 +312,7 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
     },
     {
       path: "/bible-verses",
-      title: "Bible Verses: Verse of the Day, Random Verse & Topics | Faith&Bible",
+      title: "Bible Verses: Verse of the Day, Random Verse & Topics | Protestant Guide",
       description:
         "Verse of the day, random Bible verse generator, and curated Protestant guides—hope, strength, anxiety, healing, promises, and Psalms.",
       h1: "Bible Verses",

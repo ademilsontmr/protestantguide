@@ -1,5 +1,5 @@
 /**
- * Central site navigation & routes (Guide Catholic–style IA for Faith&Bible).
+ * Central site navigation & routes (Guide Catholic–style IA for Protestant Guide).
  * Import from here instead of hardcoding paths in components.
  */
 

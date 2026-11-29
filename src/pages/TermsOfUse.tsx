@@ -10,8 +10,8 @@ export default function TermsOfUse() {
   return (
     <>
       <PageSEO
-        title="Terms of Use | Faith&Bible"
-        description="Terms of use for Faith&Bible Protestant Bible resources, quizzes, and editorial content."
+        title="Terms of Use | Protestant Guide"
+        description="Terms of use for Protestant Guide Bible resources, quizzes, and editorial content."
         keywords={getStaticPageKeywords("/terms")}
         path="/terms"
       />
@@ -52,27 +52,27 @@ export default function TermsOfUse() {
 
             <div className="prose prose-lg max-w-none text-text">
               <p className="leading-relaxed mb-6">
-                Welcome to Faith&amp;Bible. By accessing or using this website, you agree to these Terms of Use. If you do
+                Welcome to Protestant Guide. By accessing or using this website, you agree to these Terms of Use. If you do
                 not agree, please do not use the site.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">1. Acceptance of terms</h2>
               <p className="leading-relaxed mb-6">
-                Your use of faithandbible.com constitutes acceptance of these terms. We may update them at any time;
+                Your use of protestantguide.com constitutes acceptance of these terms. We may update them at any time;
                 continued use after changes means you accept the revised terms. Please review this page periodically.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">2. Intellectual property</h2>
               <p className="leading-relaxed mb-6">
                 Content on this site—including text, graphics, logos, icons, images, and software—is owned by
-                Faith&amp;Bible or its licensors and protected by applicable copyright laws. You may not copy, distribute,
+                Protestant Guide or its licensors and protected by applicable copyright laws. You may not copy, distribute,
                 or modify content without prior written permission, except for personal, non-commercial use with
                 copyright notices intact.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">3. Use of content</h2>
               <p className="leading-relaxed mb-6">
-                Material on Faith&amp;Bible is provided for informational and spiritual formation purposes. It is not
+                Material on Protestant Guide is provided for informational and spiritual formation purposes. It is not
                 professional counseling, medical, or legal advice. Quiz results and guides are educational tools, not
                 guarantees of spiritual outcome.
               </p>
@@ -80,7 +80,7 @@ export default function TermsOfUse() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">4. Disclaimer</h2>
               <p className="leading-relaxed mb-6">
                 We strive for accurate, Scripture-honoring content but do not warrant that all information is complete or
-                error-free. You use the site at your own risk. Faith&amp;Bible is not liable for direct or indirect damages
+                error-free. You use the site at your own risk. Protestant Guide is not liable for direct or indirect damages
                 arising from use of the site or inability to use it, to the fullest extent permitted by law.
               </p>
 

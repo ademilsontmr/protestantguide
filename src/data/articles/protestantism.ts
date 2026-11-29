@@ -7,7 +7,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "protestant-reformation-history-guide",
     title: "Protestant Reformation History: A Complete Guide",
     description:
-      "From indulgences to Bible translation—why the 16th century still shapes evangelical faith, church, and mission. Read free on Faith&Bible.",
+      "From indulgences to Bible translation—why the 16th century still shapes evangelical faith, church, and mission. Read free on Protestant Guide.",
     keywords:
       "Protestant Reformation history, reformation definition, indulgences definition, printing press Reformation",
     published: "2026-11-08",
@@ -304,7 +304,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "core-protestant-doctrines",
     title: "Core Protestant Doctrines to Know",
     description:
-      "Scripture, Trinity, sin, grace, justification, sanctification, church, and eschatology—in plain English. Read free on Faith&Bible.",
+      "Scripture, Trinity, sin, grace, justification, sanctification, church, and eschatology—in plain English. Read free on Protestant Guide.",
     keywords: "Protestant doctrines, evangelical beliefs list, Protestant theology basics",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -451,7 +451,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "key-reformation-leaders-beyond-luther",
     title: "Key Reformation Leaders Beyond Martin Luther",
     description:
-      "Calvin, Zwingli, Knox, Cranmer, and lesser-known women and printers who spread Protestant faith. Read free on Faith&Bible.",
+      "Calvin, Zwingli, Knox, Cranmer, and lesser-known women and printers who spread Protestant faith. Read free on Protestant Guide.",
     keywords: "Reformation leaders, John Calvin, Ulrich Zwingli, John Knox, Protestant reformers list",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -719,7 +719,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "five-solas-explained",
     title: "The Five Solas Explained for Today",
     description:
-      "Scripture, faith, grace, Christ, and God's glory—the five Reformation slogans that still define Protestant faith. Read free on Faith&Bible.",
+      "Scripture, faith, grace, Christ, and God's glory—the five Reformation slogans that still define Protestant faith. Read free on Protestant Guide.",
     keywords:
       "Five Solas explained, sola scriptura meaning, Sola Fide Sola Gratia, Reformation slogans",
     published: "2026-02-04",
@@ -876,7 +876,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "martin-luther-reformation-timeline",
     title: "Martin Luther and the Reformation Timeline",
     description:
-      "From the 95 Theses to the Bible in the common language—key dates in Luther's work and Protestant history. Read free on Faith&Bible.",
+      "From the 95 Theses to the Bible in the common language—key dates in Luther's work and Protestant history. Read free on Protestant Guide.",
     keywords:
       "Martin Luther Reformation, 95 theses definition, indulgences definition, Reformation timeline 1517",
     published: "2026-02-06",
@@ -1111,7 +1111,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Study pathway on Faith&Bible",
+        text: "Study pathway on Protestant Guide",
       },
       {
         type: "ul",

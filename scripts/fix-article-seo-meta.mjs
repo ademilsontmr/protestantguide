@@ -6,7 +6,7 @@ import fs from "fs";
 import path from "path";
 import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
 
-const BRAND_SUFFIX = " | Faith&Bible";
+const BRAND_SUFFIX = " | Protestant Guide";
 const MAX_TITLE_WITH_BRAND = 65;
 const MAX_TITLE = MAX_TITLE_WITH_BRAND - BRAND_SUFFIX.length;
 const DESC_MIN = 120;
@@ -24,7 +24,7 @@ const TITLE_OVERRIDES = {
   "bible-verses-about-marriage-and-love": "Marriage and Love Bible Verses (1 Cor 13)",
 };
 
-const DESC_SUFFIX = " Read free on Faith&Bible.";
+const DESC_SUFFIX = " Read free on Protestant Guide.";
 
 function esc(s) {
   return s.replace(/\\/g, "\\\\").replace(/"/g, '\\"');
@@ -44,7 +44,7 @@ function shortenTitle(title, slug) {
 }
 
 function extendDescription(description) {
-  let d = description.trim().replace(/\s*Read free on Faith&Bible\.?\s*$/i, "").trim();
+  let d = description.trim().replace(/\s*Read free on Protestant Guide\.?\s*$/i, "").trim();
   if (!d.endsWith(".")) d += ".";
   if (d.length >= DESC_MIN && d.length <= DESC_MAX) return d;
   if (d.length < DESC_MIN) {

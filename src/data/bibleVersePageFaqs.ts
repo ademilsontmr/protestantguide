@@ -3,7 +3,7 @@ import type { ArticleFaqItem } from "@/lib/articleEeat";
 /** Visible FAQ + FAQPage schema for the Bible Verses discovery tools. */
 export const DAILY_VERSE_PAGE_FAQS: ArticleFaqItem[] = [
   {
-    question: "What is the Verse of the Day on Faith&Bible?",
+    question: "What is the Verse of the Day on Protestant Guide?",
     answer:
       "It is one passage from the Protestant Bible, shown in the World English Bible (WEB), chosen for the current calendar date. The page prints the quotation, the reference, and a link into the full chapter so prayer starts with Scripture instead of a paraphrase.",
   },
@@ -25,7 +25,7 @@ export const DAILY_VERSE_PAGE_FAQS: ArticleFaqItem[] = [
   {
     question: "How is the daily verse chosen?",
     answer:
-      "Faith&Bible keeps a fixed pool of 365 passages, one for each day of the year, drawn from across the Old and New Testaments. It is a reading rhythm, not a private revelation or a verse assigned to your name.",
+      "Protestant Guide keeps a fixed pool of 365 passages, one for each day of the year, drawn from across the Old and New Testaments. It is a reading rhythm, not a private revelation or a verse assigned to your name.",
   },
   {
     question: "How should I pray with today's verse?",
@@ -48,7 +48,7 @@ export const RANDOM_VERSE_PAGE_FAQS: ArticleFaqItem[] = [
   {
     question: "What does the random Bible verse tool do?",
     answer:
-      "It shows one passage from Faith&Bible's Protestant Scripture pool and lets you request another. Each result includes the WEB wording, the reference, and a button to open that chapter in the Holy Bible.",
+      "It shows one passage from Protestant Guide's Protestant Scripture pool and lets you request another. Each result includes the WEB wording, the reference, and a button to open that chapter in the Holy Bible.",
   },
   {
     question: "Is a random verse a way to get a personal prophecy?",
@@ -91,7 +91,7 @@ export const BIBLE_VERSES_HUB_FAQS: ArticleFaqItem[] = [
   {
     question: "What is the Bible Verses section?",
     answer:
-      "It is Faith&Bible's front door for Scripture discovery: [Verse of the Day](/daily-verse), a [random Bible verse](/random-bible-verse), topical verse guides, and short Psalm studies. Every path points back to the Protestant canon rather than loose quotations.",
+      "It is Protestant Guide's front door for Scripture discovery: [Verse of the Day](/daily-verse), a [random Bible verse](/random-bible-verse), topical verse guides, and short Psalm studies. Every path points back to the Protestant canon rather than loose quotations.",
   },
   {
     question: "Which topics have their own verse guides?",
@@ -124,8 +124,8 @@ export const BIBLE_VERSES_HUB_FAQS: ArticleFaqItem[] = [
       "Guides explain and gather texts. The Holy Bible reader is where you read whole chapters in order. Use both: a topic page to find a trail, the reader to walk it.",
   },
   {
-    question: "Who prepares Faith&Bible verse pages?",
+    question: "Who prepares Protestant Guide verse pages?",
     answer:
-      "The Faith&Bible editorial team writes and reviews guides for Scripture accuracy and plain English. The daily pool is a published reading list, not an unsigned feed of trending quotes.",
+      "The Protestant Guide editorial team writes and reviews guides for Scripture accuracy and plain English. The daily pool is a published reading list, not an unsigned feed of trending quotes.",
   },
 ];

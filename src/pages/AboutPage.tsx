@@ -10,8 +10,8 @@ export default function AboutPage() {
   return (
     <>
       <PageSEO
-        title="About Faith&Bible | Protestant Scripture Resources"
-        description="Faith&Bible helps English-speaking Protestants read Scripture, pray, study, and live as disciples—with free guides and tools."
+        title="About Protestant Guide | Protestant Scripture Resources"
+        description="Protestant Guide helps English-speaking Protestants read Scripture, pray, study, and live as disciples—with free guides and tools."
         path="/about"
         keywords={getStaticPageKeywords("/about")}
       />
@@ -19,9 +19,9 @@ export default function AboutPage() {
         <Navbar />
         <main className="mx-auto max-w-3xl px-4 py-12 md:py-16">
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">About us</p>
-          <h1 className="font-display mt-2 text-3xl font-bold text-text md:text-4xl">About Faith&amp;Bible</h1>
+          <h1 className="font-display mt-2 text-3xl font-bold text-text md:text-4xl">About Protestant Guide</h1>
           <p className="mt-6 text-lg leading-relaxed text-text-muted">
-            Faith&amp;Bible exists to help Protestants live their faith more deeply and consciously. We publish
+            Protestant Guide exists to help Protestants live their faith more deeply and consciously. We publish
             Scripture-first guides—Bible overviews, prayer, devotionals, study tools, Reformation teaching, and
             everyday discipleship—in clear English for search and for the church.
           </p>

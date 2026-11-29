@@ -152,7 +152,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "A verse lands better when it comes with a sentence of your own. Pick the passage that fits the person, then add a line explaining why you chose it. The wording ideas below are original to Faith&Bible and free to adapt.",
+        text: "A verse lands better when it comes with a sentence of your own. Pick the passage that fits the person, then add a line explaining why you chose it. The wording ideas below are original to Protestant Guide and free to adapt.",
       },
       {
         type: "ul",

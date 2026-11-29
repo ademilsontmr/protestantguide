@@ -11,8 +11,8 @@ export default function Contact() {
   return (
     <>
       <PageSEO
-        title="Contact | Faith&Bible"
-        description="Contact the Faith&Bible team—questions about Protestant Bible resources, prayers, devotionals, and study guides."
+        title="Contact | Protestant Guide"
+        description="Contact the Protestant Guide team—questions about Protestant Bible resources, prayers, devotionals, and study guides."
         keywords={getStaticPageKeywords("/contact")}
         path="/contact"
       />
@@ -44,7 +44,7 @@ export default function Contact() {
                 Contact us
               </h1>
               <p className="text-xl text-text-muted leading-relaxed">
-                Questions, suggestions, or feedback about Faith&amp;Bible? We would love to hear from you.
+                Questions, suggestions, or feedback about Protestant Guide? We would love to hear from you.
               </p>
             </header>
 

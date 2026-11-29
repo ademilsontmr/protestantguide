@@ -43,11 +43,11 @@ export const whoFoundedProtestantismArticles: ProtestantArticle[] = [
       },
       {
         q: "Where can I read about Protestant denominations?",
-        a: "Faith&Bible's Main Protestant Denominations Explained walks Lutheran, Reformed, Baptist, Anglican, Methodist, and Pentecostal distinctives.",
+        a: "Protestant Guide's Main Protestant Denominations Explained walks Lutheran, Reformed, Baptist, Anglican, Methodist, and Pentecostal distinctives.",
       },
       {
         q: "How does founding history affect Bible reading today?",
-        a: "Reformation founders fought so ordinary believers could hear God's Word in their language. That legacy lives in daily Scripture on Faith&Bible's Verse of the Day page and in the online Holy Bible reader.",
+        a: "Reformation founders fought so ordinary believers could hear God's Word in their language. That legacy lives in daily Scripture on Protestant Guide's Verse of the Day page and in the online Holy Bible reader.",
       },
     ],
     blocks: [
@@ -239,7 +239,7 @@ export const whoFoundedProtestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Further reading on Faith&Bible",
+        text: "Further reading on Protestant Guide",
       },
       {
         type: "ul",

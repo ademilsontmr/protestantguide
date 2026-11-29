@@ -9,7 +9,7 @@ import { DONATE_PAYPAL_URL, DONATE_STRIPE_URL } from "@/lib/donateConfig";
 
 const FAQ = [
   {
-    q: "Is Faith&Bible free to use?",
+    q: "Is Protestant Guide free to use?",
     a: "Yes. Bible guides, prayers, devotionals, study articles, and our faith quiz are available at no charge. Donations help us keep hosting and content open for everyone.",
   },
   {
@@ -22,7 +22,7 @@ export default function DonatePage() {
   return (
     <>
       <PageSEO
-        title="Support Faith&Bible | Donate"
+        title="Support Protestant Guide | Donate"
         description="Help keep Protestant Bible resources, devotionals, and study guides free. Donate securely with Stripe or PayPal."
         path="/donate"
         keywords={getStaticPageKeywords("/donate")}
@@ -54,7 +54,7 @@ export default function DonatePage() {
             Help keep Protestant resources free
           </p>
           <h1 className="font-display mt-3 text-center text-3xl font-bold text-primary md:text-4xl lg:text-5xl">
-            Support Faith&amp;Bible
+            Support Protestant Guide
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-center text-lg leading-relaxed text-text-muted">
             Your generosity helps us offer Scripture guides, prayers, devotionals, and study content freely
@@ -113,7 +113,7 @@ export default function DonatePage() {
               help.
             </p>
             <p className="mt-2 text-xs text-text-muted">
-              Donations are securely processed by SmartX Digital to support the Faith&amp;Bible project.
+              Donations are securely processed by SmartX Digital to support the Protestant Guide project.
             </p>
           </section>
 

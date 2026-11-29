@@ -257,7 +257,7 @@ export const calvinismVsArminianismArticle: ProtestantArticle = {
     },
     {
       type: "h2",
-      text: "Further reading on Faith&Bible",
+      text: "Further reading on Protestant Guide",
     },
     {
       type: "ul",

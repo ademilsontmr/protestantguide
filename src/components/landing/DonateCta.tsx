@@ -18,7 +18,7 @@ export function DonateCta() {
           Help someone else open the Bible tomorrow
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-text-muted leading-relaxed">
-          Faith&amp;Bible stays free because readers give. A gift keeps Bible guides, prayers, and daily
+          Protestant Guide stays free because readers give. A gift keeps Bible guides, prayers, and daily
           verses online for the next person who needs them.
         </p>
         <Link
@@ -26,7 +26,7 @@ export function DonateCta() {
           className="mt-8 inline-flex h-12 items-center gap-2 rounded-full bg-primary px-8 text-base font-semibold text-primary-foreground shadow-soft transition hover:bg-button-hover"
         >
           <Heart className="h-4 w-4" aria-hidden />
-          Donate to Faith&amp;Bible
+          Donate to Protestant Guide
         </Link>
       </div>
     </section>

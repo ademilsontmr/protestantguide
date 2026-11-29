@@ -90,10 +90,10 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
   };
 
   const handleShare = async () => {
-    const text = `I took the Faith&Bible Christian walk quiz and scored ${score}% — ${level.title}. Try it!`;
+    const text = `I took the Protestant Guide Christian walk quiz and scored ${score}% — ${level.title}. Try it!`;
     if (navigator.share) {
       try {
-        await navigator.share({ title: "Faith&Bible Quiz", text, url: window.location.origin + "/quiz" });
+        await navigator.share({ title: "Protestant Guide Quiz", text, url: window.location.origin + "/quiz" });
       } catch {
         /* cancelled */
       }
@@ -352,7 +352,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       <div className="bg-primary text-primary-foreground rounded-2xl p-6 text-center">
         <h4 className="font-display text-xl mb-2">Keep growing, {firstName}</h4>
         <p className="text-primary-foreground/80 text-sm mb-4">
-          Explore Bible study, prayers, and devotionals on Faith&amp;Bible.
+          Explore Bible study, prayers, and devotionals on Protestant Guide.
         </p>
         <Button asChild variant="secondary" className="bg-accent text-accent-foreground hover:bg-accent/90">
           <Link to="/bible">Explore Holy Bible</Link>

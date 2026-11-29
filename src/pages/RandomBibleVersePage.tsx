@@ -24,7 +24,7 @@ export default function RandomBibleVersePage() {
   return (
     <>
       <PageSEO
-        title="Random Bible Verse | Faith&Bible"
+        title="Random Bible Verse | Protestant Guide"
         description="Discover a random Scripture verse from the Protestant Bible for prayer, meditation, or memorization."
         path="/random-bible-verse"
         keywords={getStaticPageKeywords("/random-bible-verse")}

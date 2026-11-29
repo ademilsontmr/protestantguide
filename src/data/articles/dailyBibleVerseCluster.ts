@@ -7,7 +7,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     slug: "daily-bible-verse-guide",
     title: "Daily Bible Verse: A Guide to Today's Scripture",
     description:
-      "What a daily Bible verse is, why Protestants treasure it, and how to open today's passage on Faith&Bible for prayer, journaling, and family worship.",
+      "What a daily Bible verse is, why Protestants treasure it, and how to open today's passage on Protestant Guide for prayer, journaling, and family worship.",
     keywords:
       "daily bible verse, daily Bible verse today, Protestant Scripture meditation, verse of the day English",
     published: "2026-11-10",
@@ -17,7 +17,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     faq: [
       {
         q: "What is a daily Bible verse?",
-        a: "It is one Scripture passage chosen for a given day—often for meditation, memorization, or sharing. Faith&Bible rotates a verse from the Protestant canon (WEB) so you can pray with today's text and jump to the full chapter.",
+        a: "It is one Scripture passage chosen for a given day—often for meditation, memorization, or sharing. Protestant Guide rotates a verse from the Protestant canon (WEB) so you can pray with today's text and jump to the full chapter.",
       },
       {
         q: "Is reading one verse enough for spiritual growth?",
@@ -25,7 +25,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         q: "Where can I read today's daily Bible verse?",
-        a: "Open the Verse of the Day page on Faith&Bible. It updates each calendar day, shows the full quotation, and links you into the Holy Bible reader for the rest of the chapter.",
+        a: "Open the Verse of the Day page on Protestant Guide. It updates each calendar day, shows the full quotation, and links you into the Holy Bible reader for the rest of the chapter.",
       },
       {
         q: "How is a daily verse different from a random Bible verse?",
@@ -65,11 +65,11 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Open today's verse on Faith&Bible",
+        text: "Open today's verse on Protestant Guide",
       },
       {
         type: "p",
-        text: "Faith&Bible hosts a dedicated [Verse of the Day](/daily-verse) that refreshes at midnight in your local calendar sense—one Protestant passage in clear English (WEB), the date stamped on the page, and a single click into the full chapter. Bookmark it on your phone home screen the way you would any daily bible verse app, without paywalls or login walls.",
+        text: "Protestant Guide hosts a dedicated [Verse of the Day](/daily-verse) that refreshes at midnight in your local calendar sense—one Protestant passage in clear English (WEB), the date stamped on the page, and a single click into the full chapter. Bookmark it on your phone home screen the way you would any daily bible verse app, without paywalls or login walls.",
       },
       {
         type: "h2",
@@ -115,7 +115,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Next steps on Faith&Bible",
+        text: "Next steps on Protestant Guide",
       },
       {
         type: "ul",
@@ -157,7 +157,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: 'The bible verse of the day movement flooded the internet with beautiful typography—and sometimes hollow spirituality. A verse wallpaper without prayer becomes decoration. Protestant meditation has always been word-filled: the Puritans spoke of “meditating” on a text until it steamed into affection and action. This guide shows how to take Faith&Bible’s [Verse of the Day](/daily-verse) and turn it into a repeatable conversation with God you can finish before your second coffee.',
+        text: 'The bible verse of the day movement flooded the internet with beautiful typography—and sometimes hollow spirituality. A verse wallpaper without prayer becomes decoration. Protestant meditation has always been word-filled: the Puritans spoke of “meditating” on a text until it steamed into affection and action. This guide shows how to take Protestant Guide’s [Verse of the Day](/daily-verse) and turn it into a repeatable conversation with God you can finish before your second coffee.',
       },
       {
         type: "h2",
@@ -301,7 +301,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: 'Search trends bundle random bible verse and daily bible verse because both promise quick encounters with God. They are not rivals; they are different keys on the same piano. Faith&Bible offers a calendar [Verse of the Day](/daily-verse) and a Protestant [random Bible verse](/random-bible-verse) drawn from the same curated pool in the [Bible Verses](/bible-verses) hub. Choosing wisely keeps your heart from treating Scripture like a horoscope.',
+        text: 'Search trends bundle random bible verse and daily bible verse because both promise quick encounters with God. They are not rivals; they are different keys on the same piano. Protestant Guide offers a calendar [Verse of the Day](/daily-verse) and a Protestant [random Bible verse](/random-bible-verse) drawn from the same curated pool in the [Bible Verses](/bible-verses) hub. Choosing wisely keeps your heart from treating Scripture like a horoscope.',
       },
       {
         type: "h2",

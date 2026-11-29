@@ -20,7 +20,7 @@ export default function BibleIndexPage() {
   return (
     <>
       <PageSEO
-        title="Holy Bible Online — 66 Books (WEB) | Faith&Bible"
+        title="Holy Bible Online — 66 Books (WEB) | Protestant Guide"
         description={`Read the complete Protestant Bible online: ${books.length} books, chapter-by-chapter navigation, and ${BIBLE_TRANSLATION_LABEL} text for daily Scripture reading.`}
         path={SITE_ROUTES.bible}
         keywords={bibleIndexPageKeywords()}

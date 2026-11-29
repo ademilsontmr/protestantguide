@@ -115,7 +115,7 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
           )}
 
           <p className="mt-6 text-xs text-text-muted leading-relaxed">
-            After payment you should return to Faith&amp;Bible automatically. If Stripe only shows a thank-you
+            After payment you should return to Protestant Guide automatically. If Stripe only shows a thank-you
             page, open{" "}
             <a
               href={absoluteUrl(STRIPE_POST_PAYMENT_PATH)}

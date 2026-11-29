@@ -141,8 +141,8 @@ const QuizPage = () => {
   return (
     <>
       <PageSEO
-        title="Christian Faith Quiz: Scripture & Practice | Faith&Bible"
-        description="Optional Protestant faith assessment—reflect on Bible reading, prayer, church life, and Christian growth. Free on Faith&Bible."
+        title="Christian Faith Quiz: Scripture & Practice | Protestant Guide"
+        description="Optional Protestant faith assessment—reflect on Bible reading, prayer, church life, and Christian growth. Free on Protestant Guide."
         path="/quiz"
         ogType="website"
         keywords={getStaticPageKeywords("/quiz")}

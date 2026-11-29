@@ -26,15 +26,15 @@ export default function BlogPage() {
 
   const seoTitle =
     currentPage > 1
-      ? `Blog — Page ${currentPage} of ${totalPages} | Faith&Bible`
-      : "Blog — Protestant Bible Guides & Articles | Faith&Bible";
+      ? `Blog — Page ${currentPage} of ${totalPages} | Protestant Guide`
+      : "Blog — Protestant Bible Guides & Articles | Protestant Guide";
 
   const pathForSeo = currentPage > 1 ? `/blog?page=${currentPage}` : "/blog";
 
   const itemListJsonLd = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    name: "Faith&Bible Guides & Articles",
+    name: "Protestant Guide Guides & Articles",
     description:
       "All Protestant Bible guides: prayers, devotionals, Bible study, Reformation teaching, and Christian living.",
     url: absoluteUrl("/blog"),

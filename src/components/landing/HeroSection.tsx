@@ -25,7 +25,7 @@ export function HeroSection() {
         </h1>
 
         <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
-          Faith&amp;Bible is built on six pillars—Holy Bible, prayers, devotionals, Bible study,
+          Protestant Guide is built on six pillars—Holy Bible, prayers, devotionals, Bible study,
           Protestantism, and Christian living—so you can grow in Scripture with clear, searchable
           guides.
         </p>

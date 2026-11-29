@@ -1,12 +1,12 @@
 /**
  * Submit every sitemap URL to IndexNow (Bing, Yandex, Seznam, Naver...).
  * Run after the deploy is live: npm run indexnow
- * The key file public/<key>.txt must be reachable at https://faithandbible.com/<key>.txt.
+ * The key file public/<key>.txt must be reachable at https://protestantguide.com/<key>.txt.
  */
 import fs from "fs";
 import path from "path";
 
-const HOST = "faithandbible.com";
+const HOST = "protestantguide.com";
 const KEY = "90817dc16a5f4e91f106f0bb2c41f02e";
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const ENDPOINT = "https://api.indexnow.org/indexnow";

@@ -13,7 +13,7 @@ const root = process.cwd();
 const xml = fs.readFileSync(path.join(root, "public/sitemap.xml"), "utf8");
 const robots = fs.readFileSync(path.join(root, "public/robots.txt"), "utf8");
 
-const locs = new Set([...xml.matchAll(/<loc>https:\/\/faithandbible\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
+const locs = new Set([...xml.matchAll(/<loc>https:\/\/protestantguide\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
 
 const sitemapPath = (p) => {
   if (p === "/") return "/";
@@ -89,7 +89,7 @@ const report = {
     wronglyIndexed.length === 0 &&
     headingIssues.length === 0 &&
     keywordNotInSitemap.length === 0 &&
-    robots.includes("Sitemap: https://faithandbible.com/sitemap.xml"),
+    robots.includes("Sitemap: https://protestantguide.com/sitemap.xml"),
   sitemapUrlCount: locs.size,
   articlesInSitemap: articlePaths.length - missingArticles.length,
   articlesTotal: articlePaths.length,

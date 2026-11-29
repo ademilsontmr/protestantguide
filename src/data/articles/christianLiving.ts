@@ -6,7 +6,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
     slug: "christian-family-life-biblical-guide",
     title: "Christian Family Life: A Biblical Guide",
     description:
-      "Household worship, honoring parents, sibling peace, and gospel hospitality in Protestant homes. Read free on Faith&Bible.",
+      "Household worship, honoring parents, sibling peace, and gospel hospitality in Protestant homes. Read free on Protestant Guide.",
     keywords: "Christian family life, biblical family guide, Protestant household worship",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -198,7 +198,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
     slug: "growing-faith-in-hard-seasons",
     title: "Growing Faith in Hard Seasons",
     description:
-      "When God feels silent—Job, Psalms of lament, community, and habits that keep you from walking away. Read free on Faith&Bible.",
+      "When God feels silent—Job, Psalms of lament, community, and habits that keep you from walking away. Read free on Protestant Guide.",
     keywords: "growing Christian faith trials, spiritual dryness Protestant, faith in suffering Bible",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -336,7 +336,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
     slug: "biblical-wisdom-for-relationships",
     title: "Biblical Wisdom for Relationships",
     description:
-      "Friendship, dating, boundaries, forgiveness, and confrontation—Protestant ethics for real people. Read free on Faith&Bible.",
+      "Friendship, dating, boundaries, forgiveness, and confrontation—Protestant ethics for real people. Read free on Protestant Guide.",
     keywords: "biblical relationships, Christian friendship advice, forgiveness relationships Bible",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -462,7 +462,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
     slug: "everyday-discipleship-christian-life",
     title: "Everyday Discipleship in Ordinary Life",
     description:
-      "Work, rest, phones, money, and neighbors—living as Christians between Sundays with gospel habits. Read free on Faith&Bible.",
+      "Work, rest, phones, money, and neighbors—living as Christians between Sundays with gospel habits. Read free on Protestant Guide.",
     keywords: "everyday discipleship, Christian life daily, work as worship Protestant",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -595,7 +595,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
     slug: "christian-marriage-biblical-principles",
     title: "Christian Marriage: Biblical Principles",
     description:
-      "Covenant, love, and leadership in Protestant marriage teaching—from Ephesians 5 and practical wisdom for couples. Read free on Faith&Bible.",
+      "Covenant, love, and leadership in Protestant marriage teaching—from Ephesians 5 and practical wisdom for couples. Read free on Protestant Guide.",
     keywords: "Christian marriage advice, biblical marriage principles, Ephesians 5 marriage",
     published: "2026-02-03",
     updated: "2026-11-09",
@@ -719,7 +719,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
     slug: "faith-and-mental-health",
     title: "Faith and Mental Health: A Biblical Balance",
     description:
-      "Hope for Christians with anxiety or depression—Spirit, community, prayer, and professional help without shame. Read free on Faith&Bible.",
+      "Hope for Christians with anxiety or depression—Spirit, community, prayer, and professional help without shame. Read free on Protestant Guide.",
     keywords: "Christian mental health, faith and anxiety, Bible depression hope",
     published: "2026-02-05",
     updated: "2026-11-09",
@@ -863,7 +863,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
     slug: "teaching-kids-the-bible-at-home",
     title: "Teaching Kids the Bible at Home",
     description:
-      "Protestant family discipleship: simple routines, age-appropriate stories, and catechism for the next generation. Read free on Faith&Bible.",
+      "Protestant family discipleship: simple routines, age-appropriate stories, and catechism for the next generation. Read free on Protestant Guide.",
     keywords: "teaching kids Bible, family devotional kids, Christian parenting Bible",
     published: "2026-02-09",
     updated: "2026-11-09",

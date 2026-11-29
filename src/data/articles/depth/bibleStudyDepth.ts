@@ -93,7 +93,7 @@ export const BIBLE_STUDY_DEPTH: Record<string, ContentBlock[]> = {
         "Cross-reference Bibles and Scripture indexes (Treasury of Scripture Knowledge).",
         "Study Bible themes articles at the back of your edition.",
         "Trusted confessions (Westminster, Baptist Faith & Message) for doctrinal boundaries.",
-        "Faith&Bible pillar articles that link to full chapters online.",
+        "Protestant Guide pillar articles that link to full chapters online.",
       ],
     },
     {
@@ -259,7 +259,7 @@ export const BIBLE_STUDY_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Abide language (chapter 15) is not vague spirituality—it is obedience, love, and persecution realism. Ask each week: does my branch bear fruit in my church? Use Faith&Bible [Gospel of John chapters](/bible/john/1) for TEXT alongside this guide.",
+      text: "Abide language (chapter 15) is not vague spirituality—it is obedience, love, and persecution realism. Ask each week: does my branch bear fruit in my church? Use Protestant Guide [Gospel of John chapters](/bible/john/1) for TEXT alongside this guide.",
     },
   ],
   "how-to-study-bible-by-book": [
@@ -402,7 +402,7 @@ export const BIBLE_STUDY_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Study all four chapters in one sitting; note joy words. Use [Philippians chapter 4](/bible/philippians/4) in the Faith&Bible reader.",
+      text: "Study all four chapters in one sitting; note joy words. Use [Philippians chapter 4](/bible/philippians/4) in the Protestant Guide reader.",
     },
   ],
 };

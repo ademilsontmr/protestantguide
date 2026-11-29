@@ -86,7 +86,7 @@ export default function ProtestantArticlePage() {
   return (
     <>
       <PageSEO
-        title={`${article.title} | Faith&Bible`}
+        title={`${article.title} | Protestant Guide`}
         description={article.description}
         keywords={article.keywords}
         path={path}
@@ -167,7 +167,7 @@ export default function ProtestantArticlePage() {
                   {crossPillar && (
                     <div className="rounded-xl border border-primary/20 bg-primary/5 p-5">
                       <p className="text-xs font-semibold uppercase tracking-wide text-primary mb-2">
-                        Continue across Faith&amp;Bible
+                        Continue across Protestant Guide
                       </p>
                       <p className="text-sm text-text-muted mb-3">
                         From{" "}

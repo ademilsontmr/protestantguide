@@ -100,7 +100,7 @@ export const bibleArticles: ProtestantArticle[] = [
           "Start with Mark or John, then Romans—gospel before system.",
           "Read Psalms weekly as prayer language alongside any plan.",
           "Alternate Old Testament storyline with Epistles to see promise and fulfillment.",
-          "Use Faith&Bible's online reader for chapter navigation and cross-linking to study guides.",
+          "Use Protestant Guide's online reader for chapter navigation and cross-linking to study guides.",
           "Discuss difficult passages in a Bible-teaching church—private reading serves corporate worship.",
         ],
       },
@@ -203,7 +203,7 @@ export const bibleArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Use the Faith&Bible reader for WEB text without app overload. Beginners who search \"how to read the bible for beginners\" often want one clear next step—open Matthew 1 today, then Matthew 2 tomorrow.",
+        text: "Use the Protestant Guide reader for WEB text without app overload. Beginners who search \"how to read the bible for beginners\" often want one clear next step—open Matthew 1 today, then Matthew 2 tomorrow.",
       },
     ],
   },

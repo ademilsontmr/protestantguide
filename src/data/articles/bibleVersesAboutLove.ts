@@ -23,7 +23,7 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
     },
     {
       q: "Which Bible verses about love are best for weddings?",
-      a: "1 Corinthians 13:4–7, Colossians 3:14, and 1 John 4:19 are the most common. For a full set of marriage passages, see the Faith&Bible guide to marriage and love verses.",
+      a: "1 Corinthians 13:4–7, Colossians 3:14, and 1 John 4:19 are the most common. For a full set of marriage passages, see the Protestant Guide guide to marriage and love verses.",
     },
     {
       q: "Does the Bible command us to love our enemies?",

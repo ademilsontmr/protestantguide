@@ -60,7 +60,7 @@ export function getRecomendacoes(areaScores: AreaScores): string[] {
   const list: string[] = [];
   if (areaScores.worship < 60) {
     list.push("Commit to weekly Sunday worship and one midweek gathering.");
-    list.push("Read https://faithandbible.com/bible/how-to-read-the-bible-for-beginners/");
+    list.push("Read https://protestantguide.com/bible/how-to-read-the-bible-for-beginners/");
   }
   if (areaScores.prayer < 60) {
     list.push("Block 10 minutes daily for Bible reading and prayer.");
@@ -193,7 +193,7 @@ export function getSevenDayPlan(areaScores: AreaScores) {
     ],
     doctrine: [
       { dia: "Sunday", acao: "Read the sermon text in context", tempo: "20min" },
-      { dia: "Monday", acao: "Study Faith&Bible: Five Solas", tempo: "15min" },
+      { dia: "Monday", acao: "Study Protestant Guide: Five Solas", tempo: "15min" },
       { dia: "Tuesday", acao: "Memorize Romans 3:23–24", tempo: "10min" },
       { dia: "Wednesday", acao: "Read Gospel of John chapter 1", tempo: "20min" },
       { dia: "Thursday", acao: "Write your gospel summary in 5 sentences", tempo: "15min" },

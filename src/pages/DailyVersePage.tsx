@@ -24,7 +24,7 @@ export default function DailyVersePage() {
   return (
     <>
       <PageSEO
-        title="Daily Bible Verse | Faith&Bible"
+        title="Daily Bible Verse | Protestant Guide"
         description="Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub."
         path="/daily-verse"
         keywords={getStaticPageKeywords("/daily-verse")}

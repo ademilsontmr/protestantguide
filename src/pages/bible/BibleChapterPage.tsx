@@ -34,7 +34,7 @@ export default function BibleChapterPage() {
   return (
     <>
       <PageSEO
-        title={`${book.name} ${chapterNumber} — WEB | Faith&Bible`}
+        title={`${book.name} ${chapterNumber} — WEB | Protestant Guide`}
         description={`Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`}
         path={bibleChapterPath(book.slug, chapterNumber)}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}

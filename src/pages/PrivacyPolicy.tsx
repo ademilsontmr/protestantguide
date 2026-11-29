@@ -10,8 +10,8 @@ export default function PrivacyPolicy() {
   return (
     <>
       <PageSEO
-        title="Privacy Policy | Faith&Bible"
-        description="Privacy policy for Faith&Bible—how we collect, use, and protect personal data on our Protestant Bible site."
+        title="Privacy Policy | Protestant Guide"
+        description="Privacy policy for Protestant Guide—how we collect, use, and protect personal data on our Protestant Bible site."
         keywords={getStaticPageKeywords("/privacy")}
         path="/privacy"
       />
@@ -54,8 +54,8 @@ export default function PrivacyPolicy() {
 
             <div className="prose prose-lg max-w-none text-text">
               <p className="leading-relaxed mb-6">
-                At Faith&amp;Bible, your privacy matters. This Privacy Policy explains what personal information we
-                collect, how we use it, and how we protect it when you use faithandbible.com.
+                At Protestant Guide, your privacy matters. This Privacy Policy explains what personal information we
+                collect, how we use it, and how we protect it when you use protestantguide.com.
               </p>
 
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">1. Information we collect</h2>
@@ -82,7 +82,7 @@ export default function PrivacyPolicy() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">3. Data protection</h2>
               <p className="leading-relaxed mb-6">
                 We use reasonable technical and organizational measures to protect personal information. Access is
-                limited to people who need it to operate Faith&amp;Bible. No method of transmission or storage is 100%
+                limited to people who need it to operate Protestant Guide. No method of transmission or storage is 100%
                 secure, but we work to safeguard your data.
               </p>
 

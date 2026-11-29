@@ -16,7 +16,7 @@ const PHRASE_LINKS = getArticlePhraseLinks();
 
 function isSafePath(href: string): boolean {
   if (href.startsWith("/") && !href.startsWith("//")) return true;
-  return href.startsWith("https://faithandbible.com/");
+  return href.startsWith("https://protestantguide.com/");
 }
 
 function isCatholicContextLink(href: string): boolean {
@@ -24,8 +24,8 @@ function isCatholicContextLink(href: string): boolean {
 }
 
 function normalizePath(href: string): string {
-  if (href.startsWith("https://faithandbible.com")) {
-    href = href.replace("https://faithandbible.com", "");
+  if (href.startsWith("https://protestantguide.com")) {
+    href = href.replace("https://protestantguide.com", "");
   }
   if (href.startsWith("/") && !href.startsWith("//")) {
     return linkTo(href);

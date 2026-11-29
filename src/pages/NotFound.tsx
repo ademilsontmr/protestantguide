@@ -13,7 +13,7 @@ const NotFound = () => {
   return (
     <>
       <PageSEO
-        title="Page not found | Faith&Bible"
+        title="Page not found | Protestant Guide"
         description="The page you are looking for does not exist or may have moved."
         path="/404"
         noindex

@@ -24,12 +24,12 @@ export const PILLARS: Pillar[] = [
     path: "/bible",
     navLabel: "Holy Bible",
     badge: "Core pillar",
-    seoTitle: "Holy Bible Online: 66 Books, Verses & Study Tools | Faith&Bible",
+    seoTitle: "Holy Bible Online: 66 Books, Verses & Study Tools | Protestant Guide",
     seoDescription:
       "Read and search the Protestant Bible (66 books). Verse explanations, chapter guides, and tools to help you know Scripture—from Genesis to Revelation.",
     h1: "The Holy Bible",
     intro:
-      "Faith&Bible centers on Sola Scriptura: the 66 books of the Protestant canon, organized for reading, search, and daily discovery. Read chapter-by-chapter online, explore study guides, and build habits that keep you in God's Word.",
+      "Protestant Guide centers on Sola Scriptura: the 66 books of the Protestant canon, organized for reading, search, and daily discovery. Read chapter-by-chapter online, explore study guides, and build habits that keep you in God's Word.",
     keywords:
       "Holy Bible online, 66 books of the Bible, Bible verses, Scripture reading, Protestant Bible",
   },
@@ -37,7 +37,7 @@ export const PILLARS: Pillar[] = [
     id: "prayers",
     path: "/prayers",
     navLabel: "Christian Prayers",
-    seoTitle: "Christian Prayers for Healing, Peace & Strength | Faith&Bible",
+    seoTitle: "Christian Prayers for Healing, Peace & Strength | Protestant Guide",
     seoDescription:
       "Biblical prayers for anxiety, family, healing, gratitude, and spiritual strength. Learn the Lord's Prayer and prayer models rooted in Scripture.",
     h1: "Christian Prayers",
@@ -49,7 +49,7 @@ export const PILLARS: Pillar[] = [
     id: "devotionals",
     path: "/devotionals",
     navLabel: "Daily Devotionals",
-    seoTitle: "Daily Devotionals & Bible Reading Plans | Faith&Bible",
+    seoTitle: "Daily Devotionals & Bible Reading Plans | Protestant Guide",
     seoDescription:
       "Daily Bible devotionals, verse-of-the-day reflections, and yearly reading plans to build consistent time in God's Word.",
     h1: "Daily Devotionals",
@@ -61,7 +61,7 @@ export const PILLARS: Pillar[] = [
     id: "bible-study",
     path: "/bible-study",
     navLabel: "Bible Study",
-    seoTitle: "Bible Study Guides by Book, Theme & Character | Faith&Bible",
+    seoTitle: "Bible Study Guides by Book, Theme & Character | Protestant Guide",
     seoDescription:
       "Protestant Bible study resources: book summaries, chapter context, key characters, topical studies, and application questions.",
     h1: "Bible Study",
@@ -73,7 +73,7 @@ export const PILLARS: Pillar[] = [
     id: "protestantism",
     path: "/protestantism",
     navLabel: "Protestantism",
-    seoTitle: "Protestant Faith, Reformation & Denominations | Faith&Bible",
+    seoTitle: "Protestant Faith, Reformation & Denominations | Protestant Guide",
     seoDescription:
       "Protestant Christianity explained: Reformation timeline, Five Solas, gospel clarity, denominations (Baptist, Lutheran, Methodist), and Protestant vs Catholic differences.",
     h1: "Protestantism",
@@ -86,7 +86,7 @@ export const PILLARS: Pillar[] = [
     id: "christian-living",
     path: "/christian-living",
     navLabel: "Christian Living",
-    seoTitle: "Christian Living: Faith, Family & Everyday Life | Faith&Bible",
+    seoTitle: "Christian Living: Faith, Family & Everyday Life | Protestant Guide",
     seoDescription:
       "Practical biblical teaching on marriage, parenting, work, mental health, and discipleship in everyday Protestant Christian life.",
     h1: "Christian Living",

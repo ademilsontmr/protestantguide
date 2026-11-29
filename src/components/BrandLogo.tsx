@@ -47,7 +47,7 @@ export function BrandLogo({ variant = "default", size = "md", className }: Brand
         <LogoMark size={markSize} />
       </span>
       <span className={cn("font-display font-semibold tracking-tight", textSize, wordmark)}>
-        Faith<span className="text-gold">&</span>Bible
+        Protestant<span className="text-gold">Guide</span>
       </span>
     </Link>
   );

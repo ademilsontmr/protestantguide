@@ -19,7 +19,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         q: "Should I read all of Psalm 91 at once?",
-        a: "Yes. It is a literary whole. Read it in the Faith&Bible Psalms reader, then pray it line by line.",
+        a: "Yes. It is a literary whole. Read it in the Protestant Guide Psalms reader, then pray it line by line.",
       },
       {
         q: "Why did Satan quote Psalm 91 to Jesus?",
@@ -101,7 +101,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Read all sixteen verses in the Faith&Bible Psalms reader; note each danger named (snare, pestilence, terror by night).",
+          "Read all sixteen verses in the Protestant Guide Psalms reader; note each danger named (snare, pestilence, terror by night).",
           "Cross-reference Exodus 19:4 (eagle) and Deuteronomy 32:11 for background.",
           "Pray one verse each morning for six days.",
           "Memorize verses 1–2 and 14–15 with your family.",
@@ -152,7 +152,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "psalm-121-meaning",
     title: "Psalm 121 Meaning: God's Watchful Care on the Road",
     description:
-      "The Song of Ascents speaks to American commuters, travelers, and anyone lying awake—God keeps you, body and soul. Read free on Faith&Bible.",
+      "The Song of Ascents speaks to American commuters, travelers, and anyone lying awake—God keeps you, body and soul. Read free on Protestant Guide.",
     keywords: "psalm 121 meaning, psalm 121 travel, my help comes from the lord",
     published: "2026-11-08",
     readMinutes: 17,
@@ -246,7 +246,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "bible-verses-about-gods-promises",
     title: "Bible Verses About God's Promises",
     description:
-      "From Noah to the New Covenant—key promises every Protestant should know, with Scripture to read in order. Read free on Faith&Bible.",
+      "From Noah to the New Covenant—key promises every Protestant should know, with Scripture to read in order. Read free on Protestant Guide.",
     keywords: "god's promises bible verses, bible promises list, scriptures about god's faithfulness",
     published: "2026-11-08",
     readMinutes: 18,
@@ -317,7 +317,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Read each promise in its chapter on Faith&Bible. Note who spoke, to whom, and how Christ fulfills it. Pray promises back to God—\"You said You are with me; I am afraid—fulfill Your Word for Your name's sake.\"",
+        text: "Read each promise in its chapter on Protestant Guide. Note who spoke, to whom, and how Christ fulfills it. Pray promises back to God—\"You said You are with me; I am afraid—fulfill Your Word for Your name's sake.\"",
       },
       {
         type: "h2",
@@ -355,7 +355,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "bible-verses-about-hope",
     title: "Bible Verses About Hope When Life Feels Hopeless",
     description:
-      "Scripture for depression seasons, job loss, and spiritual dryness—gospel hope versus wishful thinking. Read free on Faith&Bible.",
+      "Scripture for depression seasons, job loss, and spiritual dryness—gospel hope versus wishful thinking. Read free on Protestant Guide.",
     keywords: "bible verses about hope, scriptures for hope, christian hope bible",
     published: "2026-11-08",
     readMinutes: 17,
@@ -568,7 +568,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "bible-verses-about-anxiety-and-worry",
     title: "Bible Verses About Anxiety and Worry",
     description:
-      "Top U.S. searches meet Philippians 4, Psalm 94, and Isaiah 41—with a Protestant view of prayer and professional help. Read free on Faith&Bible.",
+      "Top U.S. searches meet Philippians 4, Psalm 94, and Isaiah 41—with a Protestant view of prayer and professional help. Read free on Protestant Guide.",
     keywords: "bible verses about anxiety, scriptures for worry, anxiety bible verses",
     published: "2026-11-08",
     readMinutes: 17,
@@ -700,7 +700,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "prayer-for-peace-and-sleep",
     title: "Prayer for Peace and Sleep at Night",
     description:
-      "A Scripture-based night prayer after Philippians 4 and Psalm 4 for insomniac Americans seeking calm. Read free on Faith&Bible.",
+      "A Scripture-based night prayer after Philippians 4 and Psalm 4 for insomniac Americans seeking calm. Read free on Protestant Guide.",
     keywords: "prayer for sleep christian, prayer for peace at night, bedtime prayer bible",
     published: "2026-11-08",
     readMinutes: 17,
@@ -815,7 +815,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "prayer-for-finances",
     title: "Christian Prayer for Finances and Money Worries",
     description:
-      "Biblical prayer for debt, job loss, and stewardship—without prosperity-gospel promises. For households. Read free on Faith&Bible.",
+      "Biblical prayer for debt, job loss, and stewardship—without prosperity-gospel promises. For households. Read free on Protestant Guide.",
     keywords: "prayer for finances christian, prayer for money worries, biblical stewardship prayer",
     published: "2026-11-08",
     readMinutes: 17,
@@ -917,7 +917,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "philippians-4-13-meaning",
     title: "What Does Philippians 4:13 Really Mean?",
     description:
-      "Beyond sports posters: contentment, prison, and Christ's strength in Paul's full letter context. Read free on Faith&Bible.",
+      "Beyond sports posters: contentment, prison, and Christ's strength in Paul's full letter context. Read free on Protestant Guide.",
     keywords: "philippians 4:13 meaning, i can do all things through christ, Philippians 4:13 context",
     published: "2026-11-08",
     readMinutes: 18,
@@ -1037,7 +1037,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "psalm-23-meaning",
     title: "Psalm 23 Explained: The Lord Is My Shepherd",
     description:
-      "Line-by-line Protestant study of Psalm 23—comfort at funerals, hospitals, dark valleys, and daily fear. Read free on Faith&Bible.",
+      "Line-by-line Protestant study of Psalm 23—comfort at funerals, hospitals, dark valleys, and daily fear. Read free on Protestant Guide.",
     keywords: "psalm 23 meaning, the lord is my shepherd explained, psalm 23 study",
     published: "2026-11-08",
     readMinutes: 18,
@@ -1093,7 +1093,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The psalm does not promise short funerals or easy mourning. It promises companionship: the Shepherd walks with you, not around your pain. Pair with Revelation 21:4 and Romans 8:38–39 when visiting widows. Read slowly in the Faith&Bible Psalms reader so families hear whole poetic movement.",
+        text: "The psalm does not promise short funerals or easy mourning. It promises companionship: the Shepherd walks with you, not around your pain. Pair with Revelation 21:4 and Romans 8:38–39 when visiting widows. Read slowly in the Protestant Guide Psalms reader so families hear whole poetic movement.",
       },
       {
         type: "h2",
@@ -1142,7 +1142,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "armor-of-god-ephesians-6",
     title: "Armor of God Bible Study (Ephesians 6:10–18)",
     description:
-      "Put on truth, righteousness, gospel peace, faith, salvation, and the Word—Protestant study guide. Read free on Faith&Bible.",
+      "Put on truth, righteousness, gospel peace, faith, salvation, and the Word—Protestant study guide. Read free on Protestant Guide.",
     keywords: "armor of god bible study, ephesians 6 10-18, spiritual warfare protestant",
     published: "2026-11-08",
     readMinutes: 18,
@@ -1256,7 +1256,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "bible-verses-about-forgiveness",
     title: "Bible Verses About Forgiveness and Letting Go",
     description:
-      "God's forgiveness of us and our forgiveness of others—key texts for U.S. family and church conflict. Read free on Faith&Bible.",
+      "God's forgiveness of us and our forgiveness of others—key texts for U.S. family and church conflict. Read free on Protestant Guide.",
     keywords: "bible verses about forgiveness, scriptures on forgiving others, christian forgiveness",
     published: "2026-11-08",
     readMinutes: 17,
@@ -1391,7 +1391,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "bible-verses-for-grief",
     title: "Bible Verses for Grief and Loss",
     description:
-      "Scripture for funeral hope, miscarriage, and sudden tragedy—honest lament with resurrection light. Read free on Faith&Bible.",
+      "Scripture for funeral hope, miscarriage, and sudden tragedy—honest lament with resurrection light. Read free on Protestant Guide.",
     keywords: "bible verses for grief, scriptures for loss of loved one, christian grief comfort",
     published: "2026-11-08",
     readMinutes: 17,
@@ -1526,7 +1526,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "what-is-the-gospel",
     title: "What Is the Gospel? (Romans 3–5 in Plain English)",
     description:
-      "God, sin, Christ, faith, response—the message American evangelicals proclaim and Google users still ask. Read free on Faith&Bible.",
+      "God, sin, Christ, faith, response—the message American evangelicals proclaim and Google users still ask. Read free on Protestant Guide.",
     keywords: "what is the gospel, gospel message explained, plan of salvation protestant",
     published: "2026-11-08",
     readMinutes: 22,
@@ -1600,7 +1600,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Practice a ninety-second version with a friend: God made us; we rebelled; Christ died and rose; repent and trust. Invite them to read Mark or John on Faith&Bible this week.",
+        text: "Practice a ninety-second version with a friend: God made us; we rebelled; Christ died and rose; repent and trust. Invite them to read Mark or John on Protestant Guide this week.",
       },
       {
         type: "h2",
@@ -1696,7 +1696,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "baptist-methodist-lutheran-differences",
     title: "Baptist, Methodist & Lutheran Compared",
     description:
-      "Major U.S. Protestant families on baptism, church government, salvation, and worship—fair comparison. Read free on Faith&Bible.",
+      "Major U.S. Protestant families on baptism, church government, salvation, and worship—fair comparison. Read free on Protestant Guide.",
     keywords: "baptist vs methodist, lutheran vs baptist, protestant denominations explained usa",
     published: "2026-11-08",
     readMinutes: 22,

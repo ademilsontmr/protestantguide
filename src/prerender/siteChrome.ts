@@ -36,7 +36,7 @@ export function siteHeaderHtml(): string {
 }
 
 export function siteFooterHtml(): string {
-  return `<footer class="prerender-site-footer"><nav aria-label="Site"><ul>${linkList(FOOTER_LINKS)}</ul></nav><p>Faith&amp;Bible — Protestant Bible guides, verses, and prayers. Scripture quotations: World English Bible (public domain).</p></footer>`;
+  return `<footer class="prerender-site-footer"><nav aria-label="Site"><ul>${linkList(FOOTER_LINKS)}</ul></nav><p>Protestant Guide — Protestant Bible guides, verses, and prayers. Scripture quotations: World English Bible (public domain).</p></footer>`;
 }
 
 export function breadcrumbsHtml(crumbs: Crumb[]): string {

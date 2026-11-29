@@ -183,7 +183,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
     setInk([255, 255, 255]);
     doc.setFont("helvetica", "bold");
     doc.setFontSize(11);
-    doc.text("FAITH&BIBLE", margin + 6, 28);
+    doc.text("PROTESTANT GUIDE", margin + 6, 28);
     doc.setFontSize(13);
     doc.text("PERSONAL PROTESTANT GROWTH GUIDE", margin + 6, 42);
 
@@ -699,7 +699,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
     bullets(data.practices);
     subhead("Next steps from your answers");
     bullets(
-      data.recommendations.map((item) => item.replace(/https?:\/\/\S+/g, "the Faith&Bible beginner's guide to reading Scripture"))
+      data.recommendations.map((item) => item.replace(/https?:\/\/\S+/g, "the Protestant Guide beginner's guide to reading Scripture"))
     );
     subhead("A commitment you can sign");
     paragraph(
@@ -714,7 +714,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
       `${firstName}, keep this guide where you pray. When a page grows familiar, you are ready to live it, not to collect another download. The church still needs ordinary Christians who know the gospel, open the Bible, and love actual people.`
     );
     paragraph(
-      "Continue on Faith&Bible. Read a chapter of Scripture, follow the verse of the day, and return to the articles on the solas, prayer, and the church."
+      "Continue on Protestant Guide. Read a chapter of Scripture, follow the verse of the day, and return to the articles on the solas, prayer, and the church."
     );
     ensure(10);
     doc.setFont("helvetica", "bold");
@@ -750,8 +750,8 @@ export function buildProtestantGuideDoc(data: GuideData) {
     doc.setFont("helvetica", "normal");
     doc.setFontSize(8);
     setInk(MUTED);
-    doc.text("Faith&Bible", margin, pageHeight - 10);
-    const brandWidth = doc.getTextWidth("Faith&Bible");
+    doc.text("Protestant Guide", margin, pageHeight - 10);
+    const brandWidth = doc.getTextWidth("Protestant Guide");
     doc.setFont("helvetica", "bold");
     setInk(NAVY);
     doc.textWithLink(SITE_URL, margin + brandWidth + 4, pageHeight - 10, { url: SITE_URL });

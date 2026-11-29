@@ -28,7 +28,7 @@ export default function BibleVersesHubPage() {
   return (
   <>
     <PageSEO
-      title="Bible Verses: Verse of the Day, Random Verse & Topics | Faith&Bible"
+      title="Bible Verses: Verse of the Day, Random Verse & Topics | Protestant Guide"
       description="Verse of the day, random Bible verse generator, and curated Protestant guides—hope, strength, anxiety, healing, promises, and Psalms."
       path={BIBLE_VERSES_HUB_PATH}
       keywords={getStaticPageKeywords(BIBLE_VERSES_HUB_PATH)}

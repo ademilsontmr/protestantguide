@@ -224,7 +224,7 @@ export const prayersArticles: ProtestantArticle[] = [
     slug: "prayer-for-family-unity",
     title: "Prayer for Family Unity and Peace",
     description:
-      "Intercessions for marriage, parenting, aging parents, and reconciling quarrels—Christ as peace in the home. Read free on Faith&Bible.",
+      "Intercessions for marriage, parenting, aging parents, and reconciling quarrels—Christ as peace in the home. Read free on Protestant Guide.",
     keywords: "prayer for family, Christian family prayer, prayer for marriage peace, unity in home Bible",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -338,7 +338,7 @@ export const prayersArticles: ProtestantArticle[] = [
     slug: "prayer-of-gratitude-and-thanksgiving",
     title: "Prayer of Gratitude and Thanksgiving",
     description:
-      "Thanksgiving prayers that train the heart—fighting anxiety, entitlement, and spiritual forgetfulness. Read free on Faith&Bible.",
+      "Thanksgiving prayers that train the heart—fighting anxiety, entitlement, and spiritual forgetfulness. Read free on Protestant Guide.",
     keywords: "prayer of gratitude, thanksgiving prayer Christian, grateful prayer Bible, Philippians 4 thanksgiving",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -435,7 +435,7 @@ export const prayersArticles: ProtestantArticle[] = [
     slug: "prayers-to-strengthen-faith",
     title: "Prayers to Strengthen Faith When You Feel Weak",
     description:
-      "Honest petitions for doubters, weary believers, and new Christians—help my unbelief and increase my trust. Read free on Faith&Bible.",
+      "Honest petitions for doubters, weary believers, and new Christians—help my unbelief and increase my trust. Read free on Protestant Guide.",
     keywords: "prayer to strengthen faith, prayer for doubt, Christian prayer weak faith, Mark 9 help my unbelief",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -658,7 +658,7 @@ export const prayersArticles: ProtestantArticle[] = [
     slug: "prayer-for-anxiety-and-peace",
     title: "Prayer for Anxiety and Peace (Scripture-Based)",
     description:
-      "A biblical prayer pattern for worry, with Philippians 4 and Psalm 23—practical steps for anxious minds. Read free on Faith&Bible.",
+      "A biblical prayer pattern for worry, with Philippians 4 and Psalm 23—practical steps for anxious minds. Read free on Protestant Guide.",
     keywords: "prayer for anxiety, Christian prayer for peace, Bible prayer worry, calm anxious heart",
     published: "2026-02-04",
     updated: "2026-11-09",
@@ -763,7 +763,7 @@ export const prayersArticles: ProtestantArticle[] = [
     slug: "morning-prayer-to-start-the-day",
     title: "Morning Prayer to Start the Day With Christ",
     description:
-      "A simple Protestant morning prayer routine with gratitude, Scripture, and dedication for work and family. Read free on Faith&Bible.",
+      "A simple Protestant morning prayer routine with gratitude, Scripture, and dedication for work and family. Read free on Protestant Guide.",
     keywords: "morning prayer Christian, start day with prayer, daily morning Bible prayer Protestant",
     published: "2026-02-06",
     updated: "2026-11-09",

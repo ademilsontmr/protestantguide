@@ -53,13 +53,13 @@ const PaymentSuccessPage = () => {
   return (
     <>
       <PageSEO
-        title="Payment Confirmation | Faith&Bible"
+        title="Payment Confirmation | Protestant Guide"
         description="Your payment was received. Access your full Protestant faith quiz results."
         path="/payment-success"
         noindex
         keywords={getStaticPageKeywords("/payment-success")}
       />
-      <h1 className="sr-only">Payment confirmation | Faith&Bible</h1>
+      <h1 className="sr-only">Payment confirmation | Protestant Guide</h1>
       <div className="flex min-h-screen flex-col bg-background">
         <div className="fixed inset-0 overflow-hidden pointer-events-none">
           <div className="absolute top-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2" />

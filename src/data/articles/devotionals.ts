@@ -77,7 +77,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
           "A notebook or notes app dated by day.",
           "A study Bible with cross-references.",
           "One trusted commentary for hard passages—not to replace Scripture.",
-          "Faith&Bible reader for chapter context and search.",
+          "Protestant Guide reader for chapter context and search.",
         ],
       },
       {
@@ -115,7 +115,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "weekly-biblical-messages-for-life",
     title: "Weekly Biblical Themes for Daily Life",
     description:
-      "Seven gospel-centered topics—grace, holiness, prayer, church, work, suffering, hope—to structure your devotional week. Read free on Faith&Bible.",
+      "Seven gospel-centered topics—grace, holiness, prayer, church, work, suffering, hope—to structure your devotional week. Read free on Protestant Guide.",
     keywords: "weekly devotional themes, Bible messages for life, Protestant devotional topics",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -214,7 +214,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "90-day-new-testament-devotional",
     title: "90-Day New Testament Devotional Plan",
     description:
-      "Read the entire New Testament in three months with Psalms on weekends—ideal for new believers and Re-starters. Read free on Faith&Bible.",
+      "Read the entire New Testament in three months with Psalms on weekends—ideal for new believers and Re-starters. Read free on Protestant Guide.",
     keywords: "90 day New Testament plan, short Bible reading plan, Protestant devotional PDF schedule",
     published: "2026-11-08",
     updated: "2026-11-09",
@@ -265,7 +265,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Use Faith&Bible chapter links for mobile reading.",
+          "Use Protestant Guide chapter links for mobile reading.",
           "Pair reading with the Daily Verse page for variety.",
           "Skip makeup days without quitting—resume tomorrow.",
           "Read aloud with a friend or accountability partner weekly.",
@@ -314,7 +314,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "daily-bible-verse-habit",
     title: "How to Build a Daily Bible Verse Habit",
     description:
-      "Sustainable devotional habits: one verse, one reflection, one act of obedience—without guilt-driven streaks. Read free on Faith&Bible.",
+      "Sustainable devotional habits: one verse, one reflection, one act of obedience—without guilt-driven streaks. Read free on Protestant Guide.",
     keywords: "daily Bible verse, devotional habit, quiet time routine Protestant",
     published: "2026-02-01",
     updated: "2026-11-09",
@@ -409,7 +409,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "one-year-bible-reading-plan",
     title: "One-Year Bible Reading Plan (Protestant)",
     description:
-      "A balanced 365-day plan through the Old and New Testaments with Psalms and Proverbs woven in each week. Read free on Faith&Bible.",
+      "A balanced 365-day plan through the Old and New Testaments with Psalms and Proverbs woven in each week. Read free on Protestant Guide.",
     keywords: "one year Bible reading plan, read Bible in a year, Bible plan Protestant",
     published: "2026-02-08",
     updated: "2026-11-09",
@@ -505,7 +505,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Searches for \"one year bible reading plan printable\" want tick boxes. Divide 1,189 chapters: roughly 3.25 chapters daily, or four with Psalms on Wednesday. Use Faith&Bible chapter reader to check off online if paper piles up.",
+        text: "Searches for \"one year bible reading plan printable\" want tick boxes. Divide 1,189 chapters: roughly 3.25 chapters daily, or four with Psalms on Wednesday. Use Protestant Guide chapter reader to check off online if paper piles up.",
       },
       {
         type: "h2",
@@ -522,7 +522,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "evening-devotional-reflection",
     title: "Evening Devotional: Reflect and Repent",
     description:
-      "End the day with examination, confession, and gratitude—a Protestant pattern for peaceful sleep. Read free on Faith&Bible.",
+      "End the day with examination, confession, and gratitude—a Protestant pattern for peaceful sleep. Read free on Protestant Guide.",
     keywords: "evening devotional, night prayer Christian, examen Protestant",
     published: "2026-02-10",
     updated: "2026-11-09",
