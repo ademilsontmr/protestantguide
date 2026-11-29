@@ -15,8 +15,8 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     keywords:
       "short bible verses, brief scripture verses, short powerful scriptures, easy bible verses to memorize, short verses for adults",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New guide: brief memory verses for grown-up readers, sorted by theme and quoted from the public-domain World English Bible.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -221,8 +221,8 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     keywords:
       "bible verses about thankfulness, scripture on gratitude, bible verses for thanksgiving dinner, verses about giving thanks to god, thankful heart bible verses",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New guide: Scripture on gratitude for Thanksgiving week and everyday life, quoted from the public-domain World English Bible.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -417,8 +417,8 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     keywords:
       "bible verses about fear, do not fear scriptures, bible verses for courage and fear, fear of man bible verses, verses about not being afraid",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New guide: “don’t be afraid” passages, the fear of man, and the fear of the Lord, quoted from the public-domain World English Bible.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -623,8 +623,8 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     keywords:
       "bible verses for women, encouraging scripture for women, bible verses about women's identity in christ, women of faith in scripture, bible verses for christian women",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New guide: Scripture for women arranged by identity, courage, wisdom, and the women around Jesus, quoted from the public-domain World English Bible.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {

@@ -21,8 +21,8 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     keywords:
       "romans road to salvation, romans road scriptures in order, romans road gospel presentation, sharing the gospel from the book of romans",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a verse-by-verse walk through the Romans Road with practical sharing tips.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -156,8 +156,8 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     keywords:
       "the great commission, what is the great commission, matthew 28:18-20 meaning, make disciples of all nations bible study",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a Bible study on the Great Commission across Matthew, Mark, and Acts.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -306,8 +306,8 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     keywords:
       "isaiah 53 meaning, suffering servant of isaiah, isaiah 53 verse by verse, isaiah 53 fulfilled in jesus, pierced for our transgressions meaning",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a chapter study of Isaiah 53 and how the New Testament uses it.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 11,
     faq: [
       {
@@ -451,8 +451,8 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     keywords:
       "psalm 27 meaning, the lord is my light and my salvation, psalm 27 verse by verse, one thing i have asked of the lord, wait for the lord be strong",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a verse-by-verse guide to Psalm 27.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {

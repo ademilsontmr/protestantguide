@@ -9,9 +9,9 @@ export const christianLivingArticles: ProtestantArticle[] = [
       "A Protestant look at family life: simple household worship, honoring parents, peace between siblings, and a table open to guests. Free on Protestant Guide.",
     keywords: "Christian family life, family discipleship at home, Protestant family worship rhythms",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     updateNote:
-      "Added sections on single-parent and non-nuclear homes, caring for aging parents, sibling reconciliation, and a sample weekly rhythm.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 18,
     faq: [
       {
@@ -215,7 +215,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
       "For times when God seems quiet: Job, the lament Psalms, the help of other believers, and steady habits that keep you near Christ. Free on Protestant Guide.",
     keywords: "growing Christian faith trials, spiritual dry seasons Bible, lament and suffering Christian",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {
@@ -371,7 +371,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
       "Protestant ethics for everyday relationships: friendship, dating, forgiveness, healthy boundaries, and how to confront in love. Free on Protestant Guide.",
     keywords: "biblical relationships, Christian friendship and dating, forgiveness and boundaries Bible",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 16,
     faq: [
       {
@@ -515,7 +515,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
       "Following Jesus between Sundays: work, rest, money, phones, and neighbors, with simple gospel habits for ordinary weekdays. Free on Protestant Guide.",
     keywords: "everyday discipleship, following Jesus at work, Christian vocation and daily habits",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {
@@ -666,7 +666,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
       "Protestant teaching on marriage as covenant: Ephesians 5, sacrificial love, servant leadership, and practical wisdom for couples. Free on Protestant Guide.",
     keywords: "Christian marriage advice, covenant marriage Bible, Ephesians 5 husbands and wives",
     published: "2026-02-03",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 18,
     faq: [
       {
@@ -808,7 +808,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
       "Hope for Christians facing anxiety or depression: prayer, the Spirit, church community, and professional care with no shame attached. Free on Protestant Guide.",
     keywords: "Christian mental health, anxiety and faith Bible, depression hope for Christians",
     published: "2026-02-05",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {
@@ -970,7 +970,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
       "Discipling children the Protestant way: easy daily routines, Bible stories matched to each age, and catechism for the next generation. Free on Protestant Guide.",
     keywords: "teaching kids Bible, Bible devotions for children at home, catechism for kids",
     published: "2026-02-09",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 16,
     faq: [
       {

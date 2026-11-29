@@ -17,9 +17,9 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     keywords:
       "birthday bible verses, scripture for a birthday card, birthday blessings from the bible, christian birthday wishes verse, bible verses for a child's birthday",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-11-29",
     updateNote:
-      "Newly added: Scripture blessings for birthday cards, children’s parties, and elderly loved ones, all quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -188,9 +188,9 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     keywords:
       "wedding bible verses, scripture readings for a wedding ceremony, bible verses for wedding vows, cord of three strands verse, christian wedding card verses",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-11-29",
     updateNote:
-      "Newly added: Bible readings for the ceremony, vows, unity rituals, and wedding cards, all quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -349,9 +349,9 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     keywords:
       "good morning bible verses, scripture to begin the day, morning bible verses for encouragement, good morning scripture messages, verses for morning quiet time",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-11-29",
     updateNote:
-      "Newly added: Scripture for the first minutes of the day, psalms for morning prayer, and original good-morning texts, quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -515,9 +515,9 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     keywords:
       "bible verses for graduation, scripture for graduation cards, bible verses for college graduates, graduation blessing scripture, encouraging verses for graduates",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-11-29",
     updateNote:
-      "Newly added: Scripture on guidance, courage, and new beginnings for graduates, with original card lines, quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {

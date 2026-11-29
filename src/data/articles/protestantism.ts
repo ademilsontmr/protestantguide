@@ -11,8 +11,8 @@ export const protestantismArticles: ProtestantArticle[] = [
     keywords:
       "Protestant Reformation history, reformation definition, what were indulgences, Gutenberg press and the Reformation",
     published: "2026-11-08",
-    updated: "2026-11-10",
-    updateNote: "New sections cover the definition of the Reformation, indulgences, and the role of the printing press.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 21,
     faq: [
       {
@@ -179,8 +179,8 @@ export const protestantismArticles: ProtestantArticle[] = [
     keywords:
       "types of Protestantism, Protestant denomination families, Pew religious tradition categories, main Protestant denominations explained",
     published: "2026-11-08",
-    updated: "2026-11-10",
-    updateNote: "Reorganized into four sections (historical families including Pietist, renewal movements, Black Protestant, independent) with Pew-aligned examples.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     sources: [
       { label: "Pew Research — Protestant classification", url: "https://www.pewresearch.org/religion/" },
       { label: "Pew Research — Global Christianity", url: "https://www.pewresearch.org/religion/feature/global-christianity/" },
@@ -313,7 +313,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       "A plain-English tour of what Protestants believe about Scripture, the Trinity, sin, grace, justification, sanctification, the church, and the end of history.",
     keywords: "Protestant doctrines, what evangelicals believe, basics of Reformation theology",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 19,
     faq: [
       {
@@ -466,7 +466,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       "Meet Calvin, Zwingli, Knox, Cranmer, and the lesser-known women and printers whose courage carried Protestant faith across Europe and beyond in the 1500s.",
     keywords: "Reformation leaders, John Calvin, Ulrich Zwingli, John Knox, Thomas Cranmer reformer, women of the Reformation",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 21,
     faq: [
       {
@@ -603,7 +603,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     keywords:
       "what is Protestantism, protestantism meaning, origins of Protestantism, when was Protestantism founded",
     published: "2026-02-01",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 20,
     faq: [
       {
@@ -747,7 +747,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     keywords:
       "Five Solas explained, sola scriptura meaning, sola fide and sola gratia, five Reformation principles",
     published: "2026-02-04",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 22,
     faq: [
       {
@@ -910,7 +910,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     keywords:
       "Martin Luther Reformation, 95 theses definition, Luther indulgences protest, Reformation timeline 1517",
     published: "2026-02-06",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 22,
     faq: [
       {
@@ -1065,7 +1065,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     keywords:
       "counter reformation definition, Council of Trent Protestant view, Catholic Reformation 1545–1563, Trent on justification",
     published: "2026-11-09",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 19,
     faq: [
       {

@@ -11,8 +11,8 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     keywords:
       "daily bible verse, Bible verse for today, Protestant daily Scripture reading, verse of the day in English",
     published: "2026-11-10",
-    updated: "2026-11-10",
-    updateNote: "Added a full guide for readers searching for a daily Bible verse, with links to Verse of the Day and related devotionals.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 18,
     faq: [
       {
@@ -155,8 +155,8 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     keywords:
       "bible verse of the day, praying the verse of the day, Protestant Scripture meditation, evangelical lectio divina",
     published: "2026-11-10",
-    updated: "2026-11-10",
-    updateNote: "Guide to meditating and praying with the Verse of the Day.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 16,
     faq: [
       {
@@ -317,8 +317,8 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     keywords:
       "random bible verse, random or daily Bible verse, Protestant verse generator, Scripture discovery tools",
     published: "2026-11-10",
-    updated: "2026-11-10",
-    updateNote: "Connects the Random Verse tool with Verse of the Day and compares the two.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 15,
     faq: [
       {

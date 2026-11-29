@@ -53,8 +53,8 @@ const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...a
  * whose dates all move on every deploy. Bump these constants when that content actually changes.
  */
 const BIBLE_TEXT_LASTMOD = "2026-11-16"; // vendored WEB chapter text
-const STATIC_PAGES_LASTMOD = "2026-11-16"; // about, terms, privacy, contact, donate, quiz
-const VERSE_TOOLS_LASTMOD = "2026-11-10"; // daily verse and random verse tools
+const STATIC_PAGES_LASTMOD = "2026-11-29"; // about, terms, privacy, contact, donate, quiz
+const VERSE_TOOLS_LASTMOD = "2026-11-29"; // daily verse and random verse tools
 
 const maxDate = (dates) => dates.reduce((a, b) => (b > a ? b : a), "2026-01-01");
 const articleDate = (a) => a.updated ?? a.published;

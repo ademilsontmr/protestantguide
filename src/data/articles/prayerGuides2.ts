@@ -24,8 +24,8 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     keywords:
       "serenity prayer, serenity prayer long version, niebuhr serenity prayer origin, god grant me the serenity to accept, serenity prayer bible verses",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh guide covering the Serenity Prayer's text, history, and scriptural background.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -166,8 +166,8 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     keywords:
       "how to pray, how to pray to god, how to pray for beginners, christian prayer for new believers, acts method of prayer, how to begin praying",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New introduction to prayer for beginners, based on Matthew 6 and the Lord's Prayer.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -313,8 +313,8 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     keywords:
       "prayer before meals, saying grace at dinner, grace before eating, short mealtime blessing, children's table prayer, christian family grace",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh set of table graces, with the Scripture behind giving thanks for food.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 7,
     faq: [
       {
@@ -455,8 +455,8 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     keywords:
       "bedtime prayer, bedtime prayers for children, prayer before going to sleep, short night prayers, now i lay me down to sleep meaning, family bedtime prayer routine",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh set of brief bedtime prayers with ideas for a family prayer routine at night.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 7,
     faq: [
       {

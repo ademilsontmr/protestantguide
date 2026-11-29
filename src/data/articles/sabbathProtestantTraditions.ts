@@ -9,8 +9,8 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
   keywords:
     "Sabbath Protestantism, Christian Sabbath and the Lord's Day, Saturday Sabbath churches, Seventh Day Baptist history, fourth commandment rest",
   published: "2026-11-15",
-  updated: "2026-11-15",
-  updateNote: "New guide covering the Bible's teaching on rest, the Reformation's Lord's Day, and Protestant churches that worship on Saturday, with sources.",
+  updated: "2026-11-29",
+  updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
   readMinutes: 23,
   faq: [
     {

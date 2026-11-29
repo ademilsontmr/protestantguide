@@ -11,9 +11,9 @@ export const seoUsaRemaining15: ProtestantArticle[] = [
     keywords:
       "protestant vs catholic, differences between catholics and protestants, catholic and protestant beliefs compared, sola scriptura vs tradition",
     published: "2026-11-09",
-    updated: "2026-11-10",
+    updated: "2026-11-29",
     updateNote:
-      "A final paragraph now directs readers to Guide Catholic and Catholic Bible Online, where Catholics explain these questions in their own words.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 22,
     faq: [
       {
@@ -193,7 +193,7 @@ export const seoUsaRemaining15: ProtestantArticle[] = [
     keywords:
       "bible verses about marriage, 1 corinthians 13 love verses for weddings, scripture for husbands and wives, wedding vow bible verses",
     published: "2026-11-09",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {

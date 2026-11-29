@@ -21,8 +21,8 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     keywords:
       "proverbs 3:5-6 meaning, trust in the lord with all your heart meaning, do not lean on your own understanding explained, acknowledge him in all your ways, proverbs 3 context",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New verse study on trusting God fully and receiving his guidance, read in the context of Proverbs 3.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -180,8 +180,8 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     keywords:
       "joshua 1:9 meaning, be strong and courageous bible verse, joshua 1 9 context, god is with you wherever you go, joshua 1:9 for christians",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New verse study reading Joshua 1:9 within the account of Israel preparing to cross the Jordan.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -339,8 +339,8 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     keywords:
       "romans 8:28 meaning, all things work together for good meaning, romans 8 28 context, called according to his purpose explained, romans 8:28 and suffering",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New verse study reading Romans 8:28 within Paul's case for future glory amid present suffering.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -498,8 +498,8 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     keywords:
       "isaiah 40:31 meaning, they that wait upon the lord shall renew their strength, wings like eagles bible meaning, isaiah 40 31 context, walk and not faint",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New verse study reading Isaiah 40:31 as part of God's message of comfort to his exhausted people in exile.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {

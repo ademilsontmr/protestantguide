@@ -12,7 +12,7 @@ export const bibleArticles: ProtestantArticle[] = [
     keywords:
       "66 books of the Bible, Protestant canon of Scripture, list of Old and New Testament books, Apocrypha and deuterocanon, Hebrew Bible canon",
     published: "2026-02-01",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 18,
     faq: [
       {
@@ -133,7 +133,7 @@ export const bibleArticles: ProtestantArticle[] = [
     keywords:
       "how to read the Bible for beginners, first steps in Bible reading, Protestant Bible study method, reading Scripture in context",
     published: "2026-02-03",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {
@@ -252,7 +252,7 @@ export const bibleArticles: ProtestantArticle[] = [
     keywords:
       "Bible verses about strength, Bible verses for courage, God's strength in our weakness, Philippians 4:13 in context",
     published: "2026-02-05",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 18,
     faq: [
       {

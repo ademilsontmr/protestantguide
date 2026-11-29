@@ -9,8 +9,8 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
   keywords:
     "bible verses about love, verses on God's love for us, love your neighbor scripture, 1 Corinthians 13 love verses, love your enemies bible verses",
   published: "2026-11-16",
-  updated: "2026-11-16",
-  updateNote: "Fresh guide covering God's love, Jesus's commands to love, and love for enemies, with quotations from the public-domain World English Bible.",
+  updated: "2026-11-29",
+  updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
   readMinutes: 11,
   faq: [
     {

@@ -21,8 +21,8 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     keywords:
       "what is the trinity, doctrine of the trinity explained, one god three persons meaning, trinity in scripture, nicene creed and the trinity",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New article on the doctrine of the Trinity as taught in Scripture and the historic creeds.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -184,8 +184,8 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     keywords:
       "who is the holy spirit, role of the holy spirit, holy spirit as a person, spiritual gifts debate, cessationist and continuationist views",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New article on the Holy Spirit’s person and work as understood across Protestant churches.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 11,
     faq: [
       {
@@ -327,8 +327,8 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     keywords:
       "what is baptism, biblical meaning of baptism, believers baptism or infant baptism, baptism by immersion or sprinkling, is baptism required for salvation",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New article comparing how Protestant churches teach and practice baptism.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 11,
     faq: [
       {
@@ -469,8 +469,8 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     keywords:
       "what is heaven, what will heaven be like, bible teaching on heaven, new heaven and new earth, intermediate state after death, recognizing loved ones in heaven",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New doctrinal article on the Christian hope of heaven and the coming new creation.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -603,8 +603,8 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     keywords:
       "rapture and end times, rapture meaning in the bible, pretribulation vs posttribulation rapture, three views of the millennium, dispensationalism and covenant theology, return of christ",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New article comparing Protestant positions on the rapture, the millennium, and the return of Christ.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 11,
     faq: [
       {

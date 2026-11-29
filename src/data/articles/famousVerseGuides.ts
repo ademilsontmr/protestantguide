@@ -21,8 +21,8 @@ export const famousVerseArticles: ProtestantArticle[] = [
     keywords:
       "john 3:16 meaning, for god so loved the world explained, john 3:16 nicodemus background, what does john 3:16 mean for christians",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "First edition of our guide to the world’s most searched Bible verse.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -183,8 +183,8 @@ export const famousVerseArticles: ProtestantArticle[] = [
     keywords:
       "jeremiah 29:11 meaning, i know the plans i have for you explained, jeremiah 29:11 babylon context, hope and a future bible verse",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "First edition of our guide reading Jeremiah 29:11 against the Babylonian exile.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -318,8 +318,8 @@ export const famousVerseArticles: ProtestantArticle[] = [
     keywords:
       "isaiah 41:10 meaning, fear not for i am with you explained, isaiah 41:10 context israel servant, bible verse for fear and dismay",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "First edition of our guide to a verse many readers turn to when afraid.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -441,8 +441,8 @@ export const famousVerseArticles: ProtestantArticle[] = [
     keywords:
       "philippians 4:6-7 meaning, do not be anxious about anything explained, peace that surpasses all understanding meaning, prayer with thanksgiving bible",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "First edition of our guide to Paul’s answer for anxious hearts.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -569,8 +569,8 @@ export const famousVerseArticles: ProtestantArticle[] = [
     keywords:
       "john 10:10 meaning, i came that they may have life abundantly explained, who is the thief in john 10:10, good shepherd abundant life",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "First edition of our guide to the good shepherd and life to the full.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {

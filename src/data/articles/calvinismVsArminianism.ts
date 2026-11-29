@@ -9,9 +9,9 @@ export const calvinismVsArminianismArticle: ProtestantArticle = {
   keywords:
     "calvinism vs arminianism, difference between calvinism and arminianism, arminian theology explained, five points of calvinism, synod of dort TULIP",
   published: "2026-11-17",
-  updated: "2026-11-17",
+  updated: "2026-11-29",
   updateNote:
-    "First edition of this comparison: both sets of five points, the story of Dort, WEB Bible passages, and the denominations on each side.",
+    "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
   readMinutes: 13,
   faq: [
     {

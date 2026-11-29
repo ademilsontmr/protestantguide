@@ -21,8 +21,8 @@ export const greatChapterArticles: ProtestantArticle[] = [
     keywords:
       "1 corinthians 13 meaning, love is patient and kind meaning, paul's love chapter, 1 corinthians 13 commentary, love never fails 1 corinthians 13:8",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a full chapter guide to 1 Corinthians 13, read against the situation in Corinth.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -195,8 +195,8 @@ export const greatChapterArticles: ProtestantArticle[] = [
     keywords:
       "proverbs 31 woman, woman of valor meaning, eshet chayil, proverbs 31:10-31 commentary, wife of noble character, proverbs 31:30 fear the lord",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a full chapter guide to the poem of the worthy woman, Proverbs 31:10–31.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -358,8 +358,8 @@ export const greatChapterArticles: ProtestantArticle[] = [
     keywords:
       "ecclesiastes 3 meaning, a time for everything bible, a season for every purpose under heaven, set eternity in the human heart, ecclesiastes 3:1-8 explained",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a full chapter guide to the poem of seasons and Qoheleth’s reasoning in Ecclesiastes 3.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -524,8 +524,8 @@ export const greatChapterArticles: ProtestantArticle[] = [
     keywords:
       "psalm 139 meaning, i am fearfully and wonderfully made meaning, psalm 139 commentary, search me o god and know my heart, psalm 139:13-16, knit together in my mother's womb",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a full chapter guide to Psalm 139 that also addresses its hard final verses.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {

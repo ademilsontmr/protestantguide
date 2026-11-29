@@ -15,9 +15,9 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     keywords:
       "bible verses about friendship, what the bible says about friends, scripture on loyal friendship, biblical examples of friendship, Jesus as our friend",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-11-29",
     updateNote:
-      "New guide gathering Scripture on faithful friends, wise company, and friendship with Jesus, all quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -217,9 +217,9 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     keywords:
       "bible verses about death, bible verses about heaven, scripture readings for a funeral, what the bible says about life after death, resurrection hope verses",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-11-29",
     updateNote:
-      "New guide with funeral readings, promises of resurrection, and Scripture on the new creation, all quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -414,9 +414,9 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     keywords:
       "bible verses for kids, simple scripture for children, kids memory verses by theme, short verses for children to memorize, teaching children Bible memory",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-11-29",
     updateNote:
-      "New guide offering short themed verses children can memorize, plus practical help for parents, all quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {

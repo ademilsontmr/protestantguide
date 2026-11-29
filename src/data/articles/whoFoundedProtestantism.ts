@@ -11,9 +11,9 @@ export const whoFoundedProtestantismArticles: ProtestantArticle[] = [
     keywords:
       "who founded protestantism, founder of the protestant church, did martin luther start protestantism, how the protestant reformation began, when protestantism started",
     published: "2026-11-10",
-    updated: "2026-11-10",
+    updated: "2026-11-29",
     updateNote:
-      "Added a Trends-informed guide covering Luther, his fellow Reformers, and balanced answers to “who founded Protestantism.”",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 26,
     sources: [
       { label: "Christian Classics Ethereal Library — Luther", url: "https://ccel.org/" },

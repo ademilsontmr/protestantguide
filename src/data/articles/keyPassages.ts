@@ -22,8 +22,8 @@ export const keyPassageArticles: ProtestantArticle[] = [
     keywords:
       "matthew 6:33 meaning, seek first the kingdom of god, seek ye first the kingdom, matthew 6 33 commentary, seek first his kingdom and righteousness explained",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New verse study that reads Matthew 6:33 as part of Jesus's words on anxiety.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -163,8 +163,8 @@ export const keyPassageArticles: ProtestantArticle[] = [
     keywords:
       "psalm 46:10 meaning, be still and know that i am god, psalm 46 10 commentary, what does be still mean in the bible",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New verse study that reads Psalm 46:10 within the full psalm.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -296,8 +296,8 @@ export const keyPassageArticles: ProtestantArticle[] = [
     keywords:
       "john 14:6 meaning, i am the way the truth and the life, john 14 6 commentary, jesus the only way to the father",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New verse study that sets John 14:6 within Jesus's Upper Room teaching.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -433,8 +433,8 @@ export const keyPassageArticles: ProtestantArticle[] = [
     keywords:
       "ten commandments, 10 commandments list in order, exodus 20 ten commandments, ten commandments numbering differences, three uses of the law, what are the ten commandments",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New study of the Ten Commandments covering how traditions number them and the three uses of the law.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 11,
     faq: [
       {
@@ -613,8 +613,8 @@ export const keyPassageArticles: ProtestantArticle[] = [
     keywords:
       "the beatitudes, meaning of the beatitudes, matthew 5 3-12 explained, blessed are the poor in spirit meaning, list of the beatitudes, beatitudes matthew vs luke",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New study that explains each Beatitude and compares Matthew with Luke 6.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {

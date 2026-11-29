@@ -11,7 +11,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "psalm 91 meaning, psalm 91 refuge, scripture on god's protection, dwelling in the shelter of the most high",
     published: "2026-11-08",
     readMinutes: 18,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Does Psalm 91 promise that Christians will never face anything bad?",
@@ -174,7 +174,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "psalm 121 meaning, psalm 121 prayer for travel, i lift up my eyes to the hills",
     published: "2026-11-08",
     readMinutes: 17,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Is Psalm 121 meant just for travelers?",
@@ -282,7 +282,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "god's promises bible verses, covenant promises in scripture, verses on god keeping his word",
     published: "2026-11-08",
     readMinutes: 18,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "May I apply every promise in the Bible to my own life?",
@@ -409,7 +409,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "bible verses about hope, scripture for hopeless times, living hope in christ",
     published: "2026-11-08",
     readMinutes: 17,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "How is hope different from faith?",
@@ -523,7 +523,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "bible verses for healing, scriptures to pray for the sick, god as healer in the bible",
     published: "2026-11-08",
     readMinutes: 18,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Does Scripture guarantee that believers will always be healed now?",
@@ -658,7 +658,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "bible verses about anxiety, bible verses for worry and fear, scripture for panic and stress",
     published: "2026-11-08",
     readMinutes: 17,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Is feeling anxious a sin according to the Bible?",
@@ -808,7 +808,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "prayer for sleep christian, night prayer for peace, bible bedtime prayer for anxiety",
     published: "2026-11-08",
     readMinutes: 17,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Is falling asleep while praying a problem?",
@@ -941,7 +941,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "prayer for finances christian, prayer for debt and money stress, christian stewardship prayer",
     published: "2026-11-08",
     readMinutes: 17,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Are Christians required to tithe ten percent?",
@@ -1061,7 +1061,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "philippians 4:13 meaning, i can do all things through christ, philippians 4:13 contentment",
     published: "2026-11-08",
     readMinutes: 18,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Is Philippians 4:13 a promise that I will win the game or land the job?",
@@ -1199,7 +1199,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "psalm 23 meaning, the lord is my shepherd meaning, psalm 23 verse by verse",
     published: "2026-11-08",
     readMinutes: 18,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Is David the author of Psalm 23?",
@@ -1322,7 +1322,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "armor of god bible study, ephesians 6:10-18 explained, spiritual warfare in the bible",
     published: "2026-11-08",
     readMinutes: 18,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Is the armor of God meant literally?",
@@ -1450,7 +1450,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "bible verses about forgiveness, how to forgive others bible, forgiveness and boundaries christian",
     published: "2026-11-08",
     readMinutes: 17,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Do I have to forgive a person who never says sorry?",
@@ -1603,7 +1603,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "bible verses for grief, scripture for losing a loved one, comfort verses for mourning",
     published: "2026-11-08",
     readMinutes: 17,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Is there a time limit on how long a Christian should grieve?",
@@ -1756,7 +1756,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "what is the gospel, the gospel message simply explained, how to be saved bible",
     published: "2026-11-08",
     readMinutes: 22,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Is the gospel just another religion?",
@@ -1944,7 +1944,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     keywords: "baptist vs methodist, lutheran vs baptist differences, comparing protestant denominations in america",
     published: "2026-11-08",
     readMinutes: 22,
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     faq: [
       {
         q: "Which of these denominations is the most biblical?",

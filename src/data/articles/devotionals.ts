@@ -9,7 +9,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       "Write a short, gospel-centered reflection after each Bible reading—simple questions, journaling tips, and one step of obedience for busy days.",
     keywords: "daily Scripture reflection, Bible journaling questions, devotional reflection for busy Christians",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 16,
     faq: [
       {
@@ -132,7 +132,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       "Organize your devotional week around seven gospel themes—grace, holiness, prayer, church, work, suffering, and hope. Free on Protestant Guide.",
     keywords: "weekly devotional themes, Bible themes for each day of the week, gospel-centered devotional plan",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {
@@ -249,7 +249,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       "Get through the whole New Testament in three months, with Psalms on weekends—great for new Christians and anyone starting over. Free on Protestant Guide.",
     keywords: "90 day New Testament plan, read the New Testament in 3 months, New Testament reading schedule",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 18,
     faq: [
       {
@@ -367,7 +367,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       "A devotional habit you can keep: one verse, one reflection, and one act of obedience each day—no guilt over broken streaks. Free on Protestant Guide.",
     keywords: "daily Bible verse, daily Bible reading habit, simple quiet time routine",
     published: "2026-02-01",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 15,
     faq: [
       {
@@ -476,7 +476,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       "A well-balanced 365-day plan through both Testaments, with Psalms and Proverbs mixed into every week. Free on Protestant Guide.",
     keywords: "one year Bible reading plan, read through the Bible in a year, 365-day Bible schedule",
     published: "2026-02-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 16,
     faq: [
       {
@@ -603,7 +603,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       "Close each day with self-examination, confession, and thanks—a Protestant evening pattern that prepares the heart for restful sleep. Free on Protestant Guide.",
     keywords: "evening devotional, bedtime prayer and reflection, Protestant evening examen",
     published: "2026-02-10",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 14,
     faq: [
       {

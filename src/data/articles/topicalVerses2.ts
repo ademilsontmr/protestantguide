@@ -15,9 +15,9 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     keywords:
       "bible verses for encouragement, scripture when you feel discouraged, verses to send a struggling friend, bible verses for weariness, building one another up scripture",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-11-29",
     updateNote:
-      "First published: verses for the discouraged and for encouraging fellow believers, all quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -193,9 +193,9 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     keywords:
       "bible verses about peace, scripture about the peace of God, peace with god verses, bible verses for peace of mind, blessed are the peacemakers verses",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-11-29",
     updateNote:
-      "First published: verses on reconciliation with God, Christ’s peace, and making peace, all quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -383,9 +383,9 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     keywords:
       "bible verses about faith, what the bible says about faith, saving faith scripture, bible verses for doubting believers, faith and works verses",
     published: "2026-11-24",
-    updated: "2026-11-24",
+    updated: "2026-11-29",
     updateNote:
-      "First published: what faith means, faith that saves, faith in seasons of doubt, and faith in action, quoted from the public-domain World English Bible.",
+      "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {

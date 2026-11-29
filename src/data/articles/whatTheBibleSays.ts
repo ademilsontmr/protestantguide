@@ -21,8 +21,8 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     keywords:
       "what does the bible say about tattoos, is it a sin to get a tattoo, leviticus 19:28 meaning, should christians get tattoos, tattoos and christian liberty",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh guide explaining Leviticus 19:28 and how Christian liberty applies to tattoos.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {
@@ -161,8 +161,8 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     keywords:
       "what does the bible say about divorce, is divorce allowed in the bible, can divorced christians remarry, divorce for adultery or abandonment, divorce and abuse christian",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh guide to what Scripture teaches on divorce, remarriage, abuse, and grace.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -319,8 +319,8 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     keywords:
       "what does the bible say about alcohol, can christians drink alcohol, bible verses on wine and drunkenness, is drinking wine a sin, christian abstinence from alcohol",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh guide to wine, drunkenness, and the abstinence tradition in Scripture and church history.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -462,8 +462,8 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     keywords:
       "what does the bible say about tithing, is the tithe required today, tithing 10 percent new testament, bring the whole tithe malachi 3, christian generosity and giving",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh guide to the tithe, New Testament generosity, and the dangers of the prosperity gospel.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {

@@ -21,8 +21,8 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     keywords:
       "2 timothy 1:7 meaning, not a spirit of fear but of power, power love and a sound mind, 2 timothy 1:7 context timothy courage",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a guide that reads 2 Timothy 1:7 within Paul’s closing letter to his young co-worker.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -179,8 +179,8 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     keywords:
       "matthew 11:28-30 meaning, come to me all you who labor, take my yoke upon you, matthew 11:28 rest for your souls explained",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a guide to Jesus’s call to the weary and burdened in Matthew 11:28–30.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -341,8 +341,8 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     keywords:
       "hebrews 11:1 meaning, faith is the assurance of things hoped for, substance of things hoped for evidence of things not seen, biblical definition of faith",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a guide to Hebrews 11:1 as the doorway into the chapter’s roll call of faith.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -499,8 +499,8 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     keywords:
       "romans 12:2 meaning, be transformed by the renewing of your mind, do not conform to the pattern of this world, romans 12:1-2 living sacrifice context",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a guide that reads Romans 12:2 together with the appeal of Romans 12:1.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -649,8 +649,8 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     keywords:
       "philippians 4:19 meaning, my god will supply every need of yours, philippians 4:19 prosperity gospel, according to his riches in glory in christ jesus",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Added a guide that interprets Philippians 4:19 through the generosity of the church at Philippi.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {

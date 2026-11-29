@@ -9,7 +9,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       "Pick one book of Scripture and stay with it: background, outline, key words, genre, and how it points to Christ. A free step-by-step guide.",
     keywords: "Bible study by book, book-by-book Bible study method, studying one book of the Bible inductively",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 19,
     faq: [
       {
@@ -136,7 +136,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       "Study one Bible chapter a day with observation, interpretation, and application (OIA). A simple method for personal devotions or small groups.",
     keywords: "chapter by chapter Bible study, observation interpretation application method, daily chapter Bible study for small groups",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {
@@ -262,7 +262,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       "Study Abraham, Moses, David, Esther, Mary, Peter, and Paul: their faith, their sins, and how each life points to Jesus. A free character study guide.",
     keywords: "Bible character study, studying people in the Bible, Old and New Testament figures study guide",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 20,
     faq: [
       {
@@ -380,7 +380,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       "Work through one paragraph of Scripture: surrounding context, structure, cross-references, and gospel application, without twisting verses.",
     keywords: "how to study a Bible passage, reading Bible verses in context, expository passage study method",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 16,
     faq: [
       {
@@ -491,7 +491,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       "Follow prayer, money, justice, holiness, and the Holy Spirit through the whole Protestant canon, reading every verse in its context. A free guide.",
     keywords: "topical Bible study, Bible study themes for groups, tracing a theme through Scripture",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 18,
     faq: [
       {
@@ -606,7 +606,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       "An outline of the Gospel of John with its seven signs, the “I am” sayings, and discussion questions for small groups and new Christians.",
     keywords: "Gospel of John study guide, John small group Bible study, seven signs and I am sayings in John",
     published: "2026-02-02",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 19,
     faq: [
       {
@@ -734,7 +734,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
     keywords:
       "Sola Scriptura definition, Scripture alone meaning, Reformation doctrine of biblical authority",
     published: "2026-02-05",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 20,
     faq: [
       {
@@ -849,7 +849,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       "A nine-week study of love, joy, peace, patience, and the rest of the fruit the Holy Spirit grows in Christians, from Galatians 5. Free on Protestant Guide.",
     keywords: "fruit of the Spirit study, Galatians 5 small group study, nine fruits of the Holy Spirit",
     published: "2026-02-07",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 18,
     faq: [
       {

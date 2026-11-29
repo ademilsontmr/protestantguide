@@ -21,8 +21,8 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     keywords:
       "christmas bible verses, scripture about jesus being born, nativity story verses, christmas card bible verses, old testament prophecies of christmas",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New seasonal guide tracing the prophecies and Gospel accounts of Jesus’ birth.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -188,8 +188,8 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     keywords:
       "advent bible reading plan, advent 2026 daily scripture, advent readings for families, advent devotional plan, scripture for advent wreath",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New date-by-date Advent 2026 plan running from November 29 to December 25.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {
@@ -354,8 +354,8 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     keywords:
       "bible reading plan 2027, 2027 read through the bible schedule, one year bible plan 2027, old and new testament daily readings, new year bible reading plan",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "New 2027 schedule with evenly balanced monthly Old and New Testament portions.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 8,
     faq: [
       {

@@ -21,8 +21,8 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     keywords:
       "why does god allow suffering, christian answer to the problem of evil, why do bad things happen to good people, where is god when it hurts",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh guide to the question people most often ask about God.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -164,8 +164,8 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     keywords:
       "does god exist, is there a god, reasons to believe in god, cosmological and moral arguments for god",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh overview of the classic case for God’s existence.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -293,8 +293,8 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     keywords:
       "is jesus god, did jesus say he was god, divinity of jesus christ, jesus son of god and god the son",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh guide to Christ’s deity in the Bible and the historic creeds.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -416,8 +416,8 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     keywords:
       "is the bible reliable, can we trust the bible, new testament manuscripts evidence, archaeology and the bible",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh guide to the textual, historical, and archaeological case for Scripture.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 10,
     faq: [
       {
@@ -538,8 +538,8 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     keywords:
       "what is the bible, what is the bible about, bible basics for beginners, how the bible is organized",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Fresh starter guide to what the Bible is and the story it tells.",
+    updated: "2026-11-29",
+    updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     readMinutes: 9,
     faq: [
       {

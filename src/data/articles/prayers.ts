@@ -10,7 +10,7 @@ export const prayersArticles: ProtestantArticle[] = [
     keywords:
       "prayer for healing, prayer for strength in illness, Bible prayer for the sick, Christian prayer for recovery",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 18,
     faq: [
       {
@@ -139,7 +139,7 @@ export const prayersArticles: ProtestantArticle[] = [
       "Prayers asking God to be your refuge on the road, over your children, at night, and in spiritual battle—drawn from the Psalms and Ephesians 6.",
     keywords: "prayer for protection, prayer for safety and travel, praying Psalm 91, armor of God prayer",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 16,
     faq: [
       {
@@ -263,7 +263,7 @@ export const prayersArticles: ProtestantArticle[] = [
       "Prayers for husbands and wives, children, aging parents, and family feuds—inviting Christ to be the peace of your home. Free on Protestant Guide.",
     keywords: "prayer for family, prayer for family unity, prayer for peace in marriage, Bible prayer for the home",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {
@@ -395,7 +395,7 @@ export const prayersArticles: ProtestantArticle[] = [
       "Thanksgiving prayers that reshape the heart and push back against worry, entitlement, and forgetting God’s goodness. Free on Protestant Guide.",
     keywords: "prayer of gratitude, Christian thanksgiving prayer, prayer of thanks to God, Philippians 4:6 thanksgiving",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 15,
     faq: [
       {
@@ -510,7 +510,7 @@ export const prayersArticles: ProtestantArticle[] = [
       "Candid prayers for doubters, tired believers, and new Christians—asking God to help your unbelief and deepen your trust. Free on Protestant Guide.",
     keywords: "prayer to strengthen faith, prayer when doubting God, prayer for weak faith, help my unbelief Mark 9:24",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 16,
     faq: [
       {
@@ -624,7 +624,7 @@ export const prayersArticles: ProtestantArticle[] = [
       "A Protestant walk-through of Jesus’ model prayer in Matthew 6—worship, surrender, daily bread, forgiveness, and rescue from the evil one.",
     keywords: "Lord's prayer meaning, Our Father explained line by line, Matthew 6:9-13 prayer, praying like Jesus",
     published: "2026-02-02",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 20,
     faq: [
       {
@@ -769,7 +769,7 @@ export const prayersArticles: ProtestantArticle[] = [
       "A Bible-based way to pray through worry using Philippians 4 and Psalm 23, with practical steps for a racing, anxious mind. Free on Protestant Guide.",
     keywords: "prayer for anxiety, prayer for peace of mind, Bible prayer for worry, Philippians 4:6-7 prayer",
     published: "2026-02-04",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 17,
     faq: [
       {
@@ -892,7 +892,7 @@ export const prayersArticles: ProtestantArticle[] = [
       "An easy Protestant morning prayer routine of thanks, Scripture, and dedicating your work and family to God. Free on Protestant Guide.",
     keywords: "morning prayer Christian, prayer to start the day, short morning prayer, daily morning devotional prayer",
     published: "2026-02-06",
-    updated: "2026-11-09",
+    updated: "2026-11-29",
     readMinutes: 15,
     faq: [
       {
