@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, CreditCard, Heart, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -19,6 +20,10 @@ const FAQ = [
 ] as const;
 
 export default function DonatePage() {
+  const [thanked, setThanked] = useState(false);
+  useEffect(() => {
+    setThanked(new URLSearchParams(window.location.search).get("thanks") === "1");
+  }, []);
   return (
     <>
       <PageSEO
@@ -61,6 +66,15 @@ export default function DonatePage() {
             to readers around the world.
           </p>
 
+          {thanked && (
+            <p
+              role="status"
+              className="mx-auto mt-8 max-w-2xl rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-center text-emerald-800"
+            >
+              Thank you for your donation! Stripe will email your receipt.
+            </p>
+          )}
+
           <section className="mt-14 text-center" aria-labelledby="donate-methods-heading">
             <h2 id="donate-methods-heading" className="font-display text-2xl font-bold text-primary md:text-3xl">
               Choose a secure donation method
@@ -79,8 +93,7 @@ export default function DonatePage() {
                 </p>
                 <a
                   href={DONATE_STRIPE_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  rel="nofollow"
                   className="mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-violet-600 text-base font-semibold text-white transition hover:bg-violet-700"
                 >
                   Donate with Stripe

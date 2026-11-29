@@ -1,8 +1,9 @@
-/** Secure donation checkout URLs (Stripe Payment Link + PayPal). */
+/** Secure donation checkout URLs (Stripe Checkout via /api/donate + PayPal). */
+/** Server route that opens a Stripe Checkout for price_1UhHoyQVTLesvEF7FqDhlRwm (donor picks the amount). */
 export const DONATE_STRIPE_URL =
   import.meta.env.VITE_DONATE_STRIPE_URL ??
-  "https://buy.stripe.com/6oU9AVgC4eRveU14OLeIw02";
+  "/api/donate";
 
 export const DONATE_PAYPAL_URL =
   import.meta.env.VITE_DONATE_PAYPAL_URL ??
-  "https://www.paypal.com/ncp/payment/WKM8C2CX639Y6";
+  "https://www.paypal.com/ncp/payment/N6Q4HHHM6UESW";
