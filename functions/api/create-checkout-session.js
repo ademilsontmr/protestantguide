@@ -1,6 +1,6 @@
 const SITE = "https://protestantguide.com";
-const DEFAULT_PRODUCT_ID = "prod_VblEn14tSrZoWi";
-const DEFAULT_PRICE_ID = "price_1Ua5e8QVTLesvEF7QS0hyY6x";
+const DEFAULT_PRODUCT_ID = "prod_Vij9E0T8eRYEI9";
+const DEFAULT_PRICE_ID = "price_1UhHhfQVTLesvEF7YiwZ3hHk";
 
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), {

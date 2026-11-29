@@ -1,11 +1,11 @@
 /** Stripe catalog — Protestant Faith Assessment (SmartX Digital / Protestant Guide). */
 export const STRIPE_FAITH_QUIZ = {
-  productId: import.meta.env.VITE_STRIPE_PRODUCT_ID ?? "prod_VblEn14tSrZoWi",
-  priceId: import.meta.env.VITE_STRIPE_PRICE_ID ?? "price_1Ua5e8QVTLesvEF7QS0hyY6x",
+  productId: import.meta.env.VITE_STRIPE_PRODUCT_ID ?? "prod_Vij9E0T8eRYEI9",
+  priceId: import.meta.env.VITE_STRIPE_PRICE_ID ?? "price_1UhHhfQVTLesvEF7YiwZ3hHk",
   publishableKey: import.meta.env.VITE_STRIPE_PUBLISHABLE_KEY ?? "",
   amountUsd: 15.9,
   currency: "usd" as const,
-  name: "Protestant Faith Assessment (Full Results)",
+  name: "Protestant Guide - Personalized Spiritual Growth (Full Results)",
   description:
     "Personalized Protestant faith profile: biblical knowledge, Christian beliefs, and spiritual growth—with full quiz results and PDF guide.",
 };
