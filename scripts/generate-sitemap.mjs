@@ -27,6 +27,7 @@ const staticRoutes = [
   "/daily-verse",
   "/random-bible-verse",
   "/bible-verses",
+  "/which-protestant-denomination-am-i",
 ];
 
 const bibleBookRoutes = [];

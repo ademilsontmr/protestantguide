@@ -20,6 +20,7 @@ const NAV_LINKS: Crumb[] = [
 const FOOTER_LINKS: Crumb[] = [
   { name: "Verse of the Day", path: "/daily-verse" },
   { name: "Random Bible Verse", path: "/random-bible-verse" },
+  { name: "Which Denomination Am I?", path: "/which-protestant-denomination-am-i" },
   { name: "About", path: "/about" },
   { name: "Contact", path: "/contact" },
   { name: "Donate", path: "/donate" },

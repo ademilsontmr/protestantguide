@@ -78,7 +78,7 @@ export const PILLARS: Pillar[] = [
       "Protestant Christianity explained: the Reformation, the Five Solas, the gospel, major denominations, and how Protestants differ from Catholics.",
     h1: "Protestantism",
     intro:
-      "Eleven in-depth guides on the Reformation, Counter-Reformation, Luther's timeline, denominations, Five Solas, gospel clarity, and Protestant vs Catholic questions tuned to U.S. search trends.",
+      "In-depth guides to the Reformation, the Five Solas, Protestant confessions and creeds, every major denomination, side-by-side comparisons, common questions, and biographies of reformers, preachers, and missionaries.",
     keywords:
       "Protestantism hub Reformation guides, Five Solas Martin Luther, evangelical denominations USA",
   },

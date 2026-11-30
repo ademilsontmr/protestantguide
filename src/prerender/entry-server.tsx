@@ -17,6 +17,7 @@ import Contact from "@/pages/Contact";
 import DonatePage from "@/pages/DonatePage";
 import QuizPage from "@/pages/QuizPage";
 import BlogPage from "@/pages/BlogPage";
+import DenominationQuizPage from "@/pages/DenominationQuizPage";
 import BibleBookPage from "@/pages/bible/BibleBookPage";
 import { listBibleBooks } from "@/lib/bibleBooks";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
@@ -39,6 +40,7 @@ function staticRoutes(): [string, ReactElement][] {
     [SITE_ROUTES.donate, <DonatePage />],
     [SITE_ROUTES.quiz, <QuizPage />],
     [SITE_ROUTES.blog, <BlogPage />],
+    [SITE_ROUTES.denominationQuiz, <DenominationQuizPage />],
   ];
 }
 

@@ -82,6 +82,23 @@ export default function PillarHubPage() {
             </h1>
             <p className="text-lg text-text-muted leading-relaxed">{pillar.intro}</p>
             <p className="mt-4 text-sm text-text-muted leading-relaxed">{pillar.seoDescription}</p>
+            {pillar.id === "protestantism" && (
+              <Link
+                to={linkTo("/which-protestant-denomination-am-i")}
+                className="mt-6 flex items-center justify-between gap-4 rounded-2xl border border-gold/40 bg-gold/10 p-5 transition hover:border-gold"
+              >
+                <span>
+                  <span className="block text-xs font-semibold uppercase tracking-widest text-gold">Free quiz</span>
+                  <span className="mt-1 block font-display text-xl font-semibold text-primary">
+                    Which Protestant denomination am I?
+                  </span>
+                  <span className="mt-1 block text-sm text-text-muted">
+                    12 questions on worship, baptism, Communion, and salvation — find your closest tradition.
+                  </span>
+                </span>
+                <ChevronRight className="h-6 w-6 shrink-0 text-primary" />
+              </Link>
+            )}
           </div>
         </section>
 

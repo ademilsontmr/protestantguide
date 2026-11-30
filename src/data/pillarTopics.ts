@@ -423,9 +423,11 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
     {
       id: "reformer-biographies",
       title: "Biographies: Reformers & Bible translators",
-      description: "Luther, Wycliffe, Hus, Tyndale, Zwingli, Calvin, Knox, and the translators of the Reina-Valera Bible.",
+      description: "Luther, Melanchthon, Cranmer, Wycliffe, Hus, Tyndale, Zwingli, Calvin, Knox, and the translators of the Reina-Valera Bible.",
       articleSlugs: [
         "martin-luther-biography",
+        "philip-melanchthon-biography",
+        "thomas-cranmer-biography",
         "john-wycliffe-biography",
         "jan-hus-biography",
         "ulrich-zwingli-biography",
@@ -434,6 +436,18 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
         "john-knox-biography",
         "casiodoro-de-reina-biography",
         "cipriano-de-valera-biography",
+      ],
+    },
+    {
+      id: "puritan-hymn-biographies",
+      title: "Biographies: Puritans, pietists & hymn writers",
+      description: "Bunyan, Owen, Zinzendorf, Isaac Watts, and Charles Wesley—devotion, doctrine, and the songs of the church.",
+      articleSlugs: [
+        "john-bunyan-biography",
+        "john-owen-biography",
+        "nicolaus-zinzendorf-biography",
+        "isaac-watts-biography",
+        "charles-wesley-biography",
       ],
     },
     {
@@ -452,9 +466,19 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
     },
     {
       id: "modern-biographies",
-      title: "Biographies: Twentieth-century voices",
-      description: "Bonhoeffer, C. S. Lewis, and Billy Graham—costly discipleship, reasoned faith, and mass evangelism.",
-      articleSlugs: ["dietrich-bonhoeffer-biography", "c-s-lewis-biography", "billy-graham-biography"],
+      title: "Biographies: Modern Protestant voices",
+      description: "Kuyper, Amy Carmichael, Bonhoeffer, Corrie ten Boom, C. S. Lewis, Lloyd-Jones, Schaeffer, Stott, and Billy Graham.",
+      articleSlugs: [
+        "abraham-kuyper-biography",
+        "amy-carmichael-biography",
+        "dietrich-bonhoeffer-biography",
+        "corrie-ten-boom-biography",
+        "c-s-lewis-biography",
+        "martyn-lloyd-jones-biography",
+        "francis-schaeffer-biography",
+        "john-stott-biography",
+        "billy-graham-biography",
+      ],
     },
   ],
   "christian-living": [

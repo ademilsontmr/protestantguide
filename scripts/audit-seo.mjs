@@ -42,6 +42,7 @@ const staticExpect = [
   "/daily-verse",
   "/random-bible-verse",
   "/bible-verses",
+  "/which-protestant-denomination-am-i",
 ];
 const missingStatic = staticExpect.filter((p) => !locs.has(sitemapPath(p)));
 

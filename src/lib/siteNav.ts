@@ -17,6 +17,7 @@ export const SITE_ROUTES = {
   bibleVerses: linkTo("/bible-verses"),
   donate: linkTo("/donate"),
   quiz: linkTo("/quiz"),
+  denominationQuiz: linkTo("/which-protestant-denomination-am-i"),
   terms: linkTo("/terms"),
   privacy: linkTo("/privacy"),
   howItWorks: "/#how-it-works",
@@ -67,6 +68,7 @@ export const FOOTER_EXPLORE_LINKS = [
 
 export const FOOTER_QUIZ_LINKS: FooterQuizLink[] = [
   { label: QUIZ_CTA.label, to: QUIZ_CTA.to, startFresh: true },
+  { label: "Which Denomination Am I?", to: SITE_ROUTES.denominationQuiz },
   { label: "How It Works", to: SITE_ROUTES.howItWorks },
   { label: "Testimonials", to: SITE_ROUTES.testimonials },
   { label: DONATE_NAV_LINK.label, to: DONATE_NAV_LINK.to, accent: true },

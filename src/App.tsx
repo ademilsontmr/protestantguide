@@ -26,6 +26,7 @@ const DonatePage = lazy(() => import("./pages/DonatePage"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const DailyVersePage = lazy(() => import("./pages/DailyVersePage"));
 const RandomBibleVersePage = lazy(() => import("./pages/RandomBibleVersePage"));
+const DenominationQuizPage = lazy(() => import("./pages/DenominationQuizPage"));
 const BibleVersesHubPage = lazy(() => import("./pages/BibleVersesHubPage"));
 const BibleIndexPage = lazy(() => import("./pages/bible/BibleIndexPage"));
 const BibleChapterPage = lazy(() => import("./pages/bible/BibleChapterPage"));
@@ -104,6 +105,7 @@ const App = () => (
             <Route path="/about" element={<AboutPage />} />
             <Route path="/daily-verse" element={<DailyVersePage />} />
             <Route path="/random-bible-verse" element={<RandomBibleVersePage />} />
+            <Route path="/which-protestant-denomination-am-i" element={<DenominationQuizPage />} />
             <Route path="/bible-verses" element={<BibleVersesHubPage />} />
             <Route path="/termos" element={<Navigate to="/terms" replace />} />
             <Route path="/privacidade" element={<Navigate to="/privacy" replace />} />

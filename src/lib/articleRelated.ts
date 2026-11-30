@@ -5,6 +5,20 @@ import type { PillarId } from "@/lib/pillars";
 
 /** Curated “read next” graph per article (same pillar). */
 const RELATED_SLUGS: Partial<Record<string, string[]>> = {
+  // Wave 3: biographies.
+  "protestantism/philip-melanchthon-biography": ["martin-luther-biography", "augsburg-confession", "john-calvin-biography", "reformed-vs-lutheran"],
+  "protestantism/thomas-cranmer-biography": ["english-reformation", "thirty-nine-articles", "william-tyndale-biography", "is-the-anglican-church-protestant"],
+  "protestantism/john-bunyan-biography": ["john-owen-biography", "who-were-the-puritans", "london-baptist-confession-1689", "charles-spurgeon-biography"],
+  "protestantism/john-owen-biography": ["john-bunyan-biography", "who-were-the-puritans", "westminster-confession-of-faith", "martyn-lloyd-jones-biography"],
+  "protestantism/nicolaus-zinzendorf-biography": ["moravian-church-unitas-fratrum", "john-wesley-biography", "pietist-tradition-evangelical-protestantism", "charles-wesley-biography"],
+  "protestantism/charles-wesley-biography": ["john-wesley-biography", "isaac-watts-biography", "george-whitefield-biography", "methodist-wesleyan-tradition-explained"],
+  "protestantism/isaac-watts-biography": ["charles-wesley-biography", "jonathan-edwards-biography", "john-owen-biography", "great-awakening"],
+  "protestantism/abraham-kuyper-biography": ["francis-schaeffer-biography", "reformed-calvinist-tradition-explained", "belgic-confession", "john-calvin-biography"],
+  "protestantism/martyn-lloyd-jones-biography": ["john-stott-biography", "john-owen-biography", "charles-spurgeon-biography", "francis-schaeffer-biography"],
+  "protestantism/francis-schaeffer-biography": ["c-s-lewis-biography", "abraham-kuyper-biography", "martyn-lloyd-jones-biography", "john-stott-biography"],
+  "protestantism/john-stott-biography": ["martyn-lloyd-jones-biography", "billy-graham-biography", "c-s-lewis-biography", "evangelical-vs-protestant"],
+  "protestantism/corrie-ten-boom-biography": ["dietrich-bonhoeffer-biography", "amy-carmichael-biography", "billy-graham-biography", "c-s-lewis-biography"],
+  "protestantism/amy-carmichael-biography": ["hudson-taylor-biography", "william-carey-biography", "corrie-ten-boom-biography", "charles-spurgeon-biography"],
   // Wave 2: confessions, events, Solas, doctrines.
   "protestantism/westminster-confession-of-faith": ["heidelberg-catechism", "london-baptist-confession-1689", "who-were-the-puritans", "presbyterian-church-tradition-explained"],
   "protestantism/heidelberg-catechism": ["belgic-confession", "canons-of-dort", "westminster-confession-of-faith", "reformed-calvinist-tradition-explained"],

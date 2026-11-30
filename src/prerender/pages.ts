@@ -178,6 +178,7 @@ ${breadcrumbsHtml([{ name: "Home", path: "/" }, { name: pillar.navLabel, path: p
 <h1>${escapeHtml(pillar.h1)}</h1>
 <p class="lead">${escapeHtml(pillar.intro)}</p>
 <p>${escapeHtml(pillar.seoDescription)}</p>
+${pillar.id === "protestantism" ? `<p><a href="${linkTo("/which-protestant-denomination-am-i")}">Free quiz: Which Protestant denomination am I?</a></p>` : ""}
 </header>
 ${topicSections}
 ${faqToHtml(hubFaq)}
