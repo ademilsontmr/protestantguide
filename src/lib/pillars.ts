@@ -24,7 +24,7 @@ export const PILLARS: Pillar[] = [
     path: "/bible",
     navLabel: "Holy Bible",
     badge: "Core pillar",
-    seoTitle: "Holy Bible Online: 66 Books, Verses & Study Tools | Protestant Guide",
+    seoTitle: "Holy Bible Online: 66 Books & Study Tools | Protestant Guide",
     seoDescription:
       "Read and search the Protestant Bible (66 books). Verse explanations, chapter guides, and tools to help you know Scripture—from Genesis to Revelation.",
     h1: "The Holy Bible",
@@ -37,7 +37,7 @@ export const PILLARS: Pillar[] = [
     id: "prayers",
     path: "/prayers",
     navLabel: "Christian Prayers",
-    seoTitle: "Christian Prayers for Healing, Peace & Strength | Protestant Guide",
+    seoTitle: "Christian Prayers for Healing & Peace | Protestant Guide",
     seoDescription:
       "Biblical prayers for anxiety, family, healing, gratitude, and spiritual strength. Learn the Lord's Prayer and prayer models rooted in Scripture.",
     h1: "Christian Prayers",
@@ -86,7 +86,7 @@ export const PILLARS: Pillar[] = [
     id: "christian-living",
     path: "/christian-living",
     navLabel: "Christian Living",
-    seoTitle: "Christian Living: Faith, Family & Everyday Life | Protestant Guide",
+    seoTitle: "Christian Living: Faith, Family & Life | Protestant Guide",
     seoDescription:
       "Practical biblical teaching on marriage, parenting, work, mental health, and discipleship in everyday Protestant Christian life.",
     h1: "Christian Living",

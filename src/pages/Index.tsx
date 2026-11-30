@@ -15,7 +15,7 @@ const Index = () => {
   return (
     <>
       <PageSEO
-        title="Protestant Guide | Protestant Bible, Prayers, Devotionals & Study Guides"
+        title="Protestant Guide: Bible, Prayers, Devotionals & Reformation"
         description="English Protestant resources: the Holy Bible (66 books), Christian prayers, daily devotionals, Bible study, Reformation teaching, and Christian living."
         keywords={HOME_PAGE_KEYWORDS}
         path="/"
