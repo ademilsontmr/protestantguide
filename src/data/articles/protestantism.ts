@@ -767,7 +767,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       { label: "Bible Gateway — 2 Timothy 3:14–17 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=2+Timothy+3%3A14-17&version=WEB" },
       { label: "Bible Gateway — Romans 1:16–17 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=Romans+1%3A16-17&version=WEB" },
       { label: "Bible Gateway — Ephesians 2:8–10 (World English Bible)", url: "https://www.biblegateway.com/passage/?search=Ephesians+2%3A8-10&version=WEB" },
-      { label: "CCEL — Calvin, Institutes III.11 (justification by faith)", url: "https://www.ccel.org/ccel/calvin/institutes.iii.xi.html" },
+      { label: "CCEL — Calvin, Institutes III.11 (justification by faith)", url: "https://www.ccel.org/ccel/calvin/institutes.v.xii.html" },
     ],
     blocks: [
       {

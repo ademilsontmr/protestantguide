@@ -5,6 +5,32 @@ import type { PillarId } from "@/lib/pillars";
 
 /** Curated “read next” graph per article (same pillar). */
 const RELATED_SLUGS: Partial<Record<string, string[]>> = {
+  // Wave 2: confessions, events, Solas, doctrines.
+  "protestantism/westminster-confession-of-faith": ["heidelberg-catechism", "london-baptist-confession-1689", "who-were-the-puritans", "presbyterian-church-tradition-explained"],
+  "protestantism/heidelberg-catechism": ["belgic-confession", "canons-of-dort", "westminster-confession-of-faith", "reformed-calvinist-tradition-explained"],
+  "protestantism/belgic-confession": ["heidelberg-catechism", "canons-of-dort", "westminster-confession-of-faith", "reformed-vs-lutheran"],
+  "protestantism/canons-of-dort": ["calvinism-vs-arminianism", "predestination-protestant-views", "eternal-security", "belgic-confession"],
+  "protestantism/london-baptist-confession-1689": ["westminster-confession-of-faith", "baptist-church-tradition-explained", "baptist-vs-presbyterian", "infant-baptism-vs-believers-baptism"],
+  "protestantism/augsburg-confession": ["lutheran-church-tradition-explained", "peace-of-augsburg", "sola-fide", "lutheran-vs-catholic"],
+  "protestantism/thirty-nine-articles": ["english-reformation", "is-the-anglican-church-protestant", "anglican-vs-catholic", "anglican-episcopal-tradition-explained"],
+  "protestantism/apostles-creed-meaning": ["nicene-creed-meaning", "core-protestant-doctrines", "what-is-the-trinity", "what-is-the-gospel"],
+  "protestantism/nicene-creed-meaning": ["apostles-creed-meaning", "what-is-the-trinity", "protestant-vs-orthodox", "who-is-the-holy-spirit"],
+  "protestantism/ninety-five-theses": ["diet-of-worms", "reformation-day", "martin-luther-biography", "do-protestants-believe-in-purgatory"],
+  "protestantism/diet-of-worms": ["ninety-five-theses", "martin-luther-biography", "peace-of-augsburg", "martin-luther-reformation-timeline"],
+  "protestantism/reformation-day": ["ninety-five-theses", "martin-luther-biography", "five-solas-explained", "protestant-reformation-history-guide"],
+  "protestantism/peace-of-augsburg": ["augsburg-confession", "diet-of-worms", "huguenots", "counter-reformation-council-of-trent"],
+  "protestantism/english-reformation": ["thirty-nine-articles", "who-were-the-puritans", "william-tyndale-biography", "is-the-anglican-church-protestant"],
+  "protestantism/who-were-the-puritans": ["english-reformation", "westminster-confession-of-faith", "great-awakening", "jonathan-edwards-biography"],
+  "protestantism/great-awakening": ["jonathan-edwards-biography", "george-whitefield-biography", "john-wesley-biography", "who-were-the-puritans"],
+  "protestantism/huguenots": ["john-calvin-biography", "peace-of-augsburg", "belgic-confession", "reformed-calvinist-tradition-explained"],
+  "protestantism/sola-fide": ["sola-gratia", "solus-christus", "soli-deo-gloria", "five-solas-explained", "lutheran-vs-catholic"],
+  "protestantism/sola-gratia": ["sola-fide", "solus-christus", "predestination-protestant-views", "five-solas-explained"],
+  "protestantism/solus-christus": ["sola-fide", "sola-gratia", "priesthood-of-all-believers", "do-protestants-pray-to-saints"],
+  "protestantism/soli-deo-gloria": ["solus-christus", "sola-fide", "westminster-confession-of-faith", "five-solas-explained"],
+  "protestantism/priesthood-of-all-believers": ["solus-christus", "martin-luther-biography", "do-protestants-go-to-confession", "core-protestant-doctrines"],
+  "protestantism/covenant-theology-vs-dispensationalism": ["rapture-and-end-times", "westminster-confession-of-faith", "reformed-calvinist-tradition-explained", "infant-baptism-vs-believers-baptism"],
+  "protestantism/eternal-security": ["calvinism-vs-arminianism", "canons-of-dort", "predestination-protestant-views", "methodist-vs-baptist"],
+  "protestantism/predestination-protestant-views": ["calvinism-vs-arminianism", "canons-of-dort", "sola-gratia", "eternal-security"],
   // Wave 1: Protestant questions and comparisons.
   "protestantism/martin-luther-biography": ["martin-luther-reformation-timeline", "jan-hus-biography", "ulrich-zwingli-biography", "john-calvin-biography", "lutheran-vs-catholic"],
   "protestantism/are-lutherans-protestant": ["lutheran-church-tradition-explained", "lutheran-vs-catholic", "martin-luther-biography", "reformed-vs-lutheran"],
