@@ -5,6 +5,33 @@ import type { PillarId } from "@/lib/pillars";
 
 /** Curated “read next” graph per article (same pillar). */
 const RELATED_SLUGS: Partial<Record<string, string[]>> = {
+  // Wave 1: Protestant questions and comparisons.
+  "protestantism/martin-luther-biography": ["martin-luther-reformation-timeline", "jan-hus-biography", "ulrich-zwingli-biography", "john-calvin-biography", "lutheran-vs-catholic"],
+  "protestantism/are-lutherans-protestant": ["lutheran-church-tradition-explained", "lutheran-vs-catholic", "martin-luther-biography", "reformed-vs-lutheran"],
+  "protestantism/is-the-anglican-church-protestant": ["anglican-episcopal-tradition-explained", "anglican-vs-catholic", "why-is-it-called-protestant", "are-lutherans-protestant"],
+  "protestantism/are-baptists-protestant": ["baptist-church-tradition-explained", "baptist-vs-presbyterian", "methodist-vs-baptist", "infant-baptism-vs-believers-baptism"],
+  "protestantism/is-nondenominational-protestant": ["independent-nondenominational-churches", "how-many-protestant-denominations", "evangelical-vs-protestant", "what-is-protestantism"],
+  "protestantism/why-is-it-called-protestant": ["what-is-protestantism", "who-founded-protestantism", "martin-luther-biography", "how-many-protestant-denominations"],
+  "protestantism/how-many-protestant-denominations": ["main-protestant-denominations-explained", "is-nondenominational-protestant", "why-is-it-called-protestant", "evangelical-vs-protestant"],
+  "protestantism/what-bible-do-protestants-use": ["why-protestant-bibles-have-66-books", "five-solas-explained", "william-tyndale-biography", "casiodoro-de-reina-biography"],
+  "protestantism/why-protestant-bibles-have-66-books": ["what-bible-do-protestants-use", "counter-reformation-council-of-trent", "five-solas-explained", "protestant-vs-catholic-key-differences"],
+  "protestantism/do-protestants-believe-in-mary": ["do-protestants-pray-to-saints", "do-protestants-pray-the-rosary", "protestant-vs-catholic-key-differences", "lutheran-vs-catholic"],
+  "protestantism/do-protestants-pray-to-saints": ["do-protestants-believe-in-mary", "do-protestants-pray-the-rosary", "do-protestants-believe-in-purgatory", "protestant-vs-catholic-key-differences"],
+  "protestantism/do-protestants-believe-in-purgatory": ["what-is-heaven", "martin-luther-biography", "do-protestants-pray-to-saints", "five-solas-explained"],
+  "protestantism/do-protestants-go-to-confession": ["lutheran-vs-catholic", "anglican-vs-catholic", "can-protestants-take-catholic-communion", "core-protestant-doctrines"],
+  "protestantism/do-protestants-pray-the-rosary": ["do-protestants-believe-in-mary", "do-protestants-pray-to-saints", "do-protestants-celebrate-lent", "anglican-vs-catholic"],
+  "protestantism/do-protestants-celebrate-lent": ["do-protestants-pray-the-rosary", "lutheran-church-tradition-explained", "anglican-episcopal-tradition-explained", "do-protestants-go-to-confession"],
+  "protestantism/can-protestants-take-catholic-communion": ["lords-supper-views-compared", "lutheran-vs-catholic", "protestant-vs-catholic-key-differences", "do-protestants-go-to-confession"],
+  "protestantism/lutheran-vs-catholic": ["are-lutherans-protestant", "martin-luther-biography", "lords-supper-views-compared", "protestant-vs-catholic-key-differences", "reformed-vs-lutheran"],
+  "protestantism/anglican-vs-catholic": ["is-the-anglican-church-protestant", "anglican-episcopal-tradition-explained", "lutheran-vs-catholic", "protestant-vs-orthodox"],
+  "protestantism/protestant-vs-orthodox": ["protestant-vs-catholic-key-differences", "anglican-vs-catholic", "why-protestant-bibles-have-66-books", "what-is-protestantism"],
+  "protestantism/reformed-vs-lutheran": ["lords-supper-views-compared", "reformed-calvinist-tradition-explained", "lutheran-church-tradition-explained", "calvinism-vs-arminianism"],
+  "protestantism/evangelical-vs-protestant": ["how-many-protestant-denominations", "is-nondenominational-protestant", "what-is-protestantism", "pentecostal-vs-baptist"],
+  "protestantism/baptist-vs-presbyterian": ["infant-baptism-vs-believers-baptism", "presbyterian-church-tradition-explained", "are-baptists-protestant", "methodist-vs-baptist"],
+  "protestantism/methodist-vs-baptist": ["baptist-methodist-lutheran-differences", "methodist-wesleyan-tradition-explained", "baptist-vs-presbyterian", "infant-baptism-vs-believers-baptism"],
+  "protestantism/pentecostal-vs-baptist": ["pentecostal-church-tradition-explained", "who-is-the-holy-spirit", "are-baptists-protestant", "evangelical-vs-protestant"],
+  "protestantism/lords-supper-views-compared": ["reformed-vs-lutheran", "lutheran-vs-catholic", "can-protestants-take-catholic-communion", "ulrich-zwingli-biography"],
+  "protestantism/infant-baptism-vs-believers-baptism": ["what-is-baptism", "baptist-vs-presbyterian", "methodist-vs-baptist", "anabaptist-mennonite-tradition-explained"],
   // Biographies: chronological neighbors plus a context guide.
   "protestantism/john-wycliffe-biography": ["jan-hus-biography", "ulrich-zwingli-biography", "key-reformation-leaders-beyond-luther"],
   "protestantism/jan-hus-biography": ["john-wycliffe-biography", "ulrich-zwingli-biography", "william-tyndale-biography", "key-reformation-leaders-beyond-luther"],

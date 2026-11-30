@@ -17,6 +17,18 @@ export type BiographyPerson = {
 };
 
 export const BIOGRAPHY_PEOPLE: Record<string, BiographyPerson> = {
+  "martin-luther-biography": {
+    name: "Martin Luther",
+    alternateName: ["Martin Luder"],
+    jobTitle: "Theologian, priest, and professor of biblical studies",
+    birthDate: "1483-11-10",
+    birthPlace: "Eisleben, Saxony, Holy Roman Empire",
+    deathDate: "1546-02-18",
+    deathPlace: "Eisleben, Saxony, Holy Roman Empire",
+    knowsAbout: ["Justification by faith", "Bible translation", "Protestant Reformation"],
+    wikipedia: "https://en.wikipedia.org/wiki/Martin_Luther",
+    wikidata: "https://www.wikidata.org/wiki/Q9554",
+  },
   "john-wycliffe-biography": {
     name: "John Wycliffe",
     alternateName: ["John Wyclif", "Morning Star of the Reformation"],

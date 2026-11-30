@@ -17,6 +17,7 @@ import { ARTICLE_DEPTH_SUPPLEMENT } from "./articles/depth/index";
 import { dailyBibleVerseClusterArticles } from "./articles/dailyBibleVerseCluster";
 import { whoFoundedProtestantismArticles } from "./articles/whoFoundedProtestantism";
 import { biographyArticles } from "./articles/biographies";
+import { protestantGrowthArticles } from "./articles/protestantGrowth";
 import { protestantDenominationFamilyArticles } from "./articles/protestantDenominationFamilies";
 import { calvinismVsArminianismArticle } from "./articles/calvinismVsArminianism";
 import { apologeticsQuestionArticles } from "./articles/apologeticsQuestions";
@@ -87,6 +88,7 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...protestantismArticles,
   ...whoFoundedProtestantismArticles,
   ...biographyArticles,
+  ...protestantGrowthArticles,
   calvinismVsArminianismArticle,
   ...protestantDenominationFamilyArticles,
   ...christianLivingArticles,
