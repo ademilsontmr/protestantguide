@@ -24,6 +24,8 @@ const EXPLICIT: Partial<Record<string, CrossRef>> = {
   "bible/christmas-bible-verses": { pillar: "devotionals", slug: "advent-bible-reading-plan" },
   "devotionals/advent-bible-reading-plan": { pillar: "bible", slug: "christmas-bible-verses" },
   "devotionals/bible-reading-plan-2027": { pillar: "bible", slug: "how-to-read-the-bible-for-beginners" },
+  "devotionals/chronological-bible-reading-plan-2027": { pillar: "bible", slug: "66-books-of-the-bible" },
+  "devotionals/new-testament-reading-plan-2027": { pillar: "bible", slug: "how-to-read-the-bible-for-beginners" },
   "bible/john-3-16-meaning": { pillar: "protestantism", slug: "what-is-the-gospel" },
   "bible/jeremiah-29-11-meaning": { pillar: "christian-living", slug: "growing-faith-in-hard-seasons" },
   "bible/isaiah-41-10-meaning": { pillar: "prayers", slug: "prayer-for-anxiety-and-peace" },

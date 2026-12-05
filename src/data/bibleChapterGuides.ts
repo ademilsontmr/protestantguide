@@ -509,6 +509,199 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       { label: "Bible verses about fear", path: "/bible/bible-verses-about-fear" },
     ],
   },
+  "luke/2": {
+    heading: "Luke 2",
+    title: "Luke 2: The Christmas Story Full Text and Summary (WEB)",
+    description:
+      "Read Luke 2 in the World English Bible: the birth of Jesus, the shepherds and angels, Simeon and Anna, and the boy Jesus in the temple, with a summary.",
+    updated: "2026-12-05",
+    intro:
+      "Luke 2 is the chapter most churches read on Christmas Eve. It tells how Jesus was born in Bethlehem and laid in a feeding trough, how angels announced the news to shepherds, how Simeon and Anna recognized him in the temple, and how at twelve he stayed behind in his Father's house.",
+    facts: [
+      { label: "Verses", value: "52" },
+      { label: "Author", value: "Luke, companion of Paul" },
+      { label: "Setting", value: "Bethlehem, Jerusalem, and Nazareth" },
+      { label: "Best known for", value: "The Christmas story (verses 1–20)" },
+    ],
+    sections: [
+      {
+        heading: "Summary of Luke 2",
+        paragraphs: [
+          "A decree from Caesar Augustus requires everyone to register, so Joseph travels from Nazareth to Bethlehem, the town of David, with Mary, who is pregnant. There she gives birth to her firstborn son, wraps him in cloth, and lays him in a feeding trough because there is no room in the inn (verses 1–7).",
+          "That night an angel appears to shepherds in the fields, announces the birth of a Savior who is Christ the Lord, and is joined by a multitude of the heavenly army praising God. The shepherds hurry to Bethlehem, find the baby just as they were told, and spread the news, while Mary keeps these things and ponders them in her heart (verses 8–20).",
+          "On the eighth day the child is circumcised and named Jesus. Forty days later his parents bring him to the temple, where the devout Simeon takes him in his arms and praises God for letting him see his salvation, and the aged prophetess Anna speaks of him to everyone waiting for redemption (verses 21–38). The family returns to Nazareth, and the chapter closes with Jesus, at twelve, found among the teachers in the temple, saying he must be in his Father's house (verses 39–52).",
+        ],
+      },
+      {
+        heading: "Why Luke begins with Caesar Augustus",
+        paragraphs: [
+          "Luke opens the birth story with the most powerful man in the world. Augustus was hailed in his day as a bringer of peace and even as a savior. Luke quietly sets beside him a baby in a feeding trough, and it is that child the angel calls Savior and Lord, and over him that the angels sing of peace on earth. The emperor's census only serves to bring Mary to Bethlehem, where the prophet Micah said the ruler of Israel would be born.",
+          "Luke also stresses who heard the news first. Shepherds were ordinary working men, often viewed with suspicion. Simeon and Anna were elderly worshipers with no position. In Luke's Gospel, God's salvation keeps coming to the humble, just as Mary sang in Luke 1.",
+        ],
+      },
+      {
+        heading: "Simeon's song and the light for the nations",
+        paragraphs: [
+          "Simeon's words in verses 29–32 are sung in many churches as the Nunc Dimittis, from its first words in Latin. He calls the child a light for revelation to the nations and the glory of Israel, so the salvation born in Bethlehem is for every people, not one nation alone.",
+          "Simeon also warns Mary that her son is set for the falling and rising of many and that a sword will pierce her own soul. Even in the first weeks of Jesus' life, Luke points ahead to the cross. The joy of Christmas and the cost of redemption belong to the same story.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "Luke 2:7", note: "Jesus born and laid in a feeding trough because there was no room in the inn." },
+      { ref: "Luke 2:10–11", note: "Good news of great joy for all the people: a Savior, Christ the Lord." },
+      { ref: "Luke 2:14", note: "“Glory to God in the highest, on earth peace, good will toward men.”" },
+      { ref: "Luke 2:29–32", note: "Simeon's song: God's salvation, a light for revelation to the nations." },
+      { ref: "Luke 2:52", note: "Jesus grew in wisdom and stature, and in favor with God and men." },
+    ],
+    faq: [
+      {
+        q: "Which verses of Luke 2 are the Christmas story?",
+        a: "Luke 2:1–20 is the Christmas story: the journey to Bethlehem, the birth, the angels' message to the shepherds, and the shepherds' visit. It is the passage read in most churches on Christmas Eve.",
+      },
+      {
+        q: "Was Jesus born in a stable?",
+        a: "Luke says only that Mary laid him in a feeding trough because there was no room in the inn. A stable, cave, or the animal area of a family home are all possible, and early tradition favored a cave. The point Luke makes is the lowliness of the Savior's birth, not the type of building.",
+      },
+      {
+        q: "Who were Simeon and Anna?",
+        a: "Simeon was a righteous and devout man in Jerusalem who had been promised he would see the Lord's Christ before he died. Anna was an elderly prophetess who worshiped in the temple night and day. Both recognized the infant Jesus as the redemption Israel had been waiting for.",
+      },
+    ],
+    related: [
+      { label: "Christmas Bible verses and readings in order", path: "/bible/christmas-bible-verses" },
+      { label: "Advent Bible reading plan", path: "/devotionals/advent-bible-reading-plan" },
+      { label: "Is Jesus God? What the Bible says", path: "/bible-study/is-jesus-god" },
+    ],
+  },
+
+  "matthew/2": {
+    heading: "Matthew 2",
+    title: "Matthew 2: The Wise Men and the Star, Full Text (WEB)",
+    description:
+      "Read Matthew 2 in the World English Bible: the wise men and the star, Herod's plot, the flight to Egypt, and the move to Nazareth, with a summary and notes.",
+    updated: "2026-12-05",
+    intro:
+      "Matthew 2 tells what happened after Jesus was born in Bethlehem. Wise men from the east follow a star to worship the newborn King of the Jews, King Herod tries to destroy him, and Joseph, warned in dreams, takes the family to Egypt and later settles in Nazareth.",
+    facts: [
+      { label: "Verses", value: "23" },
+      { label: "Author", value: "Matthew, the apostle" },
+      { label: "Setting", value: "Jerusalem, Bethlehem, Egypt, Nazareth" },
+      { label: "Remembered at", value: "Epiphany, January 6" },
+    ],
+    sections: [
+      {
+        heading: "Summary of Matthew 2",
+        paragraphs: [
+          "Wise men from the east arrive in Jerusalem asking where the newborn King of the Jews is, because they have seen his star. King Herod is troubled, gathers the chief priests and scribes, and learns from Micah 5:2 that the Christ is to be born in Bethlehem. He sends the visitors there, asking them to report back so that he too can come and worship (verses 1–8).",
+          "The star goes before the wise men to the house where the child is. They rejoice greatly, fall down and worship him, and offer gold, frankincense, and myrrh. Warned in a dream not to return to Herod, they go home another way (verses 9–12).",
+          "An angel tells Joseph in a dream to flee to Egypt, and the family leaves by night. Herod, furious at being deceived, orders the killing of every boy in Bethlehem two years old and under. After Herod dies, Joseph is told to return; avoiding Herod's son Archelaus in Judea, he settles the family in Nazareth of Galilee (verses 13–23).",
+        ],
+      },
+      {
+        heading: "Who were the wise men?",
+        paragraphs: [
+          "Matthew calls them magi, a word used for learned men and astrologers from Persia or Babylon. He never says there were three; that number comes from the three gifts. Nor does he call them kings, although later Christians connected their journey with Psalm 72 and Isaiah 60, where kings and nations bring gifts to God's King.",
+          "They arrive some time after the birth. Matthew says they came into a house and saw the young child, and Herod's order to kill boys up to two years old suggests the visit may have been months later. The familiar nativity scene with shepherds and magi together blends two different moments.",
+        ],
+      },
+      {
+        heading: "Matthew's fulfillment theme",
+        paragraphs: [
+          "Matthew 2 quotes or echoes four Old Testament passages: Micah 5:2 on Bethlehem, Hosea 11:1 (“Out of Egypt I called my son”), Jeremiah 31:15 on Rachel weeping, and the prophets' word that he would be called a Nazarene. Matthew wants his Jewish readers to see that Jesus relives Israel's story. Like Israel he goes down to Egypt and is called out again, and like Moses he survives a king's slaughter of infants.",
+          "The chapter also sets two responses to Jesus side by side. Gentile outsiders travel far to worship him, while the king in Jerusalem, with the Scriptures at hand, tries to kill him. From the start, Matthew shows that Jesus came for the nations and that his kingship would be opposed.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "Matthew 2:2", note: "“Where is he who is born King of the Jews? For we saw his star in the east.”" },
+      { ref: "Matthew 2:6", note: "Micah's prophecy that a ruler who would shepherd Israel comes from Bethlehem." },
+      { ref: "Matthew 2:10–11", note: "The wise men rejoice, worship the child, and offer gold, frankincense, and myrrh." },
+      { ref: "Matthew 2:15", note: "“Out of Egypt I called my son,” fulfilled as the family returns from Egypt." },
+    ],
+    faq: [
+      {
+        q: "How many wise men were there?",
+        a: "Matthew does not give a number. Tradition settled on three because of the three gifts of gold, frankincense, and myrrh, and later legend gave them names, but the Bible only says wise men came from the east.",
+      },
+      {
+        q: "What do the gold, frankincense, and myrrh mean?",
+        a: "They were costly gifts fit for a king. Christians since the early church have also read them as signs: gold for Jesus' kingship, frankincense, used in worship, for his divinity, and myrrh, used in burial, for his death.",
+      },
+      {
+        q: "Did the wise men visit Jesus at the manger?",
+        a: "Probably not on the night of his birth. Matthew says they found the young child in a house, and Herod's order covering boys up to two years old suggests the visit came weeks or months later.",
+      },
+    ],
+    related: [
+      { label: "Christmas Bible verses and readings in order", path: "/bible/christmas-bible-verses" },
+      { label: "Bible reading plan 2027", path: "/devotionals/bible-reading-plan-2027" },
+    ],
+  },
+
+  "isaiah/9": {
+    heading: "Isaiah 9",
+    title: "Isaiah 9: For Unto Us a Child Is Born, Full Text (WEB)",
+    description:
+      "Read Isaiah 9 in the World English Bible, with a summary, the meaning of the four names in Isaiah 9:6, and how the chapter points to the birth of Jesus.",
+    updated: "2026-12-05",
+    intro:
+      "Isaiah 9 contains one of the best-known Christmas prophecies: a child is born, a son is given, and he will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. The chapter then turns to God's judgment on the proud northern kingdom of Israel.",
+    facts: [
+      { label: "Verses", value: "21" },
+      { label: "Author", value: "Isaiah the prophet" },
+      { label: "Time", value: "8th century BC, during the Assyrian threat" },
+      { label: "Best known for", value: "Isaiah 9:6, read at Christmas" },
+    ],
+    sections: [
+      {
+        heading: "Summary of Isaiah 9",
+        paragraphs: [
+          "Verses 1–7 promise that the gloom over the northern lands of Zebulun and Naphtali, the first regions overrun by Assyria, will give way to glory. The people who walked in darkness see a great light, God breaks the oppressor's rod, and the reason is the birth of a royal child whose government and peace will have no end on David's throne.",
+          "Verses 8–21 turn to the northern kingdom of Israel, which boasts that it will rebuild with finer materials after disaster. God sends enemies against it, yet the people do not return to him, so three times in this chapter the refrain sounds (verses 12, 17, and 21, and once more in 10:4): for all this his anger is not turned away, but his hand is stretched out still.",
+        ],
+      },
+      {
+        heading: "The four names in Isaiah 9:6",
+        paragraphs: [
+          "Wonderful Counselor describes a king whose wisdom is beyond human planning. Mighty God is the same title Isaiah uses for Yahweh himself in Isaiah 10:21. Everlasting Father pictures a ruler who cares for his people as a father, without end. Prince of Peace names the one who brings shalom, wholeness and security, to a land torn by war.",
+          "No ordinary son of David fits all four names. That is why Christians read Isaiah 9:6 as a prophecy of a King who is both truly human, a child born, and truly divine, a son given. The New Testament makes the link directly: Matthew 4:12–16 quotes Isaiah 9:1–2 when Jesus begins his ministry in Galilee, the very region Isaiah named.",
+        ],
+      },
+      {
+        heading: "Light in the darkness",
+        paragraphs: [
+          "The promise of Isaiah 9 was given in a dark time. Assyria was swallowing the northern tribes, and Judah's own king had refused to trust God (Isaiah 7). Into that fear Isaiah speaks of light, joy like harvest time, and an end to the boots and bloodied garments of war. The hope does not rest on human politics but on the zeal of Yahweh of Armies, who will perform it.",
+          "This is why the chapter belongs to Advent and Christmas. It names the darkness honestly and announces that God's answer is a child. Christians see the promise begun at Bethlehem and awaiting its completion when Christ's kingdom of justice and peace fills the earth.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "Isaiah 9:2", note: "The people who walked in darkness have seen a great light." },
+      { ref: "Isaiah 9:6", note: "A child born, a son given: Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace." },
+      { ref: "Isaiah 9:7", note: "His government and peace will have no end, on David's throne, forever." },
+      { ref: "Isaiah 9:12", note: "The refrain of judgment: his anger is not turned away, but his hand is stretched out still." },
+    ],
+    faq: [
+      {
+        q: "Is Isaiah 9:6 about Jesus?",
+        a: "Christians have always read it that way. The child sits on David's throne forever and bears the title Mighty God, which Isaiah uses for God himself. Matthew 4:15–16 applies the surrounding verses to Jesus' ministry in Galilee.",
+      },
+      {
+        q: "Where does “For unto us a child is born” come from?",
+        a: "It is the King James wording of Isaiah 9:6, made famous by Handel's Messiah. The World English Bible reads, “For a child is born to us. A son is given to us.”",
+      },
+      {
+        q: "Why does Isaiah 9 mention Zebulun and Naphtali?",
+        a: "They were northern tribal lands around the Sea of Galilee, the first to fall to Assyria. Isaiah promises that the region humiliated first will be honored first, and Jesus later based his ministry there, in Capernaum.",
+      },
+    ],
+    related: [
+      { label: "Christmas verses in Isaiah and the prophets", path: "/bible/christmas-bible-verses" },
+      { label: "Isaiah 53 meaning", path: "/bible/isaiah-53-meaning" },
+      { label: "Is Jesus God? What the Bible says", path: "/bible-study/is-jesus-god" },
+    ],
+  },
 };
 
 export function getBibleChapterGuide(bookSlug: string, chapter: number): BibleChapterGuide | undefined {

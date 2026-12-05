@@ -211,15 +211,27 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
   ],
   "devotionals/advent-bible-reading-plan": [
     "bible-reading-plan-2027",
-    "daily-bible-verse-habit",
+    "new-testament-reading-plan-2027",
     "one-year-bible-reading-plan",
     "evening-devotional-reflection",
   ],
   "devotionals/bible-reading-plan-2027": [
+    "chronological-bible-reading-plan-2027",
+    "new-testament-reading-plan-2027",
     "one-year-bible-reading-plan",
-    "90-day-new-testament-devotional",
-    "daily-bible-verse-habit",
     "advent-bible-reading-plan",
+  ],
+  "devotionals/chronological-bible-reading-plan-2027": [
+    "bible-reading-plan-2027",
+    "new-testament-reading-plan-2027",
+    "one-year-bible-reading-plan",
+    "daily-bible-verse-habit",
+  ],
+  "devotionals/new-testament-reading-plan-2027": [
+    "bible-reading-plan-2027",
+    "90-day-new-testament-devotional",
+    "chronological-bible-reading-plan-2027",
+    "daily-bible-verse-habit",
   ],
   "bible/what-is-the-bible": [
     "66-books-of-the-bible",
