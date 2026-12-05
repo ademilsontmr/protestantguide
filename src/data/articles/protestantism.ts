@@ -597,9 +597,9 @@ export const protestantismArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "what-is-protestantism",
-    title: "What Is Protestantism? Beliefs and History",
+    title: "Protestantism: What It Is, What It Believes, and Its History",
     description:
-      "A beginner’s guide to Protestant Christianity: where it came from, what it teaches, and how it differs from Roman Catholicism on authority and salvation.",
+      "Protestantism is the branch of Christianity born in the 1517 Reformation: Scripture alone, grace alone, faith alone. Its history, beliefs, and churches.",
     keywords:
       "what is Protestantism, protestantism meaning, origins of Protestantism, when was Protestantism founded",
     published: "2026-02-01",

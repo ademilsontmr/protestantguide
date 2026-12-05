@@ -150,7 +150,7 @@ export const protestantQuestionsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "is-the-anglican-church-protestant",
-    title: "Is the Anglican Church Protestant? Via Media Explained",
+    title: "Is the Anglican Church Protestant or Catholic?",
     description:
       "Mostly yes, with a twist. Learn why Anglicans call their church both Catholic and Reformed, what the Thirty-Nine Articles say, and where Episcopalians fit.",
     keywords:
@@ -293,9 +293,9 @@ export const protestantQuestionsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "are-baptists-protestant",
-    title: "Are Baptists Protestant? History, Beliefs, and Debate",
+    title: "Are Baptists Protestant? Yes, and Here Is Why",
     description:
-      "Yes, by history and belief, Baptists are Protestant. But some Baptists say they never were. Here is the successionist claim and what historians say.",
+      "Yes. Baptists grew out of the English Reformation and hold core Protestant beliefs. Why some Baptists still say they are not Protestant, and who is right.",
     keywords:
       "are baptists protestant, baptist successionism, trail of blood baptist history, landmark baptists, do baptists consider themselves protestant",
     published: "2026-11-29",
@@ -607,7 +607,7 @@ export const protestantQuestionsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "why-is-it-called-protestant",
-    title: "Why Is It Called Protestant? The Speyer Protest of 1529",
+    title: "Why Is It Called Protestant? Meaning and Origin of the Name",
     description:
       "The name comes from a formal legal protest by Lutheran princes and cities at the Diet of Speyer in 1529. Here is what happened and what the word means.",
     keywords:
@@ -1053,7 +1053,7 @@ export const protestantQuestionsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "why-protestant-bibles-have-66-books",
-    title: "Why Do Protestant Bibles Have 66 Books?",
+    title: "Why Do Protestant Bibles Have 66 Books and Catholic Bibles 73?",
     description:
       "Protestant Bibles follow the Hebrew Old Testament, leaving out the Apocrypha. Trace the story from Jerome and Luther to Trent and the Westminster Confession.",
     keywords:

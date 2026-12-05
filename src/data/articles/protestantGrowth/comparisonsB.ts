@@ -5,7 +5,7 @@ export const protestantComparisonsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "baptist-vs-presbyterian",
-    title: "Baptist vs Presbyterian: Key Differences",
+    title: "Baptist vs Presbyterian: Differences on Baptism and Church Rule",
     description:
       "Baptists baptize believers and govern each church by its members; Presbyterians baptize infants and are led by elders. Here is what else separates them.",
     keywords:
@@ -264,7 +264,7 @@ export const protestantComparisonsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "pentecostal-vs-baptist",
-    title: "Pentecostal vs Baptist: Main Differences",
+    title: "Pentecostal vs Baptist: Differences on Tongues and the Spirit",
     description:
       "Pentecostals expect a baptism in the Holy Spirit with tongues today; many Baptists believe those gifts have ceased. See where the two agree and differ.",
     keywords:

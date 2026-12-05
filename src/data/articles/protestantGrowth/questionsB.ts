@@ -5,7 +5,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "do-protestants-believe-in-mary",
-    title: "Do Protestants Believe in Mary? What They Affirm",
+    title: "Do Protestants Believe in the Virgin Mary? Yes, Here Is How",
     description:
       "Yes. Protestants honor Mary as the virgin mother of Jesus and a model of faith, but reject her immaculate conception, bodily assumption, and invocation.",
     keywords:
@@ -145,7 +145,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "do-protestants-pray-to-saints",
-    title: "Do Protestants Pray to Saints? Honoring vs Invoking",
+    title: "Do Protestants Pray to Saints? No, and Here Is Why",
     description:
       "Protestants honor the saints and believe in the communion of saints, but pray to God alone through Christ, the one mediator named in 1 Timothy 2:5.",
     keywords:
@@ -282,7 +282,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "do-protestants-believe-in-purgatory",
-    title: "Do Protestants Believe in Purgatory? The Short Answer",
+    title: "Do Protestants Believe in Purgatory? No, and Here Is Why",
     description:
       "No. Protestants reject purgatory, teaching that Christ’s work fully pays for sin and believers go to be with the Lord at death. Here’s the history and why.",
     keywords:
@@ -419,7 +419,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "do-protestants-go-to-confession",
-    title: "Do Protestants Go to Confession? It Depends on the Church",
+    title: "Do Protestants Go to Confession? What Each Church Practices",
     description:
       "Most Protestants confess directly to God, but Lutherans and Anglicans still offer private confession with a pastor, and most churches confess together.",
     keywords:
@@ -833,7 +833,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "can-protestants-take-catholic-communion",
-    title: "Can Protestants Take Catholic Communion? Rules Explained",
+    title: "Can Protestants Take Communion in a Catholic Church?",
     description:
       "Ordinarily no. Catholic canon law and US bishops reserve Communion for Catholics, with rare exceptions. Here’s why, and how Protestant churches differ.",
     keywords:

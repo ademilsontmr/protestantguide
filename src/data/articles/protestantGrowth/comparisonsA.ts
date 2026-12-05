@@ -5,7 +5,7 @@ export const protestantComparisonsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "lutheran-vs-catholic",
-    title: "Lutheran vs Catholic: Key Differences Explained",
+    title: "Lutheran vs Catholic: Differences on Grace, Pope, and Communion",
     description:
       "Lutherans and Catholics share a liturgy and creeds but split over justification, the papacy, and sacraments. See where they differ and where they now agree.",
     keywords:
@@ -316,7 +316,7 @@ export const protestantComparisonsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "protestant-vs-orthodox",
-    title: "Protestant vs Orthodox: Main Differences",
+    title: "Protestant vs Orthodox: Key Differences in Belief and Worship",
     description:
       "Protestants and Eastern Orthodox both reject papal rule, yet split over Tradition, icons, sacraments, and salvation as theosis. A fair, plain comparison.",
     keywords:
@@ -477,7 +477,7 @@ export const protestantComparisonsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "reformed-vs-lutheran",
-    title: "Reformed vs Lutheran: How They Differ",
+    title: "Reformed vs Lutheran: Differences on Communion and Worship",
     description:
       "Both teach grace alone, yet Lutherans and Reformed Christians split at Marburg in 1529 over Communion. Here is what still divides the two families.",
     keywords:
