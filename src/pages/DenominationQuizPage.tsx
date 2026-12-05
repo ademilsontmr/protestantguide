@@ -83,7 +83,7 @@ export default function DenominationQuizPage() {
         </nav>
 
         <header className="pb-8 pt-4 text-center">
-          <p className="text-xs font-semibold uppercase tracking-widest text-gold">Free · 12 questions · 3 minutes</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-accent-ink">Free · 12 questions · 3 minutes</p>
           <h1 className="font-display mt-3 text-3xl font-bold text-primary md:text-5xl">
             Which Protestant Denomination Am I?
           </h1>
@@ -140,7 +140,7 @@ export default function DenominationQuizPage() {
           ) : (
             top && (
               <div>
-                <p className="text-xs font-semibold uppercase tracking-widest text-gold">Your closest match</p>
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent-ink">Your closest match</p>
                 <h2 className="font-display mt-2 text-3xl font-bold text-primary">{top.name}</h2>
                 <p className="mt-4 text-lg leading-relaxed text-text-muted">{top.summary}</p>
                 <ul className="mt-5 space-y-2">

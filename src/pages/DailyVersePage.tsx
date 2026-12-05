@@ -39,7 +39,7 @@ export default function DailyVersePage() {
 
           <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
             <p className="font-display text-xl leading-relaxed text-text md:text-2xl">&ldquo;{verse.text}&rdquo;</p>
-            <footer className="mt-6 text-base font-semibold text-accent">
+            <footer className="mt-6 text-base font-semibold text-accent-ink">
               {chapterLink ? (
                 <Link to={chapterLink.chapterPath} className="hover:underline">
                   {verse.reference}
@@ -62,25 +62,25 @@ export default function DailyVersePage() {
             </h2>
             <ul className="mt-4 space-y-2 text-sm text-text-muted">
               <li>
-                <Link to="/devotionals/daily-bible-verse-guide/" className="text-accent hover:underline">
+                <Link to="/devotionals/daily-bible-verse-guide/" className="text-accent-ink hover:underline">
                   Daily Bible Verse: complete guide
                 </Link>
                 {" — meaning, rhythm, and topical verses."}
               </li>
               <li>
-                <Link to="/devotionals/bible-verse-of-the-day/" className="text-accent hover:underline">
+                <Link to="/devotionals/bible-verse-of-the-day/" className="text-accent-ink hover:underline">
                   Bible Verse of the Day: prayer &amp; meditation
                 </Link>
                 {" — four-step Lectio-style workflow."}
               </li>
               <li>
-                <Link to="/devotionals/random-vs-daily-bible-verse/" className="text-accent hover:underline">
+                <Link to="/devotionals/random-vs-daily-bible-verse/" className="text-accent-ink hover:underline">
                   Random vs daily verse
                 </Link>
                 {" — when to use each tool."}
               </li>
               <li>
-                <Link to="/bible-verses/" className="text-accent hover:underline">
+                <Link to="/bible-verses/" className="text-accent-ink hover:underline">
                   Bible Verses hub
                 </Link>
                 {" — topics, Psalms, and more discovery."}

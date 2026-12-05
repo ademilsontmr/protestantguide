@@ -37,7 +37,7 @@ function BibleTextLink({ to, children }: { to: string; children: string }) {
   return (
     <Link
       to={to}
-      className="font-medium text-accent underline decoration-accent/50 underline-offset-2 hover:text-accent/90"
+      className="font-medium text-accent-ink underline decoration-accent/50 underline-offset-2 hover:text-accent-ink/90"
     >
       {children}
     </Link>

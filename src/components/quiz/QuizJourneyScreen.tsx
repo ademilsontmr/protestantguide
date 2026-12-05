@@ -29,7 +29,7 @@ export function QuizJourneyScreen({
             <Sparkles className="w-7 h-7 text-accent-foreground" />
           </div>
           <h2 className="font-display text-2xl md:text-3xl text-primary leading-snug">{milestone.title}</h2>
-          <p className="mt-2 text-sm font-medium text-accent">{milestone.progressLabel}</p>
+          <p className="mt-2 text-sm font-medium text-accent-ink">{milestone.progressLabel}</p>
         </div>
 
         <div className="p-6 md:p-8 space-y-6">
@@ -38,7 +38,7 @@ export function QuizJourneyScreen({
           <ul className="space-y-3">
             {milestone.bullets.map((line) => (
               <li key={line} className="flex gap-3 text-sm text-text">
-                <CheckCircle2 className="w-5 h-5 shrink-0 text-accent mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 shrink-0 text-accent-ink mt-0.5" />
                 <span>{line}</span>
               </li>
             ))}

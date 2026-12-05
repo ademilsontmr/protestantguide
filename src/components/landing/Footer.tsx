@@ -18,10 +18,10 @@ function FooterLinkColumn({
   className?: string;
 }) {
   return (
-    <div className={cn("flex h-full min-w-[9.5rem] flex-col", className)}>
-      <h4 className="mb-4 min-h-[1.75rem] text-center font-display text-lg font-semibold leading-tight md:text-left">
+    <div className={cn("flex h-full min-w-[9.5rem] flex-col lg:min-w-[8.5rem] xl:min-w-[9.5rem]", className)}>
+      <h2 className="mb-4 min-h-[1.75rem] text-center font-display text-lg font-semibold leading-tight md:text-left">
         {title}
-      </h4>
+      </h2>
       <ul className="space-y-2.5 text-left text-sm text-button-text/70">{children}</ul>
     </div>
   );
@@ -44,7 +44,7 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-2xl sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:grid-cols-2 lg:grid-cols-4 md:gap-x-10 lg:gap-x-12 lg:pr-2">
+          <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-2xl sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:grid-cols-2 lg:grid-cols-4 md:gap-x-10 lg:gap-x-6 xl:gap-x-12 lg:pr-2">
             <FooterLinkColumn title="Explore">
               {FOOTER_EXPLORE_LINKS.map((item) => (
                 <li key={item.label}>
@@ -73,7 +73,7 @@ export function Footer() {
                     state={item.startFresh ? { startFresh: true } : undefined}
                     className={cn(
                       "hover:text-button-text",
-                      item.accent && "font-medium text-accent hover:text-accent/90"
+                      item.accent && "font-medium text-accent-ink hover:text-accent-ink/90"
                     )}
                   >
                     {item.label}
@@ -94,12 +94,12 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-button-text/15 pt-8 text-center text-sm text-button-text/55">
+        <div className="mt-12 border-t border-button-text/15 pt-8 text-center text-sm text-button-text/75">
           <p>
             © {new Date().getFullYear()} {SITE_NAME}. All rights reserved.
           </p>
           <p className="mt-2 inline-flex items-center justify-center gap-1.5">
-            Made with <Heart className="h-3.5 w-3.5 fill-accent text-accent" aria-hidden /> for the glory of God
+            Made with <Heart className="h-3.5 w-3.5 fill-accent text-accent-ink" aria-hidden /> for the glory of God
           </p>
         </div>
       </div>

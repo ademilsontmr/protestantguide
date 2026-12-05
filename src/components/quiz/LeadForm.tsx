@@ -80,7 +80,7 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
     <div className="w-full animate-slide-up">
       <div className="bg-surface rounded-2xl shadow-soft p-6 md:p-8 border border-border/50 ring-1 ring-accent/10">
         <div className="mb-6 md:mb-8">
-          <p className="text-xs font-semibold uppercase tracking-wider text-accent mb-2">Final step</p>
+          <p className="text-xs font-semibold uppercase tracking-wider text-accent-ink mb-2">Final step</p>
           <h3 className="font-display text-xl md:text-2xl text-primary mb-2">
             Where should we send your full results?
           </h3>

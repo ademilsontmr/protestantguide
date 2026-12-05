@@ -90,7 +90,7 @@ export default function BibleChapterPage() {
             <h2 className="sr-only">Scripture text (WEB)</h2>
             {data.verses.map((v) => (
               <p key={v.verse} className="mb-4 whitespace-pre-line text-base leading-relaxed text-text">
-                <sup className="mr-1.5 font-bold text-accent">{v.verse}</sup>
+                <sup className="mr-1.5 font-bold text-accent-ink">{v.verse}</sup>
                 {v.text}
               </p>
             ))}

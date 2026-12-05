@@ -97,12 +97,13 @@ export default function ProtestantArticlePage() {
       />
       <div className="min-h-screen bg-background">
         <Navbar />
+        <main>
         <article className="mx-auto max-w-3xl px-4 py-10">
           <ArticleBreadcrumbs items={breadcrumbs} />
 
           <header className="mb-6">
             <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-text-muted">
-              <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
+              <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent-ink">
                 {pillarMeta.navLabel}
               </span>
               <span className="flex items-center gap-1" title={`Published ${article.published}`}>
@@ -179,7 +180,7 @@ export default function ProtestantArticlePage() {
                       </p>
                       <Link
                         to={articlePath(crossPillar.article)}
-                        className="font-display text-lg font-semibold text-accent hover:underline"
+                        className="font-display text-lg font-semibold text-accent-ink hover:underline"
                       >
                         {crossPillar.article.title}
                       </Link>
@@ -192,6 +193,7 @@ export default function ProtestantArticlePage() {
               )}
             </div>
         </article>
+        </main>
         <Footer />
       </div>
     </>

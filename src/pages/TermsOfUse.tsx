@@ -18,11 +18,12 @@ export default function TermsOfUse() {
 
       <div className="min-h-screen bg-background">
         <Navbar />
+        <main>
 
         <div className="bg-background-muted/50 py-3">
           <div className="container mx-auto px-4">
             <nav className="flex items-center gap-2 text-sm text-text-muted">
-              <Link to="/" className="hover:text-accent">
+              <Link to="/" className="hover:text-accent-ink">
                 Home
               </Link>
               <span>/</span>
@@ -33,14 +34,14 @@ export default function TermsOfUse() {
 
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
-            <Link to="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
+            <Link to="/" className="inline-flex items-center gap-2 text-accent-ink hover:text-accent-ink/80 mb-8">
               <ArrowLeft className="w-4 h-4" />
               Back to home
             </Link>
 
             <header className="mb-8">
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4">
-                <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Legal</span>
+                <span className="bg-accent/10 text-accent-ink px-3 py-1 rounded-full text-xs font-medium">Legal</span>
                 <span className="flex items-center gap-1">
                   <FileText className="w-4 h-4" />
                   Last updated: December 29, 2024
@@ -93,7 +94,7 @@ export default function TermsOfUse() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">6. Privacy</h2>
               <p className="leading-relaxed mb-6">
                 Use of the site is also governed by our{" "}
-                <Link to="/privacy/" className="text-accent hover:underline">
+                <Link to="/privacy/" className="text-accent-ink hover:underline">
                   Privacy Policy
                 </Link>
                 , which explains how we collect and protect personal information.
@@ -102,7 +103,7 @@ export default function TermsOfUse() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">7. Paid quiz and refunds</h2>
               <p className="leading-relaxed mb-6">
                 Paid quiz access is delivered digitally on your device after checkout. If you have billing issues, contact{" "}
-                <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
+                <a href={`mailto:${SITE_EMAIL}`} className="text-accent-ink hover:underline">
                   {SITE_EMAIL}
                 </a>{" "}
                 with your receipt details. Refund handling follows the policies of our payment provider where applicable.
@@ -117,11 +118,11 @@ export default function TermsOfUse() {
 
               <p className="mt-12 text-sm text-text-muted italic">
                 Questions about these Terms? Email{" "}
-                <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
+                <a href={`mailto:${SITE_EMAIL}`} className="text-accent-ink hover:underline">
                   {SITE_EMAIL}
                 </a>{" "}
                 or visit our{" "}
-                <Link to="/contact/" className="text-accent hover:underline">
+                <Link to="/contact/" className="text-accent-ink hover:underline">
                   contact page
                 </Link>
                 .
@@ -129,6 +130,8 @@ export default function TermsOfUse() {
             </div>
           </div>
         </article>
+
+        </main>
 
         <Footer />
       </div>

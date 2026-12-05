@@ -56,7 +56,7 @@ export function ChapterGuideDetails({ guide }: { guide: BibleChapterGuide }) {
           <ul className="space-y-2">
             {guide.related.map((r) => (
               <li key={r.path}>
-                <Link to={linkTo(r.path)} className="font-medium text-accent underline underline-offset-2">
+                <Link to={linkTo(r.path)} className="font-medium text-accent-ink underline underline-offset-2">
                   {r.label}
                 </Link>
               </li>

@@ -24,7 +24,7 @@ export function ReadScriptureChapterLink({ reference, className, variant = "inli
           className
         )}
       >
-        <BookOpen className="h-4 w-4 shrink-0 text-accent" aria-hidden />
+        <BookOpen className="h-4 w-4 shrink-0 text-accent-ink" aria-hidden />
         {label}
       </Link>
     );
@@ -34,7 +34,7 @@ export function ReadScriptureChapterLink({ reference, className, variant = "inli
     <Link
       to={parsed.chapterPath}
       className={cn(
-        "inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline",
+        "inline-flex items-center gap-1.5 text-sm font-medium text-accent-ink hover:underline",
         className
       )}
     >

@@ -90,7 +90,7 @@ export function BlogPreviewSection() {
                 <BookOpen className="h-9 w-9 text-primary" strokeWidth={1.5} />
               </div>
               <div className="p-5">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent-ink">
                   {post.pillar}
                 </p>
                 <h3 className="font-display text-xl font-semibold leading-snug text-primary">
@@ -103,7 +103,7 @@ export function BlogPreviewSection() {
                 </p>
                 <Link
                   to={post.to}
-                  className="mt-4 inline-flex text-sm font-semibold text-accent hover:underline"
+                  className="mt-4 inline-flex text-sm font-semibold text-accent-ink hover:underline"
                 >
                   Read article →
                 </Link>

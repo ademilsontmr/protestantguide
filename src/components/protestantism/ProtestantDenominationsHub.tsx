@@ -30,7 +30,7 @@ function FamilyGrid({
       <div className="mb-5 flex items-start gap-3">
         <Icon className="mt-1 h-7 w-7 shrink-0 text-primary" aria-hidden />
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-accent">Section {sectionNumber}</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-accent-ink">Section {sectionNumber}</p>
           <h2 id={headingId} className="font-display text-2xl font-bold text-text">
             {title}
           </h2>
@@ -47,7 +47,7 @@ function FamilyGrid({
                 to={denominationFamilyArticlePath(family.slug)}
                 className="group flex h-full flex-col rounded-2xl border border-border bg-surface p-5 shadow-soft transition hover:border-accent/50 hover:shadow-md"
               >
-                <span className="text-xs font-semibold uppercase tracking-widest text-accent">
+                <span className="text-xs font-semibold uppercase tracking-widest text-accent-ink">
                   Guide {String(globalIndex).padStart(2, "0")} · {family.shortLabel}
                 </span>
                 <h3 className="font-display mt-2 text-lg font-semibold text-primary group-hover:underline">
@@ -77,7 +77,7 @@ export function ProtestantDenominationsHub() {
       className="not-prose my-10 rounded-2xl border border-border bg-gradient-to-br from-primary/5 via-surface to-accent/5 p-6 md:p-8"
       aria-label="Protestant denomination family guides"
     >
-      <p className="text-xs font-semibold uppercase tracking-widest text-accent">Denomination hub</p>
+      <p className="text-xs font-semibold uppercase tracking-widest text-accent-ink">Denomination hub</p>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-text-muted">
         Nineteen full guides organized like Pew Research&apos;s U.S. taxonomy: historical families (including Pietist),
         renewal movements, Historically Black Protestant tradition, and independent churches. Pages are editorial entries,
@@ -121,7 +121,7 @@ export function ProtestantDenominationsHub() {
         <ul className="mt-2 list-disc space-y-1 pl-5">
           {PROTESTANT_HUB_SOURCES.map((s) => (
             <li key={s.url}>
-              <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
+              <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-accent-ink hover:underline">
                 {s.label}
               </a>
             </li>

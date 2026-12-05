@@ -17,7 +17,7 @@ export function CheckoutOfferPanel({ normalizedScore }: CheckoutOfferPanelProps)
   return (
     <div className="space-y-6 md:sticky md:top-8">
       <div className="inline-flex items-center gap-2 rounded-full bg-accent/15 px-4 py-1.5 text-sm font-medium text-primary">
-        <Sparkles className="h-4 w-4 text-accent" />
+        <Sparkles className="h-4 w-4 text-accent-ink" />
         You finished all 30 questions
       </div>
 
@@ -48,7 +48,7 @@ export function CheckoutOfferPanel({ normalizedScore }: CheckoutOfferPanelProps)
       <ul className="space-y-3">
         {INCLUDED.map((item) => (
           <li key={item} className="flex gap-3 text-sm md:text-base text-text">
-            <CheckCircle2 className="h-5 w-5 shrink-0 text-accent mt-0.5" />
+            <CheckCircle2 className="h-5 w-5 shrink-0 text-accent-ink mt-0.5" />
             <span>{item}</span>
           </li>
         ))}
@@ -57,7 +57,7 @@ export function CheckoutOfferPanel({ normalizedScore }: CheckoutOfferPanelProps)
       <div className="rounded-2xl border border-border/60 bg-surface p-5 shadow-soft">
         <p className="text-sm text-text-muted line-through">Comparable ministry assessments $49+</p>
         <p className="font-display text-2xl text-primary mt-1">
-          Today: <span className="text-accent">US$ {STRIPE_FAITH_QUIZ.amountUsd.toFixed(2)}</span>
+          Today: <span className="text-accent-ink">US$ {STRIPE_FAITH_QUIZ.amountUsd.toFixed(2)}</span>
           <span className="text-base font-normal text-text-muted"> · one time</span>
         </p>
         <p className="text-sm text-text-muted mt-2">Less than two coffees — invested in your walk with Christ.</p>

@@ -39,7 +39,7 @@ export default function RandomBibleVersePage() {
 
           <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
             <p className="font-display text-xl leading-relaxed text-text md:text-2xl">&ldquo;{verse.text}&rdquo;</p>
-            <footer className="mt-6 text-base font-semibold text-accent">
+            <footer className="mt-6 text-base font-semibold text-accent-ink">
               {chapterLink ? (
                 <Link to={chapterLink.chapterPath} className="hover:underline">
                   {verse.reference}
@@ -69,11 +69,11 @@ export default function RandomBibleVersePage() {
           </div>
 
           <p className="mt-10 text-sm text-text-muted">
-            <Link to="/devotionals/random-vs-daily-bible-verse/" className="text-accent hover:underline">
+            <Link to="/devotionals/random-vs-daily-bible-verse/" className="text-accent-ink hover:underline">
               Random vs daily Bible verse
             </Link>
             {" · "}
-            <Link to="/bible-verses/" className="text-accent hover:underline">
+            <Link to="/bible-verses/" className="text-accent-ink hover:underline">
               Bible Verses hub
             </Link>
           </p>

@@ -18,11 +18,12 @@ export default function PrivacyPolicy() {
 
       <div className="min-h-screen bg-background">
         <Navbar />
+        <main>
 
         <div className="bg-background-muted/50 py-3">
           <div className="container mx-auto px-4">
             <nav className="flex items-center gap-2 text-sm text-text-muted">
-              <Link to="/" className="hover:text-accent">
+              <Link to="/" className="hover:text-accent-ink">
                 Home
               </Link>
               <span>/</span>
@@ -33,14 +34,14 @@ export default function PrivacyPolicy() {
 
         <article className="py-12">
           <div className="container mx-auto px-4 max-w-4xl">
-            <Link to="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
+            <Link to="/" className="inline-flex items-center gap-2 text-accent-ink hover:text-accent-ink/80 mb-8">
               <ArrowLeft className="w-4 h-4" />
               Back to home
             </Link>
 
             <header className="mb-8">
               <div className="flex items-center gap-4 text-sm text-text-muted mb-4">
-                <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Legal</span>
+                <span className="bg-accent/10 text-accent-ink px-3 py-1 rounded-full text-xs font-medium">Legal</span>
                 <span className="flex items-center gap-1">
                   <ShieldCheck className="w-4 h-4" />
                   Last updated: December 5, 2026
@@ -107,7 +108,7 @@ export default function PrivacyPolicy() {
                   href="https://www.google.com/settings/ads"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-accent hover:underline"
+                  className="text-accent-ink hover:underline"
                 >
                   Ads Settings
                 </a>
@@ -117,7 +118,7 @@ export default function PrivacyPolicy() {
                   href="https://www.aboutads.info/choices/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-accent hover:underline"
+                  className="text-accent-ink hover:underline"
                 >
                   aboutads.info
                 </a>
@@ -126,7 +127,7 @@ export default function PrivacyPolicy() {
                   href="https://policies.google.com/technologies/partner-sites"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-accent hover:underline"
+                  className="text-accent-ink hover:underline"
                 >
                   how Google uses information from sites that use its services
                 </a>
@@ -146,11 +147,11 @@ export default function PrivacyPolicy() {
               <p className="leading-relaxed mb-6">
                 Depending on where you live, you may have the right to access, correct, or delete personal information we
                 hold about you. To make a request, email{" "}
-                <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
+                <a href={`mailto:${SITE_EMAIL}`} className="text-accent-ink hover:underline">
                   {SITE_EMAIL}
                 </a>{" "}
                 or use our{" "}
-                <Link to="/contact/" className="text-accent hover:underline">
+                <Link to="/contact/" className="text-accent-ink hover:underline">
                   contact page
                 </Link>
                 .
@@ -164,7 +165,7 @@ export default function PrivacyPolicy() {
 
               <p className="mt-12 text-sm text-text-muted italic">
                 Questions about privacy? Contact us at{" "}
-                <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
+                <a href={`mailto:${SITE_EMAIL}`} className="text-accent-ink hover:underline">
                   {SITE_EMAIL}
                 </a>
                 .
@@ -172,6 +173,8 @@ export default function PrivacyPolicy() {
             </div>
           </div>
         </article>
+
+        </main>
 
         <Footer />
       </div>

@@ -38,7 +38,7 @@ export function TestimonialsSection() {
     <section id="testimonials" className="bg-primary px-4 py-16 text-button-text md:py-24">
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">Readers</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent-ink">Readers</p>
           <h2 className="mt-3 font-display text-3xl font-bold md:text-4xl">
             What visitors are saying
           </h2>
@@ -62,7 +62,7 @@ export function TestimonialsSection() {
               <blockquote className="text-sm leading-relaxed text-button-text/90">{item.text}</blockquote>
               <figcaption className="mt-4 text-sm font-semibold text-button-text">
                 {item.name}
-                <span className="mt-0.5 block text-xs font-normal text-button-text/60">
+                <span className="mt-0.5 block text-xs font-normal text-button-text/75">
                   {item.location}
                 </span>
               </figcaption>

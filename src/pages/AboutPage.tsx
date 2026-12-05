@@ -40,7 +40,7 @@ export default function AboutPage() {
           <ul className="mt-4 list-disc space-y-2 pl-5 text-text-muted">
             {PILLARS.map((p) => (
               <li key={p.id}>
-                <Link to={linkTo(p.path)} className="text-accent hover:underline">
+                <Link to={linkTo(p.path)} className="text-accent-ink hover:underline">
                   {p.navLabel}
                 </Link>
                 — {p.intro.slice(0, 120)}…
@@ -49,11 +49,11 @@ export default function AboutPage() {
           </ul>
           <p className="mt-8 text-sm text-text-muted">
             Questions?{" "}
-            <Link to="/contact/" className="text-accent hover:underline">
+            <Link to="/contact/" className="text-accent-ink hover:underline">
               Contact us
             </Link>
             . Want to support hosting?{" "}
-            <Link to="/donate/" className="text-accent hover:underline">
+            <Link to="/donate/" className="text-accent-ink hover:underline">
               Donate
             </Link>
             .

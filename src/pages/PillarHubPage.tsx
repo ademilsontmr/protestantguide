@@ -65,6 +65,7 @@ export default function PillarHubPage() {
       />
       <div className="min-h-screen bg-background">
         <Navbar />
+        <main>
         <section className="bg-gradient-to-b from-accent/10 to-background py-16">
           <div className="container mx-auto px-4 max-w-3xl text-center">
             {pillar.badge && (
@@ -88,7 +89,7 @@ export default function PillarHubPage() {
                 className="mt-6 flex items-center justify-between gap-4 rounded-2xl border border-gold/40 bg-gold/10 p-5 transition hover:border-gold"
               >
                 <span>
-                  <span className="block text-xs font-semibold uppercase tracking-widest text-gold">Free quiz</span>
+                  <span className="block text-xs font-semibold uppercase tracking-widest text-accent-ink">Free quiz</span>
                   <span className="mt-1 block font-display text-xl font-semibold text-primary">
                     Which Protestant denomination am I?
                   </span>
@@ -122,7 +123,7 @@ export default function PillarHubPage() {
                     key={article.slug}
                     className="rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:shadow-soft"
                   >
-                    <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
+                    <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent-ink">
                       {article.readMinutes} min read
                     </p>
                     <h3 className="font-display mb-2 text-xl font-semibold text-primary">
@@ -133,7 +134,7 @@ export default function PillarHubPage() {
                     <p className="mb-4 line-clamp-3 text-sm text-text-muted">{article.description}</p>
                     <Link
                       to={articlePath(article)}
-                      className="inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
+                      className="inline-flex items-center gap-1 text-sm font-semibold text-accent-ink hover:underline"
                     >
                       Read guide
                       <ChevronRight className="h-4 w-4" />
@@ -168,6 +169,8 @@ export default function PillarHubPage() {
             </ul>
           </div>
         </section>
+
+        </main>
 
         <Footer />
       </div>

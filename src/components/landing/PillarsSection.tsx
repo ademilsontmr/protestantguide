@@ -49,7 +49,7 @@ export function PillarsSection() {
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{pillar.intro}</p>
                 <Link
                   to={linkTo(pillar.path)}
-                  className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
+                  className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-accent-ink hover:underline"
                 >
                   Open {pillar.navLabel}
                   <ChevronRight className="h-4 w-4" />

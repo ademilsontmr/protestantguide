@@ -161,7 +161,7 @@ export function ArticleSourcesSection({ sources }: { sources: ArticleSource[] })
               href={s.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-accent hover:underline"
+              className="text-accent-ink hover:underline"
             >
               {s.label}
             </a>

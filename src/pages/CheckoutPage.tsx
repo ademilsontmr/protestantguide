@@ -98,7 +98,7 @@ const CheckoutPage = () => {
         />
         <div className="min-h-screen bg-background flex items-center justify-center">
           <div className="text-center">
-            <Loader2 className="w-8 h-8 animate-spin text-accent mx-auto mb-4" />
+            <Loader2 className="w-8 h-8 animate-spin text-accent-ink mx-auto mb-4" />
             <p className="text-text-muted">Loading…</p>
           </div>
         </div>
@@ -123,7 +123,7 @@ const CheckoutPage = () => {
 
         <div className="relative min-h-screen flex flex-col">
           <header className="text-center py-6 px-4 border-b border-border/40 bg-surface/50">
-            <p className="text-xs font-semibold uppercase tracking-wider text-accent">Faith assessment complete</p>
+            <p className="text-xs font-semibold uppercase tracking-wider text-accent-ink">Faith assessment complete</p>
             <h1 className="font-display text-xl md:text-2xl text-primary mt-1">
               Unlock your full Protestant faith profile
             </h1>

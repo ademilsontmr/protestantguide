@@ -16,7 +16,7 @@ export function Navbar() {
         </div>
 
         <nav aria-label="Main" className="hidden lg:flex lg:justify-center">
-          <ul className="flex max-w-4xl flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs font-medium xl:gap-x-3 xl:text-sm">
+          <ul className="flex max-w-4xl flex-nowrap items-center justify-center gap-x-2.5 whitespace-nowrap text-xs font-medium xl:gap-x-2.5 xl:text-sm">
             {MAIN_NAV_LINKS.map((item) => (
               <li key={item.to}>
                 <Link to={item.to} className="text-foreground/80 transition-colors hover:text-primary">

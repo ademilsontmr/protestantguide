@@ -9,7 +9,7 @@ export function StartScreen({ onStart }: StartScreenProps) {
   return (
     <div className="max-w-2xl mx-auto text-center px-4 py-8">
       <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-accent/10 mb-6">
-        <BookOpen className="w-8 h-8 text-accent" />
+        <BookOpen className="w-8 h-8 text-accent-ink" />
       </div>
 
       <h1 className="font-display text-3xl md:text-4xl font-bold text-text mb-4">
@@ -28,7 +28,7 @@ export function StartScreen({ onStart }: StartScreenProps) {
 
       <div className="grid gap-4 text-left mb-10">
         <div className="flex gap-4 p-4 rounded-xl bg-surface border border-border/50">
-          <Heart className="w-6 h-6 text-accent shrink-0 mt-0.5" />
+          <Heart className="w-6 h-6 text-accent-ink shrink-0 mt-0.5" />
           <div>
             <h3 className="font-semibold text-text">Faith snapshot</h3>
             <p className="text-sm text-text-muted">
@@ -37,14 +37,14 @@ export function StartScreen({ onStart }: StartScreenProps) {
           </div>
         </div>
         <div className="flex gap-4 p-4 rounded-xl bg-surface border border-border/50">
-          <Sparkles className="w-6 h-6 text-accent shrink-0 mt-0.5" />
+          <Sparkles className="w-6 h-6 text-accent-ink shrink-0 mt-0.5" />
           <div>
             <h3 className="font-semibold text-text">Growth level</h3>
             <p className="text-sm text-text-muted">Find where you are on your spiritual journey.</p>
           </div>
         </div>
         <div className="flex gap-4 p-4 rounded-xl bg-surface border border-border/50">
-          <BookOpen className="w-6 h-6 text-accent shrink-0 mt-0.5" />
+          <BookOpen className="w-6 h-6 text-accent-ink shrink-0 mt-0.5" />
           <div>
             <h3 className="font-semibold text-text">Next steps</h3>
             <p className="text-sm text-text-muted">Get practical guidance to grow in Christ-centered living.</p>

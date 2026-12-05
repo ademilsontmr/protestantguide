@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ["Playfair Display", "serif"],
-        sans: ["Source Sans 3", "sans-serif"],
+        display: ["Playfair Display", "Playfair Display Fallback", "serif"],
+        sans: ["Source Sans 3", "Source Sans 3 Fallback", "sans-serif"],
       },
       colors: {
         /* Semantic background tokens */
@@ -52,6 +52,7 @@ export default {
         accent: {
           DEFAULT: "hsl(var(--accent))",
           muted: "hsl(var(--accent-muted))",
+          ink: "hsl(var(--accent-ink))",
           foreground: "hsl(var(--accent-foreground))",
         },
         gold: "hsl(var(--gold))",

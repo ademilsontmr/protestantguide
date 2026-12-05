@@ -105,7 +105,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
 
   const getScoreColor = () => {
     if (score >= 75) return "text-green-600";
-    if (score >= 50) return "text-accent";
+    if (score >= 50) return "text-accent-ink";
     return "text-primary";
   };
 
@@ -163,7 +163,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
 
         <div className="grid grid-cols-3 gap-4 mb-6">
           <div className="bg-secondary/50 rounded-xl p-4 text-center">
-            <Trophy className="w-6 h-6 text-accent mx-auto mb-2" />
+            <Trophy className="w-6 h-6 text-accent-ink mx-auto mb-2" />
             <span className="text-sm text-muted-foreground">Level</span>
             <p className="font-semibold text-foreground text-sm">{level.title}</p>
           </div>
@@ -173,7 +173,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
             <p className="font-semibold text-foreground">30/30</p>
           </div>
           <div className="bg-secondary/50 rounded-xl p-4 text-center">
-            <BookOpen className="w-6 h-6 text-accent mx-auto mb-2" />
+            <BookOpen className="w-6 h-6 text-accent-ink mx-auto mb-2" />
             <span className="text-sm text-muted-foreground">Points</span>
             <p className="font-semibold text-foreground">{Math.round(score * 0.9)}/90</p>
           </div>
@@ -181,7 +181,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       </div>
 
       <div className="mb-6 rounded-2xl border border-accent/40 bg-card p-5 shadow-sacred md:p-6">
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">Included with your results</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-ink">Included with your results</p>
         <h3 className="mt-2 font-display text-xl text-primary md:text-2xl">
           Your Protestant growth guide is waiting at the end of this page
         </h3>
@@ -221,7 +221,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
           {areas.map((area) => (
             <div key={area.key} className="bg-secondary/30 rounded-xl p-4">
               <div className="flex items-center gap-2 mb-2">
-                <area.icon className="w-5 h-5 text-accent" />
+                <area.icon className="w-5 h-5 text-accent-ink" />
                 <h4 className="font-semibold text-foreground">{area.label}</h4>
               </div>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -235,9 +235,9 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
         <SectionHeading icon={Shield} title="Reformer to learn from" subtitle="Model for your weakest area" />
         <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-xl p-6 text-center mb-4">
-          <Users className="w-10 h-10 text-accent mx-auto mb-4" />
+          <Users className="w-10 h-10 text-accent-ink mx-auto mb-4" />
           <h4 className="font-display text-2xl text-primary mb-1">{mentor.nome}</h4>
-          <p className="text-accent font-medium">{mentor.titulo}</p>
+          <p className="text-accent-ink font-medium">{mentor.titulo}</p>
         </div>
         <div className="bg-secondary/30 rounded-xl p-4">
           <h5 className="font-semibold text-foreground mb-2 flex items-center gap-2">
@@ -269,7 +269,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
               <div className="flex-1">
                 <div className="flex items-center gap-2 mb-1">
                   <span className="font-semibold text-foreground">{day.dia}</span>
-                  <span className="text-xs bg-accent/20 text-accent px-2 py-0.5 rounded-full">{day.tempo}</span>
+                  <span className="text-xs bg-accent/20 text-accent-ink px-2 py-0.5 rounded-full">{day.tempo}</span>
                 </div>
                 <p className="text-sm text-muted-foreground">{day.acao}</p>
               </div>
@@ -416,7 +416,7 @@ function VirtueGrid({ virtues }: { virtues: { nome: string; descricao: string }[
     <div className="grid md:grid-cols-3 gap-4">
       {virtues.map((v) => (
         <div key={v.nome} className="bg-secondary/30 rounded-xl p-4 text-center">
-          <Star className="w-6 h-6 text-accent mx-auto mb-3" />
+          <Star className="w-6 h-6 text-accent-ink mx-auto mb-3" />
           <h4 className="font-semibold text-foreground mb-1">{v.nome}</h4>
           <p className="text-sm text-muted-foreground">{v.descricao}</p>
         </div>
@@ -432,7 +432,7 @@ function VerseBlock({ verse }: { verse: { texto: string; referencia: string } })
       <div className="bg-background/50 rounded-xl p-6 text-center">
         <Cross className="w-10 h-10 text-primary mx-auto mb-4" />
         <blockquote className="text-xl italic text-foreground mb-3 leading-relaxed">"{verse.texto}"</blockquote>
-        <cite className="text-accent font-semibold">— {verse.referencia}</cite>
+        <cite className="text-accent-ink font-semibold">— {verse.referencia}</cite>
       </div>
     </div>
   );
@@ -451,7 +451,7 @@ function GuideSection({
     <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
       <SectionHeading icon={BookOpen} title={`Guide for ${firstName}`} subtitle="Personal next steps" />
       <h4 className="font-semibold text-foreground mb-4 flex items-center gap-2">
-        <Sparkles className="w-5 h-5 text-accent" />
+        <Sparkles className="w-5 h-5 text-accent-ink" />
         Recommendations
       </h4>
       <ul className="space-y-3 mb-8">
@@ -471,7 +471,7 @@ function GuideSection({
       <div className="grid md:grid-cols-2 gap-3">
         {practices.map((item) => (
           <div key={item} className="flex items-center gap-3 bg-primary/5 rounded-lg p-3">
-            <Heart className="w-4 h-4 text-accent shrink-0" />
+            <Heart className="w-4 h-4 text-accent-ink shrink-0" />
             <span className="text-foreground text-sm">{item}</span>
           </div>
         ))}

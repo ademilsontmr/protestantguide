@@ -40,7 +40,7 @@ export default function BibleIndexPage() {
               <p className="text-sm text-text-muted">Books</p>
             </div>
             <div className="rounded-xl border border-border bg-surface p-4">
-              <p className="text-3xl font-bold text-accent">{totalBibleChapters()}+</p>
+              <p className="text-3xl font-bold text-accent-ink">{totalBibleChapters()}+</p>
               <p className="text-sm text-text-muted">Chapters</p>
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function BibleIndexPage() {
 
 function ScriptureEyebrow() {
   return (
-    <p className="mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-accent">
+    <p className="mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-accent-ink">
       <BookOpen className="h-4 w-4" aria-hidden />
       Scripture
     </p>

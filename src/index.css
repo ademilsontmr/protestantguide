@@ -1,3 +1,46 @@
+/* Self-hosted fonts (latin subset, variable weight). Fallback faces are metric-matched to cut layout shift. */
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/playfair-display-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("/fonts/source-sans-3-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Playfair Display Fallback";
+  font-weight: 400 900;
+  src: local("Times New Roman Bold"), local("TimesNewRomanPS-BoldMT"), local("Times New Roman");
+  size-adjust: 106.57%;
+  ascent-override: 101.53%;
+  descent-override: 23.55%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Source Sans 3 Fallback";
+  font-weight: 400;
+  src: local("Arial"), local("ArialMT"), local("Helvetica");
+  size-adjust: 93.78%;
+  ascent-override: 109.19%;
+  descent-override: 42.65%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Source Sans 3 Fallback";
+  font-weight: 600 900;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold");
+  size-adjust: 93.78%;
+  ascent-override: 109.19%;
+  descent-override: 42.65%;
+  line-gap-override: 0%;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -14,7 +57,7 @@
     
     /* Text hierarchy */
     --text: 212 60% 15%;
-    --text-muted: 212 30% 45%;
+    --text-muted: 212 30% 42%;
     --heading: 212 60% 15%;
     
     /* Borders & Dividers */
@@ -33,6 +76,8 @@
     --accent-muted: 43 60% 60%;
     --accent-foreground: 212 84% 15%;
     --gold: 43 72% 48%;
+    /* Darker gold for text on light backgrounds (WCAG AA 4.5:1). */
+    --accent-ink: 40 85% 30%;
     
     /* Status colors */
     --success: 142 71% 45%;
@@ -103,6 +148,7 @@
     --accent: 43 82% 55%;
     --accent-muted: 43 60% 45%;
     --accent-foreground: 43 82% 10%;
+    --accent-ink: var(--accent);
     
     /* Status colors */
     --success: 142 71% 40%;
@@ -247,4 +293,11 @@
 
 ::-webkit-scrollbar-thumb:hover {
   background: hsl(var(--primary) / 0.5);
+}
+
+/* Dark sections keep the bright gold for accent text. */
+.bg-primary,
+.bg-gradient-primary,
+.bg-gradient-hero {
+  --accent-ink: 43 82% 60%;
 }

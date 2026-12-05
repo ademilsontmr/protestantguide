@@ -71,7 +71,7 @@ export default function BlogPage() {
 
       <SiteShell mainClassName="mx-auto w-full max-w-6xl px-4 py-10 md:py-14">
         <header className="mb-10 max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-widest text-accent">Blog</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-accent-ink">Blog</p>
           <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">
             Guides &amp; articles
           </h1>
@@ -141,7 +141,7 @@ function ArticleCard({
   return (
     <article className="flex h-full flex-col rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:shadow-soft">
       {pillarLabel && (
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">{pillarLabel}</p>
+        <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent-ink">{pillarLabel}</p>
       )}
       <h3 className="font-display text-lg font-semibold text-primary">
         <Link to={articlePath(article)} className="hover:underline">
@@ -162,7 +162,7 @@ function ArticleCard({
       </div>
       <Link
         to={articlePath(article)}
-        className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
+        className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent-ink hover:underline"
       >
         Read guide
         <ChevronRight className="h-4 w-4" />

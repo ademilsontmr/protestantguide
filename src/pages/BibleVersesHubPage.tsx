@@ -36,7 +36,7 @@ export default function BibleVersesHubPage() {
     />
     <SiteShell mainClassName="mx-auto w-full max-w-5xl px-4 py-10 md:py-14">
       <header className="mb-10 text-center">
-        <p className="text-xs font-semibold uppercase tracking-widest text-accent">Scripture discovery</p>
+        <p className="text-xs font-semibold uppercase tracking-widest text-accent-ink">Scripture discovery</p>
         <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">Bible Verses</h1>
         <p className="mx-auto mt-3 max-w-2xl text-text-muted leading-relaxed">
           Like a daily verse site—start with today&apos;s passage or a surprise random verse, then explore topical guides
@@ -106,7 +106,7 @@ export default function BibleVersesHubPage() {
         <ul className="space-y-2">
           {BIBLE_VERSES_PSALM_LINKS.map((item) => (
             <li key={item.to}>
-              <Link to={item.to} className="text-accent hover:underline">
+              <Link to={item.to} className="text-accent-ink hover:underline">
                 {item.label}
               </Link>
             </li>
@@ -115,7 +115,7 @@ export default function BibleVersesHubPage() {
       </section>
 
       <section className="rounded-2xl border border-border bg-gradient-to-br from-primary/5 to-accent/5 p-8 text-center">
-        <Sparkles className="mx-auto h-8 w-8 text-accent" aria-hidden />
+        <Sparkles className="mx-auto h-8 w-8 text-accent-ink" aria-hidden />
         <h2 className="font-display mt-3 text-xl font-bold text-primary">Read chapter by chapter</h2>
         <p className="mt-2 text-sm text-text-muted">
           Topical verses point to Christ; read full books online in the Holy Bible (66 books, WEB).
