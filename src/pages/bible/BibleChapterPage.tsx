@@ -2,7 +2,9 @@ import { Link, useParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { ChevronLeft, ChevronRight, Loader2 } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { ChapterGuideDetails, ChapterGuideIntro } from "@/components/bible/ChapterGuide";
+import { getBibleChapterGuide } from "@/data/bibleChapterGuides";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { fetchBibleChapter } from "@/lib/bibleApi";
@@ -30,14 +32,20 @@ export default function BibleChapterPage() {
   const hasPrev = chapterNumber > 1;
   const hasNext = chapterNumber < book.chapters;
   const testament = testamentLabel(book.testament);
+  const guide = getBibleChapterGuide(book.slug, chapterNumber);
 
   return (
     <>
       <PageSEO
-        title={`${book.name} ${chapterNumber} — WEB | Protestant Guide`}
-        description={`Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`}
+        title={guide ? guide.title : `${book.name} ${chapterNumber} — WEB | Protestant Guide`}
+        description={
+          guide
+            ? guide.description
+            : `Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`
+        }
         path={bibleChapterPath(book.slug, chapterNumber)}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
+        jsonLd={guide ? faqPageJsonLd(guide.faq.map((f) => ({ question: f.q, answer: f.a }))) : undefined}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-3xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs
@@ -51,13 +59,15 @@ export default function BibleChapterPage() {
 
         <header className="mb-8 text-center">
           <h1 className="font-display text-2xl font-bold text-primary md:text-3xl">
-            {book.name} — Chapter {chapterNumber}
+            {guide ? `${guide.heading} (World English Bible)` : `${book.name} — Chapter ${chapterNumber}`}
           </h1>
           <p className="mt-2 text-sm text-text-muted">
             {testament}
             {data ? ` · ${data.verses.length} verses · ${data.translation}` : ""}
           </p>
         </header>
+
+        {guide && <ChapterGuideIntro guide={guide} />}
 
         {isLoading && (
           <div className="flex flex-col items-center gap-3 py-16 text-text-muted">
@@ -86,6 +96,8 @@ export default function BibleChapterPage() {
             ))}
           </article>
         )}
+
+        {guide && <ChapterGuideDetails guide={guide} />}
 
         <nav
           aria-label="Chapter navigation"

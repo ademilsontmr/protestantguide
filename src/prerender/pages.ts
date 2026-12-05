@@ -31,6 +31,7 @@ import { getPillar } from "@/lib/pillars";
 import { listBibleBooks } from "@/lib/bibleBooks";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { BIBLE_VERSES_NAV_GROUPS } from "@/lib/bibleVersesNav";
+import { getBibleChapterGuide, type BibleChapterGuide } from "@/data/bibleChapterGuides";
 import type { PhraseLinkContext } from "./richText";
 import { breadcrumbJsonLd, breadcrumbsHtml } from "./siteChrome";
 
@@ -210,13 +211,44 @@ ${faqToHtml(hubFaq)}
   };
 }
 
+function chapterGuideIntroHtml(guide: BibleChapterGuide): string {
+  const facts = guide.facts
+    .map((f) => `<div><dt>${escapeHtml(f.label)}</dt><dd>${escapeHtml(f.value)}</dd></div>`)
+    .join("");
+  return `<section aria-label="About ${escapeHtml(guide.heading)}"><p>${richTextToHtml(guide.intro)}</p><dl>${facts}</dl></section>`;
+}
+
+function chapterGuideDetailsHtml(guide: BibleChapterGuide): string {
+  const sections = guide.sections
+    .map(
+      (sec) =>
+        `<section><h2>${escapeHtml(sec.heading)}</h2>${sec.paragraphs.map((para) => `<p>${richTextToHtml(para)}</p>`).join("")}</section>`
+    )
+    .join("\n");
+  const keyVerses = `<section><h2>Key verses in ${escapeHtml(guide.heading)}</h2><ul>${guide.keyVerses
+    .map((v) => `<li><strong>${escapeHtml(v.ref)}</strong> — ${escapeHtml(v.note)}</li>`)
+    .join("")}</ul></section>`;
+  const faq = faqToHtml(guide.faq.map((f) => ({ question: f.q, answer: f.a })));
+  const related = guide.related.length
+    ? `<section><h2>Go deeper</h2><ul>${guide.related
+        .map((r) => `<li><a href="${escapeHtml(linkTo(r.path))}">${escapeHtml(r.label)}</a></li>`)
+        .join("")}</ul></section>`
+    : "";
+  return [sections, keyVerses, faq, related].join("\n");
+}
+
 export function prerenderBibleChapter(
   book: BibleBookMeta,
   chapter: number,
   data: BibleChapterResponse
 ): { head: PrerenderHead; bodyHtml: string } {
   const path = bibleChapterPath(book.slug, chapter);
-  const description = `Read ${book.name} chapter ${chapter} online in the World English Bible (Protestant canon).`;
+  const guide = getBibleChapterGuide(book.slug, chapter);
+  const description = guide
+    ? guide.description
+    : `Read ${book.name} chapter ${chapter} online in the World English Bible (Protestant canon).`;
+  const h1 = guide ? `${guide.heading} (World English Bible)` : `${book.name} — Chapter ${chapter}`;
+  const modified = guide ? guide.updated : BIBLE_TEXT_DATE;
   const books = listBibleBooks();
   const bookIndex = books.findIndex((b) => b.slug === book.slug);
   const prev =
@@ -253,31 +285,34 @@ export function prerenderBibleChapter(
 ${breadcrumbsHtml(crumbs)}
 <article>
 <header>
-<h1>${escapeHtml(book.name)} — Chapter ${chapter}</h1>
+<h1>${escapeHtml(h1)}</h1>
 <p>${escapeHtml(testamentLabel(book.testament))} · ${data.verses.length} verses · ${escapeHtml(data.translation)}</p>
 </header>
+${guide ? chapterGuideIntroHtml(guide) : ""}
 <div class="scripture-text">
 <h2 class="sr-only">Scripture text (WEB)</h2>
 ${verses}
 </div>
+${guide ? chapterGuideDetailsHtml(guide) : ""}
 ${chapterNav}
 </article>
 </main>`;
 
   return {
     head: {
-      title: `${book.name} ${chapter} — WEB | Protestant Guide`,
+      title: guide ? guide.title : `${book.name} ${chapter} — WEB | Protestant Guide`,
       description,
       path,
       jsonLd: [
         articleJsonLd({
-          headline: `${book.name} ${chapter} (World English Bible)`,
+          headline: guide ? guide.heading : `${book.name} ${chapter} (World English Bible)`,
           description,
           path,
           datePublished: BIBLE_TEXT_DATE,
-          dateModified: BIBLE_TEXT_DATE,
+          dateModified: modified,
         }),
         breadcrumbJsonLd(crumbs),
+        ...(guide ? [faqPageJsonLd(guide.faq.map((f) => ({ question: f.q, answer: f.a })))] : []),
       ],
     },
     bodyHtml,

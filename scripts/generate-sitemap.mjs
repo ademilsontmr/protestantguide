@@ -4,6 +4,7 @@ import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
 import { articlePath } from "../src/data/articleTypes.ts";
 import { BIBLE_TEXT_DATE } from "../src/lib/site.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
+import { BIBLE_CHAPTER_GUIDES } from "../src/data/bibleChapterGuides.ts";
 
 const root = path.resolve(process.cwd());
 
@@ -113,7 +114,10 @@ const lastmodForRoute = (routePath) => {
   if (article) return article;
   if (["/", "/blog", "/bible-verses"].includes(routePath)) return newestArticle;
   if (routePath === "/bible") return maxDate([BIBLE_TEXT_LASTMOD, newestByPillar.get("bible") ?? BIBLE_TEXT_LASTMOD]);
-  if (routePath.startsWith("/bible/")) return BIBLE_TEXT_LASTMOD;
+  if (routePath.startsWith("/bible/")) {
+    const guide = BIBLE_CHAPTER_GUIDES[routePath.slice("/bible/".length)];
+    return guide ? maxDate([BIBLE_TEXT_LASTMOD, guide.updated]) : BIBLE_TEXT_LASTMOD;
+  }
   const pillar = routePath.slice(1);
   if (newestByPillar.has(pillar)) return newestByPillar.get(pillar);
   if (["/daily-verse", "/random-bible-verse"].includes(routePath)) return VERSE_TOOLS_LASTMOD;
