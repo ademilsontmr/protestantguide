@@ -219,15 +219,15 @@ export default function DenominationQuizPage() {
           </ul>
           <p className="leading-relaxed text-text-muted">
             Want the bigger picture first? Read{" "}
-            <Link to="/protestantism/main-protestant-denominations-explained" className="text-primary underline">
+            <Link to="/protestantism/main-protestant-denominations-explained/" className="text-primary underline">
               the main Protestant denominations explained
             </Link>
             ,{" "}
-            <Link to="/protestantism/how-many-protestant-denominations" className="text-primary underline">
+            <Link to="/protestantism/how-many-protestant-denominations/" className="text-primary underline">
               how many Protestant denominations there are
             </Link>
             , or{" "}
-            <Link to="/protestantism/protestant-vs-catholic-key-differences" className="text-primary underline">
+            <Link to="/protestantism/protestant-vs-catholic-key-differences/" className="text-primary underline">
               Protestant vs Catholic differences
             </Link>
             .

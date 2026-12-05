@@ -84,10 +84,10 @@ export default function BibleVersesHubPage() {
         </p>
         <ul className="grid gap-2 sm:grid-cols-2">
           {[
-            { to: "/devotionals/daily-bible-verse-guide", label: "Daily Bible Verse: complete guide" },
-            { to: "/devotionals/bible-verse-of-the-day", label: "Bible Verse of the Day: pray & meditate" },
-            { to: "/devotionals/random-vs-daily-bible-verse", label: "Random vs daily verse" },
-            { to: "/devotionals/daily-bible-verse-habit", label: "Build a daily verse habit" },
+            { to: "/devotionals/daily-bible-verse-guide/", label: "Daily Bible Verse: complete guide" },
+            { to: "/devotionals/bible-verse-of-the-day/", label: "Bible Verse of the Day: pray & meditate" },
+            { to: "/devotionals/random-vs-daily-bible-verse/", label: "Random vs daily verse" },
+            { to: "/devotionals/daily-bible-verse-habit/", label: "Build a daily verse habit" },
           ].map((item) => (
             <li key={item.to}>
               <Link

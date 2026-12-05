@@ -355,7 +355,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
           Explore Bible study, prayers, and devotionals on Protestant Guide.
         </p>
         <Button asChild variant="secondary" className="bg-accent text-accent-foreground hover:bg-accent/90">
-          <Link to="/bible">Explore Holy Bible</Link>
+          <Link to="/bible/">Explore Holy Bible</Link>
         </Button>
       </div>
     </div>

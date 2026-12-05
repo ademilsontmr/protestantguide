@@ -69,7 +69,7 @@ export default function BibleIndexPage() {
           <h2 className="font-display text-2xl font-bold text-primary">Start reading today</h2>
           <p className="mt-2 text-text-muted">Choose a book or begin at the beginning of Scripture.</p>
           <Button asChild className="mt-6 rounded-full">
-            <Link to="/bible/genesis">Start with Genesis</Link>
+            <Link to="/bible/genesis/">Start with Genesis</Link>
           </Button>
         </div>
       </SiteShell>

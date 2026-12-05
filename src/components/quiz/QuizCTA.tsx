@@ -19,7 +19,7 @@ export function QuizCTA({
       <div className="relative z-10">
         <h3 className="font-display text-2xl font-bold text-text mb-3">{title}</h3>
         <p className="text-text-muted mb-6 max-w-2xl">{description}</p>
-        <Link to="/quiz">
+        <Link to="/quiz/">
           <Button
             size="lg"
             className="bg-accent hover:bg-accent/90 text-button-text font-bold px-8 shadow-lg shadow-accent/20 transition-all hover:scale-105"

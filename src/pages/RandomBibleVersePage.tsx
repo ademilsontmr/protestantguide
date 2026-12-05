@@ -69,11 +69,11 @@ export default function RandomBibleVersePage() {
           </div>
 
           <p className="mt-10 text-sm text-text-muted">
-            <Link to="/devotionals/random-vs-daily-bible-verse" className="text-accent hover:underline">
+            <Link to="/devotionals/random-vs-daily-bible-verse/" className="text-accent hover:underline">
               Random vs daily Bible verse
             </Link>
             {" · "}
-            <Link to="/bible-verses" className="text-accent hover:underline">
+            <Link to="/bible-verses/" className="text-accent hover:underline">
               Bible Verses hub
             </Link>
           </p>

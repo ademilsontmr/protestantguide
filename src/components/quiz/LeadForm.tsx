@@ -190,7 +190,7 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
 
           <p className="text-center text-xs text-text-muted">
             By continuing you agree to our{" "}
-            <a href="/terms" className="underline hover:text-primary">
+            <a href="/terms/" className="underline hover:text-primary">
               Terms
             </a>{" "}
             and{" "}

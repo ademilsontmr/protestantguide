@@ -78,7 +78,7 @@ const App = () => (
             <Route path="/checkout" element={<CheckoutPage />} />
             <Route path="/payment-success" element={<PaymentSuccessPage />} />
             <Route path="/quiz-results" element={<ResultadoPage />} />
-            <Route path="/resultado" element={<Navigate to="/quiz-results" replace />} />
+            <Route path="/resultado" element={<Navigate to="/quiz-results/" replace />} />
 
             <Route path="/bible" element={<BibleIndexPage />} />
             <Route path="/bible/:book/:chapter" element={<BibleChapterPage />} />
@@ -107,9 +107,9 @@ const App = () => (
             <Route path="/random-bible-verse" element={<RandomBibleVersePage />} />
             <Route path="/which-protestant-denomination-am-i" element={<DenominationQuizPage />} />
             <Route path="/bible-verses" element={<BibleVersesHubPage />} />
-            <Route path="/termos" element={<Navigate to="/terms" replace />} />
-            <Route path="/privacidade" element={<Navigate to="/privacy" replace />} />
-            <Route path="/contato" element={<Navigate to="/contact" replace />} />
+            <Route path="/termos" element={<Navigate to="/terms/" replace />} />
+            <Route path="/privacidade" element={<Navigate to="/privacy/" replace />} />
+            <Route path="/contato" element={<Navigate to="/contact/" replace />} />
 
             <Route path="*" element={<NotFound />} />
           </Routes>
