@@ -667,4 +667,113 @@ export const protestantComparisonsB: ProtestantArticle[] = [
       },
     ],
   },
+  {
+    pillar: "protestantism",
+    slug: "baptist-vs-protestant",
+    title: "Baptist vs Protestant: What Is the Difference?",
+    description:
+      "Baptists are Protestants, so it is not either/or. Here is how Baptists differ from Lutherans, Presbyterians, Methodists, and Anglicans on baptism and church life.",
+    keywords:
+      "baptist vs protestant, difference between baptist and protestant, is baptist the same as protestant, baptist and protestant beliefs, protestant vs baptist church",
+    published: "2026-12-05",
+    updated: "2026-12-05",
+    updateNote: "New article: how Baptists relate to, and differ from, other Protestant churches.",
+    readMinutes: 6,
+    sources: [
+      { label: "Britannica — Protestantism", url: "https://www.britannica.com/topic/Protestantism" },
+      { label: "Britannica — Baptist", url: "https://www.britannica.com/topic/Baptist" },
+      { label: "Southern Baptist Convention — The Baptist Faith and Message 2000", url: "https://bfm.sbc.net/bfm2000/" },
+      { label: "Book of Concord — Lutheran Confessions", url: "https://bookofconcord.org/" },
+      { label: "Westminster Confession of Faith (Orthodox Presbyterian Church)", url: "https://www.opc.org/wcf.html" },
+    ],
+    faq: [
+      {
+        q: "Is Baptist the same as Protestant?",
+        a: "Not quite the same word, but not opposites either. Protestant is the larger family of churches that came out of the Reformation; Baptist is one branch inside it. Every Baptist church is a Protestant church, while many Protestant churches, such as Lutheran, Presbyterian, Methodist, and Anglican ones, are not Baptist.",
+      },
+      {
+        q: "Can a Baptist attend another Protestant church?",
+        a: "Yes. Baptists and other Protestants share the gospel, the Bible, and the core creeds, so a Baptist can worship in a Lutheran, Presbyterian, or Methodist service without being asked to deny their faith. Joining as a member is a separate step, and a Baptist church may ask someone baptized as an infant to be baptized again as a believer.",
+      },
+      {
+        q: "Are Baptists evangelical Protestants?",
+        a: "Most are. Baptists usually stress personal conversion, the authority of the Bible, and sharing the gospel, which are the marks researchers use to define evangelicals. Some Baptist bodies, such as American Baptist Churches USA, are counted as mainline rather than evangelical, so the label depends on the denomination.",
+      },
+      {
+        q: "Why do people say Baptist vs Protestant?",
+        a: "Usually because in everyday speech “Protestant” calls to mind older, more liturgical churches with robes, set prayers, and infant baptism, while Baptist churches feel different on a Sunday. The contrast is about worship style and church practice, not about belonging to separate religions.",
+      },
+      {
+        q: "Do Baptists and other Protestants take communion the same way?",
+        a: "The outward act looks similar, with bread and wine or grape juice, but the meaning differs. Most Baptists see the Lord’s Supper as a memorial of Christ’s death. Lutherans confess that Christ’s body and blood are truly present in the bread and wine, and Presbyterians teach that believers feed on Christ spiritually by faith.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Baptist vs Protestant is not a contest between two religions. Protestant is the umbrella name for the churches that came out of the sixteenth-century Reformation, and Baptists are one of the largest branches under that umbrella. The real question is how Baptists differ from other Protestants, and the answer comes down to baptism, the meaning of communion, and who governs the local church.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Relationship: Baptist is a kind of Protestant, the way a Presbyterian or a Lutheran is.",
+          "Shared with all Protestants: the Bible as final authority, salvation by grace through faith in Christ, no pope, no purgatory.",
+          "Baptism: Baptists baptize only those who profess faith, by immersion; most other Protestants also baptize infants.",
+          "Communion: Baptists mostly treat it as a memorial; Lutherans and Reformed churches see more happening at the table.",
+          "Church government: each Baptist congregation governs itself; Anglicans and Methodists have bishops, and Presbyterians have elders and regional courts.",
+        ],
+      },
+      { type: "h2", text: "Is Baptist a type of Protestant?" },
+      {
+        type: "p",
+        text: "Yes. Historians, survey researchers, and the major Baptist conventions all place Baptists inside Protestant Christianity. The movement began in 1609 among English Separatists who had already broken with Rome through the Church of England, and Baptist confessions of faith borrow heavily from Reformed Protestant statements. Comparing Baptists with Protestants is therefore a little like comparing poodles with dogs: one is a member of the other. A small minority of Baptists reject the Protestant label for historical reasons, a debate we cover in [are Baptists Protestant](/protestantism/are-baptists-protestant).",
+      },
+      { type: "h2", text: "What do Baptists share with other Protestants?" },
+      {
+        type: "p",
+        text: "On the questions that split Western Christianity in the 1500s, Baptists line up with Luther, Calvin, and the English Reformers. They hold that the Bible is the final authority over church tradition, that sinners are made right with God by grace through faith rather than by works or sacraments, and that Christ is the only mediator between God and people. They reject the authority of the pope, the sacrifice of the Mass, purgatory, and prayers to the saints. They also confess the Trinity and the full deity and humanity of Christ along with the historic creeds, even if many Baptist churches do not recite those creeds in worship.",
+      },
+      { type: "h2", text: "How are Baptists different from other Protestants?" },
+      {
+        type: "p",
+        text: "The differences are real but sit mostly in church practice rather than in the gospel itself. The list below compares Baptists with the four other largest historic Protestant families.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Who is baptized: Baptist — believers who profess faith; Lutheran, Presbyterian, Methodist, Anglican — believers and the infants of believing parents.",
+          "How baptism is done: Baptist — full immersion; the others — usually pouring or sprinkling, with immersion permitted.",
+          "What baptism does: Baptist — an act of obedience and public testimony; Lutheran and Anglican — a means by which God gives grace; Presbyterian — a sign and seal of God’s covenant promise.",
+          "The Lord’s Supper: Baptist — a memorial ordinance; Lutheran — Christ’s true body and blood in, with, and under the bread and wine; Presbyterian — Christ spiritually present to faith; Methodist and Anglican — a means of grace with a range of views.",
+          "Church government: Baptist — each congregation is self-governing; Presbyterian — elders and presbyteries; Methodist and Anglican — bishops and conferences; Lutheran — varies by country and synod.",
+          "Creeds and confessions: Baptist — valued as summaries but rarely binding; Lutheran and Presbyterian — ministers vow to uphold their confessions.",
+          "Worship: Baptist — free order, sermon-centered, often ending with an invitation; Lutheran and Anglican — set liturgy and church year; Presbyterian and Methodist — somewhere in between.",
+        ],
+      },
+      { type: "h2", text: "Why do Baptists only baptize believers?" },
+      {
+        type: "p",
+        text: "Baptism is the clearest line between Baptists and the wider Protestant world, and it gave the movement its name. Baptists read the New Testament as showing one order: a person hears the gospel, repents, believes, and is then baptized, as on the day of Pentecost in Acts 2. Because a baby cannot repent or confess faith, Baptists conclude that infant baptism is not the baptism the apostles practiced. Immersion pictures what Paul describes in Romans 6, being buried with Christ and raised to new life.",
+      },
+      {
+        type: "p",
+        text: "Lutherans, Presbyterians, Methodists, and Anglicans answer that God’s promises have always included the children of believers, that Peter said the promise was for you and your children, and that Acts records whole households being baptized. Both sides argue from Scripture, which is why the debate has lasted four centuries. For the full case on each side, read [infant baptism vs believer’s baptism](/protestantism/infant-baptism-vs-believers-baptism).",
+      },
+      { type: "h2", text: "How does Baptist church government differ?" },
+      {
+        type: "p",
+        text: "A Baptist church answers to no bishop, synod, or presbytery. Its members call and dismiss their pastor, receive new members, approve the budget, and own the building. Baptist churches cooperate through associations and conventions to fund missions and seminaries, but those bodies cannot overrule a congregation. Most other Protestant churches are connected: a Methodist pastor is appointed by a bishop, an Anglican parish sits within a diocese, and a Presbyterian congregation is accountable to its presbytery. This independence is why two Baptist churches in the same town can feel very different, and why Baptists have historically been strong advocates of religious liberty and the separation of church and state.",
+      },
+      { type: "h2", text: "Are Baptist services different from other Protestant services?" },
+      {
+        type: "p",
+        text: "Often, yes. In a typical Baptist service the sermon is the longest and central part, the order is simple, hymns or contemporary songs fill the rest of the hour, and many churches close with an invitation to respond to the gospel. Communion may be held monthly or quarterly rather than weekly. Lutheran and Anglican services follow a written liturgy with Scripture readings set by the church calendar, spoken prayers, and frequent communion. That difference in feel is the main reason people speak of Baptist and Protestant churches as if they were separate things.",
+      },
+      { type: "h2", text: "Which Baptist and Protestant comparisons matter most?" },
+      {
+        type: "p",
+        text: "If you are deciding between a Baptist church and another Protestant church, the labels matter less than the specific congregation. Look at its statement of faith, ask what it teaches about baptism and membership, and listen to whether the Bible is preached clearly. For side-by-side detail, see [Baptist vs Presbyterian](/protestantism/baptist-vs-presbyterian), [Methodist vs Baptist](/protestantism/methodist-vs-baptist), and [Pentecostal vs Baptist](/protestantism/pentecostal-vs-baptist), or take the free quiz [which Protestant denomination am I](/which-protestant-denomination-am-i) to see where your own convictions fit.",
+      },
+    ],
+  },
 ];

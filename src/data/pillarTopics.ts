@@ -413,6 +413,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
         "protestant-vs-orthodox",
         "evangelical-vs-protestant",
         "reformed-vs-lutheran",
+        "baptist-vs-protestant",
         "baptist-vs-presbyterian",
         "methodist-vs-baptist",
         "pentecostal-vs-baptist",

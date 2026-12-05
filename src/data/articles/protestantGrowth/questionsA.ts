@@ -436,6 +436,10 @@ export const protestantQuestionsA: ProtestantArticle[] = [
         type: "p",
         text: "By origin, belief, and nearly every scholarly measure, yes. Baptists arose from the English Reformation, confess the Reformation’s gospel, and stand alongside Lutherans, Presbyterians, and Methodists in the wider Protestant family. If a Baptist friend says they are not Protestant, they are likely expressing successionist convictions or simply emphasizing that Baptists see themselves as New Testament Christians first. Both instincts are understandable. But as a matter of history, Baptists belong to the Protestant story, and many of its most influential preachers, from [Charles Spurgeon](/protestantism/charles-spurgeon-biography) to [Billy Graham](/protestantism/billy-graham-biography), were Baptists.",
       },
+      {
+        type: "p",
+        text: "If your real question is how Baptist churches differ from Lutheran, Presbyterian, Methodist, or Anglican churches in practice, see [Baptist vs Protestant: what is the difference](/protestantism/baptist-vs-protestant).",
+      },
     ],
   },
   {

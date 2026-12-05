@@ -89,6 +89,7 @@ export const DENOMINATION_TRADITIONS: Record<TraditionId, DenominationTradition>
     ],
     guide: { label: "Baptist tradition explained", to: "/protestantism/baptist-church-tradition-explained" },
     more: [
+      { label: "Baptist vs Protestant", to: "/protestantism/baptist-vs-protestant" },
       { label: "Baptist vs Presbyterian", to: "/protestantism/baptist-vs-presbyterian" },
       { label: "1689 London Baptist Confession", to: "/protestantism/london-baptist-confession-1689" },
       { label: "Infant vs believer’s baptism", to: "/protestantism/infant-baptism-vs-believers-baptism" },
