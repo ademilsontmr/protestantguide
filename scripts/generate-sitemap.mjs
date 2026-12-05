@@ -56,7 +56,8 @@ const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...a
  * whose dates all move on every deploy. Bump these constants when that content actually changes.
  */
 const BIBLE_TEXT_LASTMOD = BIBLE_TEXT_DATE; // vendored WEB chapter text
-const STATIC_PAGES_LASTMOD = "2026-11-29"; // about, terms, privacy, contact, donate, quiz
+const STATIC_PAGES_LASTMOD = "2026-11-29"; // about, terms, contact, donate, quiz
+const PRIVACY_LASTMOD = "2026-12-05"; // privacy policy (AdSense and cookie disclosures)
 const VERSE_TOOLS_LASTMOD = "2026-11-29"; // daily verse and random verse tools
 
 const maxDate = (dates) => dates.reduce((a, b) => (b > a ? b : a), "2026-01-01");
@@ -121,6 +122,7 @@ const lastmodForRoute = (routePath) => {
   const pillar = routePath.slice(1);
   if (newestByPillar.has(pillar)) return newestByPillar.get(pillar);
   if (["/daily-verse", "/random-bible-verse"].includes(routePath)) return VERSE_TOOLS_LASTMOD;
+  if (routePath === "/privacy") return PRIVACY_LASTMOD;
   return STATIC_PAGES_LASTMOD;
 };
 

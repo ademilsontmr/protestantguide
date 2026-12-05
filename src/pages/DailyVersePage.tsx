@@ -54,7 +54,7 @@ export default function DailyVersePage() {
             </div>
           </blockquote>
 
-          <motionLinkRow />
+          <VerseLinkRow />
 
           <section className="mt-14 text-left" aria-labelledby="daily-verse-guides">
             <h2 id="daily-verse-guides" className="font-display text-lg font-semibold text-text">
@@ -98,17 +98,17 @@ export default function DailyVersePage() {
   );
 }
 
-function motionLinkRow() {
+function VerseLinkRow() {
   return (
     <div className="mt-10 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
       <Button asChild variant="outline" className="rounded-full">
-        <Link to="/random-bible-verse">
+        <Link to="/random-bible-verse/">
           <RefreshCw className="mr-2 h-4 w-4" />
           Random verse
         </Link>
       </Button>
       <Button asChild className="rounded-full">
-        <Link to="/bible">Read more in Holy Bible</Link>
+        <Link to="/bible/">Read more in Holy Bible</Link>
       </Button>
     </div>
   );

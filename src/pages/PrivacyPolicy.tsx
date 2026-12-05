@@ -43,7 +43,7 @@ export default function PrivacyPolicy() {
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Legal</span>
                 <span className="flex items-center gap-1">
                   <ShieldCheck className="w-4 h-4" />
-                  Last updated: December 29, 2024
+                  Last updated: December 5, 2026
                 </span>
               </div>
 
@@ -90,17 +90,59 @@ export default function PrivacyPolicy() {
               <p className="leading-relaxed mb-6">
                 We do not sell your personal information. We may share data with trusted service providers who help us run
                 the site (hosting, email, analytics, or payment processing) only as needed and under confidentiality
-                obligations. Payment details are handled by the payment provider; we do not store full card numbers on
-                our servers.
+                obligations. Payments and donations are handled by our payment providers (Stripe and PayPal); we do not
+                store full card numbers on our servers.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">5. Cookies</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">5. Advertising (Google AdSense)</h2>
               <p className="leading-relaxed mb-6">
-                We may use cookies and similar technologies to remember preferences and understand how visitors use the
-                site. You can control cookies through your browser settings.
+                Protestant Guide shows ads served by Google AdSense to help cover the cost of running the site. Third-party
+                vendors, including Google, use cookies to serve ads based on your prior visits to this website and other
+                websites. Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based
+                on your visits to this site and/or other sites on the internet.
+              </p>
+              <p className="leading-relaxed mb-6">
+                You can opt out of personalized advertising by visiting Google&apos;s{" "}
+                <a
+                  href="https://www.google.com/settings/ads"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent hover:underline"
+                >
+                  Ads Settings
+                </a>
+                . You can also opt out of some other third-party vendors&apos; use of cookies for personalized
+                advertising at{" "}
+                <a
+                  href="https://www.aboutads.info/choices/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent hover:underline"
+                >
+                  aboutads.info
+                </a>
+                . To learn more, read{" "}
+                <a
+                  href="https://policies.google.com/technologies/partner-sites"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent hover:underline"
+                >
+                  how Google uses information from sites that use its services
+                </a>
+                .
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">6. Your rights</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">6. Cookies and local storage</h2>
+              <p className="leading-relaxed mb-6">
+                We use your browser&apos;s local storage to save quiz progress and results on your device. Our
+                advertising partners, including Google, set cookies to show and measure ads as described above. Where
+                the law requires your consent for these cookies, such as in the European Economic Area, the United
+                Kingdom, and Switzerland, we ask for it before personalized ads are shown, and you can change your
+                choice at any time. You can also block or delete cookies through your browser settings.
+              </p>
+
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">7. Your rights</h2>
               <p className="leading-relaxed mb-6">
                 Depending on where you live, you may have the right to access, correct, or delete personal information we
                 hold about you. To make a request, email{" "}
@@ -114,7 +156,7 @@ export default function PrivacyPolicy() {
                 .
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">7. Changes to this policy</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">8. Changes to this policy</h2>
               <p className="leading-relaxed mb-6">
                 We may update this Privacy Policy from time to time. Changes will be posted on this page with a revised
                 &quot;Last updated&quot; date.
