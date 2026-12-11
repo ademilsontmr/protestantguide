@@ -18,7 +18,7 @@
     "audit:keywords": "npx tsx scripts/audit-page-keywords.mjs",
     "generate:scripture-pool": "npx tsx scripts/generate-scripture-pool.mjs",
     "fetch:web-bible": "npx tsx scripts/fetch-web-bible.mjs",
-    "prebuild": "npm run catalog && npm run sitemap && npm run audit:articles && npm run audit:keywords && npm run audit:seo",
+    "prebuild": "npm run catalog && npm run sitemap && npm run audit:articles && npm run audit:keywords && npm run audit:seo && npx tsx scripts/audit-book-intros.ts",
     "postbuild": "vite build --config vite.ssr.config.ts && npx tsx scripts/emit-bible-json.mjs && npx tsx scripts/prerender-static.mjs",
     "audit:prerender": "npx tsx scripts/audit-prerender.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",

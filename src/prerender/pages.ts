@@ -33,6 +33,7 @@ import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { BIBLE_VERSES_NAV_GROUPS } from "@/lib/bibleVersesNav";
 import { getBibleChapterGuide, type BibleChapterGuide } from "@/data/bibleChapterGuides";
 import type { PhraseLinkContext } from "./richText";
+import { BOOK_INTROS_UPDATED, chapterPageDescription, getChapterContext } from "@/lib/bibleBookContext";
 import { breadcrumbJsonLd, breadcrumbsHtml } from "./siteChrome";
 
 const PHRASE_LINKS = getArticlePhraseLinks();
@@ -237,6 +238,16 @@ function chapterGuideDetailsHtml(guide: BibleChapterGuide): string {
   return [sections, keyVerses, faq, related].join("\n");
 }
 
+function chapterContextHtml(book: BibleBookMeta, chapter: number): string {
+  const ctx = getChapterContext(book, chapter);
+  if (!ctx) return "";
+  const label = book.chapters === 1 ? book.name : `${book.name} ${chapter}`;
+  const keys = ctx.keyVerses
+    .map((k) => `<p><strong>Key passage, ${escapeHtml(k.ref)}:</strong> ${escapeHtml(k.note)}</p>`)
+    .join("");
+  return `<section aria-labelledby="chapter-context"><h2 id="chapter-context">Where ${escapeHtml(label)} fits</h2><p>${escapeHtml(ctx.intro.summary)}</p><p><strong>${escapeHtml(ctx.section.title)} (${escapeHtml(ctx.sectionLabel)}):</strong> ${escapeHtml(ctx.section.text)}</p>${keys}<p><a href="${escapeHtml(bibleBookPath(book.slug))}">Book of ${escapeHtml(book.name)}: overview, outline and all chapters</a></p></section>`;
+}
+
 export function prerenderBibleChapter(
   book: BibleBookMeta,
   chapter: number,
@@ -244,11 +255,9 @@ export function prerenderBibleChapter(
 ): { head: PrerenderHead; bodyHtml: string } {
   const path = bibleChapterPath(book.slug, chapter);
   const guide = getBibleChapterGuide(book.slug, chapter);
-  const description = guide
-    ? guide.description
-    : `Read ${book.name} chapter ${chapter} online in the World English Bible (Protestant canon).`;
+  const description = chapterPageDescription(book, chapter);
   const h1 = guide ? `${guide.heading} (World English Bible)` : `${book.name} — Chapter ${chapter}`;
-  const modified = guide ? guide.updated : BIBLE_TEXT_DATE;
+  const modified = [BOOK_INTROS_UPDATED, guide?.updated ?? BIBLE_TEXT_DATE].sort().at(-1)!;
   const books = listBibleBooks();
   const bookIndex = books.findIndex((b) => b.slug === book.slug);
   const prev =
@@ -294,6 +303,7 @@ ${guide ? chapterGuideIntroHtml(guide) : ""}
 ${verses}
 </div>
 ${guide ? chapterGuideDetailsHtml(guide) : ""}
+${chapterContextHtml(book, chapter)}
 ${chapterNav}
 </article>
 </main>`;

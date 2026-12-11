@@ -13,6 +13,8 @@ import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
 import NotFound from "@/pages/NotFound";
+import { ChapterBookContext } from "@/components/bible/BookIntro";
+import { BOOK_INTROS_UPDATED, chapterPageDescription } from "@/lib/bibleBookContext";
 import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 import { BIBLE_TEXT_DATE } from "@/lib/site";
 
@@ -40,22 +42,16 @@ export default function BibleChapterPage() {
     <>
       <PageSEO
         title={guide ? guide.title : `${book.name} ${chapterNumber} — WEB | Protestant Guide`}
-        description={
-          guide
-            ? guide.description
-            : `Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`
-        }
+        description={chapterPageDescription(book, chapterNumber)}
         path={bibleChapterPath(book.slug, chapterNumber)}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
         jsonLd={[
           articleJsonLd({
             headline: guide ? guide.heading : `${book.name} ${chapterNumber} (World English Bible)`,
-            description: guide
-              ? guide.description
-              : `Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`,
+            description: chapterPageDescription(book, chapterNumber),
             path: bibleChapterPath(book.slug, chapterNumber),
             datePublished: BIBLE_TEXT_DATE,
-            dateModified: guide ? guide.updated : BIBLE_TEXT_DATE,
+            dateModified: [BOOK_INTROS_UPDATED, guide?.updated ?? BIBLE_TEXT_DATE].sort().at(-1)!,
           }),
           breadcrumbJsonLd([
             { name: "Home", path: "/" },
@@ -117,6 +113,8 @@ export default function BibleChapterPage() {
         )}
 
         {guide && <ChapterGuideDetails guide={guide} />}
+
+        <ChapterBookContext book={book} chapter={chapterNumber} />
 
         <nav
           aria-label="Chapter navigation"

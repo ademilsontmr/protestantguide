@@ -57,6 +57,7 @@ const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...a
  * whose dates all move on every deploy. Bump these constants when that content actually changes.
  */
 const BIBLE_TEXT_LASTMOD = BIBLE_TEXT_DATE; // vendored WEB chapter text
+const BOOK_INTROS_LASTMOD = "2026-12-11"; // keep in step with BOOK_INTROS_UPDATED in src/lib/bibleBookContext.ts
 const STATIC_PAGES_LASTMOD = "2026-11-29"; // about, terms, contact, donate, quiz
 const PRIVACY_LASTMOD = "2026-12-05"; // privacy policy (AdSense and cookie disclosures)
 const VERSE_TOOLS_LASTMOD = "2026-11-29"; // daily verse and random verse tools
@@ -118,7 +119,7 @@ const lastmodForRoute = (routePath) => {
   if (routePath === "/bible") return maxDate([BIBLE_TEXT_LASTMOD, newestByPillar.get("bible-guides") ?? BIBLE_TEXT_LASTMOD]);
   if (routePath.startsWith("/bible/")) {
     const guide = BIBLE_CHAPTER_GUIDES[routePath.slice("/bible/".length)];
-    return guide ? maxDate([BIBLE_TEXT_LASTMOD, guide.updated]) : BIBLE_TEXT_LASTMOD;
+    return maxDate([BIBLE_TEXT_LASTMOD, BOOK_INTROS_LASTMOD, guide?.updated ?? BIBLE_TEXT_LASTMOD]);
   }
   const pillar = routePath.slice(1);
   if (newestByPillar.has(pillar)) return newestByPillar.get(pillar);
