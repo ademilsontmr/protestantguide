@@ -10,6 +10,7 @@ import { PILLAR_TOPICS } from "@/data/pillarTopics";
 import { ArticleFaqSection } from "@/components/content/ArticleEeat";
 import NotFound from "@/pages/NotFound";
 import { absoluteUrl, linkTo } from "@/lib/site";
+import { breadcrumbJsonLd } from "@/lib/structuredData";
 
 const ICONS: Record<PillarId, typeof BookOpen> = {
   bible: BookOpen,
@@ -62,6 +63,10 @@ export default function PillarHubPage() {
             keywords: pillar.keywords,
           },
           itemListJsonLd,
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: pillar.navLabel, path: pillar.path },
+          ]),
         ]}
       />
       <div className="min-h-screen bg-background">

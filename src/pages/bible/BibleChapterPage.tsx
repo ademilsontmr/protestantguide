@@ -13,6 +13,8 @@ import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
 import NotFound from "@/pages/NotFound";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
+import { BIBLE_TEXT_DATE } from "@/lib/site";
 
 export default function BibleChapterPage() {
   const { book: bookSlug, chapter: chapterParam } = useParams<{ book: string; chapter: string }>();
@@ -45,7 +47,24 @@ export default function BibleChapterPage() {
         }
         path={bibleChapterPath(book.slug, chapterNumber)}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
-        jsonLd={guide ? faqPageJsonLd(guide.faq.map((f) => ({ question: f.q, answer: f.a }))) : undefined}
+        jsonLd={[
+          articleJsonLd({
+            headline: guide ? guide.heading : `${book.name} ${chapterNumber} (World English Bible)`,
+            description: guide
+              ? guide.description
+              : `Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`,
+            path: bibleChapterPath(book.slug, chapterNumber),
+            datePublished: BIBLE_TEXT_DATE,
+            dateModified: guide ? guide.updated : BIBLE_TEXT_DATE,
+          }),
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Holy Bible", path: "/bible" },
+            { name: book.name, path: bibleBookPath(book.slug) },
+            { name: `Chapter ${chapterNumber}`, path: bibleChapterPath(book.slug, chapterNumber) },
+          ]),
+          ...(guide ? [faqPageJsonLd(guide.faq.map((f) => ({ question: f.q, answer: f.a })))] : []),
+        ]}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-3xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs

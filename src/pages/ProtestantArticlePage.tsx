@@ -3,7 +3,7 @@ import { Calendar, Clock } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
-import { articleWithPersonJsonLd } from "@/lib/structuredData";
+import { articleWithPersonJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 import { PILLARS } from "@/lib/pillars";
 import { getArticleMeta } from "@/data/articleCatalog";
 import { useArticleBody } from "@/lib/articleBody";
@@ -61,6 +61,11 @@ export default function ProtestantArticlePage() {
   const isDenominationsHub = pillar === "protestantism" && slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
 
   const jsonLd = [
+    breadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: pillarMeta.navLabel, path: pillarMeta.path },
+      { name: article.title, path },
+    ]),
     ...articleWithPersonJsonLd({
       slug: article.slug,
       headline: article.title,

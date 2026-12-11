@@ -39,6 +39,11 @@ export function organizationJsonLd() {
   };
 }
 
+/** Google wants a full ISO 8601 date-time with a time zone; content dates are stored as YYYY-MM-DD. */
+export function isoDateTime(date: string): string {
+  return /^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T12:00:00+00:00` : date;
+}
+
 export function articleJsonLd({
   headline,
   description,
@@ -65,8 +70,8 @@ export function articleJsonLd({
       "@type": "WebPage",
       "@id": url,
     },
-    ...(datePublished && { datePublished }),
-    ...(dateModified && { dateModified }),
+    ...(datePublished && { datePublished: isoDateTime(datePublished) }),
+    ...(dateModified && { dateModified: isoDateTime(dateModified) }),
     ...(about && { about, mainEntity: about }),
     image: defaultImageJsonLd(),
     author: {

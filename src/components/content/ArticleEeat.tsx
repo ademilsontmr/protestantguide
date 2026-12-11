@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
+import { linkTo } from "@/lib/site";
 import { ArticleRichText } from "@/components/content/ArticleRichText";
 import {
   EDITORIAL_MISSION,
@@ -21,7 +22,7 @@ export function ArticleBreadcrumbs({ items }: { items: BreadcrumbItem[] }) {
               <ChevronRight className="h-3.5 w-3.5 shrink-0 opacity-50" aria-hidden />
             )}
             {item.to ? (
-              <Link to={item.to} className="hover:text-primary">
+              <Link to={linkTo(item.to)} className="hover:text-primary">
                 {item.label}
               </Link>
             ) : (

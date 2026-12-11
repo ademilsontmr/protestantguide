@@ -38,7 +38,7 @@ export function buildHeadInjection(head: PrerenderHead): string {
     : [];
   for (const item of ld) {
     lines.push(
-      `<script type="application/ld+json">${JSON.stringify(item).replace(/</g, "\\u003c")}</script>`
+      `<script type="application/ld+json" ${rh}>${JSON.stringify(item).replace(/</g, "\\u003c")}</script>`
     );
   }
   return lines.join("\n");
@@ -79,7 +79,7 @@ export function applyHeadToTemplate(html: string, head: PrerenderHead): string {
   out = out.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(head.title)}</title>`);
   out = out.replace(
     /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
-    `<meta name="description" content="${escapeAttr(head.description)}" />`
+    `<meta name="description" content="${escapeAttr(head.description)}" data-rh="true" />`
   );
   out = out.replace("</head>", `${buildHeadInjection(head)}\n</head>`);
   return out;
