@@ -3,14 +3,15 @@
  * Import from here instead of hardcoding paths in components.
  */
 
-import { PILLARS } from "@/lib/pillars";
+import { NAV_PILLARS } from "@/lib/pillars";
 import { linkTo } from "@/lib/site";
 
 export const SITE_ROUTES = {
   home: "/",
-  blog: linkTo("/blog"),
+  bibleGuides: linkTo("/bible-guides"),
   bible: linkTo("/bible"),
   about: linkTo("/about"),
+  editorialTeam: linkTo("/editorial-team"),
   contact: linkTo("/contact"),
   dailyVerse: linkTo("/daily-verse"),
   randomVerse: linkTo("/random-bible-verse"),
@@ -30,16 +31,16 @@ export const SITE_ROUTES = {
 } as const;
 
 /** Six content pillars — same order as homepage strategy. */
-export const PILLAR_NAV_LINKS = PILLARS.map((pillar) => ({
+export const PILLAR_NAV_LINKS = NAV_PILLARS.map((pillar) => ({
   label: pillar.navLabel,
   to: linkTo(pillar.path),
 }));
 
 export const MAIN_NAV_LINKS = [...PILLAR_NAV_LINKS] as const;
 
-export const BLOG_NAV_LINK = {
-  label: "Blog",
-  to: SITE_ROUTES.blog,
+export const BIBLE_GUIDES_NAV_LINK = {
+  label: "Bible Guides",
+  to: SITE_ROUTES.bibleGuides,
 } as const;
 
 export const DONATE_NAV_LINK = {
@@ -54,31 +55,63 @@ export const QUIZ_CTA = {
   startFresh: true,
 } as const;
 
-export type FooterQuizLink = {
+export type FooterLink = {
   label: string;
   to: string;
-  startFresh?: boolean;
   accent?: boolean;
 };
 
-export const FOOTER_EXPLORE_LINKS = [
-  { label: "Blog", to: SITE_ROUTES.blog },
-  ...PILLAR_NAV_LINKS,
-] as const;
+export type FooterColumn = {
+  title: string;
+  links: FooterLink[];
+};
 
-export const FOOTER_QUIZ_LINKS: FooterQuizLink[] = [
-  { label: QUIZ_CTA.label, to: QUIZ_CTA.to, startFresh: true },
-  { label: "Which Denomination Am I?", to: SITE_ROUTES.denominationQuiz },
-  { label: "How It Works", to: SITE_ROUTES.howItWorks },
-  { label: "Testimonials", to: SITE_ROUTES.testimonials },
-  { label: DONATE_NAV_LINK.label, to: DONATE_NAV_LINK.to, accent: true },
+export const FOOTER_COLUMNS: FooterColumn[] = [
+  {
+    title: "Read the Bible",
+    links: [
+      { label: "Holy Bible", to: SITE_ROUTES.bible },
+      { label: "Bible Guides", to: SITE_ROUTES.bibleGuides },
+      { label: "Bible Verses", to: SITE_ROUTES.bibleVerses },
+      { label: "Verse of the Day", to: SITE_ROUTES.dailyVerse },
+      { label: "Random Bible Verse", to: SITE_ROUTES.randomVerse },
+    ],
+  },
+  {
+    title: "Grow in Faith",
+    links: NAV_PILLARS.filter((p) => p.id !== "bible").map((p) => ({ label: p.navLabel, to: linkTo(p.path) })),
+  },
+  {
+    title: "Protestant Guide",
+    links: [
+      { label: "About", to: SITE_ROUTES.about },
+      { label: "Editorial Team", to: SITE_ROUTES.editorialTeam },
+      { label: "Contact", to: SITE_ROUTES.contact },
+      { label: "Which Denomination Am I?", to: SITE_ROUTES.denominationQuiz },
+      { label: "How the Quiz Works", to: SITE_ROUTES.howItWorks },
+      { label: DONATE_NAV_LINK.label, to: DONATE_NAV_LINK.to, accent: true },
+    ],
+  },
+];
+
+/** Chips in the footer's "Popular verse topics" box. */
+export const FOOTER_VERSE_TOPICS: FooterLink[] = [
+  { label: "Love", to: linkTo("/bible-guides/bible-verses-about-love") },
+  { label: "Christmas", to: linkTo("/bible-guides/christmas-bible-verses") },
+  { label: "Christmas Cards", to: linkTo("/bible-guides/bible-verses-for-christmas-cards") },
+  { label: "New Year", to: linkTo("/bible-guides/bible-verses-for-new-year") },
+  { label: "Encouragement", to: linkTo("/bible-guides/bible-verses-for-encouragement") },
+  { label: "Peace", to: linkTo("/bible-guides/bible-verses-about-peace") },
+  { label: "Faith", to: linkTo("/bible-guides/bible-verses-about-faith") },
+  { label: "Hope", to: linkTo("/bible-guides/bible-verses-about-hope") },
+  { label: "Strength", to: linkTo("/bible-guides/bible-verses-about-strength") },
+  { label: "Anxiety", to: linkTo("/bible-guides/bible-verses-about-anxiety-and-worry") },
+  { label: "Psalm 91", to: linkTo("/bible-guides/psalm-91-meaning") },
 ];
 
 export const FOOTER_LEGAL_LINKS = [
   { label: "Terms of Use", to: SITE_ROUTES.terms },
   { label: "Privacy Policy", to: SITE_ROUTES.privacy },
-  { label: "Contact", to: SITE_ROUTES.contact },
-  { label: "About", to: SITE_ROUTES.about },
 ] as const;
 
 export const FOOTER_TAGLINE =

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { BrandLogo } from "@/components/BrandLogo";
 import { BibleVersesNavMenuDesktop, BibleVersesNavMobile } from "@/components/nav/BibleVersesNavMenu";
-import { BLOG_NAV_LINK, DONATE_NAV_LINK, MAIN_NAV_LINKS, QUIZ_CTA } from "@/lib/siteNav";
+import { BIBLE_GUIDES_NAV_LINK, DONATE_NAV_LINK, MAIN_NAV_LINKS, QUIZ_CTA } from "@/lib/siteNav";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -10,13 +10,13 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 lg:grid lg:grid-cols-[auto_1fr_auto] lg:gap-6">
+      <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 lg:grid lg:grid-cols-[auto_1fr_auto] lg:gap-4">
         <div className="shrink-0 justify-self-start">
           <BrandLogo />
         </div>
 
         <nav aria-label="Main" className="hidden lg:flex lg:justify-center">
-          <ul className="flex max-w-4xl flex-nowrap items-center justify-center gap-x-2.5 whitespace-nowrap text-xs font-medium xl:gap-x-2.5 xl:text-sm">
+          <ul className="flex max-w-4xl flex-nowrap items-center justify-center gap-x-2 whitespace-nowrap text-xs font-medium xl:text-[13px]">
             {MAIN_NAV_LINKS.map((item) => (
               <li key={item.to}>
                 <Link to={item.to} className="text-foreground/80 transition-colors hover:text-primary">
@@ -28,8 +28,8 @@ export function Navbar() {
               <BibleVersesNavMenuDesktop />
             </li>
             <li>
-              <Link to={BLOG_NAV_LINK.to} className="text-foreground/80 transition-colors hover:text-primary">
-                {BLOG_NAV_LINK.label}
+              <Link to={BIBLE_GUIDES_NAV_LINK.to} className="text-foreground/80 transition-colors hover:text-primary">
+                {BIBLE_GUIDES_NAV_LINK.label}
               </Link>
             </li>
           </ul>
@@ -39,7 +39,7 @@ export function Navbar() {
           <Link
             to={DONATE_NAV_LINK.to}
             className={cn(
-              "hidden items-center rounded-full bg-primary px-3.5 py-1.5 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-button-hover sm:inline-flex"
+              "hidden items-center whitespace-nowrap rounded-full bg-primary px-3.5 py-1.5 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-button-hover sm:inline-flex lg:hidden xl:inline-flex"
             )}
           >
             {DONATE_NAV_LINK.label}
@@ -48,7 +48,7 @@ export function Navbar() {
             to={QUIZ_CTA.to}
             state={QUIZ_CTA.startFresh ? { startFresh: true } : undefined}
             className={cn(
-              "hidden rounded-full bg-gradient-accent px-3.5 py-1.5 text-sm font-semibold text-accent-foreground shadow-sm transition hover:opacity-90 sm:inline-flex"
+              "hidden whitespace-nowrap rounded-full bg-gradient-accent px-3.5 py-1.5 text-sm font-semibold text-accent-foreground shadow-sm transition hover:opacity-90 sm:inline-flex"
             )}
           >
             {QUIZ_CTA.label}
@@ -98,11 +98,11 @@ export function Navbar() {
             ))}
             <li>
               <Link
-                to={BLOG_NAV_LINK.to}
+                to={BIBLE_GUIDES_NAV_LINK.to}
                 className="block py-2.5 text-center text-foreground/80 transition-colors hover:text-primary"
                 onClick={() => setIsOpen(false)}
               >
-                {BLOG_NAV_LINK.label}
+                {BIBLE_GUIDES_NAV_LINK.label}
               </Link>
             </li>
             <BibleVersesNavMobile onNavigate={() => setIsOpen(false)} />

@@ -1,23 +1,23 @@
-export const BLOG_PAGE_SIZE = 9;
+export const GUIDES_PAGE_SIZE = 9;
 
-export function getBlogTotalPages(totalArticles: number): number {
-  return Math.max(1, Math.ceil(totalArticles / BLOG_PAGE_SIZE));
+export function getGuidesTotalPages(totalArticles: number): number {
+  return Math.max(1, Math.ceil(totalArticles / GUIDES_PAGE_SIZE));
 }
 
-export function parseBlogPageParam(raw: string | null, totalPages: number): number {
+export function parseGuidesPageParam(raw: string | null, totalPages: number): number {
   const parsed = parseInt(raw ?? "1", 10);
   if (!Number.isFinite(parsed) || parsed < 1) return 1;
   if (parsed > totalPages) return totalPages;
   return parsed;
 }
 
-export function blogPageUrl(page: number): string {
-  if (page <= 1) return "/blog/";
-  return `/blog/?page=${page}`;
+export function guidesPageUrl(page: number): string {
+  if (page <= 1) return "/bible-guides/";
+  return `/bible-guides/?page=${page}`;
 }
 
 /** Up to 7 page buttons with ellipsis for large page counts. */
-export function getVisibleBlogPages(current: number, total: number): (number | "ellipsis")[] {
+export function getVisibleGuidesPages(current: number, total: number): (number | "ellipsis")[] {
   if (total <= 7) {
     return Array.from({ length: total }, (_, i) => i + 1);
   }

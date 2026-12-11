@@ -11,6 +11,7 @@ export function defaultImageJsonLd() {
   return { "@type": "ImageObject", url: absoluteUrl("/og-image.png"), width: 1200, height: 630 };
 }
 
+export const ORGANIZATION_ID = () => `${absoluteUrl("/")}#organization`;
 const ORG_ID = () => `${absoluteUrl("/")}#organization`;
 
 export function organizationJsonLd() {
@@ -71,7 +72,7 @@ export function articleJsonLd({
     author: {
       "@type": "Organization",
       name: `${SITE_NAME} Editorial Team`,
-      url: absoluteUrl("/about/"),
+      url: absoluteUrl("/editorial-team/"),
     },
     publisher: {
       "@type": "Organization",

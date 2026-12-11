@@ -31,7 +31,7 @@ export const DEFAULT_SOURCES: ArticleSource[] = [
 ];
 
 const PILLAR_FAQ: Record<string, ArticleFaqItem[]> = {
-  bible: [
+  "bible-guides": [
     {
       question: "Which Bible translation does Protestant Guide recommend?",
       answer:
@@ -118,8 +118,10 @@ const GLOBAL_FAQ: ArticleFaqItem[] = [
   },
 ];
 
-export function getArticleUpdated(article: Pick<ProtestantArticle, "updated">): string {
-  return article.updated ?? DEFAULT_CONTENT_REVIEWED;
+export function getArticleUpdated(article: Pick<ProtestantArticle, "updated" | "published">): string {
+  if (article.updated) return article.updated;
+  // Never report a review date older than the publish date.
+  return article.published > DEFAULT_CONTENT_REVIEWED ? article.published : DEFAULT_CONTENT_REVIEWED;
 }
 
 export function getArticleUpdateNote(article: Pick<ProtestantArticle, "updateNote">): string {

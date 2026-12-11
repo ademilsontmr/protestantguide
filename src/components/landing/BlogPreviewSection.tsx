@@ -9,7 +9,7 @@ const featured = [
     title: "66 Books of the Bible: Protestant Canon Explained",
     description:
       "Why Protestants confess 66 inspired books, how the Old and New Testaments fit together, and a practical reading map.",
-    to: "/bible/66-books-of-the-bible/",
+    to: "/bible-guides/66-books-of-the-bible/",
   },
   {
     slug: "lords-prayer-meaning",
@@ -73,10 +73,10 @@ export function BlogPreviewSection() {
 
         <div className="mb-10 text-center">
           <Link
-            to="/blog/"
+            to="/bible-guides/"
             className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-semibold text-primary hover:border-primary"
           >
-            View all guides on the blog
+            Browse all Bible guides
           </Link>
         </div>
 

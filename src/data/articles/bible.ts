@@ -4,7 +4,7 @@ import { famousVerseArticles } from "./famousVerseGuides";
 
 export const bibleArticles: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "66-books-of-the-bible",
     title: "66 Books of the Bible: The Protestant Canon Explained",
     description:
@@ -125,7 +125,7 @@ export const bibleArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "how-to-read-the-bible-for-beginners",
     title: "How to Read the Bible for Beginners: A Simple Start",
     description:
@@ -166,7 +166,7 @@ export const bibleArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "If your background is Catholic, mainline, or secular, Protestant Bible reading may feel unfamiliar. No teaching office hands you each verse’s official meaning, yet you are not alone: the Holy Spirit, faithful teachers, and centuries of commentary help. Begin with [66 Books of the Bible](/bible/66-books-of-the-bible), then add our [one-year Bible reading plan](/devotionals/one-year-bible-reading-plan). Protestants hold that ordinary believers can read Scripture because what saves is stated plainly (perspicuity), not because every passage is easy.",
+        text: "If your background is Catholic, mainline, or secular, Protestant Bible reading may feel unfamiliar. No teaching office hands you each verse’s official meaning, yet you are not alone: the Holy Spirit, faithful teachers, and centuries of commentary help. Begin with [66 Books of the Bible](/bible-guides/66-books-of-the-bible), then add our [one-year Bible reading plan](/devotionals/one-year-bible-reading-plan). Protestants hold that ordinary believers can read Scripture because what saves is stated plainly (perspicuity), not because every passage is easy.",
       },
       {
         type: "h2",
@@ -244,7 +244,7 @@ export const bibleArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-strength",
     title: "Bible Verses About Strength and Courage in Hard Times",
     description:

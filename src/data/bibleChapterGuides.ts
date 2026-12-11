@@ -83,8 +83,8 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
-      { label: "Psalm 91 meaning, verse by verse", path: "/bible/psalm-91-meaning" },
-      { label: "Bible verses about fear", path: "/bible/bible-verses-about-fear" },
+      { label: "Psalm 91 meaning, verse by verse", path: "/bible-guides/psalm-91-meaning" },
+      { label: "Bible verses about fear", path: "/bible-guides/bible-verses-about-fear" },
     ],
   },
 
@@ -146,7 +146,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
     ],
     related: [
       { label: "Psalm 23 meaning, line by line", path: "/bible-study/psalm-23-meaning" },
-      { label: "Bible verses for encouragement", path: "/bible/bible-verses-for-encouragement" },
+      { label: "Bible verses for encouragement", path: "/bible-guides/bible-verses-for-encouragement" },
     ],
   },
 
@@ -262,8 +262,8 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
-      { label: "Psalm 121 meaning", path: "/bible/psalm-121-meaning" },
-      { label: "Bible verses about strength", path: "/bible/bible-verses-about-strength" },
+      { label: "Psalm 121 meaning", path: "/bible-guides/psalm-121-meaning" },
+      { label: "Bible verses about strength", path: "/bible-guides/bible-verses-about-strength" },
     ],
   },
 
@@ -324,8 +324,8 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
-      { label: "Psalm 46:10 meaning: Be still", path: "/bible/psalm-46-10-meaning" },
-      { label: "Bible verses about fear", path: "/bible/bible-verses-about-fear" },
+      { label: "Psalm 46:10 meaning: Be still", path: "/bible-guides/psalm-46-10-meaning" },
+      { label: "Bible verses about fear", path: "/bible-guides/bible-verses-about-fear" },
     ],
   },
 
@@ -387,8 +387,8 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
-      { label: "Psalm 139 meaning", path: "/bible/psalm-139-meaning" },
-      { label: "Bible verses about God's promises", path: "/bible/bible-verses-about-gods-promises" },
+      { label: "Psalm 139 meaning", path: "/bible-guides/psalm-139-meaning" },
+      { label: "Bible verses about God's promises", path: "/bible-guides/bible-verses-about-gods-promises" },
     ],
   },
 
@@ -444,7 +444,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
     ],
     related: [
       { label: "Bible verses about forgiveness", path: "/christian-living/bible-verses-about-forgiveness" },
-      { label: "Bible verses for healing", path: "/bible/bible-verses-for-healing" },
+      { label: "Bible verses for healing", path: "/bible-guides/bible-verses-for-healing" },
     ],
   },
 
@@ -505,8 +505,8 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
-      { label: "Isaiah 41:10 meaning", path: "/bible/isaiah-41-10-meaning" },
-      { label: "Bible verses about fear", path: "/bible/bible-verses-about-fear" },
+      { label: "Isaiah 41:10 meaning", path: "/bible-guides/isaiah-41-10-meaning" },
+      { label: "Bible verses about fear", path: "/bible-guides/bible-verses-about-fear" },
     ],
   },
   "luke/2": {
@@ -569,7 +569,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
-      { label: "Christmas Bible verses and readings in order", path: "/bible/christmas-bible-verses" },
+      { label: "Christmas Bible verses and readings in order", path: "/bible-guides/christmas-bible-verses" },
       { label: "Advent Bible reading plan", path: "/devotionals/advent-bible-reading-plan" },
       { label: "Is Jesus God? What the Bible says", path: "/bible-study/is-jesus-god" },
     ],
@@ -634,7 +634,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
-      { label: "Christmas Bible verses and readings in order", path: "/bible/christmas-bible-verses" },
+      { label: "Christmas Bible verses and readings in order", path: "/bible-guides/christmas-bible-verses" },
       { label: "Bible reading plan 2027", path: "/devotionals/bible-reading-plan-2027" },
     ],
   },
@@ -697,9 +697,507 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
-      { label: "Christmas verses in Isaiah and the prophets", path: "/bible/christmas-bible-verses" },
-      { label: "Isaiah 53 meaning", path: "/bible/isaiah-53-meaning" },
+      { label: "Christmas verses in Isaiah and the prophets", path: "/bible-guides/christmas-bible-verses" },
+      { label: "Isaiah 53 meaning", path: "/bible-guides/isaiah-53-meaning" },
       { label: "Is Jesus God? What the Bible says", path: "/bible-study/is-jesus-god" },
+    ],
+  },
+
+  "luke/1": {
+    heading: "Luke 1",
+    title: "Luke 1 Full Text and Summary: Gabriel, Mary, Magnificat",
+    description:
+      "Read Luke 1 in the World English Bible with a summary of Gabriel's visits, Mary's Magnificat, the birth of John the Baptist, and Zechariah's song.",
+    updated: "2026-12-11",
+    intro:
+      "Luke 1 is the longest chapter in the Gospels and the opening act of the Christmas story. In 80 verses it announces two miraculous births, John the Baptist to an elderly priest and Jesus to a young virgin, and records two songs of praise that the church has sung ever since.",
+    facts: [
+      { label: "Verses", value: "80" },
+      { label: "Type", value: "Gospel narrative with songs of praise" },
+      { label: "Author", value: "Luke, companion of Paul, writing to Theophilus" },
+      { label: "Setting", value: "Jerusalem temple, Nazareth, and the hill country of Judea" },
+    ],
+    sections: [
+      {
+        heading: "Summary of Luke 1",
+        paragraphs: [
+          "Luke begins with a short preface (verses 1–4). Many had written about Jesus, so Luke investigated everything carefully from the start and wrote an orderly account for Theophilus, \"that you might know the certainty concerning the things in which you were instructed.\"",
+          "Verses 5–25 introduce Zechariah and Elizabeth, a righteous priestly couple, old and childless. While Zechariah burns incense in the temple, the angel Gabriel tells him that Elizabeth will bear a son named John, who will go before the Lord \"in the spirit and power of Elijah.\" Zechariah doubts and is struck silent until the promise comes true.",
+          "Six months later Gabriel visits Mary in Nazareth (verses 26–38). She will conceive by the Holy Spirit and bear a son named Jesus, who will be called the Son of the Most High and reign on David's throne forever. Mary asks how, not whether, and then answers in faith: \"Behold, the servant of the Lord; let it be done to me according to your word.\"",
+          "Mary visits Elizabeth (verses 39–56), whose unborn child leaps for joy, and Mary responds with the song known as the Magnificat. Then John is born (verses 57–66); when Zechariah writes \"His name is John,\" his tongue is freed. The chapter closes with Zechariah's prophecy, the Benedictus (verses 67–79), and a one-line summary of John's growth in the wilderness (verse 80).",
+        ],
+      },
+      {
+        heading: "Two announcements, two responses",
+        paragraphs: [
+          "Luke sets Zechariah and Mary side by side on purpose. Both are visited by Gabriel, both hear of an impossible birth, and both ask a question. Yet Zechariah, an experienced priest in the holiest place in Israel, asks for proof, while Mary, a young woman in an obscure Galilean town, asks only how God will do it and then yields. Luke's point is that faith is not a matter of religious rank. God's word comes with the assurance of verse 37, \"For nothing spoken by God is impossible,\" and the right response is trust.",
+        ],
+      },
+      {
+        heading: "The Magnificat: Mary's song",
+        paragraphs: [
+          "Mary's song in verses 46–55 is woven from Old Testament language, especially Hannah's prayer in 1 Samuel 2. It praises God as Savior, celebrates his mercy across generations, and announces a great reversal: God \"has put down princes from their thrones, and has exalted the lowly. He has filled the hungry with good things. He has sent the rich away empty.\" Protestants honor Mary as a model believer here. She calls God \"my Savior,\" confessing her own need of grace, and every line points away from herself to what God has done. For more on how Protestants view her, see our article on [whether Protestants believe in Mary](/protestantism/do-protestants-believe-in-mary).",
+        ],
+      },
+      {
+        heading: "The virgin birth in Luke 1",
+        paragraphs: [
+          "Luke states plainly that Mary is a virgin (verses 27 and 34) and that the conception is the work of the Holy Spirit: \"The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God\" (verse 35). Matthew 1:18–25 independently teaches the same thing. The historic Protestant confessions, along with the Apostles' Creed, affirm that Jesus was \"conceived by the Holy Spirit, born of the virgin Mary.\"",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "Luke 1:31–33", note: "Gabriel announces Jesus, whose kingdom will have no end." },
+      { ref: "Luke 1:35", note: "The Holy Spirit will overshadow Mary; the child will be called the Son of God." },
+      { ref: "Luke 1:37", note: "Nothing spoken by God is impossible." },
+      { ref: "Luke 1:38", note: "Mary's response: let it be done to me according to your word." },
+      { ref: "Luke 1:46–47", note: "My soul magnifies the Lord; my spirit rejoices in God my Savior." },
+      { ref: "Luke 1:78–79", note: "The dawn from on high will shine on those who sit in darkness." },
+    ],
+    faq: [
+      {
+        q: "What is the main point of Luke 1?",
+        a: "God is keeping his ancient promises. Through two miraculous births he sends John to prepare the way and Jesus to reign on David's throne forever, and Luke shows that the fitting response to God's word is humble faith like Mary's rather than doubt like Zechariah's.",
+      },
+      {
+        q: "What is the Magnificat?",
+        a: "The Magnificat is Mary's song of praise in Luke 1:46–55. Its name comes from the first word of the Latin version, \"Magnificat anima mea Dominum,\" \"My soul magnifies the Lord.\" It praises God's mercy and his reversal of the proud and the lowly.",
+      },
+      {
+        q: "Who is Theophilus in Luke 1?",
+        a: "Theophilus is the person Luke addresses in Luke 1:3 and Acts 1:1. His name means \"friend of God,\" and the title \"most excellent\" suggests a person of rank, perhaps Luke's patron. He had already been taught about Jesus, and Luke wrote so he could be certain of it.",
+      },
+      {
+        q: "How were Mary and Elizabeth related?",
+        a: "Luke 1:36 calls Elizabeth Mary's \"relative\" without specifying the relationship. Older English translations say \"cousin,\" but the Greek word simply means a kinswoman.",
+      },
+    ],
+    related: [
+      { label: "Christmas Bible verses in story order", path: "/bible-guides/christmas-bible-verses" },
+      { label: "Christmas prayers", path: "/prayers/christmas-prayers" },
+      { label: "Advent Bible reading plan", path: "/devotionals/advent-bible-reading-plan" },
+    ],
+  },
+  "john/1": {
+    heading: "John 1",
+    title: "John 1 Full Text and Summary: The Word Became Flesh",
+    description:
+      "Read John 1 in the World English Bible with a summary of the prologue, what \"the Word became flesh\" means, John the Baptist, and the first disciples.",
+    updated: "2026-12-11",
+    intro:
+      "John 1 tells the Christmas story without a manger. Instead of shepherds and wise men, it begins before creation: \"In the beginning was the Word.\" In 51 verses it declares that this eternal Word is God, that he became a human being, and that the first disciples recognized him as the Lamb of God and the Messiah.",
+    facts: [
+      { label: "Verses", value: "51" },
+      { label: "Type", value: "Gospel prologue and narrative" },
+      { label: "Author", value: "John the apostle, \"the disciple whom Jesus loved\"" },
+      { label: "Setting", value: "Before creation, then Bethany beyond the Jordan and Galilee" },
+    ],
+    sections: [
+      {
+        heading: "Summary of John 1",
+        paragraphs: [
+          "The prologue (verses 1–18) introduces Jesus as the Word, the Greek Logos. He existed in the beginning, was with God, and was God. All things were made through him, and in him was the life that is the light of humanity. John the Baptist came as a witness to that light. The world did not recognize the Word and his own people did not receive him, but all who receive him are given the right to become God's children. Then comes the center of the passage: \"The Word became flesh, and lived among us\" (verse 14).",
+          "Verses 19–34 record the testimony of John the Baptist. Questioned by priests and Levites from Jerusalem, he denies being the Christ, Elijah, or the Prophet and calls himself \"the voice of one crying in the wilderness.\" The next day he sees Jesus and says, \"Behold, the Lamb of God, who takes away the sin of the world!\" and testifies that he saw the Spirit descend on him.",
+          "Verses 35–51 tell how the first disciples came to Jesus. Two of John's disciples follow him, one of them Andrew, who finds his brother Simon and brings him to Jesus, who renames him Cephas, or Peter. Jesus calls Philip, and Philip finds Nathanael, who doubts that anything good can come from Nazareth until Jesus shows he already knows him. Nathanael confesses, \"Rabbi, you are the Son of God! You are King of Israel!\" and Jesus promises he will see greater things.",
+        ],
+      },
+      {
+        heading: "What \"the Word\" means",
+        paragraphs: [
+          "John chose a term that spoke to two audiences. For Jewish readers, God's word was the creative power of Genesis 1, where God spoke and it was so, and the wisdom through which he made the world. For Greek readers, logos meant the reason or principle that holds the universe together. John takes both ideas and gives them a face: the Word is not an idea or a force but a person, who was with God and who was God (verse 1), and who now has a human name.",
+        ],
+      },
+      {
+        heading: "The incarnation: why John 1 is read at Christmas",
+        paragraphs: [
+          "Verse 14 is the theological heart of Christmas. The Word \"became flesh\" without ceasing to be God, and he \"lived among us,\" literally pitched his tent among us, echoing the tabernacle where God's glory dwelt with Israel. That is why many churches read John 1:1–14 on Christmas Day after the narratives of Matthew and Luke. Matthew and Luke tell what happened in Bethlehem; John explains who was born there. Historic Protestant teaching, with the early creeds, confesses Jesus as one person who is fully God and fully man. See [Is Jesus God?](/bible-study/is-jesus-god) and [What is the Trinity?](/protestantism/what-is-the-trinity) for more.",
+        ],
+      },
+      {
+        heading: "Grace and truth through Jesus Christ",
+        paragraphs: [
+          "Verses 16–18 compare the two great moments of revelation. \"The law was given through Moses. Grace and truth were realized through Jesus Christ.\" John does not dismiss the law, which was God's gift, but shows its fulfillment. No one has seen God, yet \"the one and only Son, who is in the bosom of the Father, has declared him.\" If you want to know what God is like, look at Jesus.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "John 1:1", note: "In the beginning was the Word, and the Word was with God, and the Word was God." },
+      { ref: "John 1:5", note: "The light shines in the darkness, and the darkness hasn't overcome it." },
+      { ref: "John 1:12", note: "To all who receive him he gives the right to become God's children." },
+      { ref: "John 1:14", note: "The Word became flesh and lived among us, full of grace and truth." },
+      { ref: "John 1:29", note: "Behold, the Lamb of God, who takes away the sin of the world." },
+      { ref: "John 1:46", note: "Can any good thing come out of Nazareth? Come and see." },
+    ],
+    faq: [
+      {
+        q: "Who is the Word in John 1?",
+        a: "The Word is Jesus Christ. John 1:14 says the Word became flesh and lived among us, and verse 17 names him: grace and truth came \"through Jesus Christ.\" John calls him the Word because he is God's perfect self-expression, the one through whom God created and through whom he speaks.",
+      },
+      {
+        q: "What does \"the Word became flesh\" mean?",
+        a: "It means the eternal Son of God took on a full human nature, body and soul, without ceasing to be God. Christians call this the incarnation, which is what Christmas celebrates.",
+      },
+      {
+        q: "Does John 1:1 say Jesus is God?",
+        a: "Yes. \"The Word was with God, and the Word was God\" teaches both that the Word is distinct from the Father and that he shares the Father's divine nature. The rest of John's Gospel confirms it, ending with Thomas confessing Jesus as \"My Lord and my God!\" (John 20:28).",
+      },
+      {
+        q: "Why does John call Jesus the Lamb of God?",
+        a: "Lambs were offered as sacrifices in Israel, most famously at Passover, when the blood of the lamb protected God's people from judgment. John the Baptist identifies Jesus as the sacrifice God himself provides to take away the sin of the world (John 1:29).",
+      },
+    ],
+    related: [
+      { label: "Christmas Bible verses", path: "/bible-guides/christmas-bible-verses" },
+      { label: "Is Christmas in the Bible?", path: "/protestantism/is-christmas-in-the-bible" },
+      { label: "Is Jesus God?", path: "/bible-study/is-jesus-god" },
+    ],
+  },
+  "james/1": {
+    heading: "James 1",
+    title: "James 1 Full Text and Summary: Trials, Wisdom, Doers",
+    description:
+      "Read James 1 in the World English Bible with a summary, what it means to count trials as joy, asking for wisdom, and being doers of the word.",
+    updated: "2026-12-11",
+    intro:
+      "James 1 opens one of the most practical letters in the New Testament. In 27 verses it teaches believers to meet trials with joy, ask God for wisdom, resist temptation, listen before speaking, and put what they hear from God's word into practice.",
+    facts: [
+      { label: "Verses", value: "27" },
+      { label: "Type", value: "Letter (practical wisdom)" },
+      { label: "Author", value: "James, “a servant of God and of the Lord Jesus Christ”" },
+      { label: "Readers", value: "Jewish believers scattered abroad (“the Dispersion”)" },
+    ],
+    sections: [
+      {
+        heading: "Summary of James 1",
+        paragraphs: [
+          "After a one-line greeting, James goes straight to suffering. Believers should count it all joy when they fall into trials, because tested faith produces endurance, and endurance makes them mature and complete (verses 2–4). Anyone who lacks wisdom for the road should ask God, who gives generously, and ask without a divided heart (verses 5–8).",
+          "Verses 9–11 set the poor and the rich on level ground: the poor believer is lifted up in Christ, and the rich believer should remember that wealth fades like a wildflower in the sun. Verse 12 promises the crown of life to the one who endures.",
+          "Verses 13–18 separate testing from temptation. God tempts no one. Sin grows from a person's own desire, and once full grown it brings death. By contrast, every good gift comes down from the Father of lights, who never changes and who gave believers new birth through the word of truth.",
+          "The chapter closes with how to receive that word (verses 19–27): be quick to listen, slow to speak, slow to anger; welcome the word humbly; and do it, rather than glancing at it like a face in a mirror and forgetting. True religion shows itself in a controlled tongue, care for orphans and widows, and a life kept clean from the world.",
+        ],
+      },
+      {
+        heading: "Trials and temptations: one Greek word",
+        paragraphs: [
+          "The word translated “temptations” in verse 2 and “tempted” in verse 13 comes from the same Greek root, which can mean either an outside test or an inward pull toward sin. James uses the overlap on purpose. The same hard circumstance can become a test that strengthens faith or a temptation that drags a person down. What makes the difference is whether the believer turns to God for wisdom or follows their own desire.",
+        ],
+      },
+      {
+        heading: "Faith that does what it hears",
+        paragraphs: [
+          "Verse 22, “be doers of the word, and not only hearers,” sets up the whole letter, including the famous discussion of faith and works in chapter 2. Protestants hold that we are justified by faith alone, as Paul teaches in Romans and Galatians. James does not contradict that. He attacks a claimed faith that never changes anything. Martin Luther once called James “an epistle of straw” beside Paul's letters, but Protestant churches have always kept it in the canon, and most read James as describing the fruit that genuine saving faith always bears.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "James 1:2–3", note: "Count it all joy in trials; testing produces endurance." },
+      { ref: "James 1:5", note: "Ask God for wisdom; he gives to all liberally and without reproach." },
+      { ref: "James 1:17", note: "Every good and perfect gift comes from the Father of lights." },
+      { ref: "James 1:19–20", note: "Swift to hear, slow to speak, slow to anger." },
+      { ref: "James 1:22", note: "Be doers of the word, and not only hearers." },
+      { ref: "James 1:27", note: "Pure religion: caring for orphans and widows, staying unstained by the world." },
+    ],
+    faq: [
+      {
+        q: "Who wrote the book of James?",
+        a: "The author calls himself James, a servant of God and of the Lord Jesus Christ. Most Christians have identified him as James the brother of Jesus, who led the church in Jerusalem (Acts 15:13; Galatians 1:19), rather than James the apostle, who was martyred early (Acts 12:2).",
+      },
+      {
+        q: "What does James 1:2 mean by “count it all joy”?",
+        a: "James is not saying that pain feels good. He is asking believers to judge trials by their outcome: God uses them to produce endurance and maturity. The joy rests on what God is doing through the trial, not on the trial itself.",
+      },
+      {
+        q: "Does God tempt people?",
+        a: "No. James 1:13 says God cannot be tempted by evil and tempts no one. God may allow believers to be tested, as he tested Abraham, but the pull toward sin comes from a person's own desires (James 1:14).",
+      },
+      {
+        q: "What is the main message of James 1?",
+        a: "Genuine faith holds steady under pressure and shows itself in action. Believers endure trials, depend on God for wisdom, resist their own sinful desires, and live out the word they hear.",
+      },
+    ],
+    related: [
+      { label: "Bible verses about strength", path: "/bible-guides/bible-verses-about-strength" },
+      { label: "Bible verses about faith", path: "/bible-guides/bible-verses-about-faith" },
+      { label: "Core Protestant doctrines", path: "/protestantism/core-protestant-doctrines" },
+    ],
+  },
+
+  "ephesians/1": {
+    heading: "Ephesians 1",
+    title: "Ephesians 1 Full Text and Summary: Every Spiritual Blessing",
+    description:
+      "Read Ephesians 1 in the World English Bible with a summary, the spiritual blessings in Christ, what “chosen” and “predestined” mean, and Paul's prayer.",
+    updated: "2026-12-11",
+    intro:
+      "Ephesians 1 is Paul's great hymn of praise for what God has done in Christ. It lists the blessings believers receive from the Father, the Son, and the Holy Spirit, then turns into a prayer that they would grasp their hope, their inheritance, and the power that raised Jesus from the dead.",
+    facts: [
+      { label: "Verses", value: "23" },
+      { label: "Type", value: "Letter (praise and prayer)" },
+      { label: "Author", value: "Paul the apostle" },
+      { label: "Written", value: "From prison, around AD 60–62" },
+    ],
+    sections: [
+      {
+        heading: "Summary of Ephesians 1",
+        paragraphs: [
+          "After greeting the saints at Ephesus (verses 1–2), Paul bursts into praise. In the Greek, verses 3–14 form one long sentence. God the Father has blessed believers with every spiritual blessing in Christ: he chose them before the foundation of the world to be holy, and predestined them for adoption as his children (verses 3–6).",
+          "In the Son, believers have redemption through his blood and the forgiveness of their trespasses (verses 7–8). God has also revealed the mystery of his will, his plan to sum up all things in heaven and on earth in Christ (verses 9–12).",
+          "Those who heard the gospel and believed were sealed with the promised Holy Spirit, who is the pledge, or down payment, of their full inheritance (verses 13–14). Each part of the passage ends with the same refrain: to the praise of his glory.",
+          "In verses 15–23 Paul turns to prayer. He asks God to give the believers wisdom and revelation, so that they may know the hope of their calling, the riches of God's inheritance in the saints, and the greatness of the power that raised Christ and seated him above every authority, as head over all things for the church, which is his body.",
+        ],
+      },
+      {
+        heading: "Chosen and predestined: how Protestants read verses 4–5",
+        paragraphs: [
+          "Ephesians 1 is a central text in the Protestant discussion of election. Reformed Christians read verses 4–5 and 11 as teaching that God chose particular people for salvation before creation, purely by grace. Arminian and Wesleyan Christians read the choice as God appointing Christ, and all who are in him by faith, to holiness and adoption, based on God's foreknowledge.",
+          "Both sides agree on what Paul stresses most: salvation begins with God rather than with human effort, it rests on grace, and its purpose is praise. Paul wrote this passage as worship, not as a puzzle, and it is meant to give believers assurance and gratitude.",
+        ],
+      },
+      {
+        heading: "The whole Trinity at work",
+        paragraphs: [
+          "The opening blessing has a clear Trinitarian shape. The Father chooses and adopts (verses 3–6), the Son redeems and forgives (verses 7–12), and the Spirit seals and guarantees the inheritance (verses 13–14). Salvation is pictured as the united work of one God in three persons.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "Ephesians 1:3", note: "Blessed with every spiritual blessing in the heavenly places in Christ." },
+      { ref: "Ephesians 1:4–5", note: "Chosen before the foundation of the world; predestined for adoption." },
+      { ref: "Ephesians 1:7", note: "Redemption through his blood, the forgiveness of trespasses." },
+      { ref: "Ephesians 1:13–14", note: "Sealed with the promised Holy Spirit, the pledge of our inheritance." },
+      { ref: "Ephesians 1:18", note: "Praying for the eyes of the heart to be enlightened." },
+    ],
+    faq: [
+      {
+        q: "What are the spiritual blessings in Ephesians 1?",
+        a: "Paul names being chosen to be holy, adoption as God's children, redemption and forgiveness through Christ's blood, knowledge of God's plan, an inheritance, and the seal of the Holy Spirit as a guarantee of what is still to come.",
+      },
+      {
+        q: "Does Ephesians 1 teach predestination?",
+        a: "Yes, Paul uses the word in verses 5 and 11. Christians disagree on how it works. Reformed Protestants see it as God's unconditional choice of individuals, while Arminian Protestants see it as God's plan for all who are in Christ by faith.",
+      },
+      {
+        q: "What does it mean to be sealed with the Holy Spirit?",
+        a: "In the ancient world a seal marked ownership and protected what was inside. Paul says the Spirit marks believers as belonging to God and is the pledge, like a first installment, that God will complete their redemption.",
+      },
+      {
+        q: "Who were the Ephesians?",
+        a: "Christians in Ephesus, a major port city in the Roman province of Asia, in what is now western Turkey. Paul spent about three years there (Acts 19; 20:31). Some early manuscripts lack the words “at Ephesus,” so the letter may also have circulated among nearby churches.",
+      },
+    ],
+    related: [
+      { label: "Predestination: Protestant views compared", path: "/protestantism/predestination-protestant-views" },
+      { label: "Calvinism vs Arminianism", path: "/protestantism/calvinism-vs-arminianism" },
+      { label: "Who is the Holy Spirit?", path: "/protestantism/who-is-the-holy-spirit" },
+    ],
+  },
+
+  "ephesians/4": {
+    heading: "Ephesians 4",
+    title: "Ephesians 4 Full Text and Summary: Unity and the New Self",
+    description:
+      "Read Ephesians 4 in the World English Bible with a summary, the seven “ones” of Christian unity, gifts for the church, and putting on the new self.",
+    updated: "2026-12-11",
+    intro:
+      "Ephesians 4 is the hinge of the letter. After three chapters on what God has done in Christ, Paul turns to how believers should live. He calls them to guard their unity, use Christ's gifts to build up the church, and leave the old way of life for a new one shaped by truth, kindness, and forgiveness.",
+    facts: [
+      { label: "Verses", value: "32" },
+      { label: "Type", value: "Letter (instruction for church life)" },
+      { label: "Author", value: "Paul, “the prisoner in the Lord”" },
+      { label: "Key word", value: "“Walk”, meaning how believers live (verses 1 and 17)" },
+    ],
+    sections: [
+      {
+        heading: "Summary of Ephesians 4",
+        paragraphs: [
+          "Paul begins with a plea: walk worthily of your calling, with humility, gentleness, patience, and love, eager to keep the unity of the Spirit in the bond of peace (verses 1–3). Unity is grounded in seven realities believers already share: one body, one Spirit, one hope, one Lord, one faith, one baptism, one God and Father of all (verses 4–6).",
+          "Unity does not mean sameness. The risen Christ gives gifts to each believer (verses 7–10, quoting Psalm 68:18) and gives the church apostles, prophets, evangelists, and shepherds and teachers. Their task is to equip the saints for works of service, so that the whole body grows to maturity, is no longer tossed by every wind of doctrine, and speaks the truth in love (verses 11–16).",
+          "In verses 17–24 Paul contrasts two ways of life. Those without God live with darkened understanding and hardened hearts. Believers have learned Christ differently: they are to put off the old self, be renewed in the spirit of their minds, and put on the new self, created to be like God in righteousness and holiness.",
+          "Verses 25–32 make this concrete. Stop lying and speak truth. Be angry without sinning, and do not let the sun go down on your anger. Work so you can give. Speak only words that build others up. Do not grieve the Holy Spirit. Put away bitterness and malice, and be kind, tender hearted, and forgiving, just as God in Christ forgave you.",
+        ],
+      },
+      {
+        heading: "Gifts given to equip, not to replace",
+        paragraphs: [
+          "Verses 11–12 are central to the Protestant understanding of ministry. Pastors and teachers are not given to do all the work of the church themselves. They are given “for the perfecting of the saints, to the work of serving.” This passage stands behind the Reformation conviction often summarized as the priesthood of all believers: every Christian has a part in building up Christ's body.",
+        ],
+      },
+      {
+        heading: "Can a Christian be angry without sinning?",
+        paragraphs: [
+          "Verse 26 quotes Psalm 4:4: “Be angry, and don't sin.” Paul assumes that some anger is right, such as anger at injustice, but he puts two guards around it. Deal with it quickly, before the day ends, and do not let it become a foothold for the devil. By verse 31 the unresolved kind of anger, bitterness, wrath, and slander must be put away completely.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "Ephesians 4:2–3", note: "Humility, patience, and love; keeping the unity of the Spirit." },
+      { ref: "Ephesians 4:4–6", note: "One body, one Spirit, one hope, one Lord, one faith, one baptism, one God." },
+      { ref: "Ephesians 4:11–12", note: "Christ's gifts to the church, to equip the saints for service." },
+      { ref: "Ephesians 4:15", note: "Speaking truth in love and growing up into Christ." },
+      { ref: "Ephesians 4:22–24", note: "Put off the old self, be renewed in mind, put on the new self." },
+      { ref: "Ephesians 4:32", note: "Be kind, tender hearted, forgiving, as God in Christ forgave you." },
+    ],
+    faq: [
+      {
+        q: "What are the seven ones in Ephesians 4?",
+        a: "One body, one Spirit, one hope, one Lord, one faith, one baptism, and one God and Father of all (Ephesians 4:4–6). Paul lists them to show that Christian unity already exists in God and must be guarded, not created.",
+      },
+      {
+        q: "What are the five gifts in Ephesians 4:11?",
+        a: "Apostles, prophets, evangelists, and shepherds (pastors) and teachers. Some count four because shepherds and teachers may describe one role. Paul's point is their purpose: to equip every believer for service and build up the church.",
+      },
+      {
+        q: "What does “don't let the sun go down on your wrath” mean?",
+        a: "Do not let anger linger. Paul urges believers to resolve anger quickly, so it does not turn into bitterness or give the devil an opportunity to divide them (Ephesians 4:26–27).",
+      },
+      {
+        q: "What is the new self in Ephesians 4?",
+        a: "The new way of life believers receive in Christ, “created in righteousness and holiness of truth” (verse 24). Paul describes it like changing clothes: taking off old habits such as lying and bitterness and putting on truth, generosity, and kindness.",
+      },
+    ],
+    related: [
+      { label: "Bible verses about forgiveness", path: "/christian-living/bible-verses-about-forgiveness" },
+      { label: "The armor of God in Ephesians 6", path: "/bible-study/armor-of-god-ephesians-6" },
+      { label: "Fruit of the Spirit Bible study", path: "/bible-study/fruit-of-the-spirit-study" },
+    ],
+  },
+
+  "romans/12": {
+    heading: "Romans 12",
+    title: "Romans 12 Full Text and Summary: A Living Sacrifice",
+    description:
+      "Read Romans 12 in the World English Bible with a summary, what a living sacrifice means, spiritual gifts in the body, and how to overcome evil with good.",
+    updated: "2026-12-11",
+    intro:
+      "Romans 12 is where Paul turns from the gospel to the life it produces. After eleven chapters on God's mercy, he urges believers to offer their whole lives to God, to serve one another with their different gifts, and to love sincerely, even toward their enemies.",
+    facts: [
+      { label: "Verses", value: "21" },
+      { label: "Type", value: "Letter (Christian living)" },
+      { label: "Author", value: "Paul the apostle" },
+      { label: "Written", value: "From Corinth, around AD 57" },
+    ],
+    sections: [
+      {
+        heading: "Summary of Romans 12",
+        paragraphs: [
+          "The chapter opens with “therefore,” linking everything that follows to God's mercies described in chapters 1–11. In light of those mercies, believers should present their bodies as a living sacrifice, holy and acceptable to God. Instead of being conformed to this world, they are to be transformed by the renewing of their minds (verses 1–2).",
+          "Verses 3–8 describe the church as one body with many members. No one should think too highly of themselves. Each believer has received gifts by grace, such as prophecy, serving, teaching, encouraging, giving, leading, and showing mercy, and should use them wholeheartedly for the good of the others.",
+          "Verses 9–16 give a rapid series of commands about love: sincere, devoted, honoring others above self, rejoicing in hope, patient in trouble, faithful in prayer, generous, and hospitable. Believers are to rejoice with those who rejoice and weep with those who weep.",
+          "Verses 17–21 deal with people who do wrong. Do not repay evil for evil, live at peace with everyone as far as it depends on you, and leave vengeance to God. Instead, meet an enemy's needs. The chapter ends: “Don't be overcome by evil, but overcome evil with good.”",
+        ],
+      },
+      {
+        heading: "What is a living sacrifice?",
+        paragraphs: [
+          "In the Old Testament, sacrifices were killed and offered on an altar. Paul uses that picture in a new way. Because Christ has made the final sacrifice for sin, believers do not offer animals to be forgiven. They offer themselves, their bodies and daily lives, as a response of thanks. Paul calls this their “spiritual service,” which can also be translated “reasonable” or “rational worship”: the fitting response to God's mercy is an entire life given back to him.",
+        ],
+      },
+      {
+        heading: "Heaping coals of fire",
+        paragraphs: [
+          "Verse 20 quotes Proverbs 25:21–22. “Heap coals of fire on his head” sounds like revenge, but in context it is the opposite. Most interpreters understand it as kindness that produces a burning sense of shame and may lead the enemy to repentance. Paul's own conclusion in verse 21 makes the aim clear: evil is defeated by good, not by more evil.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "Romans 12:1", note: "Present your bodies a living sacrifice, holy and acceptable to God." },
+      { ref: "Romans 12:2", note: "Be transformed by the renewing of your mind." },
+      { ref: "Romans 12:5", note: "Many members, one body in Christ." },
+      { ref: "Romans 12:12", note: "Rejoicing in hope, enduring in troubles, steadfast in prayer." },
+      { ref: "Romans 12:15", note: "Rejoice with those who rejoice; weep with those who weep." },
+      { ref: "Romans 12:21", note: "Overcome evil with good." },
+    ],
+    faq: [
+      {
+        q: "What is the main message of Romans 12?",
+        a: "Because God has shown such mercy in Christ, believers should give their whole lives to him. That means a renewed mind, humble service in the church, sincere love, and answering evil with good.",
+      },
+      {
+        q: "What are the spiritual gifts in Romans 12?",
+        a: "Paul lists prophecy, serving, teaching, exhorting or encouraging, giving, leading, and showing mercy (Romans 12:6–8). The list is a sample rather than complete; 1 Corinthians 12 and Ephesians 4 name others.",
+      },
+      {
+        q: "What does Romans 12:2 mean?",
+        a: "Believers should not let the patterns of this age shape their thinking. As God renews their minds, through his word and Spirit, they become able to recognize and approve God's good, pleasing, and perfect will.",
+      },
+      {
+        q: "Does Romans 12:19 mean Christians should never seek justice?",
+        a: "Paul forbids personal revenge, not justice. In the next chapter he says governing authorities are God's servants to punish wrongdoing (Romans 13:4). Individuals leave vengeance to God and to rightful authority, and answer personal wrongs with good.",
+      },
+    ],
+    related: [
+      { label: "Romans 12:2 meaning", path: "/bible-guides/romans-12-2-meaning" },
+      { label: "Romans 8:28 meaning", path: "/bible-guides/romans-8-28-meaning" },
+      { label: "The Romans Road to salvation", path: "/protestantism/romans-road-to-salvation" },
+    ],
+  },
+
+  "psalms/35": {
+    heading: "Psalm 35",
+    title: "Psalm 35 Full Text and Summary: A Prayer Against Enemies",
+    description:
+      "Read Psalm 35 in the World English Bible with a summary, its three cycles of prayer and praise, how to read its prayers against enemies, and key verses.",
+    updated: "2026-12-11",
+    intro:
+      "Psalm 35 is David's urgent prayer for God to defend him against people who attack him without cause. He asks God to fight for him, describes the betrayal of people he once cared for, and promises to praise God publicly when he is vindicated.",
+    facts: [
+      { label: "Verses", value: "28" },
+      { label: "Type", value: "Lament with prayers against enemies" },
+      { label: "Author", value: "David (heading: “By David”)" },
+      { label: "Book of Psalms", value: "Book One (Psalms 1–41)" },
+    ],
+    sections: [
+      {
+        heading: "Summary of Psalm 35",
+        paragraphs: [
+          "The psalm moves through three cycles, and each ends with a promise of praise. In verses 1–10 David pictures God as a warrior. Take up shield and spear, he prays, and tell my soul, “I am your salvation.” He asks that those who set traps for him without cause would fall into them, and ends: “Yahweh, who is like you?”",
+          "In verses 11–18 the attack becomes personal. False witnesses accuse him. Worse, they are people he once prayed and fasted for when they were sick, mourning as if for a friend or brother. Now they mock him in his trouble. David cries, “Lord, how long will you look on?” and promises to give thanks in the great assembly.",
+          "In verses 19–28 he asks God not to stay silent but to wake up and judge him by God's own righteousness, so his enemies cannot gloat. The psalm ends with everyone who supports his righteous cause shouting for joy, and with David's own tongue speaking of God's righteousness all day long.",
+        ],
+      },
+      {
+        heading: "How should Christians pray a psalm against enemies?",
+        paragraphs: [
+          "Psalm 35 is one of the psalms with prayers against enemies, sometimes called imprecatory psalms. Christians sometimes find these hard to reconcile with Jesus' command to love and pray for our enemies (Matthew 5:44). Notice, though, what David does not do. He takes no revenge himself. He hands the injustice to God, the only righteous judge, and asks God to act. That is close to what Paul teaches in Romans 12:19.",
+          "Christians today usually pray Psalm 35 in two ways. They use it to bring real injustice honestly to God instead of acting on it themselves. They also pray it against spiritual enemies, sin, falsehood, and the devil, while praying for the repentance of the human beings who wrong them.",
+        ],
+      },
+      {
+        heading: "Psalm 35 in the New Testament",
+        paragraphs: [
+          "In John 15:25 Jesus says his enemies fulfilled the word written in their law, “They hated me without a cause.” That phrase appears in Psalm 35:19 and Psalm 69:4. Jesus saw his own rejection in David's experience of being repaid evil for good, so Christians read Psalm 35 as pointing forward to Christ, the righteous sufferer whom God vindicated.",
+        ],
+      },
+    ],
+    keyVerses: [
+      { ref: "Psalm 35:1", note: "“Contend, Yahweh, with those who contend with me.”" },
+      { ref: "Psalm 35:3", note: "“Tell my soul, ‘I am your salvation.’”" },
+      { ref: "Psalm 35:10", note: "“Yahweh, who is like you, who delivers the poor?”" },
+      { ref: "Psalm 35:19", note: "Those who hate me without a cause; cited by Jesus in John 15:25." },
+      { ref: "Psalm 35:27", note: "“May Yahweh be magnified, who has pleasure in the prosperity of his servant!”" },
+    ],
+    faq: [
+      {
+        q: "What is Psalm 35 used for?",
+        a: "Believers pray Psalm 35 when they are falsely accused, betrayed, or attacked without cause. It gives words for asking God to defend them and to judge rightly, instead of taking revenge themselves.",
+      },
+      {
+        q: "Is it right for Christians to pray Psalm 35?",
+        a: "Yes, with the whole Bible in view. David leaves vengeance to God rather than taking it himself, as Romans 12:19 also teaches. Christians can pray against injustice and spiritual evil while also praying for their persecutors, as Jesus commanded.",
+      },
+      {
+        q: "Who were David's enemies in Psalm 35?",
+        a: "The psalm does not name them. It describes false witnesses and former friends who repaid his kindness with mockery. Some link it to the time when Saul's court turned against David, but the psalm itself gives no historical setting.",
+      },
+      {
+        q: "Where is Psalm 35 quoted in the New Testament?",
+        a: "Jesus refers to its words “hated me without a cause” (Psalm 35:19, also Psalm 69:4) in John 15:25, applying them to the hatred he faced from his opponents.",
+      },
+    ],
+    related: [
+      { label: "Psalm 91 meaning, verse by verse", path: "/bible-guides/psalm-91-meaning" },
+      { label: "Bible verses about fear", path: "/bible-guides/bible-verses-about-fear" },
+      { label: "Bible verses about forgiveness", path: "/christian-living/bible-verses-about-forgiveness" },
     ],
   },
 };

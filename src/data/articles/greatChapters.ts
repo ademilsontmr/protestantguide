@@ -13,7 +13,7 @@ const WEB_SOURCE = {
 
 export const greatChapterArticles: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "1-corinthians-13-meaning",
     title: "1 Corinthians 13 Meaning: What “Love Is Patient” Really Says",
     description:
@@ -162,7 +162,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "To explore the theme more widely, browse our collection of [Bible verses on love](/bible/bible-verses-about-love), and to see how the Spirit cultivates these traits, work through our [study of the fruit of the Spirit](/bible-study/fruit-of-the-spirit-study).",
+        text: "To explore the theme more widely, browse our collection of [Bible verses on love](/bible-guides/bible-verses-about-love), and to see how the Spirit cultivates these traits, work through our [study of the fruit of the Spirit](/bible-study/fruit-of-the-spirit-study).",
       },
       {
         type: "h2",
@@ -187,7 +187,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "proverbs-31-woman",
     title: "Proverbs 31 Woman: The Woman of Valor Explained",
     description:
@@ -321,7 +321,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "To go further into Israel’s wisdom literature, read our guide to the [meaning of Proverbs 3:5–6](/bible/proverbs-3-5-6-meaning), and to see how these values shape family life, visit our page on [biblical wisdom in relationships](/christian-living/biblical-wisdom-for-relationships).",
+        text: "To go further into Israel’s wisdom literature, read our guide to the [meaning of Proverbs 3:5–6](/bible-guides/proverbs-3-5-6-meaning), and to see how these values shape family life, visit our page on [biblical wisdom in relationships](/christian-living/biblical-wisdom-for-relationships).",
       },
       {
         type: "h2",
@@ -350,7 +350,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "ecclesiastes-3-meaning",
     title: "Ecclesiastes 3 Meaning: A Time for Everything Under Heaven",
     description:
@@ -478,7 +478,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Ministers frequently choose this chapter for memorial services because it gives words to what grieving people experience. A time to be born and a time to die frames an entire life between two moments that God has appointed and knows. The time to weep assures families that tears are not a failure of faith. Verse 11 holds out a gentle hope: even this season, which seems anything but beautiful, rests in the hands of a God who makes everything fitting in its time. If you are grieving, our collections of [Scripture for times of grief](/christian-living/bible-verses-for-grief) and [verses about death and heaven](/bible/bible-verses-about-death-and-heaven) extend that hope.",
+        text: "Ministers frequently choose this chapter for memorial services because it gives words to what grieving people experience. A time to be born and a time to die frames an entire life between two moments that God has appointed and knows. The time to weep assures families that tears are not a failure of faith. Verse 11 holds out a gentle hope: even this season, which seems anything but beautiful, rests in the hands of a God who makes everything fitting in its time. If you are grieving, our collections of [Scripture for times of grief](/christian-living/bible-verses-for-grief) and [verses about death and heaven](/bible-guides/bible-verses-about-death-and-heaven) extend that hope.",
       },
       {
         type: "h2",
@@ -516,7 +516,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "psalm-139-meaning",
     title: "Psalm 139 Meaning: Fearfully and Wonderfully Made by God",
     description:
@@ -653,7 +653,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "If Psalm 139 encourages you, you may also draw strength from our studies of [the meaning of Psalm 23](/bible-study/psalm-23-meaning) and [the meaning of Psalm 121](/bible/psalm-121-meaning), as well as our list of [Scripture for anxiety and worry](/bible/bible-verses-about-anxiety-and-worry).",
+        text: "If Psalm 139 encourages you, you may also draw strength from our studies of [the meaning of Psalm 23](/bible-study/psalm-23-meaning) and [the meaning of Psalm 121](/bible-guides/psalm-121-meaning), as well as our list of [Scripture for anxiety and worry](/bible-guides/bible-verses-about-anxiety-and-worry).",
       },
       {
         type: "h2",

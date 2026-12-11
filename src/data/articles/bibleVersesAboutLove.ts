@@ -1,7 +1,7 @@
 import type { ProtestantArticle } from "../articleTypes";
 
 export const bibleVersesAboutLoveArticle: ProtestantArticle = {
-  pillar: "bible",
+  pillar: "bible-guides",
   slug: "bible-verses-about-love",
   title: "Bible Verses About Love: How God Loves Us and How We Love",
   description:
@@ -139,7 +139,7 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
     },
     {
       type: "p",
-      text: "Although it is the chapter heard at most weddings, [1 Corinthians 13](/bible/1-corinthians-13-meaning) was not composed for one. Paul sent it to Corinthian believers who prized dramatic gifts such as tongues, prophecy, and special knowledge, even as they dragged each other into court and shamed poorer members at the Lord's Supper. The beloved portrait of love is really a mirror for a fractious congregation. That setting makes it more practical, not less, for spouses, housemates, colleagues, and churches.",
+      text: "Although it is the chapter heard at most weddings, [1 Corinthians 13](/bible-guides/1-corinthians-13-meaning) was not composed for one. Paul sent it to Corinthian believers who prized dramatic gifts such as tongues, prophecy, and special knowledge, even as they dragged each other into court and shamed poorer members at the Lord's Supper. The beloved portrait of love is really a mirror for a fractious congregation. That setting makes it more practical, not less, for spouses, housemates, colleagues, and churches.",
     },
     {
       type: "ul",

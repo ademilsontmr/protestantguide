@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom";
 import { linkTo } from "@/lib/site";
 import { BookOpen, ChevronRight, Church, Heart, Scroll, Sun } from "lucide-react";
-import { PILLARS } from "@/lib/pillars";
+import { NAV_PILLARS } from "@/lib/pillars";
 import type { PillarId } from "@/lib/pillars";
 
 const PILLAR_ICONS: Record<PillarId, typeof BookOpen> = {
   bible: BookOpen,
+  "bible-guides": BookOpen,
   prayers: Heart,
   devotionals: Sun,
   "bible-study": Scroll,
@@ -28,7 +29,7 @@ export function PillarsSection() {
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {PILLARS.map((pillar) => {
+          {NAV_PILLARS.map((pillar) => {
             const Icon = PILLAR_ICONS[pillar.id];
             return (
               <article

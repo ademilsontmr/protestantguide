@@ -15,8 +15,9 @@ import TermsOfUse from "@/pages/TermsOfUse";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import Contact from "@/pages/Contact";
 import DonatePage from "@/pages/DonatePage";
+import BibleGuidesPage from "@/pages/BibleGuidesPage";
+import EditorialTeamPage from "@/pages/EditorialTeamPage";
 import QuizPage from "@/pages/QuizPage";
-import BlogPage from "@/pages/BlogPage";
 import DenominationQuizPage from "@/pages/DenominationQuizPage";
 import BibleBookPage from "@/pages/bible/BibleBookPage";
 import { listBibleBooks } from "@/lib/bibleBooks";
@@ -34,12 +35,13 @@ function staticRoutes(): [string, ReactElement][] {
   return [
     ["/", <Index />],
     [SITE_ROUTES.about, <AboutPage />],
+    [SITE_ROUTES.editorialTeam, <EditorialTeamPage />],
     [SITE_ROUTES.terms, <TermsOfUse />],
     [SITE_ROUTES.privacy, <PrivacyPolicy />],
     [SITE_ROUTES.contact, <Contact />],
     [SITE_ROUTES.donate, <DonatePage />],
     [SITE_ROUTES.quiz, <QuizPage />],
-    [SITE_ROUTES.blog, <BlogPage />],
+    [SITE_ROUTES.bibleGuides, <BibleGuidesPage />],
     [SITE_ROUTES.denominationQuiz, <DenominationQuizPage />],
   ];
 }

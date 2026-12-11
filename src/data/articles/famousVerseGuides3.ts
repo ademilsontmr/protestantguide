@@ -13,7 +13,7 @@ const WEB_SOURCE = {
 
 export const famousVerseArticles3: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "2-timothy-1-7-meaning",
     title: "2 Timothy 1:7 Meaning: God Gave Us No Spirit of Fear",
     description:
@@ -146,7 +146,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Another favorite promise for fearful days is explained in our guide to [Isaiah 41:10](/bible/isaiah-41-10-meaning); for a wider selection, browse [Scripture on anxiety and worry](/bible/bible-verses-about-anxiety-and-worry).",
+        text: "Another favorite promise for fearful days is explained in our guide to [Isaiah 41:10](/bible-guides/isaiah-41-10-meaning); for a wider selection, browse [Scripture on anxiety and worry](/bible-guides/bible-verses-about-anxiety-and-worry).",
       },
       {
         type: "h2",
@@ -171,7 +171,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "matthew-11-28-30-meaning",
     title: "Matthew 11:28–30 Meaning: Jesus’s Invitation to Rest",
     description:
@@ -308,7 +308,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "When worry is your heaviest load, our studies of [Philippians 4:6–7](/bible/philippians-4-6-7-meaning) and [Scripture on peace](/bible/bible-verses-about-peace) make good companions to this passage. To explore the weekly rest God wove into creation, see our survey of the [Sabbath across Protestant traditions](/protestantism/sabbath-importance-protestant-traditions-guide).",
+        text: "When worry is your heaviest load, our studies of [Philippians 4:6–7](/bible-guides/philippians-4-6-7-meaning) and [Scripture on peace](/bible-guides/bible-verses-about-peace) make good companions to this passage. To explore the weekly rest God wove into creation, see our survey of the [Sabbath across Protestant traditions](/protestantism/sabbath-importance-protestant-traditions-guide).",
       },
       {
         type: "h2",
@@ -333,7 +333,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "hebrews-11-1-meaning",
     title: "Hebrews 11:1 Meaning: Faith as Assurance of Things Hoped For",
     description:
@@ -466,7 +466,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "For a broader selection, see our collection of [Bible verses about faith](/bible/bible-verses-about-faith); if your trust in God feels fragile at the moment, [growing faith through difficult seasons](/christian-living/growing-faith-in-hard-seasons) offers down-to-earth encouragement.",
+        text: "For a broader selection, see our collection of [Bible verses about faith](/bible-guides/bible-verses-about-faith); if your trust in God feels fragile at the moment, [growing faith through difficult seasons](/christian-living/growing-faith-in-hard-seasons) offers down-to-earth encouragement.",
       },
       {
         type: "h2",
@@ -491,7 +491,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "romans-12-2-meaning",
     title: "Romans 12:2 Meaning: Transformed by Renewing Your Mind",
     description:
@@ -641,7 +641,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "philippians-4-19-meaning",
     title: "Philippians 4:19 Meaning: My God Will Supply Every Need",
     description:
@@ -778,7 +778,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The verses just ahead of this one are some of the best known in Scripture; see our studies of [Philippians 4:6–7](/bible/philippians-4-6-7-meaning) and [Philippians 4:13](/bible-study/philippians-4-13-meaning). For what Scripture teaches about generosity, read [the Bible on tithing](/christian-living/what-does-the-bible-say-about-tithing).",
+        text: "The verses just ahead of this one are some of the best known in Scripture; see our studies of [Philippians 4:6–7](/bible-guides/philippians-4-6-7-meaning) and [Philippians 4:13](/bible-study/philippians-4-13-meaning). For what Scripture teaches about generosity, read [the Bible on tithing](/christian-living/what-does-the-bible-say-about-tithing).",
       },
       {
         type: "h2",

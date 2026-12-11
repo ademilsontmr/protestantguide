@@ -13,7 +13,7 @@ const WEB_SOURCE = {
 
 export const famousVerseArticles2: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "proverbs-3-5-6-meaning",
     title: "Proverbs 3:5–6 Meaning: Trusting God With All Your Heart",
     description:
@@ -157,8 +157,8 @@ export const famousVerseArticles2: ProtestantArticle[] = [
         items: [
           "Read the whole of [Proverbs 3](/bible/proverbs/3) at once and trace how trust ties into humility, generosity, and correction.",
           "Copy both verses onto an index card and pray through a single phrase each morning for seven days.",
-          "If worry about tomorrow is pressing on you, read this passage alongside our [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry).",
-          "For God's purposes during long seasons of waiting, turn to our study of [Jeremiah 29:11](/bible/jeremiah-29-11-meaning).",
+          "If worry about tomorrow is pressing on you, read this passage alongside our [Bible verses about anxiety and worry](/bible-guides/bible-verses-about-anxiety-and-worry).",
+          "For God's purposes during long seasons of waiting, turn to our study of [Jeremiah 29:11](/bible-guides/jeremiah-29-11-meaning).",
         ],
       },
       {
@@ -172,7 +172,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "joshua-1-9-meaning",
     title: "Joshua 1:9 Meaning: Be Strong and Courageous Explained",
     description:
@@ -312,8 +312,8 @@ export const famousVerseArticles2: ProtestantArticle[] = [
           "Read all of [Joshua 1](/bible/joshua/1) out loud and mark each promise God gives before he issues a command.",
           "Identify the exact situation that frightens you and pray through verse 9 over it, one phrase at a time.",
           "Take verse 8 as your pattern and set aside daily time in Scripture, since God's word is what nourishes courage.",
-          "Gather more promises for difficult days from our collection of [Bible verses about strength](/bible/bible-verses-about-strength).",
-          "Set God's word to Joshua beside his word to Israel in exile in [Isaiah 41:10](/bible/isaiah-41-10-meaning).",
+          "Gather more promises for difficult days from our collection of [Bible verses about strength](/bible-guides/bible-verses-about-strength).",
+          "Set God's word to Joshua beside his word to Israel in exile in [Isaiah 41:10](/bible-guides/isaiah-41-10-meaning).",
         ],
       },
       {
@@ -331,7 +331,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "romans-8-28-meaning",
     title: "Romans 8:28 Meaning: All Things Work Together for Good",
     description:
@@ -476,7 +476,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
           "Read [Romans 8](/bible/romans/8) aloud from start to finish, from \"no condemnation\" through \"no separation.\"",
           "Write about a past hardship in which you can now trace God's shaping hand, and give thanks for it.",
           "Take honest questions to our article [Why does God allow suffering?](/christian-living/why-does-god-allow-suffering).",
-          "Keep a set of promises within reach from our [Bible verses about hope](/bible/bible-verses-about-hope).",
+          "Keep a set of promises within reach from our [Bible verses about hope](/bible-guides/bible-verses-about-hope).",
         ],
       },
       {
@@ -490,7 +490,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "isaiah-40-31-meaning",
     title: "Isaiah 40:31 Meaning: Renewed Strength, Wings Like Eagles",
     description:
@@ -630,8 +630,8 @@ export const famousVerseArticles2: ProtestantArticle[] = [
         items: [
           "Read [Isaiah 40](/bible/isaiah/40) in a single sitting and observe how much of the chapter describes God before any promise appears.",
           "Set a regular time each day to wait on God in quiet prayer, even if it is only five minutes.",
-          "Look for more passages for difficult seasons in our [Bible verses about strength](/bible/bible-verses-about-strength).",
-          "Carry on into the following chapter's promise with our study of [Isaiah 41:10](/bible/isaiah-41-10-meaning).",
+          "Look for more passages for difficult seasons in our [Bible verses about strength](/bible-guides/bible-verses-about-strength).",
+          "Carry on into the following chapter's promise with our study of [Isaiah 41:10](/bible-guides/isaiah-41-10-meaning).",
         ],
       },
       {

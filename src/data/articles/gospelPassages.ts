@@ -298,7 +298,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "isaiah-53-meaning",
     title: "Isaiah 53 Meaning: Who Is the Suffering Servant?",
     description:
@@ -443,7 +443,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "psalm-27-meaning",
     title: "Psalm 27 Meaning: The Lord Is My Light and Salvation",
     description:
@@ -538,7 +538,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In the closing line David addresses himself, or maybe all of us who read: \"Wait for Yahweh. Be strong, and let your heart take courage. Yes, wait for Yahweh.\" The instruction to wait comes twice, bracketing the call to be brave. To wait is not to quit. It takes courage to resist seizing control while God is at work. Isaiah 40:31 offers a similar promise to those who wait, which we unpack in our study of [Isaiah 40:31](/bible/isaiah-40-31-meaning).",
+        text: "In the closing line David addresses himself, or maybe all of us who read: \"Wait for Yahweh. Be strong, and let your heart take courage. Yes, wait for Yahweh.\" The instruction to wait comes twice, bracketing the call to be brave. To wait is not to quit. It takes courage to resist seizing control while God is at work. Isaiah 40:31 offers a similar promise to those who wait, which we unpack in our study of [Isaiah 40:31](/bible-guides/isaiah-40-31-meaning).",
       },
       {
         type: "h2",
@@ -556,7 +556,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Read Psalm 27 alongside [Psalm 23](/bible-study/psalm-23-meaning), which pictures the Lord shepherding us through the valley, and [Psalm 46:10](/bible/psalm-46-10-meaning), where God tells his people to be still. If anxiety is heavy on you today, our [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace) can help you turn this psalm into your own words.",
+        text: "Read Psalm 27 alongside [Psalm 23](/bible-study/psalm-23-meaning), which pictures the Lord shepherding us through the valley, and [Psalm 46:10](/bible-guides/psalm-46-10-meaning), where God tells his people to be still. If anxiety is heavy on you today, our [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace) can help you turn this psalm into your own words.",
       },
       {
         type: "h2",

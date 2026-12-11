@@ -5,7 +5,7 @@ const guides = [
   {
     title: "66 Books of the Bible",
     description: "Protestant canon overview—Old and New Testaments with a reading roadmap.",
-    to: "/bible/66-books-of-the-bible/",
+    to: "/bible-guides/66-books-of-the-bible/",
     icon: BookOpen,
   },
   {

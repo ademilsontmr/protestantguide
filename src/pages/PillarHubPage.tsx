@@ -13,6 +13,7 @@ import { absoluteUrl, linkTo } from "@/lib/site";
 
 const ICONS: Record<PillarId, typeof BookOpen> = {
   bible: BookOpen,
+  "bible-guides": BookOpen,
   prayers: BookOpen,
   devotionals: BookOpen,
   "bible-study": BookOpen,

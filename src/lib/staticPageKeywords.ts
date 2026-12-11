@@ -1,14 +1,13 @@
 export const HOME_PAGE_KEYWORDS =
   "Protestant Guide homepage, Protestant Scripture hub, English Bible prayers devotionals, Six pillars discipleship";
 
-export const BLOG_PAGE_KEYWORDS =
-  "Protestant Guide blog index, Protestant faith articles hub, Scripture prayer study guides catalog";
-
 export const STATIC_PAGE_KEYWORDS: Record<string, string> = {
   "/about":
     "about Protestant Guide, Protestant editorial mission, free Bible study resources team",
   "/donate":
     "support Protestant Guide, donate Protestant Bible resources, Stripe PayPal ministry gift",
+  "/editorial-team":
+    "Protestant Guide editorial team, Bible guide review process, Christian content editorial standards",
   "/contact":
     "contact Protestant Guide, Bible resource questions, Protestant content feedback email",
   "/terms":

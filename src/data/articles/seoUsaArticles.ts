@@ -3,7 +3,7 @@ import type { ProtestantArticle } from "../articleTypes";
 /** High-intent U.S. Protestant SEO articles (Google / YouVersion / Bible Gateway trends). */
 export const seoUsaArticles: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "psalm-91-meaning",
     title: "Psalm 91 Meaning: Refuge, Fear, and Trusting God",
     description:
@@ -132,7 +132,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Let Psalm 91 sit beside [Psalm 46](/bible/psalm-46-10-meaning), where God is a refuge and strength; Romans 8:35–39, where nothing can cut us off from Christ’s love; and John 16:33, where Jesus offers peace in the middle of trouble. Taken together they show that Christ does not pledge to deflect every arrow. He pledges His presence now, resurrection later, and complete rescue for everyone who trusts Him.",
+        text: "Let Psalm 91 sit beside [Psalm 46](/bible-guides/psalm-46-10-meaning), where God is a refuge and strength; Romans 8:35–39, where nothing can cut us off from Christ’s love; and John 16:33, where Jesus offers peace in the middle of trouble. Taken together they show that Christ does not pledge to deflect every arrow. He pledges His presence now, resurrection later, and complete rescue for everyone who trusts Him.",
       },
       {
         type: "h2",
@@ -166,7 +166,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "psalm-121-meaning",
     title: "Psalm 121 Meaning: The Lord Who Keeps You on the Way",
     description:
@@ -274,7 +274,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-gods-promises",
     title: "Bible Verses About God's Promises: Key Texts to Know",
     description:
@@ -401,7 +401,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-hope",
     title: "Bible Verses About Hope When Life Feels Hopeless",
     description:
@@ -515,7 +515,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-for-healing",
     title: "Bible Verses for Healing: Scripture, Prayer, and Hope",
     description:
@@ -629,7 +629,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Ask God plainly for relief today. If the pain stays, refuse to judge your Father’s love by a scan or a lab report. Turn to our full [prayer for healing and strength](/prayers/prayer-for-healing-and-strength). Read our [Bible verses about anxiety](/bible/bible-verses-about-anxiety-and-worry) when fear piles onto sickness, and meditate on the Psalms online one breath at a time. Each partial recovery is a small preview of the resurrection body Paul describes (1 Corinthians 15:42–44).",
+        text: "Ask God plainly for relief today. If the pain stays, refuse to judge your Father’s love by a scan or a lab report. Turn to our full [prayer for healing and strength](/prayers/prayer-for-healing-and-strength). Read our [Bible verses about anxiety](/bible-guides/bible-verses-about-anxiety-and-worry) when fear piles onto sickness, and meditate on the Psalms online one breath at a time. Each partial recovery is a small preview of the resurrection body Paul describes (1 Corinthians 15:42–44).",
       },
       {
         type: "h2",
@@ -650,7 +650,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-anxiety-and-worry",
     title: "Bible Verses About Anxiety and Worry: What Scripture Says",
     description:
@@ -896,7 +896,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Many parents speak the blessing of Numbers 6:24–26 or the words of [Psalm 121](/bible/psalm-121-meaning) over their children at lights-out, teaching them that Jesus is close when the dark seems huge. If bad dreams keep returning, read [Psalm 91](/bible/psalm-91-meaning) together and leave a Bible on the nightstand—not as a lucky object, but as the truth within reach.",
+        text: "Many parents speak the blessing of Numbers 6:24–26 or the words of [Psalm 121](/bible-guides/psalm-121-meaning) over their children at lights-out, teaching them that Jesus is close when the dark seems huge. If bad dreams keep returning, read [Psalm 91](/bible-guides/psalm-91-meaning) together and leave a Bible on the nightstand—not as a lucky object, but as the truth within reach.",
       },
       {
         type: "h2",
@@ -912,7 +912,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Worry at bedtime is usually daytime fear that followed you home. During the same week you begin praying this prayer, work through our [Bible verses about anxiety](/bible/bible-verses-about-anxiety-and-worry). Philippians 4 and Psalm 94 speak to waking hours, yet they apply just as much when your mind lies in the dark replaying worst-case scenarios.",
+        text: "Worry at bedtime is usually daytime fear that followed you home. During the same week you begin praying this prayer, work through our [Bible verses about anxiety](/bible-guides/bible-verses-about-anxiety-and-worry). Philippians 4 and Psalm 94 speak to waking hours, yet they apply just as much when your mind lies in the dark replaying worst-case scenarios.",
       },
       {
         type: "h2",

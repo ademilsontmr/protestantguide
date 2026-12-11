@@ -3,7 +3,7 @@
  * The React app replaces #root on load; this markup exists so crawlers that do not run JavaScript
  * (and the first paint) see the same navigation paths a reader has.
  */
-import { PILLARS } from "@/lib/pillars";
+import { NAV_PILLARS } from "@/lib/pillars";
 import { linkTo } from "@/lib/site";
 import { escapeHtml } from "./escape";
 
@@ -11,9 +11,9 @@ type Crumb = { name: string; path: string };
 
 const NAV_LINKS: Crumb[] = [
   { name: "Home", path: "/" },
-  ...PILLARS.map((p) => ({ name: p.navLabel, path: p.path })),
+  ...NAV_PILLARS.map((p) => ({ name: p.navLabel, path: p.path })),
   { name: "Bible Verses", path: "/bible-verses" },
-  { name: "Blog", path: "/blog" },
+  { name: "Bible Guides", path: "/bible-guides" },
   { name: "Faith Quiz", path: "/quiz" },
 ];
 

@@ -564,7 +564,7 @@ export const wave2Solas: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Solus Christus has an outward edge. Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6, WEB). Peter told the authorities in Jerusalem, “There is salvation in no one else, for there is no other name under heaven, that is given among men, by which we must be saved!” (Acts 4:12, WEB). Historic Protestantism reads these verses as meaning that salvation comes only through the person and work of Jesus. See [John 14:6 meaning](/bible/john-14-6-meaning) for a closer look.",
+        text: "Solus Christus has an outward edge. Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6, WEB). Peter told the authorities in Jerusalem, “There is salvation in no one else, for there is no other name under heaven, that is given among men, by which we must be saved!” (Acts 4:12, WEB). Historic Protestantism reads these verses as meaning that salvation comes only through the person and work of Jesus. See [John 14:6 meaning](/bible-guides/john-14-6-meaning) for a closer look.",
       },
       {
         type: "p",

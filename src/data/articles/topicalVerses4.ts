@@ -7,7 +7,7 @@ const WEB_SOURCE = {
 
 export const topicalVerseArticles4: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "short-bible-verses",
     title: "Short Bible Verses to Memorize, Organized by Theme",
     description:
@@ -50,7 +50,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Teaching little ones instead? Our list of [Bible verses for kids](/bible/bible-verses-for-kids) offers simpler lines. The selections on this page are chosen for adult readers looking for short passages that still carry real doctrinal depth.",
+        text: "Teaching little ones instead? Our list of [Bible verses for kids](/bible-guides/bible-verses-for-kids) offers simpler lines. The selections on this page are chosen for adult readers looking for short passages that still carry real doctrinal depth.",
       },
       {
         type: "h2",
@@ -200,7 +200,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Learning verses by heart is neither a competition nor a method for winning God’s approval. It is a way to stockpile truth so the Holy Spirit can recall it to your mind at the moment you need it. In Psalm 119:11 the psalmist speaks of treasuring God’s word in his heart, and believers across the centuries have discovered that a line memorized in quiet times becomes a rope to grab in a crisis. For help moving on to longer readings, try our guide on [how to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners).",
+        text: "Learning verses by heart is neither a competition nor a method for winning God’s approval. It is a way to stockpile truth so the Holy Spirit can recall it to your mind at the moment you need it. In Psalm 119:11 the psalmist speaks of treasuring God’s word in his heart, and believers across the centuries have discovered that a line memorized in quiet times becomes a rope to grab in a crisis. For help moving on to longer readings, try our guide on [how to read the Bible for beginners](/bible-guides/how-to-read-the-bible-for-beginners).",
       },
       {
         type: "h2",
@@ -213,7 +213,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-thankfulness",
     title: "Bible Verses About Thankfulness and a Grateful Heart",
     description:
@@ -409,7 +409,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-fear",
     title: "Bible Verses About Fear: God’s Repeated “Fear Not”",
     description:
@@ -452,7 +452,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Two famous passages on fear have dedicated pages of their own—read our studies of [Joshua 1:9](/bible/joshua-1-9-meaning) and [Isaiah 41:10](/bible/isaiah-41-10-meaning). If what you face is mostly persistent worry, our [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) may be a better match. Here we concentrate on the many other moments when God addresses frightened people.",
+        text: "Two famous passages on fear have dedicated pages of their own—read our studies of [Joshua 1:9](/bible-guides/joshua-1-9-meaning) and [Isaiah 41:10](/bible-guides/isaiah-41-10-meaning). If what you face is mostly persistent worry, our [Bible verses about anxiety and worry](/bible-guides/bible-verses-about-anxiety-and-worry) may be a better match. Here we concentrate on the many other moments when God addresses frightened people.",
       },
       {
         type: "h2",
@@ -615,7 +615,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-for-women",
     title: "Bible Verses for Women: Identity, Courage, and Hope",
     description:
@@ -721,7 +721,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The book of Proverbs closes with a poem honoring a woman of valor. It is a staple of Mother’s Day sermons and women’s retreats, and depending on how it is handled it can either lift women up or weigh them down. Read as a lifetime portrait of wisdom in action, it is lovely. Our [Proverbs 31 woman](/bible/proverbs-31-woman) guide explains it in full; below are several of its key lines together with related verses on wisdom.",
+        text: "The book of Proverbs closes with a poem honoring a woman of valor. It is a staple of Mother’s Day sermons and women’s retreats, and depending on how it is handled it can either lift women up or weigh them down. Read as a lifetime portrait of wisdom in action, it is lovely. Our [Proverbs 31 woman](/bible-guides/proverbs-31-woman) guide explains it in full; below are several of its key lines together with related verses on wisdom.",
       },
       {
         type: "ul",

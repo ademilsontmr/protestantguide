@@ -1,109 +1,142 @@
-import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { Heart } from "lucide-react";
+import { ArrowRight, BookOpen, Heart, Mail, Sparkles } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
-import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
-import { BIBLE_VERSES_FOOTER_LINKS, BIBLE_VERSES_NAV_LABEL } from "@/lib/bibleVersesNav";
-import { FOOTER_EXPLORE_LINKS, FOOTER_LEGAL_LINKS, FOOTER_QUIZ_LINKS, FOOTER_TAGLINE } from "@/lib/siteNav";
+import { SITE_EMAIL, SITE_NAME, linkTo } from "@/lib/site";
+import { BIBLE_VERSES_HUB_PATH } from "@/lib/bibleVersesNav";
+import {
+  FOOTER_COLUMNS,
+  FOOTER_LEGAL_LINKS,
+  FOOTER_TAGLINE,
+  FOOTER_VERSE_TOPICS,
+  QUIZ_CTA,
+  SITE_ROUTES,
+} from "@/lib/siteNav";
 import { DonateCta } from "@/components/landing/DonateCta";
 import { cn } from "@/lib/utils";
 
-function FooterLinkColumn({
-  title,
-  children,
-  className,
-}: {
-  title: string;
-  children: ReactNode;
-  className?: string;
-}) {
-  return (
-    <div className={cn("flex h-full min-w-[9.5rem] flex-col lg:min-w-[8.5rem] xl:min-w-[9.5rem]", className)}>
-      <h2 className="mb-4 min-h-[1.75rem] text-center font-display text-lg font-semibold leading-tight md:text-left">
-        {title}
-      </h2>
-      <ul className="space-y-2.5 text-left text-sm text-button-text/70">{children}</ul>
-    </div>
-  );
-}
+const linkClass = "text-button-text/75 underline-offset-4 transition-colors hover:text-button-text hover:underline";
 
 export function Footer() {
   return (
     <>
       <DonateCta />
-    <footer className="bg-primary px-4 py-14 text-button-text">
-      <div className="mx-auto max-w-6xl">
-        <div className="flex flex-col items-center gap-12 md:flex-row md:items-start md:justify-between md:gap-10">
-          <div className="flex w-full max-w-sm flex-col items-center text-center md:items-start md:text-left">
-            <BrandLogo variant="onDark" className="mb-4 self-center md:self-start" />
-            <p className="mb-3 text-sm leading-relaxed text-button-text/70">{FOOTER_TAGLINE}</p>
-            <p className="text-sm text-button-text/70">
-              <a href={`mailto:${SITE_EMAIL}`} className="hover:text-button-text break-all">
+      <footer className="relative overflow-hidden bg-primary text-button-text">
+        <div className="h-1 w-full bg-gradient-accent" aria-hidden />
+        <div
+          className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-button-text/5"
+          aria-hidden
+        />
+
+        <div className="relative mx-auto max-w-6xl px-4 pb-8 pt-14 md:pt-16">
+          <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
+            <div className="lg:col-span-4">
+              <BrandLogo variant="onDark" />
+              <p className="mt-4 max-w-sm text-sm leading-relaxed text-button-text/70">{FOOTER_TAGLINE}</p>
+
+              <figure className="mt-6 max-w-sm border-l-2 border-gold/70 pl-4">
+                <blockquote className="font-display text-lg italic leading-snug text-button-text/90">
+                  “Your word is a lamp to my feet, and a light for my path.”
+                </blockquote>
+                <figcaption className="mt-2 text-xs uppercase tracking-widest text-button-text/50">
+                  Psalm 119:105 · WEB
+                </figcaption>
+              </figure>
+
+              <div className="mt-7 flex flex-wrap gap-3">
+                <Link
+                  to={QUIZ_CTA.to}
+                  state={{ startFresh: true }}
+                  className="inline-flex items-center gap-2 rounded-full bg-gradient-accent px-4 py-2 text-sm font-semibold text-accent-foreground shadow-sm transition hover:opacity-90"
+                >
+                  <Sparkles className="h-4 w-4" aria-hidden />
+                  Take the Faith Quiz
+                </Link>
+                <Link
+                  to={SITE_ROUTES.dailyVerse}
+                  className="inline-flex items-center gap-2 rounded-full border border-button-text/25 px-4 py-2 text-sm font-semibold text-button-text transition hover:border-button-text/60"
+                >
+                  <BookOpen className="h-4 w-4" aria-hidden />
+                  Verse of the Day
+                </Link>
+              </div>
+            </div>
+
+            <div className="lg:col-span-8">
+              <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
+                {FOOTER_COLUMNS.map((column) => (
+                  <nav key={column.title} aria-label={column.title}>
+                    <h2 className="mb-4 font-body text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+                      {column.title}
+                    </h2>
+                    <ul className="space-y-3 text-[0.95rem]">
+                      {column.links.map((item) => (
+                        <li key={item.label}>
+                          <Link
+                            to={item.to}
+                            className={cn(linkClass, item.accent && "font-medium text-gold hover:text-gold")}
+                          >
+                            {item.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </nav>
+                ))}
+              </div>
+
+              <div className="mt-10 rounded-2xl border border-button-text/10 bg-button-text/[0.04] p-5">
+                <div className="mb-3 flex items-center justify-between gap-4">
+                  <h2 className="font-body text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+                    Popular verse topics
+                  </h2>
+                  <Link
+                    to={linkTo(BIBLE_VERSES_HUB_PATH)}
+                    className="inline-flex items-center gap-1 text-xs font-medium text-button-text/70 hover:text-button-text"
+                  >
+                    All topics
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+                  </Link>
+                </div>
+                <ul className="flex flex-wrap gap-2">
+                  {FOOTER_VERSE_TOPICS.map((topic) => (
+                    <li key={topic.to}>
+                      <Link
+                        to={topic.to}
+                        className="inline-block rounded-full border border-button-text/15 px-3 py-1 text-sm text-button-text/80 transition hover:border-button-text/50 hover:text-button-text"
+                      >
+                        {topic.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-12 flex flex-col gap-4 border-t border-button-text/15 pt-6 text-sm text-button-text/70 md:flex-row md:items-center md:justify-between">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              <span>
+                © {new Date().getFullYear()} {SITE_NAME}
+              </span>
+              {FOOTER_LEGAL_LINKS.map((item) => (
+                <Link key={item.label} to={item.to} className="hover:text-button-text">
+                  {item.label}
+                </Link>
+              ))}
+              <a href={`mailto:${SITE_EMAIL}`} className="inline-flex items-center gap-1.5 break-all hover:text-button-text">
+                <Mail className="h-3.5 w-3.5" aria-hidden />
                 {SITE_EMAIL}
               </a>
-            </p>
-          </div>
-
-          <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-2xl sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:grid-cols-2 lg:grid-cols-4 md:gap-x-10 lg:gap-x-6 xl:gap-x-12 lg:pr-2">
-            <FooterLinkColumn title="Explore">
-              {FOOTER_EXPLORE_LINKS.map((item) => (
-                <li key={item.label}>
-                  <Link to={item.to} className="hover:text-button-text">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </FooterLinkColumn>
-
-            <FooterLinkColumn title={BIBLE_VERSES_NAV_LABEL}>
-              {BIBLE_VERSES_FOOTER_LINKS.map((item) => (
-                <li key={item.to}>
-                  <Link to={item.to} className="hover:text-button-text">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </FooterLinkColumn>
-
-            <FooterLinkColumn title="Quiz">
-              {FOOTER_QUIZ_LINKS.map((item) => (
-                <li key={item.label}>
-                  <Link
-                    to={item.to}
-                    state={item.startFresh ? { startFresh: true } : undefined}
-                    className={cn(
-                      "hover:text-button-text",
-                      item.accent && "font-medium text-accent-ink hover:text-accent-ink/90"
-                    )}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </FooterLinkColumn>
-
-            <FooterLinkColumn title="Legal">
-              {FOOTER_LEGAL_LINKS.map((item) => (
-                <li key={item.label}>
-                  <Link to={item.to} className="hover:text-button-text">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </FooterLinkColumn>
+            </div>
+            <div className="flex flex-col gap-1 md:items-end">
+              <p className="inline-flex items-center gap-1.5">
+                Made with <Heart className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden /> for the glory of God
+              </p>
+              <p className="text-xs text-button-text/50">Scripture quotations: World English Bible (public domain)</p>
+            </div>
           </div>
         </div>
-
-        <div className="mt-12 border-t border-button-text/15 pt-8 text-center text-sm text-button-text/75">
-          <p>
-            © {new Date().getFullYear()} {SITE_NAME}. All rights reserved.
-          </p>
-          <p className="mt-2 inline-flex items-center justify-center gap-1.5">
-            Made with <Heart className="h-3.5 w-3.5 fill-accent text-accent-ink" aria-hidden /> for the glory of God
-          </p>
-        </div>
-      </div>
-    </footer>
+      </footer>
     </>
   );
 }

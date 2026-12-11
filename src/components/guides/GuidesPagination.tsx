@@ -7,18 +7,18 @@ import {
 } from "@/components/ui/pagination";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { blogPageUrl, getVisibleBlogPages } from "@/lib/blogPagination";
+import { guidesPageUrl, getVisibleGuidesPages } from "@/lib/guidesPagination";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
-type BlogPaginationProps = {
+type GuidesPaginationProps = {
   currentPage: number;
   totalPages: number;
 };
 
-export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps) {
+export function GuidesPagination({ currentPage, totalPages }: GuidesPaginationProps) {
   if (totalPages <= 1) return null;
 
-  const items = getVisibleBlogPages(currentPage, totalPages);
+  const items = getVisibleGuidesPages(currentPage, totalPages);
   const prevDisabled = currentPage <= 1;
   const nextDisabled = currentPage >= totalPages;
 
@@ -36,7 +36,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
             </span>
           ) : (
             <Link
-              to={blogPageUrl(currentPage - 1)}
+              to={guidesPageUrl(currentPage - 1)}
               className={cn(buttonVariants({ variant: "ghost", size: "default" }), "gap-1 pl-2.5")}
               aria-label="Previous page"
             >
@@ -54,7 +54,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
           ) : (
             <PaginationItem key={item}>
               <Link
-                to={blogPageUrl(item)}
+                to={guidesPageUrl(item)}
                 aria-current={item === currentPage ? "page" : undefined}
                 className={cn(
                   buttonVariants({
@@ -80,7 +80,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
             </span>
           ) : (
             <Link
-              to={blogPageUrl(currentPage + 1)}
+              to={guidesPageUrl(currentPage + 1)}
               className={cn(buttonVariants({ variant: "ghost", size: "default" }), "gap-1 pr-2.5")}
               aria-label="Next page"
             >

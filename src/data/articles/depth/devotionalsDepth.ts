@@ -284,7 +284,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Learn the [Verse of the Day](/daily-verse) from Monday to Friday, review on Saturday, and say them to your family on Sunday. Once a month, add a longer passage like [Psalm 91](/bible/psalm-91-meaning) or [Psalm 121](/bible/psalm-121-meaning) for variety.",
+      text: "Learn the [Verse of the Day](/daily-verse) from Monday to Friday, review on Saturday, and say them to your family on Sunday. Once a month, add a longer passage like [Psalm 91](/bible-guides/psalm-91-meaning) or [Psalm 121](/bible-guides/psalm-121-meaning) for variety.",
     },
   ],
 };

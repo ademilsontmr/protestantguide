@@ -10,12 +10,13 @@ import { articlePath } from "@/data/articleTypes";
 import { bibleIndexPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
+import { linkTo } from "@/lib/site";
 
 export default function BibleIndexPage() {
   const books = listBibleBooks();
   const oldTestament = books.filter((b) => b.testament === "old");
   const newTestament = books.filter((b) => b.testament === "new");
-  const guides = getArticlesByPillar("bible");
+  const guides = getArticlesByPillar("bible-guides");
 
   return (
     <>
@@ -52,7 +53,12 @@ export default function BibleIndexPage() {
         {guides.length > 0 && (
           <section className="mt-14 rounded-2xl border border-border bg-surface p-8">
             <h2 className="font-display text-2xl font-bold text-primary">Bible guides</h2>
-            <p className="mt-2 text-sm text-text-muted">Articles to help you read and apply Scripture.</p>
+            <p className="mt-2 text-sm text-text-muted">
+              Articles to help you read and apply Scripture.{" "}
+              <Link to={linkTo("/bible-guides")} className="font-medium text-accent-ink hover:underline">
+                Browse all Bible guides
+              </Link>
+            </p>
             <ul className="mt-6 space-y-3">
               {guides.map((article) => (
                 <li key={article.slug}>

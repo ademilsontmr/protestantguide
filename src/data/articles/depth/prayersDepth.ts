@@ -70,7 +70,7 @@ export const PRAYERS_DEPTH: Record<string, ContentBlock[]> = {
     { type: "h2", text: "Psalms of thanks to read" },
     {
       type: "p",
-      text: "Read Psalms 100, 103, and 136 aloud. When hope runs low, add our collection of [Bible verses on God's promises](/bible/bible-verses-about-gods-promises).",
+      text: "Read Psalms 100, 103, and 136 aloud. When hope runs low, add our collection of [Bible verses on God's promises](/bible-guides/bible-verses-about-gods-promises).",
     },
   ],
   "prayer-for-anxiety-and-peace": [
@@ -92,7 +92,7 @@ export const PRAYERS_DEPTH: Record<string, ContentBlock[]> = {
     { type: "h2", text: "Verses for anxious nights" },
     {
       type: "p",
-      text: "When fear surges, turn to our [Bible verses about anxiety](/bible/bible-verses-about-anxiety-and-worry) along with prayers for peace at bedtime.",
+      text: "When fear surges, turn to our [Bible verses about anxiety](/bible-guides/bible-verses-about-anxiety-and-worry) along with prayers for peace at bedtime.",
     },
   ],
   "prayer-for-finances": [
@@ -192,7 +192,7 @@ export const PRAYERS_DEPTH: Record<string, ContentBlock[]> = {
     { type: "h2", text: "Related psalm studies" },
     {
       type: "p",
-      text: "Go deeper with our [Psalm 91 meaning](/bible/psalm-91-meaning) study and our look at [Psalm 121](/bible/psalm-121-meaning), reading each full chapter alongside.",
+      text: "Go deeper with our [Psalm 91 meaning](/bible-guides/psalm-91-meaning) study and our look at [Psalm 121](/bible-guides/psalm-121-meaning), reading each full chapter alongside.",
     },
   ],
   "prayer-for-healing-and-strength": [
@@ -214,7 +214,7 @@ export const PRAYERS_DEPTH: Record<string, ContentBlock[]> = {
     { type: "h2", text: "Healing verses to read" },
     {
       type: "p",
-      text: "Our [Bible verses for healing](/bible/bible-verses-for-healing) collection treats both miracles and medicine with pastoral honesty.",
+      text: "Our [Bible verses for healing](/bible-guides/bible-verses-for-healing) collection treats both miracles and medicine with pastoral honesty.",
     },
   ],
 };

@@ -205,7 +205,7 @@ export const whoFoundedProtestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Reformers accepted exile so that you could pull up Romans on a phone today. Protestant devotion is not a tour of historic sites; it is meeting God in his Word every day. Start with [Verse of the Day](/daily-verse) for a brief daily anchor, build a habit with our [daily Bible verse guides](/devotionals/daily-bible-verse-guide), and move on to [How to Read the Bible for Beginners](/bible/how-to-read-the-bible-for-beginners) once you want more than facts and dates.",
+        text: "Reformers accepted exile so that you could pull up Romans on a phone today. Protestant devotion is not a tour of historic sites; it is meeting God in his Word every day. Start with [Verse of the Day](/daily-verse) for a brief daily anchor, build a habit with our [daily Bible verse guides](/devotionals/daily-bible-verse-guide), and move on to [How to Read the Bible for Beginners](/bible-guides/how-to-read-the-bible-for-beginners) once you want more than facts and dates.",
       },
       {
         type: "h2",

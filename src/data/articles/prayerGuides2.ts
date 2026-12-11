@@ -494,7 +494,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Among the Bible's best-loved verses for evening is David's: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety\" (Psalm 4:8). In the previous psalm he remembered, \"I laid myself down and slept. I awakened; for Yahweh sustains me\" (Psalm 3:5). Rest is God's gift: \"he gives sleep to his loved ones\" (Psalm 127:2). And while we close our eyes, God keeps watching: \"he who keeps Israel will neither slumber nor sleep\" (Psalm 121:4). For more on that promise, see our [Psalm 121 meaning](/bible/psalm-121-meaning) study.",
+        text: "Among the Bible's best-loved verses for evening is David's: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety\" (Psalm 4:8). In the previous psalm he remembered, \"I laid myself down and slept. I awakened; for Yahweh sustains me\" (Psalm 3:5). Rest is God's gift: \"he gives sleep to his loved ones\" (Psalm 127:2). And while we close our eyes, God keeps watching: \"he who keeps Israel will neither slumber nor sleep\" (Psalm 121:4). For more on that promise, see our [Psalm 121 meaning](/bible-guides/psalm-121-meaning) study.",
       },
       {
         type: "p",

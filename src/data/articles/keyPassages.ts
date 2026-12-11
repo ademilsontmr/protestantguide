@@ -14,7 +14,7 @@ const WEB_SOURCE = {
 
 export const keyPassageArticles: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "matthew-6-33-meaning",
     title: "Matthew 6:33 Meaning: Seeking God's Kingdom First",
     description:
@@ -130,7 +130,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jesus closes the section with a saying that carries a touch of wry humor: \"Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient.\" Putting the Kingdom first releases you to take life a day at a time. Tomorrow will bring its own difficulties, and the same faithful Father will meet you in them. To go further in bringing worries to God, explore our collection of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) along with the related study on [Philippians 4:6–7](/bible/philippians-4-6-7-meaning).",
+        text: "Jesus closes the section with a saying that carries a touch of wry humor: \"Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient.\" Putting the Kingdom first releases you to take life a day at a time. Tomorrow will bring its own difficulties, and the same faithful Father will meet you in them. To go further in bringing worries to God, explore our collection of [Bible verses about anxiety and worry](/bible-guides/bible-verses-about-anxiety-and-worry) along with the related study on [Philippians 4:6–7](/bible-guides/philippians-4-6-7-meaning).",
       },
       {
         type: "h2",
@@ -155,7 +155,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "psalm-46-10-meaning",
     title: "Psalm 46:10 Meaning: Be Still and Know That I Am God",
     description:
@@ -263,7 +263,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Christians hear this psalm through the story of Christ. The God who lived \"within\" his city came to live among people in Jesus and now lives within believers by his Spirit. On the Sea of Galilee Jesus commanded a storm and it went calm, leaving his terrified disciples wondering who this was that wind and waves obeyed. The nations' fury will be silenced for good when Christ comes again. Meanwhile his people can be still, since the deciding victory was won at the cross. If this psalm resonates with you, read it alongside [Psalm 91](/bible/psalm-91-meaning) and [Psalm 121](/bible/psalm-121-meaning), two other songs about taking refuge in God.",
+        text: "Christians hear this psalm through the story of Christ. The God who lived \"within\" his city came to live among people in Jesus and now lives within believers by his Spirit. On the Sea of Galilee Jesus commanded a storm and it went calm, leaving his terrified disciples wondering who this was that wind and waves obeyed. The nations' fury will be silenced for good when Christ comes again. Meanwhile his people can be still, since the deciding victory was won at the cross. If this psalm resonates with you, read it alongside [Psalm 91](/bible-guides/psalm-91-meaning) and [Psalm 121](/bible-guides/psalm-121-meaning), two other songs about taking refuge in God.",
       },
       {
         type: "h2",
@@ -288,7 +288,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "john-14-6-meaning",
     title: "John 14:6 Meaning: Jesus the Way, the Truth, and the Life",
     description:
@@ -379,7 +379,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In John's vocabulary, life goes far beyond biological existence. It is eternal life, which John 17:3 describes as knowing the only true God and Jesus Christ, the one he sent. Jesus is where that life comes from. Everyone who comes to him is given a life that death cannot cut short, the same theme at the center of [John 10:10](/bible/john-10-10-meaning).",
+        text: "In John's vocabulary, life goes far beyond biological existence. It is eternal life, which John 17:3 describes as knowing the only true God and Jesus Christ, the one he sent. Jesus is where that life comes from. Everyone who comes to him is given a life that death cannot cut short, the same theme at the center of [John 10:10](/bible-guides/john-10-10-meaning).",
       },
       {
         type: "h2",

@@ -165,7 +165,7 @@ export const CHRISTIAN_LIVING_CLOSING: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "If you are a parent just getting started: [How to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners).",
+      text: "If you are a parent just getting started: [How to read the Bible for beginners](/bible-guides/how-to-read-the-bible-for-beginners).",
     },
   ],
   "bible-verses-about-forgiveness": [

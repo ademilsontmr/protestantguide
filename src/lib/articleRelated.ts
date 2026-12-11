@@ -61,7 +61,7 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
   "protestantism/do-protestants-believe-in-purgatory": ["what-is-heaven", "martin-luther-biography", "do-protestants-pray-to-saints", "five-solas-explained"],
   "protestantism/do-protestants-go-to-confession": ["lutheran-vs-catholic", "anglican-vs-catholic", "can-protestants-take-catholic-communion", "core-protestant-doctrines"],
   "protestantism/do-protestants-pray-the-rosary": ["do-protestants-believe-in-mary", "do-protestants-pray-to-saints", "do-protestants-celebrate-lent", "anglican-vs-catholic"],
-  "protestantism/do-protestants-celebrate-lent": ["do-protestants-pray-the-rosary", "lutheran-church-tradition-explained", "anglican-episcopal-tradition-explained", "do-protestants-go-to-confession"],
+  "protestantism/do-protestants-celebrate-lent": ["is-christmas-in-the-bible", "do-protestants-pray-the-rosary", "lutheran-church-tradition-explained", "anglican-episcopal-tradition-explained", "do-protestants-go-to-confession"],
   "protestantism/can-protestants-take-catholic-communion": ["lords-supper-views-compared", "lutheran-vs-catholic", "protestant-vs-catholic-key-differences", "do-protestants-go-to-confession"],
   "protestantism/lutheran-vs-catholic": ["are-lutherans-protestant", "martin-luther-biography", "lords-supper-views-compared", "protestant-vs-catholic-key-differences", "reformed-vs-lutheran"],
   "protestantism/anglican-vs-catholic": ["is-the-anglican-church-protestant", "anglican-episcopal-tradition-explained", "lutheran-vs-catholic", "protestant-vs-orthodox"],
@@ -197,13 +197,15 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "core-protestant-doctrines",
     "protestant-reformation-history-guide",
   ],
-  "bible/66-books-of-the-bible": [
+  "bible-guides/66-books-of-the-bible": [
     "how-to-read-the-bible-for-beginners",
     "bible-verses-about-gods-promises",
     "psalm-23-meaning",
     "bible-verses-about-strength",
   ],
-  "bible/christmas-bible-verses": [
+  "bible-guides/christmas-bible-verses": [
+    "bible-verses-for-christmas-cards",
+    "bible-verses-for-grief-at-christmas",
     "john-3-16-meaning",
     "isaiah-41-10-meaning",
     "bible-verses-about-love",
@@ -233,13 +235,13 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "chronological-bible-reading-plan-2027",
     "daily-bible-verse-habit",
   ],
-  "bible/what-is-the-bible": [
+  "bible-guides/what-is-the-bible": [
     "66-books-of-the-bible",
     "is-the-bible-reliable",
     "how-to-read-the-bible-for-beginners",
     "john-3-16-meaning",
   ],
-  "bible/is-the-bible-reliable": [
+  "bible-guides/is-the-bible-reliable": [
     "what-is-the-bible",
     "66-books-of-the-bible",
     "how-to-read-the-bible-for-beginners",
@@ -263,43 +265,43 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "everyday-discipleship-christian-life",
     "biblical-wisdom-for-relationships",
   ],
-  "bible/john-3-16-meaning": [
+  "bible-guides/john-3-16-meaning": [
     "bible-verses-about-love",
     "john-10-10-meaning",
     "bible-verses-about-gods-promises",
     "jeremiah-29-11-meaning",
   ],
-  "bible/jeremiah-29-11-meaning": [
+  "bible-guides/jeremiah-29-11-meaning": [
     "bible-verses-about-hope",
     "bible-verses-about-gods-promises",
     "isaiah-41-10-meaning",
     "john-3-16-meaning",
   ],
-  "bible/isaiah-41-10-meaning": [
+  "bible-guides/isaiah-41-10-meaning": [
     "bible-verses-about-anxiety-and-worry",
     "philippians-4-6-7-meaning",
     "psalm-91-meaning",
     "bible-verses-about-strength",
   ],
-  "bible/philippians-4-6-7-meaning": [
+  "bible-guides/philippians-4-6-7-meaning": [
     "bible-verses-about-anxiety-and-worry",
     "isaiah-41-10-meaning",
     "psalm-121-meaning",
     "jeremiah-29-11-meaning",
   ],
-  "bible/john-10-10-meaning": [
+  "bible-guides/john-10-10-meaning": [
     "john-3-16-meaning",
     "psalm-91-meaning",
     "bible-verses-about-gods-promises",
     "bible-verses-about-hope",
   ],
-  "bible/bible-verses-about-love": [
+  "bible-guides/bible-verses-about-love": [
     "bible-verses-about-gods-promises",
     "bible-verses-about-hope",
     "psalm-91-meaning",
     "bible-verses-about-anxiety-and-worry",
   ],
-  "bible/how-to-read-the-bible-for-beginners": [
+  "bible-guides/how-to-read-the-bible-for-beginners": [
     "66-books-of-the-bible",
     "bible-verses-about-hope",
     "bible-verses-about-anxiety-and-worry",
@@ -376,7 +378,8 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
 
 /** Flagship slugs when topic clusters are thin (same pillar only). */
 const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
-  bible: [
+  bible: [],
+  "bible-guides": [
     "christmas-bible-verses",
     "short-bible-verses",
     "1-corinthians-13-meaning",

@@ -31,7 +31,8 @@ const BibleVersesHubPage = lazy(() => import("./pages/BibleVersesHubPage"));
 const BibleIndexPage = lazy(() => import("./pages/bible/BibleIndexPage"));
 const BibleChapterPage = lazy(() => import("./pages/bible/BibleChapterPage"));
 const BibleBookRoute = lazy(() => import("./pages/bible/BibleBookRoute"));
-const BlogPage = lazy(() => import("./pages/BlogPage"));
+const EditorialTeamPage = lazy(() => import("./pages/EditorialTeamPage"));
+const BibleGuidesPage = lazy(() => import("./pages/BibleGuidesPage"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient();
@@ -84,7 +85,8 @@ const App = () => (
             <Route path="/bible/:book/:chapter" element={<BibleChapterPage />} />
             <Route path="/bible/:book" element={<BibleBookRoute />} />
 
-            {PILLARS.filter((p) => p.id !== "bible").map((pillar) => (
+            <Route path="/bible-guides" element={<BibleGuidesPage />} />
+            {PILLARS.filter((p) => p.id !== "bible" && p.id !== "bible-guides").map((pillar) => (
               <Route key={pillar.id} path={pillar.path} element={<PillarHubPage />} />
             ))}
             {PILLARS.filter((p) => p.id !== "bible").map((pillar) => (
@@ -95,7 +97,7 @@ const App = () => (
               />
             ))}
 
-            <Route path="/blog" element={<BlogPage />} />
+            <Route path="/blog" element={<Navigate to="/bible-guides/" replace />} />
             <Route path="/blog/:slug" element={<LegacyBlogRedirect />} />
 
             <Route path="/terms" element={<TermsOfUse />} />
@@ -103,6 +105,7 @@ const App = () => (
             <Route path="/contact" element={<Contact />} />
             <Route path="/donate" element={<DonatePage />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/editorial-team" element={<EditorialTeamPage />} />
             <Route path="/daily-verse" element={<DailyVersePage />} />
             <Route path="/random-bible-verse" element={<RandomBibleVersePage />} />
             <Route path="/which-protestant-denomination-am-i" element={<DenominationQuizPage />} />

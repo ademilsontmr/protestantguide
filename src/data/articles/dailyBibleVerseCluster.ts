@@ -79,7 +79,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Screen fatigue has made paper Bibles and audio Scripture feel fresh again. Think of the daily verse page as the on-ramp and the main road as steady reading in the [Holy Bible](/bible) reader, using a plan for [reading the Bible as a beginner](/bible/how-to-read-the-bible-for-beginners) one chapter at a time.",
+        text: "Screen fatigue has made paper Bibles and audio Scripture feel fresh again. Think of the daily verse page as the on-ramp and the main road as steady reading in the [Holy Bible](/bible) reader, using a plan for [reading the Bible as a beginner](/bible-guides/how-to-read-the-bible-for-beginners) one chapter at a time.",
       },
       {
         type: "h2",
@@ -113,7 +113,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Some mornings the rotating verse meets your pain; other days you need a theme. The [Bible Verses](/bible-verses) hub gathers studies like [Bible verses about hope](/bible/bible-verses-about-hope), [anxiety and worry](/bible/bible-verses-about-anxiety-and-worry), [healing](/bible/bible-verses-for-healing), and [God's promises](/bible/bible-verses-about-gods-promises). Come back to the daily verse the next morning. Scripture is a full table, not a single plate.",
+        text: "Some mornings the rotating verse meets your pain; other days you need a theme. The [Bible Verses](/bible-verses) hub gathers studies like [Bible verses about hope](/bible-guides/bible-verses-about-hope), [anxiety and worry](/bible-guides/bible-verses-about-anxiety-and-worry), [healing](/bible-guides/bible-verses-for-healing), and [God's promises](/bible-guides/bible-verses-about-gods-promises). Come back to the daily verse the next morning. Scripture is a full table, not a single plate.",
       },
       {
         type: "h2",
@@ -404,7 +404,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
         items: [
           "Monday through Friday: read the [Verse of the Day](/daily-verse) over breakfast.",
           "Wednesday small group: pull one [random verse](/random-bible-verse) to discuss together.",
-          "Saturday: read a topical study such as [Bible Verses about hope](/bible/bible-verses-about-hope) or one on grief.",
+          "Saturday: read a topical study such as [Bible Verses about hope](/bible-guides/bible-verses-about-hope) or one on grief.",
           "Sunday: listen to the Word preached and carry one phrase into Monday.",
         ],
       },

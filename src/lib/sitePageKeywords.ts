@@ -5,13 +5,12 @@ import { listBibleBooks, testamentLabel } from "@/lib/bibleBooks";
 import { PILLARS } from "@/lib/pillars";
 
 export {
-  BLOG_PAGE_KEYWORDS,
   HOME_PAGE_KEYWORDS,
   STATIC_PAGE_KEYWORDS,
   getStaticPageKeywords,
 } from "@/lib/staticPageKeywords";
 
-import { HOME_PAGE_KEYWORDS, BLOG_PAGE_KEYWORDS, STATIC_PAGE_KEYWORDS } from "@/lib/staticPageKeywords";
+import { HOME_PAGE_KEYWORDS, STATIC_PAGE_KEYWORDS } from "@/lib/staticPageKeywords";
 
 export function bibleIndexPageKeywords(): string {
   return "Holy Bible online WEB, 66 books Protestant reader, chapter navigation Scripture, read Bible free English";
@@ -32,7 +31,6 @@ export type PageKeywordEntry = { path: string; keywords: string };
 export function collectAllPageKeywordEntries(): PageKeywordEntry[] {
   const entries: PageKeywordEntry[] = [
     { path: "/", keywords: HOME_PAGE_KEYWORDS },
-    { path: "/blog", keywords: BLOG_PAGE_KEYWORDS },
     { path: "/bible", keywords: bibleIndexPageKeywords() },
   ];
 

@@ -34,7 +34,11 @@ export default function AboutPage() {
           <p className="mt-4 leading-relaxed text-text-muted">
             We hold to the authority of the 66 books of the Protestant canon, salvation by grace alone through
             faith alone in Christ alone, and the priority of local church fellowship. Our editors review content
-            for biblical alignment before it goes live.
+            for biblical alignment before it goes live; see{" "}
+            <Link to={linkTo("/editorial-team")} className="text-accent-ink hover:underline">
+              our editorial team and review standards
+            </Link>
+            .
           </p>
           <h2 className="font-display mt-10 text-2xl font-bold text-primary">What you&apos;ll find</h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 text-text-muted">

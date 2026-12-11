@@ -13,7 +13,7 @@ const WEB_SOURCE = {
 
 export const christmasSeasonArticles: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "christmas-bible-verses",
     title: "Christmas Bible Verses and Readings: The Story in Order",
     description:
@@ -85,7 +85,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "1. The promise to Mary — Luke 1:26–38. Gabriel announces that Mary will bear the Son of the Most High, and she answers, \"Let it be done to me according to your word.\"",
+          "1. The promise to Mary — [Luke 1](/bible/luke/1):26–38. Gabriel announces that Mary will bear the Son of the Most High, and she answers, \"Let it be done to me according to your word.\"",
           "2. Mary visits Elizabeth — Luke 1:39–56. Elizabeth's unborn child leaps for joy, and Mary sings the Magnificat.",
           "3. Joseph's dream — Matthew 1:18–25. An angel tells Joseph to take Mary as his wife and to name the child Jesus.",
           "4. The birth in Bethlehem — [Luke 2](/bible/luke/2):1–7. A census sends Joseph and Mary to David's town, where Jesus is laid in a feeding trough.",
@@ -93,7 +93,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
           "6. Simeon and Anna — Luke 2:21–38. At the temple an old man and an elderly prophetess recognize the child as God's salvation.",
           "7. The wise men — [Matthew 2](/bible/matthew/2):1–12. Magi follow a star, Herod plots, and the visitors worship with gold, frankincense, and myrrh.",
           "8. Flight to Egypt and return — Matthew 2:13–23. Joseph escapes Herod's massacre by night and later settles the family in Nazareth.",
-          "9. What it all means — John 1:1–14. The eternal Word becomes flesh and lives among us.",
+          "9. What it all means — [John 1](/bible/john/1):1–14. The eternal Word becomes flesh and lives among us.",
         ],
       },
       {
@@ -373,7 +373,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In the final days before Christmas, the readings dwell on [the love that led the Father to send his Son](/bible/john-3-16-meaning) and on the humility of the Son in coming.",
+        text: "In the final days before Christmas, the readings dwell on [the love that led the Father to send his Son](/bible-guides/john-3-16-meaning) and on the humility of the Son in coming.",
       },
       {
         type: "ul",
@@ -391,7 +391,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Gather your family or congregation and read Luke 2:1–20 out loud: the trip to Bethlehem, the baby laid in a feeding trough, the song of the angels, and the shepherds coming to worship. Add John 3:16–17 if time allows, and turn to our guide to [Christmas Bible verses](/bible/christmas-bible-verses) for more passages to share. Twelve days later, on January 6, read Matthew 2:1–12 to mark Epiphany and the coming of the wise men.",
+        text: "Gather your family or congregation and read Luke 2:1–20 out loud: the trip to Bethlehem, the baby laid in a feeding trough, the song of the angels, and the shepherds coming to worship. Add John 3:16–17 if time allows, and turn to our guide to [Christmas Bible verses](/bible-guides/christmas-bible-verses) for more passages to share. Twelve days later, on January 6, read Matthew 2:1–12 to mark Epiphany and the coming of the wise men.",
       },
       {
         type: "h2",

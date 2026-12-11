@@ -806,7 +806,7 @@ export const prayersArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Anxiety is not automatically a failure of faith; often it is a body and mind longing to hear the truth. In Philippians 4:4–7 Paul calls for joy and gentleness and invites us to bring requests to God with thanksgiving. Use this prayer together with our list of [Bible verses about anxiety](/bible/bible-verses-about-anxiety-and-worry) and the study on [what Philippians 4:13 means](/bible-study/philippians-4-13-meaning).",
+        text: "Anxiety is not automatically a failure of faith; often it is a body and mind longing to hear the truth. In Philippians 4:4–7 Paul calls for joy and gentleness and invites us to bring requests to God with thanksgiving. Use this prayer together with our list of [Bible verses about anxiety](/bible-guides/bible-verses-about-anxiety-and-worry) and the study on [what Philippians 4:13 means](/bible-study/philippians-4-13-meaning).",
       },
       {
         type: "h2",
@@ -987,7 +987,7 @@ export const prayersArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "After breakfast, parents can speak a blessing over each child by name. Roommates and single adults might send each other a [good morning Bible verse](/bible/good-morning-bible-verses) by text. The monastic hours of prayer shaped Protestant prayer books like the Book of Common Prayer, without asking anyone to take monastic vows.",
+        text: "After breakfast, parents can speak a blessing over each child by name. Roommates and single adults might send each other a [good morning Bible verse](/bible-guides/good-morning-bible-verses) by text. The monastic hours of prayer shaped Protestant prayer books like the Book of Common Prayer, without asking anyone to take monastic vows.",
       },
       {
         type: "h2",

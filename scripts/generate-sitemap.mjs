@@ -12,9 +12,9 @@ const exclude = new Set(["/checkout", "/payment-success", "/quiz-results", "/res
 
 const staticRoutes = [
   "/",
-  "/blog",
   "/quiz",
   "/bible",
+  "/bible-guides",
   "/prayers",
   "/devotionals",
   "/bible-study",
@@ -25,6 +25,7 @@ const staticRoutes = [
   "/contact",
   "/donate",
   "/about",
+  "/editorial-team",
   "/daily-verse",
   "/random-bible-verse",
   "/bible-verses",
@@ -82,7 +83,7 @@ const priority = (routePath) => {
   if (routePath === "/") return "1.0";
   if (routePath === "/bible") return "0.95";
   if (bibleChapterPattern.test(routePath)) return "0.75";
-  if (["/prayers", "/devotionals", "/bible-study", "/protestantism", "/christian-living"].includes(routePath))
+  if (["/bible-guides", "/prayers", "/devotionals", "/bible-study", "/protestantism", "/christian-living"].includes(routePath))
     return "0.9";
   if (routePath === "/quiz") return "0.6";
   if (
@@ -92,10 +93,10 @@ const priority = (routePath) => {
       "/contact",
       "/donate",
       "/about",
+      "/editorial-team",
       "/daily-verse",
       "/random-bible-verse",
       "/bible-verses",
-      "/blog",
     ].includes(
       routePath
     )
@@ -113,8 +114,8 @@ const changefreq = (routePath) => {
 const lastmodForRoute = (routePath) => {
   const article = articleLastmodByRoute.get(routePath);
   if (article) return article;
-  if (["/", "/blog", "/bible-verses"].includes(routePath)) return newestArticle;
-  if (routePath === "/bible") return maxDate([BIBLE_TEXT_LASTMOD, newestByPillar.get("bible") ?? BIBLE_TEXT_LASTMOD]);
+  if (["/", "/bible-verses"].includes(routePath)) return newestArticle;
+  if (routePath === "/bible") return maxDate([BIBLE_TEXT_LASTMOD, newestByPillar.get("bible-guides") ?? BIBLE_TEXT_LASTMOD]);
   if (routePath.startsWith("/bible/")) {
     const guide = BIBLE_CHAPTER_GUIDES[routePath.slice("/bible/".length)];
     return guide ? maxDate([BIBLE_TEXT_LASTMOD, guide.updated]) : BIBLE_TEXT_LASTMOD;

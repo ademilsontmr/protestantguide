@@ -22,6 +22,8 @@ import { protestantDenominationFamilyArticles } from "./articles/protestantDenom
 import { calvinismVsArminianismArticle } from "./articles/calvinismVsArminianism";
 import { apologeticsQuestionArticles } from "./articles/apologeticsQuestions";
 import { christmasSeasonArticles } from "./articles/christmasSeason";
+import { newYearVerseArticles } from "./articles/newYearVerses";
+import { christmasSeasonArticles2 } from "./articles/christmasSeason2";
 import { famousVerseArticles2 } from "./articles/famousVerseGuides2";
 import { keyPassageArticles } from "./articles/keyPassages";
 import { topicalVerseArticles2 } from "./articles/topicalVerses2";
@@ -96,6 +98,8 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...seoUsaRemaining15,
   ...apologeticsQuestionArticles,
   ...christmasSeasonArticles,
+  ...newYearVerseArticles,
+  ...christmasSeasonArticles2,
   ...famousVerseArticles2,
   ...keyPassageArticles,
   ...topicalVerseArticles2,
@@ -129,7 +133,7 @@ export function getAllArticlePaths(): string[] {
   return PROTESTANT_ARTICLES.map((a) => `/${a.pillar}/${a.slug}`);
 }
 
-/** Newest first for /blog: editorial date (updated ?? published), then tie-breakers. */
+/** Newest first: editorial date (updated ?? published), then tie-breakers. */
 export function getArticlesSorted(): ProtestantArticle[] {
   return PROTESTANT_ARTICLES.map((article, catalogIndex) => ({ article, catalogIndex }))
     .sort((a, b) => {

@@ -408,7 +408,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "is-the-bible-reliable",
     title: "Is the Bible Reliable? Manuscripts, History, Evidence",
     description:
@@ -525,12 +525,12 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "To learn what the Bible is and how it came together, see our guide to [what the Bible is](/bible/what-is-the-bible) along with the overview of the [66 books of the Bible](/bible/66-books-of-the-bible). Even better, put it to the test yourself: read the Gospel of Luke in the Holy Bible reader and decide whether it sounds like legend or like history.",
+        text: "To learn what the Bible is and how it came together, see our guide to [what the Bible is](/bible-guides/what-is-the-bible) along with the overview of the [66 books of the Bible](/bible-guides/66-books-of-the-bible). Even better, put it to the test yourself: read the Gospel of Luke in the Holy Bible reader and decide whether it sounds like legend or like history.",
       },
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "what-is-the-bible",
     title: "What Is the Bible? A Plain Guide for Beginners",
     description:
@@ -618,7 +618,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "For Christians the Bible is not just a book about God; it is a book that comes from God. Paul writes that \"every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness\" (2 Timothy 3:16). God did not mechanically dictate the text. He worked through each writer’s personality, language, and circumstances, so the words are wholly theirs and wholly His. Protestants confess that Scripture is the final authority for belief and life, the principle known as [Sola Scriptura](/bible-study/what-is-sola-scriptura). To see the historical and textual evidence that supports this confidence, read our guide to [whether the Bible is reliable](/bible/is-the-bible-reliable).",
+        text: "For Christians the Bible is not just a book about God; it is a book that comes from God. Paul writes that \"every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness\" (2 Timothy 3:16). God did not mechanically dictate the text. He worked through each writer’s personality, language, and circumstances, so the words are wholly theirs and wholly His. Protestants confess that Scripture is the final authority for belief and life, the principle known as [Sola Scriptura](/bible-study/what-is-sola-scriptura). To see the historical and textual evidence that supports this confidence, read our guide to [whether the Bible is reliable](/bible-guides/is-the-bible-reliable).",
       },
       {
         type: "h2",
@@ -626,7 +626,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Every Christian tradition agrees on the 27 books of the New Testament; the divergence lies in the Old Testament. Catholic and Orthodox Bibles add several books, such as Tobit, Judith, and 1–2 Maccabees, called the Apocrypha or deuterocanonical books. At the Reformation, Protestants went back to the 39 books of the Hebrew Bible—the Scriptures Jesus and the Jewish people used. Our overview of the [66 books of the Bible](/bible/66-books-of-the-bible) goes into more detail.",
+        text: "Every Christian tradition agrees on the 27 books of the New Testament; the divergence lies in the Old Testament. Catholic and Orthodox Bibles add several books, such as Tobit, Judith, and 1–2 Maccabees, called the Apocrypha or deuterocanonical books. At the Reformation, Protestants went back to the 39 books of the Hebrew Bible—the Scriptures Jesus and the Jewish people used. Our overview of the [66 books of the Bible](/bible-guides/66-books-of-the-bible) goes into more detail.",
       },
       {
         type: "h2",
@@ -652,7 +652,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "You can begin today in our Holy Bible reader or work through the step-by-step guide on [how to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners). When you want a structured path, the one-year Bible reading plan will lead you through the entire story.",
+        text: "You can begin today in our Holy Bible reader or work through the step-by-step guide on [how to read the Bible for beginners](/bible-guides/how-to-read-the-bible-for-beginners). When you want a structured path, the one-year Bible reading plan will lead you through the entire story.",
       },
     ],
   },

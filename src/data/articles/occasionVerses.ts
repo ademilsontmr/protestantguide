@@ -9,7 +9,7 @@ const PUBLISHED = "2026-11-24";
 
 export const occasionVerseArticles: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "birthday-bible-verses",
     title: "Birthday Bible Verses: Scripture Blessings for Any Age",
     description:
@@ -102,7 +102,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Young children remember verses that are brief and paint a picture—Jesus welcoming little ones, a boy growing up, a baby as a gift to the family. A mom or dad can read one just before the candles, and a children’s ministry leader can copy one onto the class card. Our guide to [Bible verses for kids](/bible/bible-verses-for-kids) has many more memory verses pitched at young readers.",
+        text: "Young children remember verses that are brief and paint a picture—Jesus welcoming little ones, a boy growing up, a baby as a gift to the family. A mom or dad can read one just before the candles, and a children’s ministry leader can copy one onto the class card. Our guide to [Bible verses for kids](/bible-guides/bible-verses-for-kids) has many more memory verses pitched at young readers.",
       },
       {
         type: "ul",
@@ -180,7 +180,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "wedding-bible-verses",
     title: "Wedding Bible Verses for the Ceremony, Vows, and Cards",
     description:
@@ -341,7 +341,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "good-morning-bible-verses",
     title: "Good Morning Bible Verses to Begin Each Day With God",
     description:
@@ -466,7 +466,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Look at how Jesus himself began a day. Mark 1:35 tells us that after an evening spent healing crowds, he got up before sunrise and slipped away to a quiet place to pray. If the Son of God sought unhurried time with his Father ahead of a busy day, we certainly need it too. Our guide to [Bible verses about strength](/bible/bible-verses-about-strength) offers more passages for handing heavy loads to God.",
+        text: "Look at how Jesus himself began a day. Mark 1:35 tells us that after an evening spent healing crowds, he got up before sunrise and slipped away to a quiet place to pray. If the Son of God sought unhurried time with his Father ahead of a busy day, we certainly need it too. Our guide to [Bible verses about strength](/bible-guides/bible-verses-about-strength) offers more passages for handing heavy loads to God.",
       },
       {
         type: "h2",
@@ -507,7 +507,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-for-graduation",
     title: "Bible Verses for Graduation, Graduates, and Fresh Starts",
     description:
@@ -575,7 +575,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Because Proverbs is framed as a father advising his son on the threshold of adulthood, it suits graduates naturally. Verses 5 and 6 are not anti-planning—elsewhere the book commends forethought. What they caution against is treating our own reasoning as the last word. To acknowledge God \"in all your ways\" is to bring every decision before him: which school, which job, which city, which relationships. And straight paths mean a road God makes travelable, not one without any climbs. Our study of [Proverbs 3:5–6](/bible/proverbs-3-5-6-meaning) goes further.",
+        text: "Because Proverbs is framed as a father advising his son on the threshold of adulthood, it suits graduates naturally. Verses 5 and 6 are not anti-planning—elsewhere the book commends forethought. What they caution against is treating our own reasoning as the last word. To acknowledge God \"in all your ways\" is to bring every decision before him: which school, which job, which city, which relationships. And straight paths mean a road God makes travelable, not one without any climbs. Our study of [Proverbs 3:5–6](/bible-guides/proverbs-3-5-6-meaning) goes further.",
       },
       {
         type: "h3",
@@ -583,7 +583,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Few verses appear on more graduation cards, and it is worth reading where it comes from. Jeremiah sent it in a letter to captives in Babylon, urging them to build homes, plant gardens, and pursue the good of their foreign city, since going home lay seventy years off. God’s good intentions were genuine, but they worked out gradually and in a place no one would have chosen. That is good news for a graduate beginning an entry-level job in an unfamiliar town: being faithful somewhere ordinary is part of God’s plan, not a detour around it. Read more in our guide to [Jeremiah 29:11](/bible/jeremiah-29-11-meaning).",
+        text: "Few verses appear on more graduation cards, and it is worth reading where it comes from. Jeremiah sent it in a letter to captives in Babylon, urging them to build homes, plant gardens, and pursue the good of their foreign city, since going home lay seventy years off. God’s good intentions were genuine, but they worked out gradually and in a place no one would have chosen. That is good news for a graduate beginning an entry-level job in an unfamiliar town: being faithful somewhere ordinary is part of God’s plan, not a detour around it. Read more in our guide to [Jeremiah 29:11](/bible-guides/jeremiah-29-11-meaning).",
       },
       {
         type: "h2",
@@ -634,7 +634,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "One of the Reformation’s great recoveries was that any honest vocation—nurse, electrician, teacher, coder, parent—can bring glory to God. Luther argued that a household servant doing everyday chores in faith pleases God every bit as much as a monk at prayer. Ephesians 2:10 and Colossians 3:23 hand graduates that same liberty: no next step is too humble for God to use. When hard days come, our collection of [Bible verses for encouragement](/bible/bible-verses-for-encouragement) makes a good companion.",
+        text: "One of the Reformation’s great recoveries was that any honest vocation—nurse, electrician, teacher, coder, parent—can bring glory to God. Luther argued that a household servant doing everyday chores in faith pleases God every bit as much as a monk at prayer. Ephesians 2:10 and Colossians 3:23 hand graduates that same liberty: no next step is too humble for God to use. When hard days come, our collection of [Bible verses for encouragement](/bible-guides/bible-verses-for-encouragement) makes a good companion.",
       },
       {
         type: "h2",

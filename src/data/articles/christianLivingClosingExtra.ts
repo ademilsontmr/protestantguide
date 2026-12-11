@@ -209,7 +209,7 @@ export const CHRISTIAN_LIVING_CLOSING_EXTRA: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "If you are restarting your own reading alongside your child, see [How to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners).",
+      text: "If you are restarting your own reading alongside your child, see [How to read the Bible for beginners](/bible-guides/how-to-read-the-bible-for-beginners).",
     },
   ],
   "bible-verses-about-forgiveness": [

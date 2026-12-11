@@ -509,7 +509,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Reading roughly three or four chapters a day is how most Protestants get through the whole Bible in a year. Blending Gospels, letters, historical books, and prophets lets themes echo back and forth across the months. If you are just starting out, read [How to Read the Bible for Beginners](/bible/how-to-read-the-bible-for-beginners) first, or take a gentler pace with the [90-day New Testament plan](/devotionals/90-day-new-testament-devotional).",
+        text: "Reading roughly three or four chapters a day is how most Protestants get through the whole Bible in a year. Blending Gospels, letters, historical books, and prophets lets themes echo back and forth across the months. If you are just starting out, read [How to Read the Bible for Beginners](/bible-guides/how-to-read-the-bible-for-beginners) first, or take a gentler pace with the [90-day New Testament plan](/devotionals/90-day-new-testament-devotional).",
       },
       {
         type: "h2",

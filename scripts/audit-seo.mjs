@@ -26,7 +26,6 @@ const missingArticles = articlePaths.filter((p) => !locs.has(sitemapPath(p)));
 
 const staticExpect = [
   "/",
-  "/blog",
   "/bible",
   "/quiz",
   "/prayers",
@@ -39,6 +38,7 @@ const staticExpect = [
   "/contact",
   "/donate",
   "/about",
+  "/editorial-team",
   "/daily-verse",
   "/random-bible-verse",
   "/bible-verses",

@@ -60,7 +60,7 @@ export function getRecomendacoes(areaScores: AreaScores): string[] {
   const list: string[] = [];
   if (areaScores.worship < 60) {
     list.push("Commit to weekly Sunday worship and one midweek gathering.");
-    list.push("Read https://protestantguide.com/bible/how-to-read-the-bible-for-beginners/");
+    list.push("Read https://protestantguide.com/bible-guides/how-to-read-the-bible-for-beginners/");
   }
   if (areaScores.prayer < 60) {
     list.push("Block 10 minutes daily for Bible reading and prayer.");

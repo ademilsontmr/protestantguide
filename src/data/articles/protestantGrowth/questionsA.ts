@@ -1006,7 +1006,7 @@ export const protestantQuestionsA: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "A smaller movement, often called King James Onlyism, holds that the KJV is the only trustworthy English Bible and that modern versions corrupt Scripture. Most Protestant scholars, including many who love the KJV, disagree. They point out that modern translations draw on older manuscripts discovered after 1611 and that the KJV translators themselves, in their preface, encouraged consulting a variety of translations. Reading the KJV is a fine choice. Insisting that it alone is God’s Word in English is a minority view. For more on manuscripts, see [is the Bible reliable](/bible/is-the-bible-reliable).",
+        text: "A smaller movement, often called King James Onlyism, holds that the KJV is the only trustworthy English Bible and that modern versions corrupt Scripture. Most Protestant scholars, including many who love the KJV, disagree. They point out that modern translations draw on older manuscripts discovered after 1611 and that the KJV translators themselves, in their preface, encouraged consulting a variety of translations. Reading the KJV is a fine choice. Insisting that it alone is God’s Word in English is a minority view. For more on manuscripts, see [is the Bible reliable](/bible-guides/is-the-bible-reliable).",
       },
       { type: "h2", text: "Which Bible do different denominations use?" },
       {
@@ -1050,7 +1050,7 @@ export const protestantQuestionsA: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Reading two translations side by side, one more literal and one more readable, is one of the simplest ways to notice details you might otherwise miss, and it guards against leaning too heavily on any one committee’s choices. Most of all, the best translation is the one you will actually read. If you need help getting started, see our guide on [how to read the Bible for beginners](/bible/how-to-read-the-bible-for-beginners), and use our overview of the [66 books of the Bible](/bible/66-books-of-the-bible) to find your way around.",
+        text: "Reading two translations side by side, one more literal and one more readable, is one of the simplest ways to notice details you might otherwise miss, and it guards against leaning too heavily on any one committee’s choices. Most of all, the best translation is the one you will actually read. If you need help getting started, see our guide on [how to read the Bible for beginners](/bible-guides/how-to-read-the-bible-for-beginners), and use our overview of the [66 books of the Bible](/bible-guides/66-books-of-the-bible) to find your way around.",
       },
     ],
   },
@@ -1129,7 +1129,7 @@ export const protestantQuestionsA: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Catholics call the extra books deuterocanonical, which means belonging to a second canon, a term that reflects their later acceptance rather than lesser authority. Protestants usually call them the Apocrypha, a Greek word meaning hidden. For an overview of what each book of the Protestant Bible contains, see [the 66 books of the Bible](/bible/66-books-of-the-bible). For translations, see [what Bible do Protestants use](/protestantism/what-bible-do-protestants-use).",
+        text: "Catholics call the extra books deuterocanonical, which means belonging to a second canon, a term that reflects their later acceptance rather than lesser authority. Protestants usually call them the Apocrypha, a Greek word meaning hidden. For an overview of what each book of the Protestant Bible contains, see [the 66 books of the Bible](/bible-guides/66-books-of-the-bible). For translations, see [what Bible do Protestants use](/protestantism/what-bible-do-protestants-use).",
       },
       { type: "h2", text: "Where did the extra books come from?" },
       {

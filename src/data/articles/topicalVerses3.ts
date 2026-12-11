@@ -7,7 +7,7 @@ const WEB_SOURCE = {
 
 export const topicalVerseArticles3: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-friendship",
     title: "Bible Verses About Friendship: Loyal and True Friends",
     description:
@@ -209,7 +209,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-death-and-heaven",
     title: "Bible Verses About Death and Heaven: Comfort and Hope",
     description:
@@ -406,7 +406,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-for-kids",
     title: "Bible Verses for Kids: Short, Easy Memory Verses",
     description:

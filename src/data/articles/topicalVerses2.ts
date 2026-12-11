@@ -7,7 +7,7 @@ const WEB_SOURCE = {
 
 export const topicalVerseArticles2: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-for-encouragement",
     title: "Bible Verses for Encouragement When You Feel Weary",
     description:
@@ -51,7 +51,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Is fear or worry the main burden? Our list of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry) covers that ground in more depth, and [Bible verses about strength](/bible/bible-verses-about-strength) is the better fit when you need courage for a specific challenge. Here the focus is the long, slow wearing-down of discouragement, together with the scriptural call to encourage each other.",
+        text: "Is fear or worry the main burden? Our list of [Bible verses about anxiety and worry](/bible-guides/bible-verses-about-anxiety-and-worry) covers that ground in more depth, and [Bible verses about strength](/bible-guides/bible-verses-about-strength) is the better fit when you need courage for a specific challenge. Here the focus is the long, slow wearing-down of discouragement, together with the scriptural call to encourage each other.",
       },
       {
         type: "h2",
@@ -167,7 +167,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
           "Each day, text one encouraging verse to someone new, with a sentence explaining why they came to mind.",
           "On a rough night, copy David in 1 Samuel 30:6 by listing three things God has done for you before making any request.",
           "Invite a friend or your small group to pray Romans 15:5 for each other by name.",
-          "When you are ready to look toward God’s future, read this alongside our [Bible verses about hope](/bible/bible-verses-about-hope).",
+          "When you are ready to look toward God’s future, read this alongside our [Bible verses about hope](/bible-guides/bible-verses-about-hope).",
         ],
       },
       {
@@ -185,7 +185,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-peace",
     title: "Bible Verses About Peace: With God and With Others",
     description:
@@ -229,7 +229,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Anxiety and peace overlap, yet they are distinct subjects. When worry is your main struggle, you will find Philippians 4:6–7 and similar passages in our collection of [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry). This page looks at peace in its own right: its source, its shape, and how Christians go after it.",
+        text: "Anxiety and peace overlap, yet they are distinct subjects. When worry is your main struggle, you will find Philippians 4:6–7 and similar passages in our collection of [Bible verses about anxiety and worry](/bible-guides/bible-verses-about-anxiety-and-worry). This page looks at peace in its own right: its source, its shape, and how Christians go after it.",
       },
       {
         type: "h2",
@@ -375,7 +375,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "bible-verses-about-faith",
     title: "Bible Verses About Faith: Learning to Trust God Fully",
     description:
@@ -419,7 +419,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In Scripture faith rarely travels alone; hope and courage go with it. For promises about the future, turn to [Bible verses about hope](/bible/bible-verses-about-hope), and for the specific pledges God has made, read [Bible verses about God's promises](/bible/bible-verses-about-gods-promises). The focus of this page is the act of trusting God and the life that grows from it.",
+        text: "In Scripture faith rarely travels alone; hope and courage go with it. For promises about the future, turn to [Bible verses about hope](/bible-guides/bible-verses-about-hope), and for the specific pledges God has made, read [Bible verses about God's promises](/bible-guides/bible-verses-about-gods-promises). The focus of this page is the act of trusting God and the life that grows from it.",
       },
       {
         type: "h2",

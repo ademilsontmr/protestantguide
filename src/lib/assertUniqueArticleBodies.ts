@@ -1,7 +1,7 @@
 import type { ContentBlock, ProtestantArticle } from "@/data/articleTypes";
 
 /** Scripture lists repeat canonical text; uniqueness applies to editorial prose. */
-const PILLARS_SKIP_LIST_UNIQUENESS = new Set(["bible"]);
+const PILLARS_SKIP_LIST_UNIQUENESS = new Set(["bible-guides"]);
 
 function norm(t: string): string {
   return t.trim().toLowerCase().replace(/\s+/g, " ");

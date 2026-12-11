@@ -20,8 +20,8 @@ const SLUG_REDIRECTS: Record<string, string> = {
 export function LegacyBlogRedirect() {
   const { slug } = useParams();
   if (!slug) {
-    return <Navigate to="/blog/" replace />;
+    return <Navigate to="/bible-guides/" replace />;
   }
-  const target = SLUG_REDIRECTS[slug] ?? "/blog";
+  const target = SLUG_REDIRECTS[slug] ?? "/bible-guides/";
   return <Navigate to={target} replace />;
 }

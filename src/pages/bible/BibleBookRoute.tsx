@@ -1,13 +1,10 @@
 import { useParams } from "react-router-dom";
 import { isBibleBookSlug } from "@/lib/bibleBooks";
 import BibleBookPage from "@/pages/bible/BibleBookPage";
-import ProtestantArticlePage from "@/pages/ProtestantArticlePage";
+import NotFound from "@/pages/NotFound";
 
-/** `/bible/:segment` — book index or pillar article (e.g. `/bible/how-to-read-the-bible-for-beginners`). */
+/** `/bible/:book` is reserved for the 66 books; guides live under `/bible-guides/`. */
 export default function BibleBookRoute() {
   const { book } = useParams<{ book: string }>();
-  if (isBibleBookSlug(book)) {
-    return <BibleBookPage />;
-  }
-  return <ProtestantArticlePage />;
+  return isBibleBookSlug(book) ? <BibleBookPage /> : <NotFound />;
 }

@@ -13,7 +13,7 @@ const WEB_SOURCE = {
 
 export const famousVerseArticles: ProtestantArticle[] = [
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "john-3-16-meaning",
     title: "John 3:16 Meaning: For God So Loved the World",
     description:
@@ -175,7 +175,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "jeremiah-29-11-meaning",
     title: "Jeremiah 29:11 Meaning: God’s Plans for Exiles",
     description:
@@ -310,7 +310,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "isaiah-41-10-meaning",
     title: "Isaiah 41:10 Meaning: Fear Not, I Am With You",
     description:
@@ -433,7 +433,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "philippians-4-6-7-meaning",
     title: "Philippians 4:6–7 Meaning: Praying Instead of Worrying",
     description:
@@ -561,7 +561,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     ],
   },
   {
-    pillar: "bible",
+    pillar: "bible-guides",
     slug: "john-10-10-meaning",
     title: "John 10:10 Meaning: Life to the Full in Christ",
     description:

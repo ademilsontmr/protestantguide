@@ -1,5 +1,6 @@
 export type PillarId =
   | "bible"
+  | "bible-guides"
   | "prayers"
   | "devotionals"
   | "bible-study"
@@ -16,6 +17,8 @@ export type Pillar = {
   h1: string;
   intro: string;
   keywords: string;
+  /** Has a hub and articles but no slot in the main menu or the homepage pillar grid. */
+  hideFromNav?: boolean;
 };
 
 export const PILLARS: Pillar[] = [
@@ -32,6 +35,19 @@ export const PILLARS: Pillar[] = [
       "Protestant Guide centers on Sola Scriptura: the 66 books of the Protestant canon, organized for reading, search, and daily discovery. Read chapter-by-chapter online, explore study guides, and build habits that keep you in God's Word.",
     keywords:
       "Holy Bible online, 66 books of the Bible, Bible verses, Scripture reading, Protestant Bible",
+  },
+  {
+    id: "bible-guides",
+    path: "/bible-guides",
+    navLabel: "Bible Guides",
+    hideFromNav: true,
+    seoTitle: "Bible Guides: Verse Meanings & Verses by Topic | Protestant Guide",
+    seoDescription:
+      "Verse-by-verse meanings of famous Bible passages, Bible verses by topic and occasion, and beginner guides to reading the 66 books of Scripture.",
+    h1: "Bible Guides",
+    intro:
+      "Explanations of the Bible's best-known verses, curated Scripture lists for every season of life, and practical guides for reading the 66 books of the Protestant canon with confidence.",
+    keywords: "Bible verse meaning, Bible verses by topic, famous Bible verses explained, how to read the Bible",
   },
   {
     id: "prayers",
@@ -95,6 +111,9 @@ export const PILLARS: Pillar[] = [
     keywords: "Christian living, biblical marriage, faith and anxiety, Christian parenting",
   },
 ];
+
+/** Pillars shown in the main menu, footer and homepage grid. */
+export const NAV_PILLARS: Pillar[] = PILLARS.filter((p) => !p.hideFromNav);
 
 export function getPillar(id: PillarId): Pillar | undefined {
   return PILLARS.find((p) => p.id === id);

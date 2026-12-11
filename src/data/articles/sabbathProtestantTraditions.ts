@@ -206,7 +206,7 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
         "Attend a nearby Saturday congregation at least once, bringing questions drawn from Scripture rather than from streaming documentaries.",
         "If your church meets on Sunday, guard a weekly block for worship, rest, and hospitality—and refuse to sneer at families who guard Saturday.",
         "Help children see that holy time pushes back against greed and exhaustion; reverence for the Lord matters more than the square on the calendar.",
-        "Build careful study habits with our guide on [how to read the Bible](/bible/how-to-read-the-bible-for-beginners) before organizing a debate night.",
+        "Build careful study habits with our guide on [how to read the Bible](/bible-guides/how-to-read-the-bible-for-beginners) before organizing a debate night.",
       ],
     },
     {

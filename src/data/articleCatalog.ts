@@ -16,7 +16,7 @@ export function getArticleMetasByPillar(pillar: string): ArticleMeta[] {
   return ARTICLE_CATALOG.filter((a) => a.pillar === pillar);
 }
 
-/** Newest first for /blog: editorial date (updated ?? published), then tie-breakers. */
+/** Newest first: editorial date (updated ?? published), then tie-breakers. */
 export function getArticleMetasSorted(): ArticleMeta[] {
   return ARTICLE_CATALOG.map((article, catalogIndex) => ({ article, catalogIndex }))
     .sort((a, b) => {

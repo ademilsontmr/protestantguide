@@ -9,7 +9,8 @@ export type PillarTopic = {
 };
 
 export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
-  bible: [
+  bible: [],
+  "bible-guides": [
     {
       id: "canon-reading",
       title: "Canon & how to read",
@@ -86,7 +87,13 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       id: "occasions",
       title: "Verses for special occasions",
       description: "Scripture for birthdays, weddings, graduations, and every morning—free to print and share.",
-      articleSlugs: ["birthday-bible-verses", "wedding-bible-verses", "good-morning-bible-verses", "bible-verses-for-graduation"],
+      articleSlugs: [
+        "bible-verses-for-new-year",
+        "birthday-bible-verses",
+        "wedding-bible-verses",
+        "good-morning-bible-verses",
+        "bible-verses-for-graduation",
+      ],
     },
     {
       id: "trusting-scripture",
@@ -97,16 +104,29 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
     {
       id: "christmas",
       title: "Christmas & Advent",
-      description: "The prophecies and Gospel accounts of Christ's birth, with a daily Advent reading plan.",
-      articleSlugs: ["christmas-bible-verses", "john-3-16-meaning", "isaiah-41-10-meaning"],
+      description: "The prophecies and Gospel accounts of Christ's birth, verses for Christmas cards, and comfort for a hard season.",
+      articleSlugs: [
+        "christmas-bible-verses",
+        "bible-verses-for-christmas-cards",
+        "bible-verses-for-grief-at-christmas",
+        "john-3-16-meaning",
+        "isaiah-41-10-meaning",
+      ],
     },
   ],
   prayers: [
     {
       id: "learn-to-pray",
       title: "Learning to pray",
-      description: "How to pray, the Serenity Prayer, and short prayers for meals and bedtime.",
-      articleSlugs: ["how-to-pray", "serenity-prayer", "prayer-before-meals", "bedtime-prayer", "lords-prayer-meaning"],
+      description: "How to pray, the Serenity Prayer, and short prayers for meals, bedtime, and Christmas.",
+      articleSlugs: [
+        "how-to-pray",
+        "serenity-prayer",
+        "prayer-before-meals",
+        "bedtime-prayer",
+        "christmas-prayers",
+        "lords-prayer-meaning",
+      ],
     },
     {
       id: "healing",
@@ -400,6 +420,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
         "do-protestants-go-to-confession",
         "do-protestants-pray-the-rosary",
         "do-protestants-celebrate-lent",
+        "is-christmas-in-the-bible",
         "can-protestants-take-catholic-communion",
         "what-bible-do-protestants-use",
         "why-protestant-bibles-have-66-books",

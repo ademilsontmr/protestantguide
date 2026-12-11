@@ -845,7 +845,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Scripture speaks frankly about sorrow, from the Psalms to Lamentations to Paul’s letters. Because of grace, we can see counselors and take medicine while holding fast to Christ’s presence. When worry rises, use our [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace) and these [Bible verses about anxiety](/bible/bible-verses-about-anxiety-and-worry).",
+        text: "Scripture speaks frankly about sorrow, from the Psalms to Lamentations to Paul’s letters. Because of grace, we can see counselors and take medicine while holding fast to Christ’s presence. When worry rises, use our [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace) and these [Bible verses about anxiety](/bible-guides/bible-verses-about-anxiety-and-worry).",
       },
       {
         type: "h2",
