@@ -315,7 +315,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     slug: "what-does-the-bible-say-about-alcohol",
     title: "What Does the Bible Say About Alcohol and Drinking?",
     description:
-      "Is it a sin to drink alcohol? Wine as God's gift, clear warnings on drunkenness, freedom and the weaker brother, Baptist and Methodist abstinence, and recovery help.",
+      "Is it a sin to drink alcohol? Wine as God's gift, warnings on drunkenness, freedom and the weaker brother, Baptist and Methodist abstinence, and recovery.",
     keywords:
       "what does the bible say about alcohol, can christians drink alcohol, bible verses on wine and drunkenness, is drinking wine a sin, christian abstinence from alcohol",
     published: "2026-11-24",
@@ -458,7 +458,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     slug: "what-does-the-bible-say-about-tithing",
     title: "What Does the Bible Say About Tithing and Giving?",
     description:
-      "Must Christians tithe 10%? The tithe in the Old Testament, Jesus' words, Paul on cheerful giving in 2 Corinthians 8–9, three Protestant views, prosperity warnings.",
+      "Must Christians tithe 10%? The Old Testament tithe, Jesus' words, Paul on cheerful giving in 2 Corinthians 8–9, and three Protestant views on giving.",
     keywords:
       "what does the bible say about tithing, is the tithe required today, tithing 10 percent new testament, bring the whole tithe malachi 3, christian generosity and giving",
     published: "2026-11-24",

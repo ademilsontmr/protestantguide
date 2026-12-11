@@ -129,7 +129,7 @@ export const bibleArticles: ProtestantArticle[] = [
     slug: "how-to-read-the-bible-for-beginners",
     title: "How to Read the Bible for Beginners: A Simple Start",
     description:
-      "Choosing a translation, reading in context, praying, taking notes, and staying accountable in church: a beginner’s guide to Protestant Bible reading without guilt.",
+      "Choosing a translation, reading in context, praying, taking notes, and staying accountable: a beginner’s guide to Protestant Bible reading without guilt.",
     keywords:
       "how to read the Bible for beginners, first steps in Bible reading, Protestant Bible study method, reading Scripture in context",
     published: "2026-02-03",

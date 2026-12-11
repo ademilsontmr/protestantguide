@@ -5,7 +5,7 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
   slug: "sabbath-importance-protestant-traditions-guide",
   title: "Why the Sabbath Matters in Protestantism: A Guide",
   description:
-    "From Genesis rest and Sinai to Sunday worship and Saturday-keeping churches, see how Lutherans, Presbyterians, Adventists, and Seventh Day Baptists keep holy time.",
+    "From Genesis and Sinai to Sunday worship and Saturday-keeping churches: how Lutherans, Presbyterians, Adventists, and Seventh Day Baptists keep holy time.",
   keywords:
     "Sabbath Protestantism, Christian Sabbath and the Lord's Day, Saturday Sabbath churches, Seventh Day Baptist history, fourth commandment rest",
   published: "2026-11-15",

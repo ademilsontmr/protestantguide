@@ -144,7 +144,7 @@ export const PROTESTANTISM_DEPTH: Record<string, ContentBlock[]> = {
     },
   ],
   "main-protestant-denominations-explained": [
-    { type: "h2", text: "Global South majority" },
+    { type: "h2", text: "Why the Global South changes the picture" },
     {
       type: "p",
       text: "Statistics textbooks are now shaped by Anglicans in Africa, Presbyterians in Korea, and Pentecostals in Brazil, a reminder that American categories do not fit everywhere.",

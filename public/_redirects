@@ -34,6 +34,7 @@
 /blog/namoro-santo-castidade-2026/ /christian-living/christian-marriage-biblical-principles/ 301
 /blog /bible-guides/ 301
 /blog/ /bible-guides/ 301
+/blog/* /bible-guides/ 301
 
 # Guides moved out of /bible/ (reserved for the 66 books) on 2026-12-11
 /bible/66-books-of-the-bible /bible-guides/66-books-of-the-bible/ 301

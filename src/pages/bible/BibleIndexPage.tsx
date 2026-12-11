@@ -10,13 +10,32 @@ import { articlePath } from "@/data/articleTypes";
 import { bibleIndexPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
-import { linkTo } from "@/lib/site";
+import { absoluteUrl, linkTo } from "@/lib/site";
+import { breadcrumbJsonLd } from "@/lib/structuredData";
 
 export default function BibleIndexPage() {
   const books = listBibleBooks();
   const oldTestament = books.filter((b) => b.testament === "old");
   const newTestament = books.filter((b) => b.testament === "new");
   const guides = getArticlesByPillar("bible-guides");
+
+  const collectionJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Holy Bible Online: 66 Books",
+    url: absoluteUrl(SITE_ROUTES.bible),
+    inLanguage: "en-US",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: books.length,
+      itemListElement: books.map((book, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: book.name,
+        url: absoluteUrl(bibleBookPath(book.slug)),
+      })),
+    },
+  };
 
   return (
     <>
@@ -25,6 +44,13 @@ export default function BibleIndexPage() {
         description={`Read the complete Protestant Bible online: ${books.length} books, chapter-by-chapter navigation, and ${BIBLE_TRANSLATION_LABEL} text for daily Scripture reading.`}
         path={SITE_ROUTES.bible}
         keywords={bibleIndexPageKeywords()}
+        jsonLd={[
+          collectionJsonLd,
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Holy Bible", path: SITE_ROUTES.bible },
+          ]),
+        ]}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-6xl px-4 py-10 md:py-14">
         <div className="mb-12 rounded-2xl border border-border bg-gradient-to-br from-primary/5 via-accent/5 to-background p-8 text-center shadow-soft">

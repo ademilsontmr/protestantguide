@@ -17,7 +17,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
     slug: "1-corinthians-13-meaning",
     title: "1 Corinthians 13 Meaning: What “Love Is Patient” Really Says",
     description:
-      "A guide to 1 Corinthians 13: Paul’s love chapter read against the Corinthian church, each trait of love explained, its place at weddings, and how to practice it.",
+      "1 Corinthians 13 explained: Paul’s love chapter read against the Corinthian church, each trait of love, its place at weddings, and how to practice it.",
     keywords:
       "1 corinthians 13 meaning, love is patient and kind meaning, paul's love chapter, 1 corinthians 13 commentary, love never fails 1 corinthians 13:8",
     published: "2026-11-24",

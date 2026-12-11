@@ -73,7 +73,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "h2",
-      text: "Once you reach day ninety",
+      text: "After the ninety days: what comes next",
     },
     {
       type: "p",

@@ -13,7 +13,7 @@ import { EDITORIAL_TEAM_NAME } from "@/lib/articleEeat";
 const PATH = "/editorial-team";
 
 const DESCRIPTION =
-  "How the Protestant Guide editorial team researches, writes, reviews, and corrects its Bible guides, and the standards every article must meet before it is published.";
+  "How the Protestant Guide editorial team researches, writes, reviews, and corrects its Bible guides, and the standards every article must meet.";
 
 const REVIEW_STEPS = [
   {

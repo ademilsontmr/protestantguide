@@ -151,7 +151,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     slug: "bible-verse-of-the-day",
     title: "Bible Verse of the Day: How to Pray and Meditate on It",
     description:
-      "Make the verse of the day a real prayer time with a simple Protestant lectio: observe, confess, give thanks, and go out, whether at breakfast or on a lunch break.",
+      "Make the verse of the day a real prayer time with a simple Protestant lectio: observe, confess, give thanks, and go out, at breakfast or on a lunch break.",
     keywords:
       "bible verse of the day, praying the verse of the day, Protestant Scripture meditation, evangelical lectio divina",
     published: "2026-11-10",

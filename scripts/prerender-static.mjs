@@ -199,7 +199,8 @@ for (const page of prerenderBibleVerseDiscoveryPages()) {
 }
 
 for (const pillar of PILLARS) {
-  if (pillar.id === "bible-guides") continue; // React-rendered all-guides index (SSR below)
+  // React-rendered via SSR below: all-guides index and the 66-book Bible index.
+  if (pillar.id === "bible-guides" || pillar.id === "bible") continue;
   const { head, bodyHtml } = prerenderPillarHub(pillar);
   writePrerendered(head.path, head, bodyHtml);
   written++;

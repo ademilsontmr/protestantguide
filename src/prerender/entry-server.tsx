@@ -16,6 +16,7 @@ import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import Contact from "@/pages/Contact";
 import DonatePage from "@/pages/DonatePage";
 import BibleGuidesPage from "@/pages/BibleGuidesPage";
+import BibleIndexPage from "@/pages/bible/BibleIndexPage";
 import EditorialTeamPage from "@/pages/EditorialTeamPage";
 import QuizPage from "@/pages/QuizPage";
 import DenominationQuizPage from "@/pages/DenominationQuizPage";
@@ -42,6 +43,7 @@ function staticRoutes(): [string, ReactElement][] {
     [SITE_ROUTES.donate, <DonatePage />],
     [SITE_ROUTES.quiz, <QuizPage />],
     [SITE_ROUTES.bibleGuides, <BibleGuidesPage />],
+    [SITE_ROUTES.bible, <BibleIndexPage />],
     [SITE_ROUTES.denominationQuiz, <DenominationQuizPage />],
   ];
 }

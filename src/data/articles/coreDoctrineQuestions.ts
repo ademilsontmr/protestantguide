@@ -17,7 +17,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     slug: "what-is-the-trinity",
     title: "What Is the Trinity? One God, Three Persons Explained",
     description:
-      "What is the Trinity? A Protestant explanation of one God in three persons, its roots in Scripture and the Nicene Creed, errors like Arianism, and weak analogies.",
+      "What is the Trinity? A Protestant explanation of one God in three persons, its roots in Scripture and the Nicene Creed, and errors like Arianism.",
     keywords:
       "what is the trinity, doctrine of the trinity explained, one god three persons meaning, trinity in scripture, nicene creed and the trinity",
     published: "2026-11-24",
@@ -180,7 +180,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     slug: "who-is-the-holy-spirit",
     title: "Who Is the Holy Spirit? His Person, Deity, and Work",
     description:
-      "Who is the Holy Spirit? A Protestant look at the Spirit as a divine person, his role in salvation, Scripture, and the church, and the debate over spiritual gifts.",
+      "Who is the Holy Spirit? A Protestant look at the Spirit as a divine person, his work in salvation, Scripture, and the church, and the spiritual gifts debate.",
     keywords:
       "who is the holy spirit, role of the holy spirit, holy spirit as a person, spiritual gifts debate, cessationist and continuationist views",
     published: "2026-11-24",
@@ -599,7 +599,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     slug: "rapture-and-end-times",
     title: "The Rapture and End Times: How Protestants Differ",
     description:
-      "What is the rapture? Pre-, mid-, and post-tribulation timing, the three millennium views, dispensationalism, and the shared hope all orthodox Protestants confess.",
+      "What is the rapture? Pre-, mid-, and post-tribulation timing, the three millennium views, dispensationalism, and the hope all orthodox Protestants share.",
     keywords:
       "rapture and end times, rapture meaning in the bible, pretribulation vs posttribulation rapture, three views of the millennium, dispensationalism and covenant theology, return of christ",
     published: "2026-11-24",

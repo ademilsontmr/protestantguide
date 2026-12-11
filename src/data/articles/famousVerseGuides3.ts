@@ -645,7 +645,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     slug: "philippians-4-19-meaning",
     title: "Philippians 4:19 Meaning: My God Will Supply Every Need",
     description:
-      "Philippians 4:19 read in context: Paul thanks a generous church, explains what “every need” covers, and shows the promise is God’s care, not a prosperity formula.",
+      "Philippians 4:19 in context: Paul thanks a generous church, explains what “every need” covers, and shows the promise is God’s care, not a prosperity formula.",
     keywords:
       "philippians 4:19 meaning, my god will supply every need of yours, philippians 4:19 prosperity gospel, according to his riches in glory in christ jesus",
     published: "2026-11-24",
