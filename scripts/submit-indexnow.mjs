@@ -13,7 +13,11 @@ const ENDPOINT = "https://api.indexnow.org/indexnow";
 const BATCH = 10000;
 
 const xml = fs.readFileSync(path.join(process.cwd(), "public/sitemap.xml"), "utf8");
-const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+// Optional path prefix, e.g. `npm run indexnow -- /bible/`, to submit only that section.
+const prefix = process.argv[2];
+const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
+  .map((m) => m[1].trim())
+  .filter((u) => !prefix || new URL(u).pathname.startsWith(prefix));
 if (!urls.length) throw new Error("No <loc> entries found in public/sitemap.xml");
 
 const keyRes = await fetch(KEY_LOCATION);
