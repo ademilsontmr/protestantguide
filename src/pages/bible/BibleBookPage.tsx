@@ -9,7 +9,7 @@ import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
 import NotFound from "@/pages/NotFound";
 import { BookIntroDetails, BookIntroOverview } from "@/components/bible/BookIntro";
-import { getBibleBookIntro } from "@/data/bibleBookIntros";
+import { useBookIntro } from "@/data/bibleBookIntros";
 import { BOOK_INTROS_UPDATED, bookPageDescription, bookPageTitle } from "@/lib/bibleBookContext";
 import { articleJsonLd } from "@/lib/structuredData";
 import { BIBLE_TEXT_DATE } from "@/lib/site";
@@ -17,10 +17,10 @@ import { BIBLE_TEXT_DATE } from "@/lib/site";
 export default function BibleBookPage() {
   const { book: bookSlug } = useParams<{ book: string }>();
   const book = bookSlug ? getBibleBook(bookSlug) : undefined;
+  const intro = useBookIntro(book?.slug ?? "");
   if (!book) return <NotFound />;
 
   const testament = testamentLabel(book.testament);
-  const intro = getBibleBookIntro(book.slug);
   const description = bookPageDescription(book);
 
   return (

@@ -7,6 +7,8 @@ import fs from "fs";
 import path from "path";
 import zlib from "zlib";
 import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
+import { registerBookIntros } from "../src/data/bibleBookIntros/index.ts";
+import { ALL_BOOK_INTROS } from "../src/data/bibleBookIntros/all.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 import { BIBLE_TRANSLATION_LABEL } from "../src/data/bibleIndex.ts";
 import { PILLARS } from "../src/lib/pillars.ts";
@@ -26,6 +28,8 @@ const indexPath = path.join(distDir, "index.html");
  * Clean SPA shell. As 404.html, Cloudflare Pages serves it with a real 404 status for unmatched paths
  * (and stops falling back to dist/index.html, which becomes the prerendered home page).
  */
+registerBookIntros(ALL_BOOK_INTROS);
+
 const shellPath = path.join(distDir, "404.html");
 /** Client-only routes that must return 200 (Stripe return/cancel URLs land here directly). */
 const CLIENT_ONLY_ROUTES = ["/checkout/", "/payment-success/", "/quiz-results/"];

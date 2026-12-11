@@ -3,7 +3,9 @@
  * key verse chapters exist, lengths in range. Run: npx tsx scripts/audit-book-intros.ts
  */
 import { BIBLE_BOOKS, BIBLE_BOOK_ORDER } from "../src/data/bibleIndex";
-import { BIBLE_BOOK_INTROS } from "../src/data/bibleBookIntros";
+import { ALL_BOOK_INTROS } from "../src/data/bibleBookIntros/all";
+
+const BIBLE_BOOK_INTROS = Object.fromEntries(ALL_BOOK_INTROS.map((i) => [i.slug, i]));
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 const errors: string[] = [];

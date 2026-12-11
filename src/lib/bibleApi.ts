@@ -13,6 +13,28 @@ export type BibleChapterResponse = {
   translation: string;
 };
 
+/**
+ * The chapter text already in the prerendered HTML, so a direct visit renders it at once instead of
+ * swapping it for a spinner while the JSON downloads (see prerenderBibleChapter in src/prerender/pages.ts).
+ */
+export function readPrerenderedChapter(path: string): BibleChapterResponse | undefined {
+  if (typeof document === "undefined") return undefined;
+  const main = document.querySelector(`main[data-prerender-route="${CSS.escape(path)}"]`);
+  const paras = main?.querySelectorAll(".scripture-text > p");
+  if (!paras?.length) return undefined;
+  const verses: BibleVerse[] = [];
+  for (const p of paras) {
+    const sup = p.querySelector("sup");
+    const verse = Number(sup?.textContent);
+    if (!sup || !Number.isFinite(verse)) return undefined;
+    const clone = p.cloneNode(true) as HTMLElement;
+    clone.querySelector("sup")?.remove();
+    clone.querySelectorAll("br").forEach((br) => br.replaceWith("\n"));
+    verses.push({ verse, text: (clone.textContent ?? "").replace(/^ /, "") });
+  }
+  return { reference: "", verses, translation: BIBLE_TRANSLATION_LABEL };
+}
+
 /** Same WEB text the prerendered chapter HTML was built from (emitted at build time). */
 async function fetchFromSite(book: BibleBookMeta, chapter: number): Promise<BibleChapterResponse> {
   const res = await fetch(`/bible-data/web/${book.slug}/${chapter}.json`);

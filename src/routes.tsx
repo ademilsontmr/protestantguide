@@ -1,3 +1,4 @@
+import { loadBookIntro } from "@/data/bibleBookIntros";
 import { createRoutesFromChildren, matchRoutes, Navigate, Route } from "react-router-dom";
 import type { ReactElement } from "react";
 import Index from "./pages/Index";
@@ -80,10 +81,12 @@ const routeObjects = createRoutesFromChildren(appRoutes);
 /** Download the code for the page at `pathname` so the first render does not suspend. */
 export function preloadRoute(pathname: string): Promise<unknown> {
   const matches = matchRoutes(routeObjects, pathname) ?? [];
-  return Promise.all(
-    matches.map((m) => {
+  const bibleBook = /^\/bible\/([a-z0-9-]+)(?:\/|$)/.exec(pathname)?.[1];
+  return Promise.all([
+    ...matches.map((m) => {
       const type = (m.route.element as ReactElement | undefined)?.type as Partial<PreloadablePage> | undefined;
       return type?.preload?.();
-    })
-  );
+    }),
+    bibleBook ? loadBookIntro(bibleBook) : undefined,
+  ]);
 }

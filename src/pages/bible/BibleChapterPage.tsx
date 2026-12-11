@@ -7,13 +7,14 @@ import { ChapterGuideDetails, ChapterGuideIntro } from "@/components/bible/Chapt
 import { getBibleChapterGuide } from "@/data/bibleChapterGuides";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
-import { fetchBibleChapter } from "@/lib/bibleApi";
+import { fetchBibleChapter, readPrerenderedChapter } from "@/lib/bibleApi";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
 import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
 import NotFound from "@/pages/NotFound";
 import { ChapterBookContext } from "@/components/bible/BookIntro";
+import { useBookIntro } from "@/data/bibleBookIntros";
 import { BOOK_INTROS_UPDATED, chapterPageDescription } from "@/lib/bibleBookContext";
 import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 import { BIBLE_TEXT_DATE } from "@/lib/site";
@@ -22,6 +23,7 @@ export default function BibleChapterPage() {
   const { book: bookSlug, chapter: chapterParam } = useParams<{ book: string; chapter: string }>();
   const book = bookSlug ? getBibleBook(bookSlug) : undefined;
   const chapterNumber = chapterParam ? parseInt(chapterParam, 10) : NaN;
+  useBookIntro(book?.slug ?? "");
 
   if (!book || !Number.isFinite(chapterNumber) || chapterNumber < 1 || chapterNumber > book.chapters) {
     return <NotFound />;
@@ -30,6 +32,7 @@ export default function BibleChapterPage() {
   const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["bible-chapter", book.slug, chapterNumber],
     queryFn: () => fetchBibleChapter(book, chapterNumber),
+    initialData: () => readPrerenderedChapter(bibleChapterPath(book.slug, chapterNumber)),
     staleTime: 1000 * 60 * 60 * 24,
   });
 

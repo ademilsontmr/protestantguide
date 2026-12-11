@@ -2,6 +2,8 @@
  * SSR entry for build-time prerender of React-only pages (home, static pages, Bible book indexes).
  * Bundled by vite.ssr.config.ts so CJS-only deps (react-helmet-async) load under Node.
  */
+import { registerBookIntros } from "@/data/bibleBookIntros";
+import { ALL_BOOK_INTROS } from "@/data/bibleBookIntros/all";
 import type { ReactElement } from "react";
 import { renderToString } from "react-dom/server";
 import { StaticRouter } from "react-router-dom/server";
@@ -24,6 +26,8 @@ import BibleBookPage from "@/pages/bible/BibleBookPage";
 import { listBibleBooks } from "@/lib/bibleBooks";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
+
+registerBookIntros(ALL_BOOK_INTROS);
 
 export type SsrPage = {
   path: string;
