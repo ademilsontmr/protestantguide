@@ -190,7 +190,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
     doc.setFontSize(28);
     const nameLines: string[] = doc.splitTextToSize(data.userName, contentWidth - 6);
     doc.text(nameLines, margin + 6, 68);
-    let nameBottom = 68 + (nameLines.length - 1) * 11;
+    const nameBottom = 68 + (nameLines.length - 1) * 11;
 
     doc.setFont("helvetica", "normal");
     doc.setFontSize(12);
@@ -332,7 +332,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
       "Paul's favorite way of describing the Christian is \"in Christ.\" We died with him and were raised with him (Romans 6). His record stands for us. His Spirit dwells in us. This is why Protestant piety is not a ladder of merit. It is a life lived inside a finished gift. When you fail, you do not climb back into God's favor by penance points. You confess, you remember the cross, and you walk forward as someone already adopted."
     );
     paragraph(
-      `Your level, ${data.levelTitle}, describes the shape of your present habits. It does not rename you. If you trust Christ, your name before the Father is \"son\" or \"daughter,\" not \"${data.score} percent.\" Let that verdict free you to work on ${AREA_PHRASE[weakest.key]} without fear that God's love is waiting on the next quiz.`
+      `Your level, ${data.levelTitle}, describes the shape of your present habits. It does not rename you. If you trust Christ, your name before the Father is "son" or "daughter," not "${data.score} percent." Let that verdict free you to work on ${AREA_PHRASE[weakest.key]} without fear that God's love is waiting on the next quiz.`
     );
   };
 
