@@ -65,9 +65,9 @@ export function Footer() {
               <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
                 {FOOTER_COLUMNS.map((column) => (
                   <nav key={column.title} aria-label={column.title}>
-                    <h2 className="mb-4 font-body text-xs font-semibold uppercase tracking-[0.18em] text-accent-ink">
+                    <p className="mb-4 font-body text-xs font-semibold uppercase tracking-[0.18em] text-accent-ink">
                       {column.title}
-                    </h2>
+                    </p>
                     <ul className="space-y-3 text-[0.95rem]">
                       {column.links.map((item) => (
                         <li key={item.label}>
@@ -86,9 +86,12 @@ export function Footer() {
 
               <div className="mt-10 rounded-2xl border border-button-text/10 bg-button-text/[0.04] p-5">
                 <div className="mb-3 flex items-center justify-between gap-4">
-                  <h2 className="font-body text-xs font-semibold uppercase tracking-[0.18em] text-accent-ink">
+                  <p
+                    id="footer-verse-topics"
+                    className="font-body text-xs font-semibold uppercase tracking-[0.18em] text-accent-ink"
+                  >
                     Popular verse topics
-                  </h2>
+                  </p>
                   <Link
                     to={linkTo(BIBLE_VERSES_HUB_PATH)}
                     className="inline-flex items-center gap-1 text-xs font-medium text-button-text/70 hover:text-button-text"

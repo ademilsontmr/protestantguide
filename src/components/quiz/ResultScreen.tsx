@@ -128,8 +128,8 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
         <div className="text-center mb-8">
           <div className="text-6xl mb-4">{level.emoji}</div>
-          <h2 className="font-display text-xl text-muted-foreground mb-2">Well done, {firstName}!</h2>
-          <h3 className="font-display text-2xl md:text-3xl text-primary mb-4">{level.title}</h3>
+          <p className="font-display text-xl text-muted-foreground mb-2">Well done, {firstName}!</p>
+          <h2 className="font-display text-2xl md:text-3xl text-primary mb-4">{level.title}</h2>
 
           <div className="relative w-36 h-36 mx-auto mb-6">
             <svg className="w-full h-full transform -rotate-90">
@@ -182,9 +182,9 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
 
       <div className="mb-6 rounded-2xl border border-accent/40 bg-card p-5 shadow-sacred md:p-6">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-ink">Included with your results</p>
-        <h3 className="mt-2 font-display text-xl text-primary md:text-2xl">
+        <h2 className="mt-2 font-display text-xl text-primary md:text-2xl">
           Your Protestant growth guide is waiting at the end of this page
-        </h3>
+        </h2>
         <p className="mt-3 leading-relaxed text-foreground/85">
           {firstName}, keep reading your scores below. When you reach the bottom, download a personal PDF of at
           least 15 pages, written from this {score}% result as a {level.title}. It opens the gospel, the Five
@@ -222,7 +222,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
             <div key={area.key} className="bg-secondary/30 rounded-xl p-4">
               <div className="flex items-center gap-2 mb-2">
                 <area.icon className="w-5 h-5 text-accent-ink" />
-                <h4 className="font-semibold text-foreground">{area.label}</h4>
+                <h3 className="font-semibold text-foreground">{area.label}</h3>
               </div>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 {getDiagnostico(area.key, area.score, userName)}
@@ -236,14 +236,14 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
         <SectionHeading icon={Shield} title="Reformer to learn from" subtitle="Model for your weakest area" />
         <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-xl p-6 text-center mb-4">
           <Users className="w-10 h-10 text-accent-ink mx-auto mb-4" />
-          <h4 className="font-display text-2xl text-primary mb-1">{mentor.nome}</h4>
+          <h3 className="font-display text-2xl text-primary mb-1">{mentor.nome}</h3>
           <p className="text-accent-ink font-medium">{mentor.titulo}</p>
         </div>
         <div className="bg-secondary/30 rounded-xl p-4">
-          <h5 className="font-semibold text-foreground mb-2 flex items-center gap-2">
+          <h3 className="font-semibold text-foreground mb-2 flex items-center gap-2">
             <Cross className="w-4 h-4 text-primary" />
             Prayer
-          </h5>
+          </h3>
           <p className="text-muted-foreground italic leading-relaxed">{mentor.oracao}</p>
         </div>
       </div>
@@ -284,7 +284,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
         <SectionHeading icon={Star} title="Your level" subtitle="Where you are on the journey" />
         <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-xl p-6 mb-6 text-center">
           <span className="text-5xl mb-3 block">{level.emoji}</span>
-          <h4 className="font-display text-2xl text-primary mb-2">{level.title}</h4>
+          <h3 className="font-display text-2xl text-primary mb-2">{level.title}</h3>
           <p className="text-muted-foreground">{firstName}, your current level:</p>
         </div>
         <div className="space-y-2 mb-6">
@@ -312,7 +312,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
         <div className="relative z-10">
           <div className="text-center">
             <Download className="w-8 h-8 mx-auto mb-4" />
-            <h4 className="font-display text-2xl mb-2">Your Protestant growth guide (PDF)</h4>
+            <h2 className="font-display text-2xl mb-2">Your Protestant growth guide (PDF)</h2>
             <p className="text-primary-foreground/85 mb-6 max-w-xl mx-auto">
               At least 15 pages, written for {firstName} from this quiz: the gospel, the Five Solas, and a plan
               aimed at the pillar that needs the most care.
@@ -350,7 +350,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       </div>
 
       <div className="bg-primary text-primary-foreground rounded-2xl p-6 text-center">
-        <h4 className="font-display text-xl mb-2">Keep growing, {firstName}</h4>
+        <h2 className="font-display text-xl mb-2">Keep growing, {firstName}</h2>
         <p className="text-primary-foreground/80 text-sm mb-4">
           Explore Bible study, prayers, and devotionals on Protestant Guide.
         </p>
@@ -377,7 +377,7 @@ function SectionHeading({
         <Icon className="w-6 h-6 text-primary" />
       </div>
       <div>
-        <h3 className="font-display text-xl text-primary">{title}</h3>
+        <h2 className="font-display text-xl text-primary">{title}</h2>
         <p className="text-sm text-muted-foreground">{subtitle}</p>
       </div>
     </div>
@@ -417,7 +417,7 @@ function VirtueGrid({ virtues }: { virtues: { nome: string; descricao: string }[
       {virtues.map((v) => (
         <div key={v.nome} className="bg-secondary/30 rounded-xl p-4 text-center">
           <Star className="w-6 h-6 text-accent-ink mx-auto mb-3" />
-          <h4 className="font-semibold text-foreground mb-1">{v.nome}</h4>
+          <h3 className="font-semibold text-foreground mb-1">{v.nome}</h3>
           <p className="text-sm text-muted-foreground">{v.descricao}</p>
         </div>
       ))}
@@ -450,10 +450,10 @@ function GuideSection({
   return (
     <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
       <SectionHeading icon={BookOpen} title={`Guide for ${firstName}`} subtitle="Personal next steps" />
-      <h4 className="font-semibold text-foreground mb-4 flex items-center gap-2">
+      <h3 className="font-semibold text-foreground mb-4 flex items-center gap-2">
         <Sparkles className="w-5 h-5 text-accent-ink" />
         Recommendations
-      </h4>
+      </h3>
       <ul className="space-y-3 mb-8">
         {recomendacoes.map((rec, index) => (
           <li key={index} className="flex items-start gap-3 bg-secondary/30 rounded-lg p-3">
@@ -464,10 +464,10 @@ function GuideSection({
           </li>
         ))}
       </ul>
-      <h4 className="font-semibold text-foreground mb-4 flex items-center gap-2">
+      <h3 className="font-semibold text-foreground mb-4 flex items-center gap-2">
         <Cross className="w-5 h-5 text-primary" />
         Spiritual practices for your level
-      </h4>
+      </h3>
       <div className="grid md:grid-cols-2 gap-3">
         {practices.map((item) => (
           <div key={item} className="flex items-center gap-3 bg-primary/5 rounded-lg p-3">

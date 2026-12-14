@@ -98,7 +98,7 @@ export default function BibleGuidesPage() {
 
         <section aria-labelledby="guides-page-heading">
           <h2 id="guides-page-heading" className="sr-only">
-            Articles page {currentPage}
+            {currentPage > 1 ? `Bible guides, page ${currentPage}` : "Latest Bible guides"}
           </h2>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {pageArticles.map((article) => (

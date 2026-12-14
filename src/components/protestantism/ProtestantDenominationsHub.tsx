@@ -73,7 +73,7 @@ function FamilyGrid({
 /** Rich hub grid on main-protestant-denominations-explained. */
 export function ProtestantDenominationsHub() {
   return (
-    <nav
+    <section
       className="not-prose my-10 rounded-2xl border border-border bg-gradient-to-br from-primary/5 via-surface to-accent/5 p-6 md:p-8"
       aria-label="Protestant denomination family guides"
     >
@@ -128,7 +128,7 @@ export function ProtestantDenominationsHub() {
           ))}
         </ul>
       </aside>
-    </nav>
+    </section>
   );
 }
 

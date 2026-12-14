@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Loader2, XCircle } from "lucide-react";
 import { PageSEO } from "@/components/seo/PageSEO";
@@ -59,7 +59,6 @@ const PaymentSuccessPage = () => {
         noindex
         keywords={getStaticPageKeywords("/payment-success")}
       />
-      <h1 className="sr-only">Payment confirmation | Protestant Guide</h1>
       <div className="flex min-h-screen flex-col bg-background">
         <div className="fixed inset-0 overflow-hidden pointer-events-none">
           <div className="absolute top-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2" />
@@ -72,7 +71,7 @@ const PaymentSuccessPage = () => {
             {!ready && (
               <>
                 <Loader2 className="w-12 h-12 animate-spin text-primary mx-auto mb-4" />
-                <CardTitle>Confirming payment…</CardTitle>
+                <h1 className="text-2xl font-semibold leading-none tracking-tight">Confirming payment…</h1>
               </>
             )}
 
@@ -81,7 +80,7 @@ const PaymentSuccessPage = () => {
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-green-100 mx-auto mb-4">
                   <CheckCircle2 className="w-8 h-8 text-green-600" />
                 </div>
-                <CardTitle>Payment confirmed!</CardTitle>
+                <h1 className="text-2xl font-semibold leading-none tracking-tight">Payment confirmed!</h1>
               </>
             )}
 
@@ -90,7 +89,7 @@ const PaymentSuccessPage = () => {
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-red-100 mx-auto mb-4">
                   <XCircle className="w-8 h-8 text-red-600" />
                 </div>
-                <CardTitle>Payment not confirmed</CardTitle>
+                <h1 className="text-2xl font-semibold leading-none tracking-tight">Payment not confirmed</h1>
               </>
             )}
 
@@ -99,7 +98,7 @@ const PaymentSuccessPage = () => {
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-red-100 mx-auto mb-4">
                   <XCircle className="w-8 h-8 text-red-600" />
                 </div>
-                <CardTitle>Quiz data not found</CardTitle>
+                <h1 className="text-2xl font-semibold leading-none tracking-tight">Quiz data not found</h1>
               </>
             )}
           </CardHeader>

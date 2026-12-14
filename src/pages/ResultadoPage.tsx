@@ -26,7 +26,7 @@ const ResultadoPage = () => {
         noindex
         keywords={getStaticPageKeywords("/quiz-results")}
       />
-      <h1 className="sr-only">Protestant faith quiz results | Protestant Guide</h1>
+      <h1 className="sr-only">Your Protestant faith quiz results</h1>
     </>
   );
 

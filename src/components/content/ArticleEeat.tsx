@@ -57,11 +57,11 @@ export function ArticleEditorialBox({
           PG
         </div>
         <div className="min-w-0 flex-1">
-          <h2 id="editorial-byline" className="font-display text-lg font-semibold text-primary">
+          <p id="editorial-byline" className="font-display text-lg font-semibold text-primary">
             <Link to="/editorial-team/" className="hover:underline">
               {EDITORIAL_TEAM_NAME}
             </Link>
-          </h2>
+          </p>
           <p className="text-xs font-medium uppercase tracking-wide text-text-muted">Editorial Team</p>
           <p className="mt-3 text-sm text-text-muted">
             <span className="font-medium text-text">Published</span> {formatArticleDate(published)}
