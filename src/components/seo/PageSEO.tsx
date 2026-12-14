@@ -2,8 +2,6 @@ import { Helmet } from "react-helmet-async";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 import { ogImageUrl } from "@/lib/ogImage";
 
-export { organizationJsonLd, articleJsonLd, faqPageJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
-
 type PageSEOProps = {
   title: string;
   description: string;

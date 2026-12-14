@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/landing/Navbar";
-import { PageSEO, organizationJsonLd } from "@/components/seo/PageSEO";
+import { organizationJsonLd } from "@/lib/structuredData";
+import { PageSEO } from "@/components/seo/PageSEO";
 import { HeroSection } from "@/components/landing/HeroSection";
 import { PillarsSection } from "@/components/landing/PillarsSection";
 import { BlogPreviewSection } from "@/components/landing/BlogPreviewSection";

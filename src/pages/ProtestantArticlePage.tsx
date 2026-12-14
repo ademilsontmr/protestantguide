@@ -2,8 +2,8 @@ import { Link, useLocation, useParams } from "react-router-dom";
 import { Calendar, Clock } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
-import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
-import { articleWithPersonJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
+import { PageSEO } from "@/components/seo/PageSEO";
+import { articleWithPersonJsonLd, breadcrumbJsonLd, faqPageJsonLd } from "@/lib/structuredData";
 import { PILLARS } from "@/lib/pillars";
 import { getArticleMeta } from "@/data/articleCatalog";
 import { useArticleBody } from "@/lib/articleBody";
@@ -31,10 +31,8 @@ import {
 import NotFound from "@/pages/NotFound";
 import { absoluteUrl, pageTitle } from "@/lib/site";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
-import {
-  ProtestantDenominationsHub,
-  protestantDenominationsHubItemListJsonLd,
-} from "@/components/protestantism/ProtestantDenominationsHub";
+import { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";
+import { ProtestantDenominationsHub } from "@/components/protestantism/ProtestantDenominationsHub";
 
 export default function ProtestantArticlePage() {
   const { slug: slugParam, book: bookParam } = useParams<{ slug?: string; book?: string }>();

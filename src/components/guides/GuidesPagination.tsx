@@ -5,7 +5,7 @@ import {
   PaginationEllipsis,
   PaginationItem,
 } from "@/components/ui/pagination";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button-variants";
 import { cn } from "@/lib/utils";
 import { guidesPageUrl, getVisibleGuidesPages } from "@/lib/guidesPagination";
 import { ChevronLeft, ChevronRight } from "lucide-react";

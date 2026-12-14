@@ -131,5 +131,3 @@ export function ProtestantDenominationsHub() {
     </section>
   );
 }
-
-export { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";

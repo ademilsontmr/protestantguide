@@ -87,7 +87,7 @@ const QuizPage = () => {
       setAnswers(stored.answers);
       setCurrentQuestion(Math.min(stored.answers.length, TOTAL - 1));
     }
-  }, [beginFreshQuiz, createSession, startFresh]);
+  }, [beginFreshQuiz, createSession, navigate, startFresh]);
 
   const goToCheckout = useCallback(
     (finalAnswers: number[]) => {

@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { PageSEO, breadcrumbJsonLd } from "@/components/seo/PageSEO";
+import { PageSEO } from "@/components/seo/PageSEO";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
@@ -11,7 +11,7 @@ import NotFound from "@/pages/NotFound";
 import { BookIntroDetails, BookIntroOverview } from "@/components/bible/BookIntro";
 import { useBookIntro } from "@/data/bibleBookIntros";
 import { BOOK_INTROS_UPDATED, bookPageDescription, bookPageTitle } from "@/lib/bibleBookContext";
-import { articleJsonLd } from "@/lib/structuredData";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 import { BIBLE_TEXT_DATE } from "@/lib/site";
 
 export default function BibleBookPage() {

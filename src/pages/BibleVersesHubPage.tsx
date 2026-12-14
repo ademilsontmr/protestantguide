@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { Calendar, RefreshCw, Sparkles } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { faqPageJsonLd } from "@/lib/structuredData";
+import { PageSEO } from "@/components/seo/PageSEO";
 import { ArticleFaqSection } from "@/components/content/ArticleEeat";
 import { BIBLE_VERSES_HUB_FAQS } from "@/data/bibleVersePageFaqs";
 import { Button } from "@/components/ui/button";

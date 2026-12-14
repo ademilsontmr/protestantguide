@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/site";
-import { organizationJsonLd } from "@/components/seo/PageSEO";
+import { organizationJsonLd } from "@/lib/structuredData";
 
 export function SiteHead() {
   const socialImageUrl = absoluteUrl("/og-image.png");
