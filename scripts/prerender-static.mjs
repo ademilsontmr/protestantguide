@@ -12,10 +12,11 @@ import { ALL_BOOK_INTROS } from "../src/data/bibleBookIntros/all.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 import { BIBLE_TRANSLATION_LABEL } from "../src/data/bibleIndex.ts";
 import { PILLARS } from "../src/lib/pillars.ts";
+import { articlePath } from "../src/data/articleTypes.ts";
 import { applyHeadToTemplate, applyHelmetHeadToTemplate } from "../src/prerender/head.ts";
 import { siteFooterHtml, siteHeaderHtml } from "../src/prerender/siteChrome.ts";
 import {
-  prerenderArticle,
+
   prerenderBibleChapter,
   prerenderBibleVerseDiscoveryPages,
 } from "../src/prerender/pages.ts";
@@ -190,11 +191,6 @@ async function mapPool(items, fn, limit) {
 
 let written = 0;
 
-for (const article of PROTESTANT_ARTICLES) {
-  const { head, bodyHtml } = prerenderArticle(article);
-  writePrerendered(head.path, head, bodyHtml, articleDataScript(article));
-  written++;
-}
 
 for (const page of prerenderBibleVerseDiscoveryPages()) {
   writePrerendered(page.head.path, page.head, page.bodyHtml);
@@ -206,7 +202,7 @@ if (!fs.existsSync(ssrEntryPath)) {
   console.error(`Missing ${ssrEntryPath} — run: vite build --config vite.ssr.config.ts`);
   process.exit(1);
 }
-const { renderSsrPages, renderHydratablePages } = await import(ssrEntryPath);
+const { renderSsrPages, renderHydratablePages, renderHydratablePage } = await import(ssrEntryPath);
 const ssr = renderSsrPages();
 if (ssr.failures.length) {
   for (const f of ssr.failures) console.error(`SSR failed ${f.path}: ${f.error}`);
@@ -225,17 +221,33 @@ if (hydratable.failures.length) {
   for (const f of hydratable.failures) console.error(`SSR (hydrate) failed ${f.path}: ${f.error}`);
   process.exit(1);
 }
-for (const page of hydratable.pages) {
+function writeHydratable(page, afterRoot = "") {
   const html = applyHelmetHeadToTemplate(template, page.headHtml).replace(
     '<div id="root"></div>',
-    `<div id="root" data-hydrate>${page.bodyHtml}</div>`
+    `<div id="root" data-hydrate>${page.bodyHtml}</div>${afterRoot}`
   );
   const out = routeToFile(page.path);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html, "utf8");
   written++;
 }
+for (const page of hydratable.pages) writeHydratable(page);
 console.log(`SSR prerendered ${hydratable.pages.length} hydratable pillar hubs.`);
+
+// Articles: same hydration path; the full article JSON stays inline (#article-data) so the browser's
+// first render matches the server's.
+let articleFailures = 0;
+for (const article of PROTESTANT_ARTICLES) {
+  try {
+    const page = await renderHydratablePage(articlePath(article), article);
+    writeHydratable(page, articleDataScript(article));
+  } catch (e) {
+    articleFailures++;
+    console.error(`SSR (hydrate) failed ${articlePath(article)}: ${e instanceof Error ? e.message : e}`);
+  }
+}
+if (articleFailures) process.exit(1);
+console.log(`SSR prerendered ${PROTESTANT_ARTICLES.length} hydratable articles.`);
 
 const chapterJobs = [];
 for (const book of listBibleBooks()) {

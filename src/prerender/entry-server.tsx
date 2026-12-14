@@ -29,6 +29,7 @@ import { SITE_ROUTES } from "@/lib/siteNav";
 import { PILLARS } from "@/lib/pillars";
 import { AppTree } from "@/App";
 import { preloadRoute } from "@/routes";
+import type { ProtestantArticle } from "@/data/articleTypes";
 
 registerBookIntros(ALL_BOOK_INTROS);
 
@@ -101,28 +102,39 @@ export function hydratableRoutes(): string[] {
   return PILLARS.filter((p) => p.id !== "bible" && p.id !== "bible-guides").map((p) => p.path);
 }
 
+/**
+ * Render one route with the client's own AppTree. `article` primes the article-body query with the
+ * same data the page embeds as #article-data, so server and browser render the full body at once.
+ */
+export async function renderHydratablePage(path: string, article?: ProtestantArticle): Promise<SsrPage> {
+  // Same as the browser before hydrateRoot: load the route chunk so nothing suspends.
+  await preloadRoute(path);
+  const queryClient = new QueryClient();
+  if (article) queryClient.setQueryData(["article-body", article.pillar, article.slug], article);
+  const helmetContext: { helmet?: HelmetServerState } = {};
+  const bodyHtml = renderToString(
+    <HelmetProvider context={helmetContext}>
+      <AppTree
+        queryClient={queryClient}
+        router={(children) => <StaticRouter location={path}>{children}</StaticRouter>}
+      />
+    </HelmetProvider>
+  );
+  if (bodyHtml.includes("<!--$!-->")) throw new Error("a component suspended during SSR");
+  if (article && bodyHtml.includes('aria-label="Loading article"')) throw new Error("article body missing in SSR");
+  const h = helmetContext.helmet;
+  const headHtml = h
+    ? [h.title.toString(), h.meta.toString(), h.link.toString(), h.script.toString()].join("\n")
+    : "";
+  return { path, bodyHtml, headHtml };
+}
+
 export async function renderHydratablePages(): Promise<{ pages: SsrPage[]; failures: { path: string; error: string }[] }> {
   const pages: SsrPage[] = [];
   const failures: { path: string; error: string }[] = [];
   for (const path of hydratableRoutes()) {
     try {
-      // Same as the browser before hydrateRoot: load the route chunk so nothing suspends.
-      await preloadRoute(path);
-      const helmetContext: { helmet?: HelmetServerState } = {};
-      const bodyHtml = renderToString(
-        <HelmetProvider context={helmetContext}>
-          <AppTree
-            queryClient={new QueryClient()}
-            router={(children) => <StaticRouter location={path}>{children}</StaticRouter>}
-          />
-        </HelmetProvider>
-      );
-      if (bodyHtml.includes("<!--$!-->")) throw new Error("a component suspended during SSR");
-      const h = helmetContext.helmet;
-      const headHtml = h
-        ? [h.title.toString(), h.meta.toString(), h.link.toString(), h.script.toString()].join("\n")
-        : "";
-      pages.push({ path, bodyHtml, headHtml });
+      pages.push(await renderHydratablePage(path));
     } catch (e) {
       failures.push({ path, error: e instanceof Error ? e.message : String(e) });
     }

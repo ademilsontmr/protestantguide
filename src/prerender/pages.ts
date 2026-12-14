@@ -1,24 +1,18 @@
-import type { ContentBlock, ProtestantArticle } from "@/data/articleTypes";
+import type { ContentBlock } from "@/data/articleTypes";
 import { DAILY_VERSE_GUIDE_BLOCKS } from "@/data/dailyVerseGuide";
 import { articlePath } from "@/data/articleTypes";
-import { PROTESTANT_ARTICLES, getArticlesByPillar, getArticle } from "@/data/protestantArticles";
-import type { Pillar } from "@/lib/pillars";
+import { PROTESTANT_ARTICLES } from "@/data/protestantArticles";
 import { PILLARS } from "@/lib/pillars";
-import { PILLAR_TOPICS } from "@/data/pillarTopics";
-import { getArticleFaq, withCatholicContext, getArticleUpdated } from "@/lib/articleEeat";
-import { articleJsonLd, articleWithPersonJsonLd, faqPageJsonLd } from "@/lib/structuredData";
-import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
-import { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";
+import { articleJsonLd, faqPageJsonLd } from "@/lib/structuredData";
 import type { BibleChapterResponse } from "@/lib/bibleApi";
 import type { BibleBookMeta } from "@/data/bibleIndex";
 import { testamentLabel } from "@/lib/bibleBooks";
-import { BIBLE_TEXT_DATE, absoluteUrl, linkTo, pageTitle, SITE_NAME } from "@/lib/site";
+import { BIBLE_TEXT_DATE, absoluteUrl, linkTo, pageTitle } from "@/lib/site";
 import { bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { blocksToHtml } from "./blocksToHtml";
 import type { PrerenderHead } from "./head";
 import { richTextToHtml } from "./richText";
 import { escapeHtml } from "./escape";
-import { computeReadMinutes } from "@/lib/readMinutes";
 import {
   DAILY_VERSE_PAGE_DESCRIPTION,
   DAILY_VERSE_PAGE_TITLE,
@@ -27,10 +21,6 @@ import {
   RANDOM_VERSE_PAGE_FAQS,
 } from "@/data/bibleVersePageFaqs";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
-import { getArticlePhraseLinks } from "@/lib/articleInternalLinks";
-import { getRelatedArticles } from "@/lib/articleRelated";
-import { getCrossPillarSuggestion } from "@/lib/articleCrossPillar";
-import { getPillar } from "@/lib/pillars";
 import { listBibleBooks } from "@/lib/bibleBooks";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { BIBLE_VERSES_NAV_GROUPS } from "@/lib/bibleVersesNav";
@@ -38,12 +28,6 @@ import { getBibleChapterGuide, type BibleChapterGuide } from "@/data/bibleChapte
 import type { PhraseLinkContext } from "./richText";
 import { BOOK_INTROS_UPDATED, chapterPageDescription, getChapterContext } from "@/lib/bibleBookContext";
 import { breadcrumbJsonLd, breadcrumbsHtml } from "./siteChrome";
-
-const PHRASE_LINKS = getArticlePhraseLinks();
-
-function phraseContext(selfPath: string): PhraseLinkContext {
-  return { phrases: PHRASE_LINKS, selfPath, linked: new Set([selfPath]) };
-}
 
 function faqToHtml(faq: { question: string; answer: string }[], ctx?: PhraseLinkContext): string {
   if (!faq.length) return "";
@@ -54,88 +38,6 @@ function faqToHtml(faq: { question: string; answer: string }[], ctx?: PhraseLink
     )
     .join("\n");
   return `<section id="article-faq"><h2>Frequently asked questions</h2><dl>${items}</dl></section>`;
-}
-
-export function prerenderArticle(article: ProtestantArticle): { head: PrerenderHead; bodyHtml: string } {
-  const path = articlePath(article);
-  const faq = getArticleFaq(article);
-  const blocks = withCatholicContext(article.blocks, article);
-  const updated = getArticleUpdated(article);
-  const isDenominationsHub =
-    article.pillar === "protestantism" && article.slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
-  const pillar = getPillar(article.pillar);
-  const crumbs = [
-    { name: "Home", path: "/" },
-    ...(pillar ? [{ name: pillar.navLabel, path: pillar.path }] : []),
-    { name: article.title, path },
-  ];
-  const ctx = phraseContext(path);
-  const related = getRelatedArticles(article, 4);
-  const cross = getCrossPillarSuggestion(article);
-  const relatedHtml = related.length
-    ? `<section aria-labelledby="related-heading"><h2 id="related-heading">Related articles</h2><ul>${related
-        .map(
-          (r) =>
-            `<li><a href="${articlePath(r)}">${escapeHtml(r.title)}</a><p>${escapeHtml(r.description)}</p></li>`
-        )
-        .join("")}</ul></section>`
-    : "";
-  const crossHtml = cross
-    ? `<aside><p>Continue in <a href="${escapeHtml(cross.pillarPath.endsWith("/") ? cross.pillarPath : `${cross.pillarPath}/`)}">${escapeHtml(cross.pillarLabel)}</a>: <a href="${articlePath(cross.article)}">${escapeHtml(cross.article.title)}</a></p></aside>`
-    : "";
-
-  const jsonLd: Record<string, unknown>[] = [
-    breadcrumbJsonLd(crumbs),
-    ...articleWithPersonJsonLd({
-      slug: article.slug,
-      headline: article.title,
-      description: article.description,
-      path,
-      datePublished: article.published,
-      dateModified: updated,
-    }),
-    faqPageJsonLd(faq),
-  ];
-  if (isDenominationsHub) {
-    jsonLd.push(
-      {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: article.title,
-        description: article.description,
-        url: absoluteUrl(path),
-        inLanguage: "en-US",
-      },
-      protestantDenominationsHubItemListJsonLd()
-    );
-  }
-
-  const bodyHtml = `<main class="prerender-main" data-prerender-route="${escapeHtml(path)}">
-${breadcrumbsHtml(crumbs)}
-<article>
-<header>
-<h1>${escapeHtml(article.title)}</h1>
-<p class="lead">${escapeHtml(article.description)}</p>
-<p><small>${computeReadMinutes(blocks)} min read · ${SITE_NAME} · Updated <time datetime="${updated}">${updated}</time></small></p>
-</header>
-${blocksToHtml(blocks, ctx)}
-${faqToHtml(faq, ctx)}
-</article>
-${relatedHtml}
-${crossHtml}
-</main>`;
-
-  return {
-    head: {
-      title: pageTitle(article.title),
-      description: article.description,
-      keywords: article.keywords,
-      path,
-      ogType: "article",
-      jsonLd,
-    },
-    bodyHtml,
-  };
 }
 
 function chapterGuideIntroHtml(guide: BibleChapterGuide): string {
