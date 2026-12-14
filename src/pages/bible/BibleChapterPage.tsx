@@ -19,6 +19,7 @@ import { BOOK_INTROS_UPDATED, chapterPageDescription } from "@/lib/bibleBookCont
 import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 import { BIBLE_TEXT_DATE, absoluteUrl } from "@/lib/site";
 import { ShareBox, ShareButtons } from "@/components/content/ShareButtons";
+import type { BibleBookMeta } from "@/data/bibleIndex";
 
 export default function BibleChapterPage() {
   const { book: bookSlug, chapter: chapterParam } = useParams<{ book: string; chapter: string }>();
@@ -30,6 +31,10 @@ export default function BibleChapterPage() {
     return <NotFound />;
   }
 
+  return <BibleChapterView book={book} chapterNumber={chapterNumber} />;
+}
+
+function BibleChapterView({ book, chapterNumber }: { book: BibleBookMeta; chapterNumber: number }) {
   const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["bible-chapter", book.slug, chapterNumber],
     queryFn: () => fetchBibleChapter(book, chapterNumber),
