@@ -308,7 +308,7 @@ export const protestantismArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "core-protestant-doctrines",
-    title: "Core Protestant Doctrines to Know",
+    title: "Protestant Doctrine: Core Beliefs of Protestantism Explained",
     description:
       "A plain-English tour of what Protestants believe about Scripture, the Trinity, sin, grace, justification, sanctification, the church, and the end of history.",
     keywords: "Protestant doctrines, what evangelicals believe, basics of Reformation theology",
@@ -461,7 +461,7 @@ export const protestantismArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "key-reformation-leaders-beyond-luther",
-    title: "Key Reformation Leaders Beyond Martin Luther",
+    title: "Protestant Reformation Leaders: Calvin, Zwingli, Knox & More",
     description:
       "Meet Calvin, Zwingli, Knox, Cranmer, and the lesser-known women and printers whose courage carried Protestant faith across Europe and beyond in the 1500s.",
     keywords: "Reformation leaders, John Calvin, Ulrich Zwingli, John Knox, Thomas Cranmer reformer, women of the Reformation",
@@ -1059,7 +1059,7 @@ export const protestantismArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "counter-reformation-council-of-trent",
-    title: "Counter-Reformation & Council of Trent",
+    title: "What Was the Counter-Reformation? Council of Trent Explained",
     description:
       "What the Counter-Reformation was, what the Council of Trent decided between 1545 and 1563, and how Protestants assess Catholic reform and its legacy today.",
     keywords:

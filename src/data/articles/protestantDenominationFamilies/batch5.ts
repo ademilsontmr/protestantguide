@@ -136,9 +136,9 @@ export const DENOM_BATCH_5: FamilySpec[] = [
   },
   {
     slug: "independent-nondenominational-churches",
-    title: "Independent & Nondenominational Churches Explained",
+    title: "What Is a Nondenominational Church? Meaning and Beliefs",
     description:
-      "Bible churches, the Plymouth Brethren, and nondenominational evangelicals: how they govern, how to check their doctrine, and when a label hides Baptist roots.",
+      "What does nondenominational mean? How Bible churches, the Brethren, and independent evangelicals govern themselves, and how to check what a church teaches.",
     keywords: "nondenominational church explained, independent Bible churches, Plymouth Brethren history, evaluating a church without a denomination",
     readMinutes: 18,
     faq: [

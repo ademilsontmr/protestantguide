@@ -5,7 +5,7 @@ export const biographiesPart2: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "ulrich-zwingli-biography",
-    title: "Ulrich Zwingli: Biography of the Zurich Reformer",
+    title: "Who Was Ulrich Zwingli? Life and Death of the Zurich Reformer",
     description:
       "Who was Ulrich Zwingli? The Swiss priest who reformed Zurich, clashed with Luther at Marburg over the Lord’s Supper, and died at the Battle of Kappel in 1531.",
     keywords:

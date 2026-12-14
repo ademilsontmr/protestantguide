@@ -1938,9 +1938,9 @@ export const seoUsaArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "baptist-methodist-lutheran-differences",
-    title: "Baptist, Methodist & Lutheran Compared",
+    title: "Baptist vs Methodist vs Lutheran: Key Differences Explained",
     description:
-      "How three major American Protestant families differ on baptism, church government, salvation, and worship, in a fair side-by-side guide on Protestant Guide.",
+      "Baptist vs Methodist vs Lutheran: how the three churches differ on baptism, communion, salvation, and church government, and the beliefs all three share.",
     keywords: "baptist vs methodist, lutheran vs baptist differences, comparing protestant denominations in america",
     published: "2026-11-08",
     readMinutes: 22,

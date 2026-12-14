@@ -15,7 +15,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "what-is-the-trinity",
-    title: "What Is the Trinity? One God, Three Persons Explained",
+    title: "What Is the Trinity? What Protestants Believe About God",
     description:
       "What is the Trinity? A Protestant explanation of one God in three persons, its roots in Scripture and the Nicene Creed, and errors like Arianism.",
     keywords:

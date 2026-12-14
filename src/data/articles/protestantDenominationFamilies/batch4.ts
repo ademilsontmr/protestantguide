@@ -69,9 +69,9 @@ export const DENOM_BATCH_4: FamilySpec[] = [
   },
   {
     slug: "charismatic-movement-protestant",
-    title: "Charismatic Movement in Protestantism Explained",
+    title: "Charismatic Movement: What Charismatic Christians Believe",
     description:
-      "The Spirit renewal that reached mainline churches in the 1960s, the Third Wave and Vineyard, and how charismatic gifts now cross denominational lines.",
+      "What is the charismatic movement? How charismatic Protestants practice tongues, prophecy, and healing, from the 1960s renewal to the Third Wave and Vineyard.",
     keywords: "Charismatic movement Protestant, charismatic renewal history, Third Wave and Vineyard, Dennis Bennett renewal, continuationism debate",
     readMinutes: 18,
     faq: [
@@ -101,9 +101,9 @@ export const DENOM_BATCH_4: FamilySpec[] = [
   },
   {
     slug: "neo-pentecostal-tradition-explained",
-    title: "Neo-Pentecostal Networks Explained",
+    title: "Neo-Pentecostal vs Pentecostal: What Neo-Pentecostalism Is",
     description:
-      "Independent megachurches, cell-group discipleship, prosperity debates, and the neo-charismatic networks of Latin America and Africa, with theology checks.",
+      "What is neo-Pentecostalism? How neo-Pentecostal churches compare with classical Pentecostals: megachurches, apostolic networks, and prosperity debates.",
     keywords: "Neo-Pentecostal explained, neo-charismatic church networks, prosperity gospel concerns, apostolic networks, Global South megachurches",
     readMinutes: 20,
     faq: [

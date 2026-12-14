@@ -5,7 +5,7 @@ export const biographiesPart10: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "francis-schaeffer-biography",
-    title: "Francis Schaeffer: Life, L’Abri & Legacy",
+    title: "Who Was Francis Schaeffer? Life, L’Abri, and Key Books",
     description:
       "Who was Francis Schaeffer? The Presbyterian pastor who opened L’Abri in the Swiss Alps, argued for “true truth,” and shaped evangelical thought and politics.",
     keywords:

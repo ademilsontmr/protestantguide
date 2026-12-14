@@ -136,7 +136,7 @@ export const protestantComparisonsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "methodist-vs-baptist",
-    title: "Methodist vs Baptist: What’s the Difference?",
+    title: "Methodist vs Baptist: Key Differences in Beliefs and Baptism",
     description:
       "Methodists are Wesleyan, baptize infants, and are connected under bishops; Baptists baptize believers by immersion and keep each church independent.",
     keywords:
@@ -407,7 +407,7 @@ export const protestantComparisonsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "lords-supper-views-compared",
-    title: "Lord’s Supper Views: Transubstantiation to Memorial",
+    title: "Transubstantiation vs Consubstantiation vs Memorial View",
     description:
       "Is Christ’s body really present in communion? Compare Catholic, Lutheran, Reformed, Zwinglian, and Anglican views, plus how often and who may receive.",
     keywords:
@@ -542,7 +542,7 @@ export const protestantComparisonsB: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "infant-baptism-vs-believers-baptism",
-    title: "Infant Baptism vs Believer’s Baptism Explained",
+    title: "Paedobaptism vs Credobaptism: Infant vs Believer’s Baptism",
     description:
       "Should babies be baptized? Weigh the household, covenant, and credobaptist arguments, the modes used, and which churches practice each view of baptism.",
     keywords:
