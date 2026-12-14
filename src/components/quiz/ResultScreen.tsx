@@ -35,7 +35,6 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { generateProtestantGuidePDF } from "@/utils/generateCatholicGuidePDF";
-import type { AreaKey } from "@/data/quizResultContent";
 import { Link } from "react-router-dom";
 
 interface ResultScreenProps {
