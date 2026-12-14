@@ -18,7 +18,6 @@ import {
   prerenderArticle,
   prerenderBibleChapter,
   prerenderBibleVerseDiscoveryPages,
-  prerenderPillarHub,
 } from "../src/prerender/pages.ts";
 
 const root = process.cwd();
@@ -202,19 +201,12 @@ for (const page of prerenderBibleVerseDiscoveryPages()) {
   written++;
 }
 
-for (const pillar of PILLARS) {
-  // React-rendered via SSR below: all-guides index and the 66-book Bible index.
-  if (pillar.id === "bible-guides" || pillar.id === "bible") continue;
-  const { head, bodyHtml } = prerenderPillarHub(pillar);
-  writePrerendered(head.path, head, bodyHtml);
-  written++;
-}
 
 if (!fs.existsSync(ssrEntryPath)) {
   console.error(`Missing ${ssrEntryPath} — run: vite build --config vite.ssr.config.ts`);
   process.exit(1);
 }
-const { renderSsrPages } = await import(ssrEntryPath);
+const { renderSsrPages, renderHydratablePages } = await import(ssrEntryPath);
 const ssr = renderSsrPages();
 if (ssr.failures.length) {
   for (const f of ssr.failures) console.error(`SSR failed ${f.path}: ${f.error}`);
@@ -225,6 +217,25 @@ for (const page of ssr.pages) {
   written++;
 }
 console.log(`SSR prerendered ${ssr.pages.length} React pages (home, static pages, Bible books).`);
+
+// Pillar hubs: rendered with the client's own AppTree and marked data-hydrate, so main.tsx hydrates
+// them in place (same DOM) instead of replacing the HTML on load.
+const hydratable = await renderHydratablePages();
+if (hydratable.failures.length) {
+  for (const f of hydratable.failures) console.error(`SSR (hydrate) failed ${f.path}: ${f.error}`);
+  process.exit(1);
+}
+for (const page of hydratable.pages) {
+  const html = applyHelmetHeadToTemplate(template, page.headHtml).replace(
+    '<div id="root"></div>',
+    `<div id="root" data-hydrate>${page.bodyHtml}</div>`
+  );
+  const out = routeToFile(page.path);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, html, "utf8");
+  written++;
+}
+console.log(`SSR prerendered ${hydratable.pages.length} hydratable pillar hubs.`);
 
 const chapterJobs = [];
 for (const book of listBibleBooks()) {

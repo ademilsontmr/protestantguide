@@ -26,6 +26,9 @@ import BibleBookPage from "@/pages/bible/BibleBookPage";
 import { listBibleBooks } from "@/lib/bibleBooks";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
+import { PILLARS } from "@/lib/pillars";
+import { AppTree } from "@/App";
+import { preloadRoute } from "@/routes";
 
 registerBookIntros(ALL_BOOK_INTROS);
 
@@ -85,6 +88,41 @@ export function renderSsrPages(): { pages: SsrPage[]; failures: { path: string; 
   for (const [path, element] of [...staticRoutes(), ...bookRoutes()]) {
     try {
       pages.push(renderOne(path, element));
+    } catch (e) {
+      failures.push({ path, error: e instanceof Error ? e.message : String(e) });
+    }
+  }
+  return { pages, failures };
+}
+
+/** Pillar hubs rendered by the real client app (AppTree), so the browser hydrates them instead of
+ * replacing the prerendered HTML (no second paint, no LCP reset). */
+export function hydratableRoutes(): string[] {
+  return PILLARS.filter((p) => p.id !== "bible" && p.id !== "bible-guides").map((p) => p.path);
+}
+
+export async function renderHydratablePages(): Promise<{ pages: SsrPage[]; failures: { path: string; error: string }[] }> {
+  const pages: SsrPage[] = [];
+  const failures: { path: string; error: string }[] = [];
+  for (const path of hydratableRoutes()) {
+    try {
+      // Same as the browser before hydrateRoot: load the route chunk so nothing suspends.
+      await preloadRoute(path);
+      const helmetContext: { helmet?: HelmetServerState } = {};
+      const bodyHtml = renderToString(
+        <HelmetProvider context={helmetContext}>
+          <AppTree
+            queryClient={new QueryClient()}
+            router={(children) => <StaticRouter location={path}>{children}</StaticRouter>}
+          />
+        </HelmetProvider>
+      );
+      if (bodyHtml.includes("<!--$!-->")) throw new Error("a component suspended during SSR");
+      const h = helmetContext.helmet;
+      const headHtml = h
+        ? [h.title.toString(), h.meta.toString(), h.link.toString(), h.script.toString()].join("\n")
+        : "";
+      pages.push({ path, bodyHtml, headHtml });
     } catch (e) {
       failures.push({ path, error: e instanceof Error ? e.message : String(e) });
     }

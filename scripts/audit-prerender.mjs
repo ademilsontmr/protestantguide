@@ -22,10 +22,11 @@ function checkFile(routePath, minTextLen) {
     return { routePath, ok: false, issue: "missing_file" };
   }
   const html = fs.readFileSync(fp, "utf8");
-  const start = html.indexOf('<div id="root">');
+  // Hydrated pages open the root as <div id="root" data-hydrate>.
+  const open = /<div id="root"(?: data-hydrate)?>/.exec(html);
   const bodyEnd = html.lastIndexOf("</body>");
   const rootChunk =
-    start >= 0 && bodyEnd > start ? html.slice(start + '<div id="root">'.length, bodyEnd) : "";
+    open && bodyEnd > open.index ? html.slice(open.index + open[0].length, bodyEnd) : "";
   const text = rootChunk.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
   if (text.length < minTextLen) {
     return { routePath, ok: false, issue: `thin_root:${text.length}` };

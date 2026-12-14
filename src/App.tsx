@@ -1,4 +1,4 @@
-import { Suspense, useEffect } from "react";
+import { Suspense, useEffect, type ReactNode } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -36,22 +36,38 @@ function CanonicalTrailingSlash() {
   return null;
 }
 
+type RouterWrapper = (children: ReactNode) => ReactNode;
+
+/**
+ * Everything inside HelmetProvider, shared by the browser (BrowserRouter) and the build-time SSR
+ * (StaticRouter), so React-prerendered pages hydrate against exactly the same tree.
+ */
+export function AppTree({ router, queryClient }: { router: RouterWrapper; queryClient: QueryClient }) {
+  return (
+    <>
+      <SiteHead />
+      <QueryClientProvider client={queryClient}>
+        <TooltipProvider>
+          <Toaster />
+          <Sonner />
+          {router(
+            <>
+              <CanonicalTrailingSlash />
+              <ScrollToTop />
+              <Suspense fallback={<div className="min-h-screen bg-background" />}>
+                <Routes>{appRoutes}</Routes>
+              </Suspense>
+            </>
+          )}
+        </TooltipProvider>
+      </QueryClientProvider>
+    </>
+  );
+}
+
 const App = () => (
   <HelmetProvider>
-    <SiteHead />
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Toaster />
-        <Sonner />
-        <BrowserRouter>
-          <CanonicalTrailingSlash />
-          <ScrollToTop />
-          <Suspense fallback={<div className="min-h-screen bg-background" />}>
-          <Routes>{appRoutes}</Routes>
-          </Suspense>
-        </BrowserRouter>
-      </TooltipProvider>
-    </QueryClientProvider>
+    <AppTree queryClient={queryClient} router={(children) => <BrowserRouter>{children}</BrowserRouter>} />
   </HelmetProvider>
 );
 

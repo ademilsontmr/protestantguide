@@ -115,7 +115,8 @@ export function Footer() {
 
           <div className="mt-12 flex flex-col gap-4 border-t border-button-text/15 pt-6 text-sm text-button-text/70 md:flex-row md:items-center md:justify-between">
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-              <span>
+              {/* The year comes from the build on hydrated pages; a new year must not break hydration. */}
+              <span suppressHydrationWarning>
                 © {new Date().getFullYear()} {SITE_NAME}
               </span>
               {FOOTER_LEGAL_LINKS.map((item) => (
