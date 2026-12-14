@@ -11,6 +11,7 @@ import { getRelatedArticles } from "@/lib/articleRelated";
 import { getCrossPillarSuggestion } from "@/lib/articleCrossPillar";
 import { articlePath } from "@/data/articleTypes";
 import { ArticleBody } from "@/components/content/ArticleBody";
+import { ShareBox, ShareButtons } from "@/components/content/ShareButtons";
 import {
   ArticleBreadcrumbs,
   ArticleEditorialBox,
@@ -119,6 +120,7 @@ export default function ProtestantArticlePage() {
                 <Clock className="h-4 w-4" />
                 {readMinutes} min read
               </span>
+              <ShareButtons url={absoluteUrl(path)} title={article.title} className="-ml-1.5 sm:ml-auto" />
             </div>
             <h1 className="font-display text-3xl font-bold text-text md:text-4xl mb-4">{article.title}</h1>
             <p className="text-xl leading-relaxed text-text-muted">{article.description}</p>
@@ -133,6 +135,7 @@ export default function ProtestantArticlePage() {
                   <ArticleBody blocks={withCatholicContext(full.blocks, full)} />
                   <ArticleFaqSection items={faq} />
                   <ArticleSourcesSection sources={sources} />
+                  <ShareBox url={absoluteUrl(path)} title={article.title} />
                 </>
               ) : body.isError ? (
                 <p className="my-10 text-text-muted">

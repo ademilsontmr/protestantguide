@@ -36,6 +36,8 @@ import { famousVerseArticles3 } from "./articles/famousVerseGuides3";
 import { occasionVerseArticles } from "./articles/occasionVerses";
 import { gospelPassageArticles } from "./articles/gospelPassages";
 import { topicalVerseArticles4 } from "./articles/topicalVerses4";
+import { januarySeasonArticles } from "./articles/januarySeason";
+import { trendingVerseGuideArticles } from "./articles/trendingVerseGuides";
 import { assertNoDuplicateBodies } from "../lib/assertUniqueArticleBodies";
 import { assertUniqueArticleKeywords } from "../lib/assertUniqueArticleKeywords";
 
@@ -112,6 +114,8 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...occasionVerseArticles,
   ...gospelPassageArticles,
   ...topicalVerseArticles4,
+  ...januarySeasonArticles,
+  ...trendingVerseGuideArticles,
 ];
 
 export const PROTESTANT_ARTICLES: ProtestantArticle[] = attachArticleDepth(

@@ -339,7 +339,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The apostolic letters stretch gratitude well past holidays and happy news. Paul, writing some of these lines as a prisoner, presents thankfulness as the steady stance of Christian living, threaded through prayer, labor, worship, and friendship.",
+        text: "The apostolic letters stretch gratitude well past holidays and happy news. Paul, writing some of these lines as a prisoner, presents thankfulness as the steady stance of Christian living, threaded through prayer, labor, worship, and friendship. We look closely at the best-known of these lines in our guide to [1 Thessalonians 5:18](/bible-guides/1-thessalonians-5-18-meaning).",
       },
       {
         type: "ul",

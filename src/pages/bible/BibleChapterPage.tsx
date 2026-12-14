@@ -17,7 +17,8 @@ import { ChapterBookContext } from "@/components/bible/BookIntro";
 import { useBookIntro } from "@/data/bibleBookIntros";
 import { BOOK_INTROS_UPDATED, chapterPageDescription } from "@/lib/bibleBookContext";
 import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
-import { BIBLE_TEXT_DATE } from "@/lib/site";
+import { BIBLE_TEXT_DATE, absoluteUrl } from "@/lib/site";
+import { ShareBox, ShareButtons } from "@/components/content/ShareButtons";
 
 export default function BibleChapterPage() {
   const { book: bookSlug, chapter: chapterParam } = useParams<{ book: string; chapter: string }>();
@@ -40,6 +41,8 @@ export default function BibleChapterPage() {
   const hasNext = chapterNumber < book.chapters;
   const testament = testamentLabel(book.testament);
   const guide = getBibleChapterGuide(book.slug, chapterNumber);
+  const shareUrl = absoluteUrl(bibleChapterPath(book.slug, chapterNumber));
+  const shareTitle = guide ? guide.heading : `${book.name} ${chapterNumber} (World English Bible)`;
 
   return (
     <>
@@ -83,6 +86,7 @@ export default function BibleChapterPage() {
             {testament}
             {data ? ` · ${data.verses.length} verses · ${data.translation}` : ""}
           </p>
+          <ShareButtons url={shareUrl} title={shareTitle} label="Share this chapter" className="mt-3 justify-center" />
         </header>
 
         {guide && <ChapterGuideIntro guide={guide} />}
@@ -118,6 +122,13 @@ export default function BibleChapterPage() {
         {guide && <ChapterGuideDetails guide={guide} />}
 
         <ChapterBookContext book={book} chapter={chapterNumber} />
+
+        <ShareBox
+          url={shareUrl}
+          title={shareTitle}
+          label="Share this chapter"
+          prompt="Found this chapter helpful? Share it with someone who would appreciate it."
+        />
 
         <nav
           aria-label="Chapter navigation"

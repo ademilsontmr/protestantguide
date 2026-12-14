@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://protestantguide.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,19 +14,25 @@
   </url>
   <url>
     <loc>https://protestantguide.com/bible/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://protestantguide.com/bible-guides/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://protestantguide.com/bible-guides/1-corinthians-13-meaning/</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://protestantguide.com/bible-guides/1-thessalonians-5-18-meaning/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -271,6 +277,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://protestantguide.com/bible-guides/prophecies-of-jesus-birth/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://protestantguide.com/bible-guides/proverbs-3-5-6-meaning/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -331,6 +343,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://protestantguide.com/bible-guides/turn-the-other-cheek-meaning/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://protestantguide.com/bible-guides/unequally-yoked-meaning/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://protestantguide.com/bible-guides/wedding-bible-verses/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -339,6 +363,12 @@
   <url>
     <loc>https://protestantguide.com/bible-guides/what-is-the-bible/</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://protestantguide.com/bible-guides/where-is-the-christmas-story-in-the-bible/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -446,7 +476,7 @@
   </url>
   <url>
     <loc>https://protestantguide.com/bible-verses/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -7982,7 +8012,7 @@
   </url>
   <url>
     <loc>https://protestantguide.com/christian-living/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -8059,6 +8089,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://protestantguide.com/christian-living/what-does-the-bible-say-about-fasting/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://protestantguide.com/christian-living/what-does-the-bible-say-about-tattoos/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8090,7 +8126,7 @@
   </url>
   <url>
     <loc>https://protestantguide.com/devotionals/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -8113,20 +8149,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://protestantguide.com/devotionals/bible-verse-of-the-day/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://protestantguide.com/devotionals/chronological-bible-reading-plan-2027/</loc>
     <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://protestantguide.com/devotionals/daily-bible-verse-guide/</loc>
-    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8139,6 +8163,12 @@
   <url>
     <loc>https://protestantguide.com/devotionals/daily-reflection-messages-scripture/</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://protestantguide.com/devotionals/daniel-fast-21-days/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8186,7 +8216,7 @@
   </url>
   <url>
     <loc>https://protestantguide.com/prayers/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -8217,6 +8247,12 @@
   <url>
     <loc>https://protestantguide.com/prayers/morning-prayer-to-start-the-day/</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://protestantguide.com/prayers/new-year-prayer/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

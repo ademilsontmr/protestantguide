@@ -1,4 +1,5 @@
-import type { ProtestantArticle } from "@/data/articleTypes";
+import type { ContentBlock, ProtestantArticle } from "@/data/articleTypes";
+import { DAILY_VERSE_GUIDE_BLOCKS } from "@/data/dailyVerseGuide";
 import { articlePath } from "@/data/articleTypes";
 import { PROTESTANT_ARTICLES, getArticlesByPillar, getArticle } from "@/data/protestantArticles";
 import type { Pillar } from "@/lib/pillars";
@@ -19,6 +20,8 @@ import { richTextToHtml } from "./richText";
 import { escapeHtml } from "./escape";
 import { computeReadMinutes } from "@/lib/readMinutes";
 import {
+  DAILY_VERSE_PAGE_DESCRIPTION,
+  DAILY_VERSE_PAGE_TITLE,
   BIBLE_VERSES_HUB_FAQS,
   DAILY_VERSE_PAGE_FAQS,
   RANDOM_VERSE_PAGE_FAQS,
@@ -338,15 +341,17 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
     lead: string;
     faqs: { question: string; answer: string }[];
     extraJsonLd?: Record<string, unknown>;
+    /** Long-form guide under the tool (the live verse itself is client-rendered). */
+    guideBlocks?: ContentBlock[];
   }[] = [
     {
       path: "/daily-verse",
-      title: "Daily Bible Verse | Protestant Guide",
-      description:
-        "Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub.",
-      h1: "Today's Bible verse",
+      title: DAILY_VERSE_PAGE_TITLE,
+      description: DAILY_VERSE_PAGE_DESCRIPTION,
+      h1: "Bible verse of the day",
       lead: "One Protestant passage for this calendar date, quoted in the World English Bible, with the chapter a click away.",
       faqs: DAILY_VERSE_PAGE_FAQS,
+      guideBlocks: DAILY_VERSE_GUIDE_BLOCKS,
     },
     {
       path: "/random-bible-verse",
@@ -391,6 +396,7 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
 <p class="lead">${escapeHtml(page.lead)}</p>
 </header>
 ${page.path === "/bible-verses" ? verseHubLinksHtml() : ""}
+${page.guideBlocks ? blocksToHtml(page.guideBlocks) : ""}
 ${faqToHtml(page.faqs)}
 </article>
 </main>`,

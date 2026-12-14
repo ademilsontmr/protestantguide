@@ -23,7 +23,7 @@ export const STATIC_PAGE_KEYWORDS: Record<string, string> = {
   "/quiz-results":
     "Protestant faith quiz results, full score breakdown Protestant Guide",
   "/daily-verse":
-    "daily bible verse, daily Bible verse today, verse of the day Protestant WEB, Scripture meditation English",
+    "bible verse of the day, daily bible verse, verse of the day Protestant WEB, how to pray with a Bible verse",
   "/which-protestant-denomination-am-i":
     "which protestant denomination am i, denomination quiz, what denomination am i quiz, which church fits my beliefs",
   "/random-bible-verse":

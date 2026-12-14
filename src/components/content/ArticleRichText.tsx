@@ -1,5 +1,5 @@
 import { Fragment, type ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import {
   SCRIPTURE_REFERENCE_REGEX,
@@ -79,7 +79,13 @@ function linkForPath(path: string, label: string): ReactNode {
   return <InternalTextLink to={path}>{label}</InternalTextLink>;
 }
 
-function applyPhraseLinks(text: string): ReactNode[] {
+/** Compare paths ignoring a trailing slash, so a page never auto-links a phrase to itself. */
+function samePath(a: string, b: string): boolean {
+  const strip = (p: string) => (p.length > 1 ? p.replace(/\/+$/, "") : p);
+  return strip(a) === strip(b);
+}
+
+function applyPhraseLinks(text: string, selfPath: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   let cursor = 0;
   const lower = text.toLowerCase();
@@ -88,6 +94,7 @@ function applyPhraseLinks(text: string): ReactNode[] {
     let best: { index: number; phrase: string; path: string } | null = null;
 
     for (const { phrase, path } of PHRASE_LINKS) {
+      if (samePath(path, selfPath)) continue;
       const idx = lower.indexOf(phrase.toLowerCase(), cursor);
       if (idx === -1) continue;
       if (best === null || idx < best.index || (idx === best.index && phrase.length > best.phrase.length)) {
@@ -112,7 +119,7 @@ function applyPhraseLinks(text: string): ReactNode[] {
   return nodes;
 }
 
-function applyBold(text: string): ReactNode[] {
+function applyBold(text: string, selfPath: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   let last = 0;
   MARKDOWN_BOLD.lastIndex = 0;
@@ -121,7 +128,7 @@ function applyBold(text: string): ReactNode[] {
   while ((match = MARKDOWN_BOLD.exec(text)) !== null) {
     const start = match.index;
     if (start > last) {
-      nodes.push(...applyScriptureLinks(text.slice(last, start)));
+      nodes.push(...applyScriptureLinks(text.slice(last, start), selfPath));
     }
     nodes.push(
       <strong key={`b-${start}`} className="font-semibold text-foreground">
@@ -132,13 +139,13 @@ function applyBold(text: string): ReactNode[] {
   }
 
   if (last < text.length) {
-    nodes.push(...applyScriptureLinks(text.slice(last)));
+    nodes.push(...applyScriptureLinks(text.slice(last), selfPath));
   }
 
-  return nodes.length ? nodes : applyScriptureLinks(text);
+  return nodes.length ? nodes : applyScriptureLinks(text, selfPath);
 }
 
-function applyScriptureLinks(text: string): ReactNode[] {
+function applyScriptureLinks(text: string, selfPath: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   let last = 0;
   SCRIPTURE_REFERENCE_REGEX.lastIndex = 0;
@@ -148,7 +155,7 @@ function applyScriptureLinks(text: string): ReactNode[] {
     const [full, bookPart, chapter] = match;
     const start = match.index;
     if (start > last) {
-      nodes.push(...applyPhraseLinks(text.slice(last, start)));
+      nodes.push(...applyPhraseLinks(text.slice(last, start), selfPath));
     }
     const path = scriptureReferenceToPath(bookPart, chapter);
     if (path) {
@@ -160,13 +167,13 @@ function applyScriptureLinks(text: string): ReactNode[] {
   }
 
   if (last < text.length) {
-    nodes.push(...applyPhraseLinks(text.slice(last)));
+    nodes.push(...applyPhraseLinks(text.slice(last), selfPath));
   }
 
-  return nodes.length ? nodes : applyPhraseLinks(text);
+  return nodes.length ? nodes : applyPhraseLinks(text, selfPath);
 }
 
-function parseRichText(text: string): ReactNode[] {
+function parseRichText(text: string, selfPath: string): ReactNode[] {
   const out: ReactNode[] = [];
   let last = 0;
   MARKDOWN_LINK.lastIndex = 0;
@@ -176,7 +183,7 @@ function parseRichText(text: string): ReactNode[] {
     const [full, label, href] = match;
     const start = match.index;
     if (start > last) {
-      out.push(...applyBold(text.slice(last, start)));
+      out.push(...applyBold(text.slice(last, start), selfPath));
     }
     if (isSafePath(href)) {
       const path = normalizePath(href);
@@ -190,14 +197,15 @@ function parseRichText(text: string): ReactNode[] {
   }
 
   if (last < text.length) {
-    out.push(...applyBold(text.slice(last)));
+    out.push(...applyBold(text.slice(last), selfPath));
   }
 
   return out;
 }
 
 export function ArticleRichText({ text }: { text: string }) {
-  const parts = parseRichText(text);
+  const { pathname } = useLocation();
+  const parts = parseRichText(text, pathname);
   return (
     <>
       {parts.map((part, i) => (

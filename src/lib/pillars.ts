@@ -53,13 +53,13 @@ export const PILLARS: Pillar[] = [
     id: "prayers",
     path: "/prayers",
     navLabel: "Christian Prayers",
-    seoTitle: "Christian Prayers for Healing & Peace | Protestant Guide",
+    seoTitle: "Protestant Prayers for Healing, Peace & Faith | Protestant Guide",
     seoDescription:
       "Biblical prayers for anxiety, family, healing, gratitude, and spiritual strength. Learn the Lord's Prayer and prayer models rooted in Scripture.",
     h1: "Christian Prayers",
     intro:
       "Prayers grounded in the Bible—for healing, protection, family, anxiety, gratitude, and faith that needs strengthening. Use our Scripture-shaped guides for morning, night, and crisis.",
-    keywords: "Christian prayers, prayer for anxiety, Lord's prayer, morning prayer Bible",
+    keywords: "Protestant prayers, Christian prayers, prayer for anxiety, Lord's prayer, morning prayer Bible",
   },
   {
     id: "devotionals",

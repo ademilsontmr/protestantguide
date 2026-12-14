@@ -1,5 +1,10 @@
 import type { ArticleFaqItem } from "@/lib/articleEeat";
 
+/** Shared by the React page and the static prerender of /daily-verse. */
+export const DAILY_VERSE_PAGE_TITLE = "Bible Verse of the Day: Today's Daily Bible Verse";
+export const DAILY_VERSE_PAGE_DESCRIPTION =
+  "Today's Bible verse of the day from the Protestant Bible (WEB), with a five-minute guide to read, pray, and meditate on it, plus journal prompts.";
+
 /** Visible FAQ + FAQPage schema for the Bible Verses discovery tools. */
 export const DAILY_VERSE_PAGE_FAQS: ArticleFaqItem[] = [
   {
@@ -30,12 +35,17 @@ export const DAILY_VERSE_PAGE_FAQS: ArticleFaqItem[] = [
   {
     question: "How should I pray with today's verse?",
     answer:
-      "Read the line aloud, name what it says about God, ask for help to obey it, and thank him for Christ. Then open the chapter so the sentence is not cut off from its story. The [prayer and meditation guide](/devotionals/bible-verse-of-the-day) walks through that pattern.",
+      "Read the line aloud, name what it says about God, ask for help to obey it, and thank him for Christ. Then open the chapter so the sentence is not cut off from its story. The four-step guide on this page (read, reflect, respond, rest) walks through that pattern in about five minutes.",
   },
   {
     question: "Is one verse enough Bible reading for the day?",
     answer:
-      "It is a faithful start, not the whole meal. Use it to begin, then read the paragraph or chapter around it. The [daily Bible verse guide](/devotionals/daily-bible-verse-guide) explains how a short text grows into a habit.",
+      "It is a faithful start, not the whole meal. Use it to begin, then read the paragraph or chapter around it. When a month of daily verses has built the habit, read one book straight through or follow the [one-year Bible reading plan](/devotionals/one-year-bible-reading-plan).",
+  },
+  {
+    question: "Is meditating on a Bible verse biblical for Protestants?",
+    answer:
+      "Yes. In Scripture, meditating means filling your mind with what God has said (Joshua 1:8; Psalm 1:2), not emptying it. The aim is to chew on the text until it shapes prayer and obedience, not to reach a blank inner state.",
   },
   {
     question: "How is this different from a random Bible verse?",

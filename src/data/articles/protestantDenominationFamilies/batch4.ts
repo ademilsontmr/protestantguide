@@ -36,9 +36,9 @@ export const DENOM_BATCH_4: FamilySpec[] = [
   },
   {
     slug: "holiness-movement-nazarene-wesleyan",
-    title: "Holiness Movement: History, Beliefs, and Churches",
+    title: "Holiness Movement: What It Is, Its History, and Beliefs",
     description:
-      "The Holiness movement is a 19th-century revival that taught entire sanctification. Its history, key beliefs, camp meetings, and Nazarene and Wesleyan churches.",
+      "What the Holiness movement is: the 1800s revival that taught entire sanctification, from Wesley and Phoebe Palmer to the Nazarene and Wesleyan churches.",
     keywords: "Holiness movement explained, Church of the Nazarene beliefs, entire sanctification doctrine, Wesleyan holiness camp meetings, Phoebe Palmer",
     readMinutes: 19,
     faq: [

@@ -362,10 +362,10 @@ export const devotionalsArticles: ProtestantArticle[] = [
   {
     pillar: "devotionals",
     slug: "daily-bible-verse-habit",
-    title: "How to Build a Daily Bible Verse Habit",
+    title: "How to Build a Daily Bible Reading Habit That Lasts",
     description:
       "A devotional habit you can keep: one verse, one reflection, and one act of obedience each day—no guilt over broken streaks. Free on Protestant Guide.",
-    keywords: "daily Bible verse, daily Bible reading habit, simple quiet time routine",
+    keywords: "daily Bible reading habit, how to read the Bible every day, simple quiet time routine",
     published: "2026-02-01",
     updated: "2026-11-29",
     readMinutes: 15,

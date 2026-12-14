@@ -4,7 +4,8 @@ import { cn } from "@/lib/utils";
 
 type BrandLogoProps = {
   variant?: "default" | "onDark";
-  size?: "sm" | "md";
+  /** "header": smaller on phones so the logo and the header buttons fit on one row. */
+  size?: "sm" | "md" | "header";
   className?: string;
 };
 
@@ -37,13 +38,14 @@ export function LogoMark({ className, size = 28 }: { className?: string; size?: 
 
 export function BrandLogo({ variant = "default", size = "md", className }: BrandLogoProps) {
   const wordmark = variant === "onDark" ? "text-button-text" : "text-primary";
-  const textSize = size === "sm" ? "text-lg" : "text-xl";
+  const textSize = size === "sm" ? "text-lg" : size === "header" ? "text-base sm:text-xl" : "text-xl";
   const markSize = size === "sm" ? 24 : 28;
+  const markClass = size === "header" ? "h-6 w-6 sm:h-7 sm:w-7" : undefined;
 
   return (
     <Link
       to="/"
-      className={cn("flex items-center gap-2", className)}
+      className={cn("flex items-center", size === "header" ? "gap-1.5 sm:gap-2" : "gap-2", className)}
       aria-label={`${SITE_NAME} home`}
     >
       <span
@@ -51,7 +53,7 @@ export function BrandLogo({ variant = "default", size = "md", className }: Brand
           variant === "onDark" && "rounded-md bg-background p-0.5 leading-none"
         )}
       >
-        <LogoMark size={markSize} />
+        <LogoMark size={markSize} className={markClass} />
       </span>
       <span className={cn("font-display font-semibold tracking-tight", textSize, wordmark)}>
         Protestant<span className="text-accent-ink">Guide</span>

@@ -1,8 +1,13 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { BrandLogo } from "@/components/BrandLogo";
-import { BibleVersesNavMenuDesktop, BibleVersesNavMobile } from "@/components/nav/BibleVersesNavMenu";
-import { BIBLE_GUIDES_NAV_LINK, DONATE_NAV_LINK, MAIN_NAV_LINKS, QUIZ_CTA } from "@/lib/siteNav";
+import {
+  BIBLE_GUIDES_NAV_LINK,
+  DONATE_NAV_LINK,
+  MAIN_NAV_LINKS,
+  QUIZ_CTA,
+  VERSE_OF_THE_DAY_NAV_LINK,
+} from "@/lib/siteNav";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -10,9 +15,9 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 lg:grid lg:grid-cols-[auto_1fr_auto] lg:gap-4">
+      <div className="mx-auto flex h-16 max-w-6xl items-center gap-2 px-3 sm:gap-4 sm:px-4 lg:grid lg:grid-cols-[auto_1fr_auto] lg:gap-4">
         <div className="shrink-0 justify-self-start">
-          <BrandLogo />
+          <BrandLogo size="header" />
         </div>
 
         <nav aria-label="Main" className="hidden lg:flex lg:justify-center">
@@ -24,8 +29,10 @@ export function Navbar() {
                 </Link>
               </li>
             ))}
-            <li className="list-none">
-              <BibleVersesNavMenuDesktop />
+            <li>
+              <Link to={VERSE_OF_THE_DAY_NAV_LINK.to} className="text-foreground/80 transition-colors hover:text-primary">
+                {VERSE_OF_THE_DAY_NAV_LINK.label}
+              </Link>
             </li>
             <li>
               <Link to={BIBLE_GUIDES_NAV_LINK.to} className="text-foreground/80 transition-colors hover:text-primary">
@@ -35,7 +42,7 @@ export function Navbar() {
           </ul>
         </nav>
 
-        <div className="ml-auto flex items-center justify-end gap-2 lg:ml-0">
+        <div className="ml-auto flex items-center justify-end gap-1.5 sm:gap-2 lg:ml-0">
           <Link
             to={DONATE_NAV_LINK.to}
             className={cn(
@@ -55,20 +62,20 @@ export function Navbar() {
           </Link>
           <Link
             to={DONATE_NAV_LINK.to}
-            className="rounded-full bg-primary px-2.5 py-1.5 text-xs font-semibold text-primary-foreground shadow-sm transition hover:bg-button-hover sm:hidden"
+            className="rounded-full bg-primary px-2 py-1.5 text-[11px] font-semibold leading-none text-primary-foreground shadow-sm transition hover:bg-button-hover sm:hidden"
           >
             Donate
           </Link>
           <Link
             to={QUIZ_CTA.to}
             state={{ startFresh: true }}
-            className="rounded-full bg-gradient-accent px-2.5 py-1.5 text-xs font-semibold text-accent-foreground sm:hidden"
+            className="rounded-full bg-gradient-accent px-2 py-1.5 text-[11px] font-semibold leading-none text-accent-foreground sm:hidden"
           >
             Quiz
           </Link>
           <button
             type="button"
-            className="min-h-11 min-w-11 rounded-md border border-border px-3 text-sm text-foreground lg:hidden"
+            className="min-h-11 min-w-11 rounded-md border border-border px-2 text-xs text-foreground sm:px-3 sm:text-sm lg:hidden"
             aria-expanded={isOpen}
             aria-controls="mobile-nav"
             onClick={() => setIsOpen((open) => !open)}
@@ -96,16 +103,17 @@ export function Navbar() {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link
-                to={BIBLE_GUIDES_NAV_LINK.to}
-                className="block py-2.5 text-center text-foreground/80 transition-colors hover:text-primary"
-                onClick={() => setIsOpen(false)}
-              >
-                {BIBLE_GUIDES_NAV_LINK.label}
-              </Link>
-            </li>
-            <BibleVersesNavMobile onNavigate={() => setIsOpen(false)} />
+            {[VERSE_OF_THE_DAY_NAV_LINK, BIBLE_GUIDES_NAV_LINK].map((item) => (
+              <li key={item.to}>
+                <Link
+                  to={item.to}
+                  className="block py-2.5 text-center text-foreground/80 transition-colors hover:text-primary"
+                  onClick={() => setIsOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
             <li className="mt-2 flex flex-col gap-2 px-2">
               <Link
                 to={DONATE_NAV_LINK.to}

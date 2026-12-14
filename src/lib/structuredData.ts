@@ -1,5 +1,6 @@
 import { SITE_EMAIL, SITE_NAME, absoluteUrl, linkTo } from "@/lib/site";
 import { BIOGRAPHY_PEOPLE } from "@/data/biographyPeople";
+import { OG_IMAGE_HEIGHT, OG_IMAGE_WIDTH, ogImageUrl } from "@/lib/ogImage";
 
 /** Raster logo for Google (min 112px; SVG favicons are not reliable for rich results). */
 export function logoImageJsonLd() {
@@ -9,6 +10,11 @@ export function logoImageJsonLd() {
 /** Default share image used when a page has no image of its own. */
 export function defaultImageJsonLd() {
   return { "@type": "ImageObject", url: absoluteUrl("/og-image.png"), width: 1200, height: 630 };
+}
+
+/** The page's own share card (or the default when it has none). */
+export function pageImageJsonLd(path: string) {
+  return { "@type": "ImageObject", url: ogImageUrl(path), width: OG_IMAGE_WIDTH, height: OG_IMAGE_HEIGHT };
 }
 
 export const ORGANIZATION_ID = () => `${absoluteUrl("/")}#organization`;
@@ -73,7 +79,7 @@ export function articleJsonLd({
     ...(datePublished && { datePublished: isoDateTime(datePublished) }),
     ...(dateModified && { dateModified: isoDateTime(dateModified) }),
     ...(about && { about, mainEntity: about }),
-    image: defaultImageJsonLd(),
+    image: pageImageJsonLd(path),
     author: {
       "@type": "Organization",
       name: `${SITE_NAME} Editorial Team`,

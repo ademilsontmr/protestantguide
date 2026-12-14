@@ -293,11 +293,11 @@ export const protestantQuestionsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "are-baptists-protestant",
-    title: "Are Baptists Protestant? Yes, and Here Is Why",
+    title: "Are Baptists Protestant? Is Baptist the Same as Protestant?",
     description:
-      "Yes. Baptists grew out of the English Reformation and hold core Protestant beliefs. Why some Baptists still say they are not Protestant, and who is right.",
+      "Yes, Baptists are Protestant, but Baptist and Protestant are not the same thing. Where Baptists came from, and why some Baptists still reject the label.",
     keywords:
-      "are baptists protestant, baptist successionism, trail of blood baptist history, landmark baptists, do baptists consider themselves protestant",
+      "are baptists protestant, is baptist protestant, is baptist the same as protestant, baptist successionism, trail of blood baptist history, landmark baptists, do baptists consider themselves protestant",
     published: "2026-11-29",
     updated: "2026-11-29",
     updateNote: "New article: whether Baptists are Protestant and the successionist debate.",
@@ -611,9 +611,9 @@ export const protestantQuestionsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "why-is-it-called-protestant",
-    title: "Why Is It Called Protestant? Meaning and Origin of the Name",
+    title: "Why Are Protestants Called Protestants? Origin of the Name",
     description:
-      "The name comes from a formal legal protest by Lutheran princes and cities at the Diet of Speyer in 1529. Here is what happened and what the word means.",
+      "Protestants are named after the Protestation of 1529, when Lutheran princes protested at the Diet of Speyer. What they protested and what the word means.",
     keywords:
       "why is it called protestant, protestation at speyer 1529, meaning of the word protestant, where does the word protestant come from, diet of speyer protest",
     published: "2026-11-29",
@@ -1057,9 +1057,9 @@ export const protestantQuestionsA: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "why-protestant-bibles-have-66-books",
-    title: "Why Do Protestant Bibles Have 66 Books and Catholic Bibles 73?",
+    title: "Protestant Bible: Why It Has 66 Books and the Catholic Bible 73",
     description:
-      "Protestant Bibles follow the Hebrew Old Testament, leaving out the Apocrypha. Trace the story from Jerome and Luther to Trent and the Westminster Confession.",
+      "The Protestant Bible has 66 books, 39 in the Old Testament and 27 in the New. Why it leaves out the Apocrypha, from Jerome and Luther to Trent and Westminster.",
     keywords:
       "why do protestant bibles have 66 books, why protestants removed the apocrypha, deuterocanonical books explained, protestant vs catholic bible canon, did luther remove books from the bible",
     published: "2026-11-29",

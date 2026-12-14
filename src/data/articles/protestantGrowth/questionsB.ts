@@ -7,7 +7,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
     slug: "do-protestants-believe-in-mary",
     title: "Do Protestants Believe in the Virgin Mary? Yes, Here Is How",
     description:
-      "Yes. Protestants honor Mary as the virgin mother of Jesus and a model of faith, but reject her immaculate conception, bodily assumption, and invocation.",
+      "Yes. Protestants believe Mary was a virgin and the mother of Jesus and honor her faith, but do not pray to her or accept her immaculate conception or assumption.",
     keywords:
       "do protestants believe in mary, protestant view of mary, theotokos protestant, immaculate conception protestant, luther on mary",
     published: "2026-11-29",
@@ -797,7 +797,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
       { type: "h2", text: "How is Protestant fasting different from Catholic Lenten rules?" },
       {
         type: "p",
-        text: "In the Catholic Church, Lenten penance is a matter of church law. The Code of Canon Law (canons 1249–1253) sets Ash Wednesday and Good Friday as days of fasting and abstinence and Fridays of Lent as days of abstinence from meat. In the United States, the bishops apply this so that Catholics aged 18 to 59 fast on those two days and Catholics 14 and older abstain from meat on Lenten Fridays, with exceptions for health. Catholics understand these practices as acts of penance joined to Christ’s sacrifice.",
+        text: "In the Catholic Church, Lenten penance is a matter of church law. The Code of Canon Law (canons 1249–1253) sets Ash Wednesday and Good Friday as days of fasting and abstinence and Fridays of Lent as days of abstinence from meat. In the United States, the bishops apply this so that Catholics aged 18 to 59 fast on those two days and Catholics 14 and older abstain from meat on Lenten Fridays, with exceptions for health. Catholics understand these practices as acts of penance joined to Christ’s sacrifice. Protestants treat fasting as a voluntary discipline that earns no merit, as our guide to [what the Bible says about fasting](/christian-living/what-does-the-bible-say-about-fasting) explains.",
       },
       {
         type: "p",

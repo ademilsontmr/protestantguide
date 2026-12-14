@@ -167,7 +167,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Here is an easy family custom: at the birthday meal, read aloud the verse the guest of honor picked, then go around the table and name one way God was visibly at work in their life this year. WEB text is public domain, so feel free to print the verse on a bookmark, cake topper, or framed gift. For a fresh verse every morning of the year ahead, try the rhythm in our [daily Bible verse guide](/devotionals/daily-bible-verse-guide).",
+        text: "Here is an easy family custom: at the birthday meal, read aloud the verse the guest of honor picked, then go around the table and name one way God was visibly at work in their life this year. WEB text is public domain, so feel free to print the verse on a bookmark, cake topper, or framed gift. For a fresh verse every morning of the year ahead, open the [Bible verse of the day](/daily-verse).",
       },
       {
         type: "h2",

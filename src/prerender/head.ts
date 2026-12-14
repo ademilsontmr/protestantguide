@@ -1,4 +1,5 @@
 import { absoluteUrl } from "@/lib/site";
+import { ogImageUrl } from "@/lib/ogImage";
 import { escapeAttr, escapeHtml } from "./escape";
 
 export type PrerenderHead = {
@@ -28,6 +29,10 @@ export function buildHeadInjection(head: PrerenderHead): string {
   lines.push(`<meta property="og:description" content="${escapeAttr(head.description)}" ${rh} />`);
   lines.push(`<meta property="og:url" content="${escapeAttr(url)}" ${rh} />`);
   lines.push(`<meta property="og:type" content="${escapeAttr(head.ogType ?? "website")}" ${rh} />`);
+  const image = ogImageUrl(head.path);
+  lines.push(`<meta property="og:image" content="${escapeAttr(image)}" ${rh} />`);
+  lines.push(`<meta property="og:image:alt" content="${escapeAttr(head.title)}" ${rh} />`);
+  lines.push(`<meta name="twitter:image" content="${escapeAttr(image)}" ${rh} />`);
   lines.push(`<meta name="twitter:title" content="${escapeAttr(head.title)}" ${rh} />`);
   lines.push(`<meta name="twitter:description" content="${escapeAttr(head.description)}" ${rh} />`);
 
@@ -47,8 +52,8 @@ export function buildHeadInjection(head: PrerenderHead): string {
 /** Template meta that buildHeadInjection re-emits per page; leaving them causes duplicates (first one wins for social crawlers). */
 const TEMPLATE_META_REPLACED = [
   /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>\s*/g,
-  /<meta\s+property="og:(?:title|description|url|type)"\s+content="[^"]*"\s*\/?>\s*/g,
-  /<meta\s+name="twitter:(?:title|description)"\s+content="[^"]*"\s*\/?>\s*/g,
+  /<meta\s+property="og:(?:title|description|url|type|image|image:alt)"\s+content="[^"]*"\s*\/?>\s*/g,
+  /<meta\s+name="twitter:(?:title|description|image)"\s+content="[^"]*"\s*\/?>\s*/g,
 ];
 
 function escapeRegExp(s: string): string {

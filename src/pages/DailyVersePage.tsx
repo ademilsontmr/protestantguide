@@ -4,6 +4,11 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
 import { ArticleFaqSection } from "@/components/content/ArticleEeat";
+import { ArticleBody } from "@/components/content/ArticleBody";
+import { ShareBox, ShareButtons } from "@/components/content/ShareButtons";
+import { absoluteUrl } from "@/lib/site";
+import { DAILY_VERSE_GUIDE_BLOCKS } from "@/data/dailyVerseGuide";
+import { DAILY_VERSE_PAGE_DESCRIPTION, DAILY_VERSE_PAGE_TITLE } from "@/data/bibleVersePageFaqs";
 import { DAILY_VERSE_PAGE_FAQS } from "@/data/bibleVersePageFaqs";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { getDailyVerse } from "@/data/scriptureVerses";
@@ -14,6 +19,8 @@ import { parseScriptureReference } from "@/lib/bibleReferenceLink";
 export default function DailyVersePage() {
   const verse = getDailyVerse();
   const chapterLink = parseScriptureReference(verse.reference);
+  const shareUrl = absoluteUrl("/daily-verse");
+  const shareText = `“${verse.text}” — ${verse.reference} (${verse.translation})`;
   const today = new Date().toLocaleDateString("en-US", {
     weekday: "long",
     year: "numeric",
@@ -24,8 +31,8 @@ export default function DailyVersePage() {
   return (
     <>
       <PageSEO
-        title="Daily Bible Verse | Protestant Guide"
-        description="Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub."
+        title={DAILY_VERSE_PAGE_TITLE}
+        description={DAILY_VERSE_PAGE_DESCRIPTION}
         path="/daily-verse"
         keywords={getStaticPageKeywords("/daily-verse")}
         jsonLd={faqPageJsonLd(DAILY_VERSE_PAGE_FAQS)}
@@ -33,8 +40,8 @@ export default function DailyVersePage() {
       <div className="min-h-screen bg-background">
         <Navbar />
         <main className="mx-auto max-w-2xl px-4 py-12 md:py-16 text-center">
-          <p className="text-xs font-semibold uppercase tracking-widest text-primary">Daily Verse</p>
-          <h1 className="font-display mt-2 text-3xl font-bold text-text">Today&apos;s Bible verse</h1>
+          <p className="text-xs font-semibold uppercase tracking-widest text-primary">Daily Bible Verse</p>
+          <h1 className="font-display mt-2 text-3xl font-bold text-text">Bible verse of the day</h1>
           <p className="mt-2 text-sm text-text-muted">{today}</p>
 
           <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
@@ -54,43 +61,31 @@ export default function DailyVersePage() {
             </div>
           </blockquote>
 
+          <ShareButtons
+            url={shareUrl}
+            title="Bible Verse of the Day"
+            text={shareText}
+            label="Share today's verse"
+            className="mt-4 justify-center"
+          />
+
           <VerseLinkRow />
 
-          <section className="mt-14 text-left" aria-labelledby="daily-verse-guides">
-            <h2 id="daily-verse-guides" className="font-display text-lg font-semibold text-text">
-              Go deeper with daily Bible verse guides
-            </h2>
-            <ul className="mt-4 space-y-2 text-sm text-text-muted">
-              <li>
-                <Link to="/devotionals/daily-bible-verse-guide/" className="text-accent-ink hover:underline">
-                  Daily Bible Verse: complete guide
-                </Link>
-                {" — meaning, rhythm, and topical verses."}
-              </li>
-              <li>
-                <Link to="/devotionals/bible-verse-of-the-day/" className="text-accent-ink hover:underline">
-                  Bible Verse of the Day: prayer &amp; meditation
-                </Link>
-                {" — four-step Lectio-style workflow."}
-              </li>
-              <li>
-                <Link to="/devotionals/random-vs-daily-bible-verse/" className="text-accent-ink hover:underline">
-                  Random vs daily verse
-                </Link>
-                {" — when to use each tool."}
-              </li>
-              <li>
-                <Link to="/bible-verses/" className="text-accent-ink hover:underline">
-                  Bible Verses hub
-                </Link>
-                {" — topics, Psalms, and more discovery."}
-              </li>
-            </ul>
+          <section className="mt-14 text-left" aria-label="How to read and pray with the daily Bible verse">
+            <ArticleBody blocks={DAILY_VERSE_GUIDE_BLOCKS} />
           </section>
 
           <div className="mt-14 text-left">
             <ArticleFaqSection items={DAILY_VERSE_PAGE_FAQS} />
           </div>
+
+          <ShareBox
+            url={shareUrl}
+            title="Bible Verse of the Day"
+            text={shareText}
+            label="Share today's verse"
+            prompt="Share today's verse with someone who needs it."
+          />
         </main>
         <Footer />
       </div>

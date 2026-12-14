@@ -165,6 +165,10 @@ export const newYearVerseArticles: ProtestantArticle[] = [
         text: "Faithful God, thank you for carrying us through the year that has ended. You saw every joy and every loss, and your mercy did not run out. Forgive what we did wrong and what we left undone. As this new year begins, teach us to number our days, to commit our plans to you, and to trust you with what we cannot see. Make us new in Christ, keep us close to your Word, and let your face shine on us and on the people we love. In Jesus' name, amen.",
       },
       {
+        type: "p",
+        text: "For more prayers to mark the turn of the year, including a Watch Night prayer, a family blessing, and a prayer after a hard year, see our [New Year prayers for 2027](/prayers/new-year-prayer).",
+      },
+      {
         type: "h2",
         text: "How to carry these verses into 2027",
       },

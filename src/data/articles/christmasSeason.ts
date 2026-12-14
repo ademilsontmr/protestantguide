@@ -102,7 +102,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Christmas story starts long before Bethlehem. Its first hint comes in Genesis 3:15, where God says the woman’s offspring will crush the serpent’s head, and the thread runs on through centuries of prophets. When the earliest Christians looked at Jesus’ birth, they saw these particular promises coming true.",
+        text: "The Christmas story starts long before Bethlehem. Its first hint comes in Genesis 3:15, where God says the woman’s offspring will crush the serpent’s head, and the thread runs on through centuries of prophets. When the earliest Christians looked at Jesus’ birth, they saw these particular promises coming true. Our guide to the [Old Testament prophecies of Jesus’ birth](/bible-guides/prophecies-of-jesus-birth) traces each one to its fulfillment.",
       },
       {
         type: "ul",

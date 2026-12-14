@@ -38,7 +38,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Visit the [daily verse](/daily-verse) page for a quick prompt, then read the whole chapter in the [Holy Bible](/bible). Share the [daily Bible verse guide](/devotionals/daily-bible-verse-guide) with people just starting out, and move to the [one-year reading plan](/devotionals/one-year-bible-reading-plan) once single verses no longer feel like enough.",
+      text: "Visit the [daily verse](/daily-verse) page for a quick prompt, then read the whole chapter in the [Holy Bible](/bible). Share the [daily verse](/daily-verse) page with people just starting out, and move to the [one-year reading plan](/devotionals/one-year-bible-reading-plan) once single verses no longer feel like enough.",
     },
   ],
   "90-day-new-testament-devotional": [
@@ -225,48 +225,6 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     {
       type: "p",
       text: "Copy your sermon notes into your journal. Let your private reflections connect with the hymns and sacraments of your congregation, because Protestant devotion is lived within the church, not as a solitary mystical pursuit.",
-    },
-  ],
-  "daily-bible-verse-guide": [
-    {
-      type: "h2",
-      text: "Where the verse-a-day habit came from",
-    },
-    {
-      type: "p",
-      text: "Families in Reformation Geneva worked through the catechism each week, and Victorian Sunday schools handed out printed verse cards. Online verse-of-the-day pages carry on that effort to put Scripture into ordinary hands and pockets. The practice works best when it strengthens life in a local church, not when it stands in for preaching that explains the text.",
-    },
-    {
-      type: "h2",
-      text: "Moving from a verse to a chapter",
-    },
-    {
-      type: "p",
-      text: "Once you have used the [Verse of the Day](/daily-verse) for a month, choose a single book, such as Mark, Philippians, or Psalms, and read it straight through in the [Holy Bible](/bible). On Saturdays, work through the questions from our [chapter-by-chapter Bible study](/bible-study/chapter-by-chapter-bible-study-method) guide.",
-    },
-  ],
-  "bible-verse-of-the-day": [
-    {
-      type: "h2",
-      text: "Prompts for your journal",
-    },
-    {
-      type: "ul",
-      items: [
-        "The phrase that stuck with me today…",
-        "Today God is showing me that He is…",
-        "I need to turn away from…",
-        "I am grateful to God for…",
-        "I will help or serve…",
-      ],
-    },
-    {
-      type: "h2",
-      text: "Meditating as a group",
-    },
-    {
-      type: "p",
-      text: "Post the [daily verse](/daily-verse) link in a group chat every morning: one person restates it in their own words, another prays it, and a third suggests a way to live it out. When newcomers want passages on hope or worry, send them to the [Bible Verses](/bible-verses) hub.",
     },
   ],
   "random-vs-daily-bible-verse": [

@@ -43,6 +43,12 @@ export const BIBLE_GUIDES_NAV_LINK = {
   to: SITE_ROUTES.bibleGuides,
 } as const;
 
+/** Plain header link (no dropdown): the consolidated verse-of-the-day page. */
+export const VERSE_OF_THE_DAY_NAV_LINK = {
+  label: "Verse of the Day",
+  to: SITE_ROUTES.dailyVerse,
+} as const;
+
 export const DONATE_NAV_LINK = {
   label: "Donate",
   to: SITE_ROUTES.donate,
@@ -71,10 +77,10 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
     title: "Read the Bible",
     links: [
       { label: "Holy Bible", to: SITE_ROUTES.bible },
-      { label: "Bible Guides", to: SITE_ROUTES.bibleGuides },
-      { label: "Bible Verses", to: SITE_ROUTES.bibleVerses },
-      { label: "Verse of the Day", to: SITE_ROUTES.dailyVerse },
+      { label: "Bible Verse of the Day", to: SITE_ROUTES.dailyVerse },
       { label: "Random Bible Verse", to: SITE_ROUTES.randomVerse },
+      { label: "Bible Verses", to: SITE_ROUTES.bibleVerses },
+      { label: "Bible Guides", to: SITE_ROUTES.bibleGuides },
     ],
   },
   {

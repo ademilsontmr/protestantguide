@@ -187,7 +187,7 @@ export const christmasSeasonArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Two Gospels describe the birth. Matthew 1–2 tells it from Joseph's side: the angel's message in a dream, the birth in Bethlehem, the visit of the wise men, and the escape to Egypt. Luke 1–2 tells it from Mary's: Gabriel's announcement, the journey for the census, the manger, and the shepherds. John 1:14 states its meaning in one line: \"The Word became flesh, and lived among us.\" Paul adds that \"when the fullness of the time came, God sent out his Son, born to a woman\" (Galatians 4:4). The event at the heart of Christmas is not a later legend; it is the hinge of the New Testament.",
+        text: "Two Gospels describe the birth. Matthew 1–2 tells it from Joseph's side: the angel's message in a dream, the birth in Bethlehem, the visit of the wise men, and the escape to Egypt. Luke 1–2 tells it from Mary's: Gabriel's announcement, the journey for the census, the manger, and the shepherds. John 1:14 states its meaning in one line: \"The Word became flesh, and lived among us.\" Paul adds that \"when the fullness of the time came, God sent out his Son, born to a woman\" (Galatians 4:4). The event at the heart of Christmas is not a later legend; it is the hinge of the New Testament. For a chapter-by-chapter map of both accounts, see [where the Christmas story is in the Bible](/bible-guides/where-is-the-christmas-story-in-the-bible).",
       },
       {
         type: "p",

@@ -12,14 +12,15 @@ type Crumb = { name: string; path: string };
 const NAV_LINKS: Crumb[] = [
   { name: "Home", path: "/" },
   ...NAV_PILLARS.map((p) => ({ name: p.navLabel, path: p.path })),
-  { name: "Bible Verses", path: "/bible-verses" },
+  { name: "Verse of the Day", path: "/daily-verse" },
   { name: "Bible Guides", path: "/bible-guides" },
   { name: "Faith Quiz", path: "/quiz" },
 ];
 
 const FOOTER_LINKS: Crumb[] = [
-  { name: "Verse of the Day", path: "/daily-verse" },
+  { name: "Bible Verse of the Day", path: "/daily-verse" },
   { name: "Random Bible Verse", path: "/random-bible-verse" },
+  { name: "Bible Verses", path: "/bible-verses" },
   { name: "Which Denomination Am I?", path: "/which-protestant-denomination-am-i" },
   { name: "About", path: "/about" },
   { name: "Contact", path: "/contact" },

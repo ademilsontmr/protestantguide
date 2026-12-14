@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
+import { ogImageUrl } from "@/lib/ogImage";
 
 export { organizationJsonLd, articleJsonLd, faqPageJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 
@@ -23,6 +24,7 @@ export function PageSEO({
   ogType = "website",
 }: PageSEOProps) {
   const url = absoluteUrl(path);
+  const image = ogImageUrl(path);
 
   return (
     <Helmet>
@@ -44,7 +46,10 @@ export function PageSEO({
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content={ogType} />
+      <meta property="og:image" content={image} />
+      <meta property="og:image:alt" content={title} />
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content={image} />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       {jsonLd &&

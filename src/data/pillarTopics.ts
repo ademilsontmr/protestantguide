@@ -51,6 +51,9 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
         "hebrews-11-1-meaning",
         "romans-12-2-meaning",
         "philippians-4-19-meaning",
+        "1-thessalonians-5-18-meaning",
+        "unequally-yoked-meaning",
+        "turn-the-other-cheek-meaning",
       ],
     },
     {
@@ -109,6 +112,8 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
         "christmas-bible-verses",
         "bible-verses-for-christmas-cards",
         "bible-verses-for-grief-at-christmas",
+        "where-is-the-christmas-story-in-the-bible",
+        "prophecies-of-jesus-birth",
         "john-3-16-meaning",
         "isaiah-41-10-meaning",
       ],
@@ -187,6 +192,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       description: "Thanksgiving prayers that fight entitlement and deepen joy in Christ.",
       articleSlugs: [
         "prayer-of-gratitude-and-thanksgiving",
+        "new-year-prayer",
         "lords-prayer-meaning",
         "morning-prayer-to-start-the-day",
         "prayer-for-family-unity",
@@ -210,8 +216,6 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       title: "Daily reflections",
       description: "Short, repeatable rhythms: one passage, one prayer, one step of obedience.",
       articleSlugs: [
-        "daily-bible-verse-guide",
-        "bible-verse-of-the-day",
         "random-vs-daily-bible-verse",
         "daily-bible-verse-habit",
         "evening-devotional-reflection",
@@ -225,6 +229,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       description: "Year-long and seasonal Scripture schedules for whole-Bible literacy.",
       articleSlugs: [
         "advent-bible-reading-plan",
+        "daniel-fast-21-days",
         "bible-reading-plan-2027",
         "chronological-bible-reading-plan-2027",
         "new-testament-reading-plan-2027",
@@ -509,8 +514,9 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
     {
       id: "what-bible-says",
       title: "What does the Bible say about…",
-      description: "Tattoos, divorce, alcohol, and tithing—what Scripture teaches and where Protestants differ.",
+      description: "Fasting, tattoos, divorce, alcohol, and tithing—what Scripture teaches and where Protestants differ.",
       articleSlugs: [
+        "what-does-the-bible-say-about-fasting",
         "what-does-the-bible-say-about-tattoos",
         "what-does-the-bible-say-about-divorce",
         "what-does-the-bible-say-about-alcohol",
