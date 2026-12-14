@@ -771,6 +771,3 @@ export const generateProtestantGuidePDF = (data: GuideData) => {
   const firstName = (data.userName.split(" ")[0] || "Friend").replace(/[^\w-]+/g, "");
   doc.save(`Faith-and-Bible-Guide-${firstName}.pdf`);
 };
-
-/** @deprecated Use generateProtestantGuidePDF */
-export const generateCatholicGuidePDF = generateProtestantGuidePDF;

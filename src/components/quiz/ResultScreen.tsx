@@ -34,7 +34,7 @@ import {
   Scroll,
 } from "lucide-react";
 import { toast } from "sonner";
-import { generateProtestantGuidePDF } from "@/utils/generateCatholicGuidePDF";
+import { generateProtestantGuidePDF } from "@/utils/generateProtestantGuidePDF";
 import { Link } from "react-router-dom";
 
 interface ResultScreenProps {
