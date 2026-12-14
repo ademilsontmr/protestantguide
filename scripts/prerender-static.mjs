@@ -232,7 +232,7 @@ function writeHydratable(page, afterRoot = "") {
   written++;
 }
 for (const page of hydratable.pages) writeHydratable(page);
-console.log(`SSR prerendered ${hydratable.pages.length} hydratable pillar hubs.`);
+console.log(`SSR prerendered ${hydratable.pages.length} hydratable pages (pillar hubs, /daily-verse, /bible-verses).`);
 
 // Articles: same hydration path; the full article JSON stays inline (#article-data) so the browser's
 // first render matches the server's.

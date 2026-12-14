@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { RefreshCw } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
@@ -16,12 +17,37 @@ import { Button } from "@/components/ui/button";
 import { ReadScriptureChapterLink } from "@/components/scripture/ReadScriptureChapterLink";
 import { parseScriptureReference } from "@/lib/bibleReferenceLink";
 
+/** Calendar date as YYYY-MM-DD in the visitor's (or the build machine's) local time. */
+function isoDay(date: Date): string {
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+}
+
+/**
+ * The prerendered page shows the verse of its build date. On a direct visit the browser first renders
+ * that same date (read from the HTML) so hydration matches, then switches to today if the day changed.
+ */
+function useVerseDate(): Date {
+  const [date, setDate] = useState<Date>(() => {
+    const built = typeof document === "undefined" ? null : document.querySelector("[data-verse-date]");
+    const iso = built?.getAttribute("data-verse-date");
+    const m = iso ? /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso) : null;
+    return m ? new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : new Date();
+  });
+  useEffect(() => {
+    const now = new Date();
+    if (isoDay(now) !== isoDay(date)) setDate(now);
+  }, [date]);
+  return date;
+}
+
 export default function DailyVersePage() {
-  const verse = getDailyVerse();
+  const date = useVerseDate();
+  const verse = getDailyVerse(date);
   const chapterLink = parseScriptureReference(verse.reference);
   const shareUrl = absoluteUrl("/daily-verse");
   const shareText = `“${verse.text}” — ${verse.reference} (${verse.translation})`;
-  const today = new Date().toLocaleDateString("en-US", {
+  const today = date.toLocaleDateString("en-US", {
     weekday: "long",
     year: "numeric",
     month: "long",
@@ -42,7 +68,11 @@ export default function DailyVersePage() {
         <main className="mx-auto max-w-2xl px-4 py-12 md:py-16 text-center">
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">Daily Bible Verse</p>
           <h1 className="font-display mt-2 text-3xl font-bold text-text">Bible verse of the day</h1>
-          <p className="mt-2 text-sm text-text-muted">{today}</p>
+          <p className="mt-2 text-sm text-text-muted">
+            <time dateTime={isoDay(date)} data-verse-date={isoDay(date)}>
+              {today}
+            </time>
+          </p>
 
           <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
             <p className="font-display text-xl leading-relaxed text-text md:text-2xl">&ldquo;{verse.text}&rdquo;</p>

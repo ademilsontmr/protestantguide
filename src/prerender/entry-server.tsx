@@ -98,10 +98,14 @@ export function renderSsrPages(): { pages: SsrPage[]; failures: { path: string; 
   return { pages, failures };
 }
 
-/** Pillar hubs rendered by the real client app (AppTree), so the browser hydrates them instead of
+/** Pillar hubs, /daily-verse and /bible-verses rendered by the real client app (AppTree), so the browser hydrates them instead of
  * replacing the prerendered HTML (no second paint, no LCP reset). */
 export function hydratableRoutes(): string[] {
-  return PILLARS.filter((p) => p.id !== "bible" && p.id !== "bible-guides").map((p) => p.path);
+  return [
+    ...PILLARS.filter((p) => p.id !== "bible" && p.id !== "bible-guides").map((p) => p.path),
+    "/daily-verse",
+    "/bible-verses",
+  ];
 }
 
 /**

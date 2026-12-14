@@ -12,7 +12,7 @@ import {
 } from "@/lib/bibleVersesNav";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { SITE_ROUTES } from "@/lib/siteNav";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, pageTitle } from "@/lib/site";
 
 export default function BibleVersesHubPage() {
   const jsonLd = {
@@ -28,7 +28,7 @@ export default function BibleVersesHubPage() {
   return (
   <>
     <PageSEO
-      title="Bible Verses: Verse of the Day, Random Verse & Topics | Protestant Guide"
+      title={pageTitle("Bible Verses: Verse of the Day, Random Verse & Topics")}
       description="Verse of the day, random Bible verse generator, and curated Protestant guides—hope, strength, anxiety, healing, promises, and Psalms."
       path={BIBLE_VERSES_HUB_PATH}
       keywords={getStaticPageKeywords(BIBLE_VERSES_HUB_PATH)}
