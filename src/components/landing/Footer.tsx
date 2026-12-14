@@ -37,7 +37,7 @@ export function Footer() {
                 <blockquote className="font-display text-lg italic leading-snug text-button-text/90">
                   “Your word is a lamp to my feet, and a light for my path.”
                 </blockquote>
-                <figcaption className="mt-2 text-xs uppercase tracking-widest text-button-text/50">
+                <figcaption className="mt-2 text-xs uppercase tracking-widest text-button-text/75">
                   Psalm 119:105 · WEB
                 </figcaption>
               </figure>
@@ -65,7 +65,7 @@ export function Footer() {
               <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
                 {FOOTER_COLUMNS.map((column) => (
                   <nav key={column.title} aria-label={column.title}>
-                    <h2 className="mb-4 font-body text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+                    <h2 className="mb-4 font-body text-xs font-semibold uppercase tracking-[0.18em] text-accent-ink">
                       {column.title}
                     </h2>
                     <ul className="space-y-3 text-[0.95rem]">
@@ -73,7 +73,7 @@ export function Footer() {
                         <li key={item.label}>
                           <Link
                             to={item.to}
-                            className={cn(linkClass, item.accent && "font-medium text-gold hover:text-gold")}
+                            className={cn(linkClass, item.accent && "font-medium text-accent-ink hover:text-accent-ink")}
                           >
                             {item.label}
                           </Link>
@@ -86,7 +86,7 @@ export function Footer() {
 
               <div className="mt-10 rounded-2xl border border-button-text/10 bg-button-text/[0.04] p-5">
                 <div className="mb-3 flex items-center justify-between gap-4">
-                  <h2 className="font-body text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+                  <h2 className="font-body text-xs font-semibold uppercase tracking-[0.18em] text-accent-ink">
                     Popular verse topics
                   </h2>
                   <Link
@@ -132,7 +132,7 @@ export function Footer() {
               <p className="inline-flex items-center gap-1.5">
                 Made with <Heart className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden /> for the glory of God
               </p>
-              <p className="text-xs text-button-text/50">Scripture quotations: World English Bible (public domain)</p>
+              <p className="text-xs text-button-text/75">Scripture quotations: World English Bible (public domain)</p>
             </div>
           </div>
         </div>
