@@ -8,7 +8,7 @@ import { getBibleChapterGuide } from "@/data/bibleChapterGuides";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { fetchBibleChapter, readPrerenderedChapter } from "@/lib/bibleApi";
-import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
+import { getBibleBook, listBibleBooks, testamentLabel } from "@/lib/bibleBooks";
 import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
@@ -37,8 +37,23 @@ export default function BibleChapterPage() {
     staleTime: 1000 * 60 * 60 * 24,
   });
 
-  const hasPrev = chapterNumber > 1;
-  const hasNext = chapterNumber < book.chapters;
+  // Previous/next chapter, crossing into the neighbouring book at either end (Genesis 50 -> Exodus 1).
+  const books = listBibleBooks();
+  const bookIndex = books.findIndex((b) => b.slug === book.slug);
+  const prevBook = bookIndex > 0 ? books[bookIndex - 1] : undefined;
+  const nextBook = bookIndex < books.length - 1 ? books[bookIndex + 1] : undefined;
+  const prev =
+    chapterNumber > 1
+      ? { label: `Chapter ${chapterNumber - 1}`, path: bibleChapterPath(book.slug, chapterNumber - 1) }
+      : prevBook
+        ? { label: `${prevBook.name} ${prevBook.chapters}`, path: bibleChapterPath(prevBook.slug, prevBook.chapters) }
+        : undefined;
+  const next =
+    chapterNumber < book.chapters
+      ? { label: `Chapter ${chapterNumber + 1}`, path: bibleChapterPath(book.slug, chapterNumber + 1) }
+      : nextBook
+        ? { label: `${nextBook.name} 1`, path: bibleChapterPath(nextBook.slug, 1) }
+        : undefined;
   const testament = testamentLabel(book.testament);
   const guide = getBibleChapterGuide(book.slug, chapterNumber);
   const shareUrl = absoluteUrl(bibleChapterPath(book.slug, chapterNumber));
@@ -108,7 +123,10 @@ export default function BibleChapterPage() {
         )}
 
         {data && (
-          <article className="rounded-2xl border border-border bg-surface p-6 md:p-8 shadow-soft">
+          <article
+            data-chapter-path={bibleChapterPath(book.slug, chapterNumber)}
+            className="scripture-text rounded-2xl border border-border bg-surface p-6 md:p-8 shadow-soft"
+          >
             <h2 className="sr-only">Scripture text (WEB)</h2>
             {data.verses.map((v) => (
               <p key={v.verse} className="mb-4 whitespace-pre-line text-base leading-relaxed text-text">
@@ -134,23 +152,23 @@ export default function BibleChapterPage() {
           aria-label="Chapter navigation"
           className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-8"
         >
-          {hasPrev ? (
+          {prev ? (
             <Button asChild variant="outline" className="rounded-full">
-              <Link to={bibleChapterPath(book.slug, chapterNumber - 1)}>
+              <Link to={prev.path} rel="prev">
                 <ChevronLeft className="mr-1 h-4 w-4" />
-                Chapter {chapterNumber - 1}
+                {prev.label}
               </Link>
             </Button>
           ) : (
             <span />
           )}
           <Button asChild variant="ghost" className="rounded-full">
-            <Link to={bibleBookPath(book.slug)}>All chapters</Link>
+            <Link to={bibleBookPath(book.slug)}>All {book.name} chapters</Link>
           </Button>
-          {hasNext ? (
+          {next ? (
             <Button asChild className="rounded-full">
-              <Link to={bibleChapterPath(book.slug, chapterNumber + 1)}>
-                Chapter {chapterNumber + 1}
+              <Link to={next.path} rel="next">
+                {next.label}
                 <ChevronRight className="ml-1 h-4 w-4" />
               </Link>
             </Button>

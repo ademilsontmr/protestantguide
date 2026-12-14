@@ -30,6 +30,8 @@ import { PILLARS } from "@/lib/pillars";
 import { AppTree } from "@/App";
 import { preloadRoute } from "@/routes";
 import type { ProtestantArticle } from "@/data/articleTypes";
+import type { BibleChapterResponse, BibleVerse } from "@/lib/bibleApi";
+import { BIBLE_TRANSLATION_LABEL } from "@/data/bibleIndex";
 
 registerBookIntros(ALL_BOOK_INTROS);
 
@@ -106,11 +108,21 @@ export function hydratableRoutes(): string[] {
  * Render one route with the client's own AppTree. `article` primes the article-body query with the
  * same data the page embeds as #article-data, so server and browser render the full body at once.
  */
-export async function renderHydratablePage(path: string, article?: ProtestantArticle): Promise<SsrPage> {
+type HydratableData = {
+  article?: ProtestantArticle;
+  /** Verses of a Bible chapter; the browser reads them back from the rendered HTML (readPrerenderedChapter). */
+  chapter?: { bookSlug: string; chapter: number; verses: BibleVerse[] };
+};
+
+export async function renderHydratablePage(path: string, { article, chapter }: HydratableData = {}): Promise<SsrPage> {
   // Same as the browser before hydrateRoot: load the route chunk so nothing suspends.
   await preloadRoute(path);
   const queryClient = new QueryClient();
   if (article) queryClient.setQueryData(["article-body", article.pillar, article.slug], article);
+  if (chapter) {
+    const data: BibleChapterResponse = { reference: "", verses: chapter.verses, translation: BIBLE_TRANSLATION_LABEL };
+    queryClient.setQueryData(["bible-chapter", chapter.bookSlug, chapter.chapter], data);
+  }
   const helmetContext: { helmet?: HelmetServerState } = {};
   const bodyHtml = renderToString(
     <HelmetProvider context={helmetContext}>
@@ -122,6 +134,7 @@ export async function renderHydratablePage(path: string, article?: ProtestantArt
   );
   if (bodyHtml.includes("<!--$!-->")) throw new Error("a component suspended during SSR");
   if (article && bodyHtml.includes('aria-label="Loading article"')) throw new Error("article body missing in SSR");
+  if (chapter && !bodyHtml.includes("data-chapter-path=")) throw new Error("chapter text missing in SSR");
   const h = helmetContext.helmet;
   const headHtml = h
     ? [h.title.toString(), h.meta.toString(), h.link.toString(), h.script.toString()].join("\n")

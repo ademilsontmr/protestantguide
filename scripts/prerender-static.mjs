@@ -13,11 +13,11 @@ import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 import { BIBLE_TRANSLATION_LABEL } from "../src/data/bibleIndex.ts";
 import { PILLARS } from "../src/lib/pillars.ts";
 import { articlePath } from "../src/data/articleTypes.ts";
+import { bibleChapterPath } from "../src/lib/bibleReferenceLink.ts";
 import { applyHeadToTemplate, applyHelmetHeadToTemplate } from "../src/prerender/head.ts";
 import { siteFooterHtml, siteHeaderHtml } from "../src/prerender/siteChrome.ts";
 import {
 
-  prerenderBibleChapter,
   prerenderBibleVerseDiscoveryPages,
 } from "../src/prerender/pages.ts";
 
@@ -239,7 +239,7 @@ console.log(`SSR prerendered ${hydratable.pages.length} hydratable pillar hubs.`
 let articleFailures = 0;
 for (const article of PROTESTANT_ARTICLES) {
   try {
-    const page = await renderHydratablePage(articlePath(article), article);
+    const page = await renderHydratablePage(articlePath(article), { article });
     writeHydratable(page, articleDataScript(article));
   } catch (e) {
     articleFailures++;
@@ -261,15 +261,22 @@ console.log(
   `Rendering ${chapterJobs.length} Bible chapters (local: ${localChapterCount}, cache: ${cacheDir})…`
 );
 
+/** Bible chapters: rendered by the client app and hydrated, like articles and hubs. */
+async function renderChapter(book, chapter) {
+  const data = await loadChapterCached(book, chapter);
+  const page = await renderHydratablePage(bibleChapterPath(book.slug, chapter), {
+    chapter: { bookSlug: book.slug, chapter, verses: data.verses },
+  });
+  writeHydratable(page);
+}
+
 let chaptersDone = 0;
 const chapterFailures = [];
 await mapPool(
   chapterJobs,
   async ({ book, chapter }) => {
     try {
-      const data = await loadChapterCached(book, chapter);
-      const { head, bodyHtml } = prerenderBibleChapter(book, chapter, data);
-      writePrerendered(head.path, head, bodyHtml);
+      await renderChapter(book, chapter);
       chaptersDone++;
       if (chaptersDone % 100 === 0) {
         console.log(`  …${chaptersDone}/${chapterJobs.length} chapters`);
@@ -282,7 +289,6 @@ await mapPool(
   CONCURRENCY
 );
 
-written += chaptersDone;
 console.log(`Prerender complete: ${written} HTML files (articles + hubs + ${chaptersDone} chapters).`);
 
 if (chapterFailures.length) {
@@ -293,9 +299,7 @@ if (chapterFailures.length) {
     if (!book) continue;
     const chapter = Number(ch);
     try {
-      const data = await loadChapterCached(book, chapter);
-      const { head, bodyHtml } = prerenderBibleChapter(book, chapter, data);
-      writePrerendered(head.path, head, bodyHtml);
+      await renderChapter(book, chapter);
       chaptersDone++;
     } catch (e) {
       console.error(`Still failed ${key}:`, e.message);

@@ -14,14 +14,13 @@ export type BibleChapterResponse = {
 };
 
 /**
- * The chapter text already in the prerendered HTML, so a direct visit renders it at once instead of
- * swapping it for a spinner while the JSON downloads (see prerenderBibleChapter in src/prerender/pages.ts).
+ * The chapter text already in the prerendered HTML (the server-rendered BibleChapterPage), read back
+ * before hydration so a direct visit renders the same verses at once instead of fetching the JSON.
  */
 export function readPrerenderedChapter(path: string): BibleChapterResponse | undefined {
   if (typeof document === "undefined") return undefined;
-  const main = document.querySelector(`main[data-prerender-route="${CSS.escape(path)}"]`);
-  const paras = main?.querySelectorAll(".scripture-text > p");
-  if (!paras?.length) return undefined;
+  const paras = document.querySelectorAll(`.scripture-text[data-chapter-path="${CSS.escape(path)}"] > p`);
+  if (!paras.length) return undefined;
   const verses: BibleVerse[] = [];
   for (const p of paras) {
     const sup = p.querySelector("sup");
@@ -29,8 +28,7 @@ export function readPrerenderedChapter(path: string): BibleChapterResponse | und
     if (!sup || !Number.isFinite(verse)) return undefined;
     const clone = p.cloneNode(true) as HTMLElement;
     clone.querySelector("sup")?.remove();
-    clone.querySelectorAll("br").forEach((br) => br.replaceWith("\n"));
-    verses.push({ verse, text: (clone.textContent ?? "").replace(/^ /, "") });
+    verses.push({ verse, text: clone.textContent ?? "" });
   }
   return { reference: "", verses, translation: BIBLE_TRANSLATION_LABEL };
 }
