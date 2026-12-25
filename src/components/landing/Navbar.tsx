@@ -8,19 +8,31 @@ import {
   QUIZ_CTA,
   VERSE_OF_THE_DAY_NAV_LINK,
 } from "@/lib/siteNav";
+import { PILLARS } from "@/lib/pillars";
 import { cn } from "@/lib/utils";
 
 const SECTION_LINKS = [...MAIN_NAV_LINKS, VERSE_OF_THE_DAY_NAV_LINK, BIBLE_GUIDES_NAV_LINK];
 
-/** Subtle gold underline on the section the reader is in, on the hub itself and on every page below it. */
+/**
+ * The menu section a page belongs to. Every article is a Bible guide and its pillar ("Protestantism") is only its
+ * category, so articles mark Bible Guides. Section pages, and Bible books and chapters, mark their own section.
+ */
+function sectionPath(pathname: string): string {
+  const path = pathname.replace(/\/+$/, "");
+  const isArticle = PILLARS.some((p) => p.id !== "bible" && path.startsWith(`${p.path}/`));
+  return isArticle ? BIBLE_GUIDES_NAV_LINK.to.replace(/\/+$/, "") : path;
+}
+
+/** Subtle gold underline on the section the reader is in. */
 const ACTIVE_LINK = "text-primary underline decoration-accent decoration-2 underline-offset-8";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { pathname } = useLocation();
+  const section = sectionPath(pathname);
   const linkState = (to: string) => {
     const hub = to.replace(/\/+$/, "");
-    const active = pathname === hub || pathname.startsWith(`${hub}/`);
+    const active = section === hub || section.startsWith(`${hub}/`);
     return {
       "aria-current": active ? (pathname.replace(/\/+$/, "") === hub ? ("page" as const) : ("true" as const)) : undefined,
       stateClass: active ? ACTIVE_LINK : "text-foreground/80",
