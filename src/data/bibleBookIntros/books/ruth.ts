@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/ruth";
 
 const intro: BibleBookIntro = {
   "slug": "ruth",
+  reflections,
   "summary": "Ruth is a short story of loyalty set in the time of the judges: a Moabite widow, a faithful redeemer, and the family line of King David.",
   "overview": [
     "Ruth is four chapters long and can be read in one sitting. It opens in famine and funerals: Naomi, an Israelite woman from Bethlehem, loses her husband and both sons in Moab. Her Moabite daughter-in-law Ruth refuses to leave her and binds herself to Naomi, to Naomi's people, and to Naomi's God.",

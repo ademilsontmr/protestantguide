@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/mark";
 
 const intro: BibleBookIntro = {
   "slug": "mark",
+  reflections,
   "summary": "Mark is the shortest, fastest-moving Gospel, presenting Jesus as the powerful Son of God who came to serve and give his life as a ransom for many.",
   "overview": [
     "Mark wastes no words. There is no birth story; the book begins with John the Baptist in the wilderness and Jesus’ baptism, and within a few verses Jesus is calling fishermen and casting out demons in Capernaum. The word often translated “immediately” appears dozens of times, giving the story a breathless pace. Early church tradition, recorded by Papias, says John Mark wrote down the preaching of the apostle Peter.",

@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/2-chronicles";
 
 const intro: BibleBookIntro = {
   "slug": "2-chronicles",
+  reflections,
   "summary": "2 Chronicles traces Judah's kings from Solomon's temple to the Babylonian exile, ending with Cyrus inviting God's people to go home and rebuild.",
   "overview": [
     "2 Chronicles continues the story begun in 1 Chronicles. Chapters 1 to 9 belong to Solomon: he asks God for wisdom at Gibeon, builds the temple on Mount Moriah, and brings the ark into it. At the dedication the cloud of God's glory fills the house, Solomon prays a long prayer for the people, and fire falls from heaven on the sacrifices. God answers with a promise that if his people humble themselves, pray and turn from their wicked ways, he will hear and heal their land. The visit of the queen of Sheba shows Solomon's fame.",

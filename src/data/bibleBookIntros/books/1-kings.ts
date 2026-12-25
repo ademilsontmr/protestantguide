@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/1-kings";
 
 const intro: BibleBookIntro = {
   "slug": "1-kings",
+  reflections,
   "summary": "1 Kings moves from Solomon's wise reign and temple to the split of Israel and Judah, and Elijah's stand against Ahab and the prophets of Baal.",
   "overview": [
     "1 Kings begins with David old and weak and his son Adonijah trying to seize the throne. Nathan and Bathsheba act, and David has Solomon anointed king. At Gibeon God offers Solomon whatever he asks, and Solomon asks for an understanding heart to judge the people; God gives him wisdom, wealth and honor besides. His wisdom is displayed when two women claim the same baby. Solomon builds the temple in Jerusalem, and at its dedication the glory of the Lord fills the house and Solomon prays a great prayer. The Queen of Sheba visits and marvels at his wisdom and riches.",

@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/jeremiah";
 
 const intro: BibleBookIntro = {
   "slug": "jeremiah",
+  reflections,
   "summary": "Jeremiah, the weeping prophet, warned Judah for forty years before Babylon destroyed Jerusalem, and promised a new covenant written on the heart.",
   "overview": [
     "Jeremiah was the son of Hilkiah, from a priestly family in Anathoth near Jerusalem. The Lord called him as a young man in the thirteenth year of King Josiah, 627 BC (1:2, 6), and he kept preaching through the reigns of Jehoiakim, Jehoiachin and Zedekiah until Jerusalem fell to Nebuchadnezzar in 586 BC. His message was hard to hear: Judah had forsaken the Lord, the fountain of living waters (2:13); the temple would not protect a people who broke the covenant (7:1–15); and the nation should submit to Babylon. He acted out his messages, smashing a clay jar (19) and wearing an ox yoke (27–28), and he clashed with the false prophet Hananiah.",

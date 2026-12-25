@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/daniel";
 
 const intro: BibleBookIntro = {
   "slug": "daniel",
+  reflections,
   "summary": "Daniel tells of faithful Jews in Babylon's court, from the fiery furnace to the lions' den, and gives visions of empires yielding to God's kingdom.",
   "overview": [
     "In 605 BC Nebuchadnezzar of Babylon took young nobles from Jerusalem to train for royal service. Among them were Daniel and his friends Hananiah, Mishael and Azariah, renamed Belteshazzar, Shadrach, Meshach and Abednego. They refuse the king's food and God gives them wisdom (1). Daniel tells and interprets Nebuchadnezzar's dream of a statue of gold, silver, bronze, iron and clay, struck by a stone that becomes a mountain filling the earth (2). The three friends refuse to bow to a golden image, are thrown into a furnace, and walk unharmed with a fourth figure (3). Nebuchadnezzar is humbled, living like an animal until he acknowledges the Most High (4). Belshazzar's feast ends with a hand writing on the wall and Babylon's fall that night (5). Under Darius the Mede, Daniel keeps praying despite a royal decree and is preserved in the lions' den (6).",

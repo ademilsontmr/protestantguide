@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/micah";
 
 const intro: BibleBookIntro = {
   "slug": "micah",
+  reflections,
   "summary": "Micah of Moresheth exposes Judah's corrupt leaders, foretells a ruler from Bethlehem, and sums up faith: do justice, love mercy, walk humbly.",
   "overview": [
     "Micah came from Moresheth, a small town in the lowlands southwest of Jerusalem, and prophesied in the days of Jotham, Ahaz and Hezekiah (1:1), making him a contemporary of Isaiah. His message concerns both Samaria and Jerusalem. It opens with the Lord coming down from his place to judge: Samaria will become a heap of rubble, as it did when Assyria captured it in 722 BC, and the wound reaches to the gate of Jerusalem (1:9).",

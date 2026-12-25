@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/1-corinthians";
 
 const intro: BibleBookIntro = {
   "slug": "1-corinthians",
+  reflections,
   "summary": "Paul writes to a gifted but divided church in Corinth about factions, sexual sin, lawsuits, idol food, worship, spiritual gifts, love and the resurrection.",
   "overview": [
     "Paul founded the church in Corinth on his second missionary journey and stayed about eighteen months (Acts 18). Corinth was a wealthy Roman colony on the narrow isthmus of Greece, a port city known for commerce, ambition and religious variety. Some years later, while at Ephesus, Paul received troubling news from Chloe's people and a letter from the church with questions, and Stephanas, Fortunatus and Achaicus came to him as well (16:17). First Corinthians is his reply, though 5:9 shows he had already written them an earlier letter that has not survived.",

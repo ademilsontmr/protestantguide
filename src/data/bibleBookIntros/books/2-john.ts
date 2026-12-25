@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/2-john";
 
 const intro: BibleBookIntro = {
   "slug": "2-john",
+  reflections,
   "summary": "2 John is a brief note from the elder: walk in truth and love, obey Christ's commands, and give no platform to teachers who deny Christ came in the flesh.",
   "overview": [
     "Second John is one of the shortest books in the Bible, just thirteen verses, written by “the elder” to “the chosen lady and her children.” Some read the lady as a particular Christian woman and her family; many others take her as a local church, with her children as its members and her chosen sister in verse 13 as the church where the elder was writing. The language and concerns closely match 1 John, and tradition attributes all three letters to the apostle John.",

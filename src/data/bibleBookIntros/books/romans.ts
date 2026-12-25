@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/romans";
 
 const intro: BibleBookIntro = {
   "slug": "romans",
+  reflections,
   "summary": "Paul's fullest letter sets out the gospel: all have sinned, God justifies by faith in Christ, the Spirit gives new life, and Jew and Gentile are one.",
   "overview": [
     "Paul wrote Romans to a church he had never visited. Writing from Corinth near the end of his third missionary journey, he was about to take a collection from the Gentile churches to the poor believers in Jerusalem, and he hoped afterwards to visit Rome on his way to Spain (15:22–29). Phoebe, a servant of the church at Cenchreae near Corinth, probably carried the letter. The Roman believers met in homes and included both Jews and Gentiles; Priscilla and Aquila, who had once been expelled from Rome under Claudius, are greeted in chapter 16.",

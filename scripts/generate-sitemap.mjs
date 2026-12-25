@@ -4,7 +4,11 @@ import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
 import { articlePath } from "../src/data/articleTypes.ts";
 import { BIBLE_TEXT_DATE } from "../src/lib/site.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
-import { BIBLE_CHAPTER_GUIDES } from "../src/data/bibleChapterGuides.ts";
+import { ALL_BOOK_INTROS } from "../src/data/bibleBookIntros/all.ts";
+import { registerBookIntros } from "../src/data/bibleBookIntros/index.ts";
+import { BOOK_INTROS_UPDATED, chapterPageUpdated } from "../src/lib/bibleBookContext.ts";
+
+registerBookIntros(ALL_BOOK_INTROS);
 
 const root = path.resolve(process.cwd());
 
@@ -57,9 +61,9 @@ const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...a
  * whose dates all move on every deploy. Bump these constants when that content actually changes.
  */
 const BIBLE_TEXT_LASTMOD = BIBLE_TEXT_DATE; // vendored WEB chapter text
-const BOOK_INTROS_LASTMOD = "2026-12-11"; // keep in step with BOOK_INTROS_UPDATED in src/lib/bibleBookContext.ts
 const STATIC_PAGES_LASTMOD = "2026-11-29"; // about, terms, contact, donate, quiz
 const PRIVACY_LASTMOD = "2026-12-05"; // privacy policy (AdSense and cookie disclosures)
+const VERSES_HUB_LASTMOD = "2026-12-14"; // Bible verses hub: static page, does not list new articles
 const VERSE_TOOLS_LASTMOD = "2026-11-29"; // daily verse and random verse tools
 
 const maxDate = (dates) => dates.reduce((a, b) => (b > a ? b : a), "2026-01-01");
@@ -115,11 +119,12 @@ const changefreq = (routePath) => {
 const lastmodForRoute = (routePath) => {
   const article = articleLastmodByRoute.get(routePath);
   if (article) return article;
-  if (["/", "/bible-verses"].includes(routePath)) return newestArticle;
+  if (routePath === "/") return newestArticle;
+  if (routePath === "/bible-verses") return VERSES_HUB_LASTMOD;
   if (routePath === "/bible") return maxDate([BIBLE_TEXT_LASTMOD, newestByPillar.get("bible-guides") ?? BIBLE_TEXT_LASTMOD]);
   if (routePath.startsWith("/bible/")) {
-    const guide = BIBLE_CHAPTER_GUIDES[routePath.slice("/bible/".length)];
-    return maxDate([BIBLE_TEXT_LASTMOD, BOOK_INTROS_LASTMOD, guide?.updated ?? BIBLE_TEXT_LASTMOD]);
+    const [, , slug, chapter] = routePath.split("/");
+    return maxDate([BIBLE_TEXT_LASTMOD, chapter ? chapterPageUpdated(slug, Number(chapter)) : BOOK_INTROS_UPDATED]);
   }
   const pillar = routePath.slice(1);
   if (newestByPillar.has(pillar)) return newestByPillar.get(pillar);

@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/psalms";
 
 const intro: BibleBookIntro = {
   "slug": "psalms",
+  reflections,
   "summary": "Psalms is Israel's collection of 150 prayers and songs of praise, lament, thanksgiving and wisdom, the hymnbook and prayer book of God's people.",
   "overview": [
     "Psalms gathers songs written over many centuries, from a prayer of Moses (Psalm 90) to a lament by the rivers of Babylon (Psalm 137). About seventy-three psalms carry David's name in their titles; others are linked to Asaph, the sons of Korah, Solomon, Heman, Ethan and Moses, and many are anonymous. The collection is arranged in five books, each closing with a blessing of praise (41:13, 72:19, 89:52 and 106:48), and Psalm 150 serves as the finale. Psalms 1 and 2 form a gateway: the blessed person who delights in God's law, and the Lord's anointed king set on Zion.",

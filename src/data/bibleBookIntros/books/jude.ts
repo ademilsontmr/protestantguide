@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/jude";
 
 const intro: BibleBookIntro = {
   "slug": "jude",
+  reflections,
   "summary": "Jude is an urgent one-chapter call to contend for the faith against ungodly intruders, ending with one of Scripture's most beloved doxologies.",
   "overview": [
     "Jude introduces himself as a servant of Jesus Christ and brother of James. That is almost certainly the James who led the Jerusalem church, making Jude one of the brothers of Jesus listed in Matthew 13:55 and Mark 6:3. He had intended to write about the salvation believers share, but he felt compelled instead to urge them to contend for the faith once for all delivered to the saints. Certain people had crept in unnoticed, ungodly people who turned the grace of God into a license for immorality and denied Jesus Christ as only Master and Lord.",

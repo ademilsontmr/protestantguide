@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/genesis";
 
 const intro: BibleBookIntro = {
   "slug": "genesis",
+  reflections,
   "summary": "Genesis tells of creation, the fall, the flood and Babel, then follows Abraham, Isaac, Jacob and Joseph as God begins to keep his promise.",
   "overview": [
     "Genesis means \"beginnings,\" and it answers the first questions any reader asks: who made the world, why it is broken, and what God intends to do about it. Chapters 1 and 2 show God creating everything by his word and placing the first man and woman in Eden. Chapter 3 tells how they disobeyed, and the following chapters trace sin's spread: Cain murders Abel, violence fills the earth, God sends the flood and saves Noah's family in the ark, and humanity later gathers in pride at Babel until God scatters the nations.",

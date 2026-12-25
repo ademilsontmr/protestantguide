@@ -1,5 +1,5 @@
 import { Link, useLocation, useParams } from "react-router-dom";
-import { Calendar, Clock } from "lucide-react";
+import { Clock } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO } from "@/components/seo/PageSEO";
@@ -25,7 +25,6 @@ import {
   getArticleSources,
   getArticleUpdateNote,
   getArticleUpdated,
-  formatArticleDate,
   withCatholicContext,
 } from "@/lib/articleEeat";
 import NotFound from "@/pages/NotFound";
@@ -110,10 +109,6 @@ export default function ProtestantArticlePage() {
               <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent-ink">
                 {pillarMeta.navLabel}
               </span>
-              <span className="flex items-center gap-1" title={`Published ${article.published}`}>
-                <Calendar className="h-4 w-4" />
-                Updated {formatArticleDate(updated)}
-              </span>
               <span className="flex items-center gap-1">
                 <Clock className="h-4 w-4" />
                 {readMinutes} min read
@@ -126,7 +121,7 @@ export default function ProtestantArticlePage() {
 
           <div className="min-w-0">
               <ArticleEditorialBox published={article.published} updated={updated} />
-              <ArticleUpdateBanner updated={updated} note={updateNote} />
+              <ArticleUpdateBanner note={updateNote} />
               {isDenominationsHub && <ProtestantDenominationsHub />}
               {full ? (
                 <>

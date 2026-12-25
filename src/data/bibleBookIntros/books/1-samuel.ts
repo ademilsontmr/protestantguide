@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/1-samuel";
 
 const intro: BibleBookIntro = {
   "slug": "1-samuel",
+  reflections,
   "summary": "1 Samuel tells how Israel moved from judges to kings: Samuel the prophet, the failure of Saul and the rise of David, the man after God's heart.",
   "overview": [
     "1 Samuel opens in the closing days of the judges with a barren woman, Hannah, praying at the shrine in Shiloh. God gives her a son, Samuel, whom she dedicates to serve under the priest Eli. Eli's sons are corrupt, and the Lord calls the boy Samuel by night to announce judgment on Eli's house. The Philistines capture the ark of the covenant and Eli's sons die, but the ark brings plagues on the Philistines and is returned. Samuel leads Israel in repentance and victory at Mizpah.",

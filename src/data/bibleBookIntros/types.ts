@@ -1,3 +1,5 @@
+import type { BookReflections } from "../bibleReflections/types";
+
 /**
  * Original introductions for the 66 Bible book pages (/bible/<book>/), also used for the
  * "About this book" context block on every chapter page. Prose is plain text, no Markdown.
@@ -5,6 +7,8 @@
  */
 export type BibleBookIntro = {
   slug: string;
+  /** Per-chapter reflections (src/data/bibleReflections), loaded together with the book. */
+  reflections?: BookReflections;
   /** One or two sentences, 110–158 characters: meta description and chapter-page summary. */
   summary: string;
   /** Two or three paragraphs, 180–320 words in total. */

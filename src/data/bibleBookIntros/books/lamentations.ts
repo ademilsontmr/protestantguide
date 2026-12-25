@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/lamentations";
 
 const intro: BibleBookIntro = {
   "slug": "lamentations",
+  reflections,
   "summary": "Lamentations is five poems of grief over Jerusalem's fall to Babylon in 586 BC, honest about sin and suffering yet holding to God's faithful mercy.",
   "overview": [
     "In 586 BC the Babylonian army burned the temple, tore down Jerusalem's walls and led its people into exile. Lamentations is the poetry of that catastrophe. It contains five poems, one per chapter, and four of them are acrostics: in chapters 1, 2 and 4 each verse begins with the next letter of the 22-letter Hebrew alphabet, and chapter 3 has 66 verses, three for each letter. Chapter 5 has 22 verses but no acrostic. The careful form gives shape to grief that might otherwise have no order.",

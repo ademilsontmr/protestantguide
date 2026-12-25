@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/1-peter";
 
 const intro: BibleBookIntro = {
   "slug": "1-peter",
+  reflections,
   "summary": "1 Peter encourages suffering Christians scattered in Asia Minor: you have a living hope, you are God's own people, and Christ's sufferings lead to glory.",
   "overview": [
     "Peter writes to believers he calls chosen exiles of the Dispersion, living in Pontus, Galatia, Cappadocia, Asia and Bithynia, regions of what is now Turkey. Many seem to have been Gentiles who had turned from their former way of life and now faced slander, suspicion and social pressure from neighbors. Peter writes from “Babylon” (5:13), very likely a coded name for Rome, with Silvanus as his helper and Mark, whom he calls his son, sending greetings.",

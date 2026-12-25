@@ -1,7 +1,7 @@
 /**
  * Per-page Open Graph images, generated at build time by scripts/generate-og-images.mjs into dist/og/.
  * One rule maps a route to its image so React (PageSEO), the static prerender and JSON-LD agree;
- * pages outside the rule (about, contact, legal…) keep the site-wide /og-image.png.
+ * pages outside the rule (checkout, quiz results, payment success, 404) keep the site-wide /og-image.png.
  * scripts/audit-og-images.mjs fails the build if a page points at an image that was not generated.
  */
 import { PILLARS } from "@/lib/pillars";
@@ -20,6 +20,12 @@ export const OG_STATIC_PATHS = [
   "/bible-verses",
   "/which-protestant-denomination-am-i",
   "/quiz",
+  "/about",
+  "/editorial-team",
+  "/contact",
+  "/donate",
+  "/privacy",
+  "/terms",
 ] as const;
 
 const PILLAR_IDS = new Set<string>(PILLARS.map((p) => p.id));

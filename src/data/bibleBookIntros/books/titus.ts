@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/titus";
 
 const intro: BibleBookIntro = {
   "slug": "titus",
+  reflections,
   "summary": "Titus is Paul's short letter to his co-worker on Crete: appoint sound elders, silence false teachers, and let grace produce good works in every home.",
   "overview": [
     "Paul had left Titus, a Gentile convert and trusted co-worker, on the island of Crete to finish organizing young churches and to appoint elders in every town. The letter is his written backing for that assignment. Chapter 1 lists the qualities of an elder, from a faithful home life to a firm grip on sound teaching, and then turns to the troublemakers, especially some from the circumcision party, who were upsetting whole households for dishonest gain. Paul even cites a Cretan poet, traditionally identified as Epimenides, who called his own people liars.",

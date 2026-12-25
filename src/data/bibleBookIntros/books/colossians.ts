@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/colossians";
 
 const intro: BibleBookIntro = {
   "slug": "colossians",
+  reflections,
   "summary": "Paul writes to the church at Colossae to show the supremacy and sufficiency of Christ against a false teaching, and to describe the new life in him.",
   "overview": [
     "Colossae was a small town in the Lycus valley of Asia Minor, near Laodicea and Hierapolis. Paul had not visited it; the church was founded by Epaphras, a native of the town who had probably come to faith during Paul's long ministry in Ephesus. Epaphras visited Paul in prison and brought news, both encouraging and troubling. Paul replies with this letter, carried by Tychicus together with Onesimus, the runaway slave whose story is told in Philemon.",

@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/ecclesiastes";
 
 const intro: BibleBookIntro = {
   "slug": "ecclesiastes",
+  reflections,
   "summary": "Ecclesiastes records the Teacher's search for meaning in pleasure, work, wisdom and wealth, finding all is vapor apart from fearing God.",
   "overview": [
     "The speaker calls himself Qoheleth, usually translated the Teacher or the Preacher, the son of David and king in Jerusalem. He opens with the cry “Vanity of vanities” and claims that all is vanity. The Hebrew word, hevel, means breath or vapor: something brief, elusive and impossible to grasp. The sun rises and sets, the wind circles, rivers run to a sea that is never full, and nothing is new under the sun. In chapter 2 he tests everything: pleasure, laughter, wine, great building projects, gardens, servants, singers, silver and gold. He also pursues wisdom, but sees that the wise man and the fool die alike.",

@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/esther";
 
 const intro: BibleBookIntro = {
   "slug": "esther",
+  reflections,
   "summary": "Esther tells how a Jewish queen in Persia risked her life to save her people from Haman's plot to destroy them, the origin of the Feast of Purim.",
   "overview": [
     "Esther is set in Susa, the Persian capital, during the reign of Ahasuerus, usually identified with Xerxes I (486–465 BC). After a lavish banquet Queen Vashti refuses the king's summons and is removed. A search for a new queen brings in Esther, a Jewish orphan raised by her cousin Mordecai, who tells her to keep her background secret. Esther wins the king's favor and is crowned. Mordecai, sitting at the king's gate, uncovers a plot against the king's life, and the matter is recorded in the royal chronicles.",

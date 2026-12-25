@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/leviticus";
 
 const intro: BibleBookIntro = {
   "slug": "leviticus",
+  reflections,
   "summary": "Leviticus gives Israel God's instructions for sacrifice, priesthood, purity and holy living, so a holy God could dwell among a sinful people.",
   "overview": [
     "Leviticus continues straight from the end of Exodus. The tabernacle is built and God's glory has filled it, but the question now is how sinful people can live near a holy God. The Lord answers by speaking to Moses from the tent of meeting, and almost the whole book is God's direct speech. Israel is still camped at Mount Sinai throughout.",

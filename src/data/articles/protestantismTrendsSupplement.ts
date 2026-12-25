@@ -2,32 +2,6 @@ import type { ContentBlock } from "../articleTypes";
 
 /** Google Trends–aligned sections (unique H2/body per slug). */
 export const PROTESTANTISM_TRENDS_SUPPLEMENT: Partial<Record<string, ContentBlock[]>> = {
-  "what-is-protestantism": [
-    {
-      type: "h2",
-      text: "Protestantism meaning in plain English",
-    },
-    {
-      type: "p",
-      text: "People who look up “protestantism meaning” usually want a category, not the name of a particular church. The word covers the whole family of churches that grew out of the sixteenth-century effort to reform Western Christianity by the gospel and the Bible. It does not simply mean “not Catholic,” since the Eastern Orthodox are neither Catholic nor Protestant. Protestants generally confess salvation by grace through faith in Christ, the final authority of the 66-book Bible, and preaching in the language people actually speak.",
-    },
-    {
-      type: "h2",
-      text: "When was Protestantism founded?",
-    },
-    {
-      type: "p",
-      text: "No one date settles it. Many historians begin with Luther’s 95 Theses in 1517; others choose the 1529 protest at Speyer that supplied the name “Protestant,” or the regional breaks of the 1520s and 1530s. Theologically, Protestants say they recovered the apostles’ gospel rather than launching a new religion in Germany. For the founder question in a single article, see [Who Founded Protestantism?](/protestantism/who-founded-protestantism); for the chronology, use the [Martin Luther timeline](/protestantism/martin-luther-reformation-timeline) and the [Reformation history guide](/protestantism/protestant-reformation-history-guide).",
-    },
-    {
-      type: "h2",
-      text: "How did Protestantism start?",
-    },
-    {
-      type: "p",
-      text: "Several forces converged: fundraising through indulgences, congregations starved of Scripture, the scholarship of Renaissance humanists, and the new printing press. All of these collided with Luther’s spiritual crisis over Romans 1:17. Reform spread because nobles shielded preachers, merchants devoured pamphlets, and translators rendered the Bible into the dialect of the plowboy. The process was turbulent: peasants rose up, emperors outlawed books, and Catholic leaders launched a renewal of their own, described in our [Counter-Reformation and Council of Trent guide](/protestantism/counter-reformation-council-of-trent).",
-    },
-  ],
   "protestant-reformation-history-guide": [
     {
       type: "h2",

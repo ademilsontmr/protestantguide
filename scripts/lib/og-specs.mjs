@@ -5,6 +5,7 @@
 import { PILLARS } from "../../src/lib/pillars.ts";
 import { PILLAR_TOPICS } from "../../src/data/pillarTopics.ts";
 import { getBibleChapterGuide } from "../../src/data/bibleChapterGuides.ts";
+import { getArticleReadMinutes } from "../../src/lib/readMinutes.ts";
 import { testamentLabel } from "../../src/lib/bibleBooks.ts";
 
 const pillarById = new Map(PILLARS.map((p) => [p.id, p]));
@@ -21,7 +22,7 @@ export function articleCard(article) {
   return {
     kicker: articleKicker(article),
     title: article.title,
-    meta: article.readMinutes ? `${article.readMinutes} min read` : undefined,
+    meta: `${getArticleReadMinutes(article)} min read`, // same figure the page shows
   };
 }
 
@@ -98,5 +99,35 @@ export const STATIC_CARDS = {
     kicker: "Faith quiz",
     title: "Where Does Your Faith Stand?",
     subtitle: "A short Protestant faith assessment with a personal breakdown of Scripture, prayer and practice.",
+  },
+  "/about": {
+    kicker: "About us",
+    title: "About Protestant Guide",
+    subtitle: "Free guides and tools to read Scripture, pray, study, and live as a disciple of Jesus.",
+  },
+  "/editorial-team": {
+    kicker: "About us",
+    title: "Editorial Team & Review Standards",
+    subtitle: "How our guides are researched, checked against Scripture, and corrected.",
+  },
+  "/contact": {
+    kicker: "Contact",
+    title: "Contact Protestant Guide",
+    subtitle: "Questions, corrections, or suggestions about our Bible guides and articles.",
+  },
+  "/donate": {
+    kicker: "Support us",
+    title: "Support Protestant Guide",
+    subtitle: "Help keep Bible resources, devotionals, and study guides free for everyone.",
+  },
+  "/privacy": {
+    kicker: "Legal",
+    title: "Privacy Policy",
+    subtitle: "How Protestant Guide collects, uses, and protects personal data.",
+  },
+  "/terms": {
+    kicker: "Legal",
+    title: "Terms of Use",
+    subtitle: "The terms for using our Bible resources, quizzes, and editorial content.",
   },
 };

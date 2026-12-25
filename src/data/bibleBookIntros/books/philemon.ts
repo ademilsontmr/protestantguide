@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/philemon";
 
 const intro: BibleBookIntro = {
   "slug": "philemon",
+  reflections,
   "summary": "Philemon is Paul's personal appeal for Onesimus, a runaway slave who became a Christian, asking his master to receive him back as a beloved brother.",
   "overview": [
     "Philemon is the shortest of Paul's letters, a single page written from prison to a believer who hosted a church in his home, probably at Colossae. Paul also greets Apphia, likely Philemon's wife, and Archippus, and he writes with Timothy. The occasion is delicate. Onesimus, a slave who had belonged to Philemon, had left his master, apparently wronging him in the process, and had somehow come into contact with Paul. Through Paul he became a Christian.",

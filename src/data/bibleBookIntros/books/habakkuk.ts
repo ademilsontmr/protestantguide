@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/habakkuk";
 
 const intro: BibleBookIntro = {
   "slug": "habakkuk",
+  reflections,
   "summary": "Habakkuk argues with God about injustice and the Babylonian threat, and learns to live by faith and rejoice in the Lord when everything fails.",
   "overview": [
     "Habakkuk is unusual among the prophets. Instead of speaking for God to the people, he speaks to God about the people, and the book records the conversation. He lived in Judah in the late seventh century BC, when the Babylonians, whom he calls Chaldeans, were rising to power and Judah itself was full of violence and corrupt courts.",

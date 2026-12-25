@@ -42,11 +42,25 @@ export function getChapterContext(book: BibleBookMeta, chapter: number): Chapter
   };
 }
 
+export function getChapterReflection(bookSlug: string, chapter: number) {
+  return getBibleBookIntro(bookSlug)?.reflections?.chapters[chapter];
+}
+
+/** Date of the last real edit to what a chapter page adds around the Scripture text. */
+export function chapterPageUpdated(bookSlug: string, chapter: number): string {
+  const reflectionDate = getChapterReflection(bookSlug, chapter) && getBibleBookIntro(bookSlug)?.reflections?.updated;
+  return [BOOK_INTROS_UPDATED, getBibleChapterGuide(bookSlug, chapter)?.updated ?? "", reflectionDate ?? ""].sort().at(-1)!;
+}
+
 /** Meta description for chapter pages without a hand-written guide. */
 export function chapterPageDescription(book: BibleBookMeta, chapter: number): string {
   const fallback = `Read ${book.name} chapter ${chapter} online in the World English Bible (Protestant canon).`;
   const guide = getBibleChapterGuide(book.slug, chapter);
   if (guide) return guide.description;
+  const reflection = getChapterReflection(book.slug, chapter);
+  if (reflection) {
+    return `Read ${book.name} ${chapter} in the World English Bible, with context and a short reflection: “${reflection.title}.”`.replace("?.”", "?”");
+  }
   const ctx = getChapterContext(book, chapter);
   if (!ctx) return fallback;
   const text = `Read ${book.name} ${chapter} in the World English Bible, with context: part of “${ctx.section.title}” (${ctx.sectionLabel}).`;

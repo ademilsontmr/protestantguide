@@ -2,20 +2,6 @@
 export const PROTESTANTISM_TRENDS_FAQ: Partial<
   Record<string, { q: string; a: string }[]>
 > = {
-  "what-is-protestantism": [
-    {
-      q: "What does the word Protestantism mean?",
-      a: "The term covers the churches that grew from the Reformation’s push to renew doctrine and worship under Scripture and the gospel of grace, above all the teaching that sinners are justified by faith in Christ alone.",
-    },
-    {
-      q: "When was Protestantism founded?",
-      a: "Most historians point to the upheaval in Western Europe between 1517 and the 1520s. Protestants themselves, though, trace their faith back to the gospel the apostles preached rather than to any one year on the calendar.",
-    },
-    {
-      q: "How did Protestantism begin?",
-      a: "Arguments over indulgences, church authority, and whether believers can be sure of salvation set things in motion; vernacular Bibles, pulpits, printing presses, and protective princes carried reform outward.",
-    },
-  ],
   "protestant-reformation-history-guide": [
     {
       q: "What was the Reformation, put simply?",

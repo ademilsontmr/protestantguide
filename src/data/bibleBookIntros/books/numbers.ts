@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/numbers";
 
 const intro: BibleBookIntro = {
   "slug": "numbers",
+  reflections,
   "summary": "Numbers follows Israel from Mount Sinai through forty years in the wilderness, from a faithless generation to a new one on the edge of Canaan.",
   "overview": [
     "Numbers takes its English name from the two censuses of Israel's fighting men in chapters 1 and 26. Its Hebrew title, \"In the wilderness,\" describes it better. The book opens at Mount Sinai as the tribes are counted, arranged around the tabernacle and prepared to march. In chapter 10 the cloud lifts and Israel sets out toward the promised land.",

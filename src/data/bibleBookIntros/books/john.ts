@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/john";
 
 const intro: BibleBookIntro = {
   "slug": "john",
+  reflections,
   "summary": "John’s Gospel reveals Jesus as the eternal Word made flesh, through seven signs and “I am” sayings, written so that readers may believe and have life.",
   "overview": [
     "John begins not in Bethlehem but before creation: in the beginning was the Word, the Word was with God, and the Word was God. That Word became flesh and lived among us. This Gospel is quite different from the other three. Most of the action takes place in Judea and Jerusalem around the Jewish feasts, the miracles are called signs, and Jesus speaks in long discourses about his relationship with the Father.",

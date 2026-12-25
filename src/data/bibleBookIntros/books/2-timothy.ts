@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/2-timothy";
 
 const intro: BibleBookIntro = {
   "slug": "2-timothy",
+  reflections,
   "summary": "Paul's last letter, written from a Roman prison as death nears, urges Timothy to guard the gospel, endure suffering, and preach the word faithfully.",
   "overview": [
     "Second Timothy is Paul's farewell. He is again a prisoner in Rome, chained like a criminal, and this time he expects to die: the time of his departure has come (4:6). Most of his companions are gone. Demas has deserted him for love of this present world, Crescens and Titus have gone elsewhere, and only Luke is with him. At his first defense no one stood by him. Early church tradition holds that he was executed under Nero, probably in the mid-60s.",

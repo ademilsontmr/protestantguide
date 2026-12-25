@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/deuteronomy";
 
 const intro: BibleBookIntro = {
   "slug": "deuteronomy",
+  reflections,
   "summary": "Deuteronomy records Moses' farewell sermons on the plains of Moab, calling a new generation of Israel to love the Lord and obey his covenant.",
   "overview": [
     "Deuteronomy is set in a single place and a short span of time. Israel is camped on the plains of Moab, east of the Jordan, at the end of the forty years. The generation that left Egypt has died, and Moses, who will not cross into Canaan, gives a series of speeches to their children. The name means \"second law,\" but the book is less a new law than a retelling and application of the Sinai covenant to people about to enter the land.",

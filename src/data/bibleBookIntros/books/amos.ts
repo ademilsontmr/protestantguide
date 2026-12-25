@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/amos";
 
 const intro: BibleBookIntro = {
   "slug": "amos",
+  reflections,
   "summary": "Amos, a shepherd from Tekoa, confronts prosperous Israel's injustice and empty worship, calling for justice to roll down like waters.",
   "overview": [
     "Amos was not a professional prophet. He was a herdsman and a tender of sycamore figs from Tekoa in Judah (1:1; 7:14), sent north to the kingdom of Israel during the reign of Jeroboam II, two years before a remembered earthquake, around 760 BC. Israel was enjoying peace and wealth. Its upper class had summer and winter houses and beds inlaid with ivory, and its shrines at Bethel and Gilgal were busy with offerings.",

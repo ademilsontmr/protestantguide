@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { BrandLogo } from "@/components/BrandLogo";
 import {
   BIBLE_GUIDES_NAV_LINK,
@@ -10,8 +10,22 @@ import {
 } from "@/lib/siteNav";
 import { cn } from "@/lib/utils";
 
+const SECTION_LINKS = [...MAIN_NAV_LINKS, VERSE_OF_THE_DAY_NAV_LINK, BIBLE_GUIDES_NAV_LINK];
+
+/** Subtle gold underline on the section the reader is in, on the hub itself and on every page below it. */
+const ACTIVE_LINK = "text-primary underline decoration-accent decoration-2 underline-offset-8";
+
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const { pathname } = useLocation();
+  const linkState = (to: string) => {
+    const hub = to.replace(/\/+$/, "");
+    const active = pathname === hub || pathname.startsWith(`${hub}/`);
+    return {
+      "aria-current": active ? (pathname.replace(/\/+$/, "") === hub ? ("page" as const) : ("true" as const)) : undefined,
+      stateClass: active ? ACTIVE_LINK : "text-foreground/80",
+    };
+  };
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
@@ -22,23 +36,16 @@ export function Navbar() {
 
         <nav aria-label="Main" className="hidden lg:flex lg:justify-center">
           <ul className="flex max-w-4xl flex-nowrap items-center justify-center gap-x-2 whitespace-nowrap text-xs font-medium xl:text-[13px]">
-            {MAIN_NAV_LINKS.map((item) => (
-              <li key={item.to}>
-                <Link to={item.to} className="text-foreground/80 transition-colors hover:text-primary">
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-            <li>
-              <Link to={VERSE_OF_THE_DAY_NAV_LINK.to} className="text-foreground/80 transition-colors hover:text-primary">
-                {VERSE_OF_THE_DAY_NAV_LINK.label}
-              </Link>
-            </li>
-            <li>
-              <Link to={BIBLE_GUIDES_NAV_LINK.to} className="text-foreground/80 transition-colors hover:text-primary">
-                {BIBLE_GUIDES_NAV_LINK.label}
-              </Link>
-            </li>
+            {SECTION_LINKS.map((item) => {
+              const { stateClass, ...aria } = linkState(item.to);
+              return (
+                <li key={item.to}>
+                  <Link to={item.to} {...aria} className={cn("transition-colors hover:text-primary", stateClass)}>
+                    {item.label}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </nav>
 
@@ -92,28 +99,21 @@ export function Navbar() {
           className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border lg:hidden"
         >
           <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 text-sm font-medium">
-            {MAIN_NAV_LINKS.map((item) => (
-              <li key={item.to}>
-                <Link
-                  to={item.to}
-                  className="block py-2.5 text-center text-foreground/80 transition-colors hover:text-primary"
-                  onClick={() => setIsOpen(false)}
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-            {[VERSE_OF_THE_DAY_NAV_LINK, BIBLE_GUIDES_NAV_LINK].map((item) => (
-              <li key={item.to}>
-                <Link
-                  to={item.to}
-                  className="block py-2.5 text-center text-foreground/80 transition-colors hover:text-primary"
-                  onClick={() => setIsOpen(false)}
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
+            {SECTION_LINKS.map((item) => {
+              const { stateClass, ...aria } = linkState(item.to);
+              return (
+                <li key={item.to}>
+                  <Link
+                    to={item.to}
+                    {...aria}
+                    className={cn("block py-2.5 text-center transition-colors hover:text-primary", stateClass)}
+                    onClick={() => setIsOpen(false)}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              );
+            })}
             <li className="mt-2 flex flex-col gap-2 px-2">
               <Link
                 to={DONATE_NAV_LINK.to}

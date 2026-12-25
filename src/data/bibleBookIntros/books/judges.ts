@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/judges";
 
 const intro: BibleBookIntro = {
   "slug": "judges",
+  reflections,
   "summary": "Judges traces Israel's downward cycle after Joshua: idolatry, oppression, a cry for help and rescue by deliverers such as Deborah and Gideon.",
   "overview": [
     "Judges covers the unsettled centuries between Joshua's death and the rise of the monarchy. It opens by showing that the tribes failed to drive out the Canaanites and that a new generation arose that did not know the Lord. Chapter 2 sets out the pattern that shapes the book: Israel serves the Baals, God hands them over to enemies, they cry out, God raises up a judge to deliver them, and after the judge dies they fall back, often further than before.",

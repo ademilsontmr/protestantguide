@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/ephesians";
 
 const intro: BibleBookIntro = {
   "slug": "ephesians",
+  reflections,
   "summary": "Ephesians celebrates God's plan to unite all things in Christ, then shows how a church of Jews and Gentiles should walk in love, holiness and strength.",
   "overview": [
     "Paul spent nearly three years in Ephesus, the great city of the province of Asia with its famous temple of Artemis (Acts 19–20). Yet Ephesians reads less like a reply to local problems than like a meditation meant for several churches in the region; the words in Ephesus are missing from some of the oldest manuscripts of 1:1. Paul writes as a prisoner for Christ, and Tychicus carries the letter (6:21).",

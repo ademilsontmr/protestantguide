@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/ezra";
 
 const intro: BibleBookIntro = {
   "slug": "ezra",
+  reflections,
   "summary": "Ezra tells how Jewish exiles returned from Babylon, rebuilt the temple despite opposition, and were recommitted to God's law under Ezra the scribe.",
   "overview": [
     "Ezra begins where 2 Chronicles ends, with the decree of Cyrus in 538 BC allowing the Jews to return and rebuild the house of God in Jerusalem. Sheshbazzar leads the first group home, carrying the temple vessels Nebuchadnezzar had taken, and chapter 2 lists the families who went. Under Zerubbabel the governor and Jeshua the priest, the returned exiles rebuild the altar, celebrate the Feast of Tabernacles and lay the temple foundation. The young shout for joy while old men who remembered Solomon's temple weep aloud, and the two sounds cannot be told apart.",

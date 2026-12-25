@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/2-samuel";
 
 const intro: BibleBookIntro = {
   "slug": "2-samuel",
+  reflections,
   "summary": "2 Samuel records David's reign: his rise to rule all Israel, God's covenant with him, his sin with Bathsheba and the troubles that followed.",
   "overview": [
     "2 Samuel is the story of King David, and in the Hebrew Bible it formed one book with 1 Samuel. It opens with David mourning Saul and Jonathan in a moving lament. He is anointed king over Judah at Hebron, while Saul's son Ish-bosheth rules the northern tribes under the general Abner. After years of conflict and the murders of Abner and Ish-bosheth, all the tribes make David king.",

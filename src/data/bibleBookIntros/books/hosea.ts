@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/hosea";
 
 const intro: BibleBookIntro = {
   "slug": "hosea",
+  reflections,
   "summary": "Hosea's marriage to unfaithful Gomer becomes a living parable of Israel's idolatry and of God's stubborn love that will not let his people go.",
   "overview": [
     "Hosea son of Beeri prophesied to the northern kingdom of Israel, often called Ephraim, in its final decades before Assyria destroyed Samaria in 722 BC. The opening verse places him in the days of Jeroboam II of Israel and of Uzziah, Jotham, Ahaz and Hezekiah of Judah (1:1). Under Jeroboam the nation was prosperous, but after his death it fell into chaos, with several kings murdered in quick succession.",

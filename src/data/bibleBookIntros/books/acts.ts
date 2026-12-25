@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/acts";
 
 const intro: BibleBookIntro = {
   "slug": "acts",
+  reflections,
   "summary": "Acts tells how the risen Jesus, by the Holy Spirit, spread the gospel through his apostles from Jerusalem to Samaria, the Gentile world and Rome.",
   "overview": [
     "Acts is the second volume of Luke’s work, again addressed to Theophilus. It begins where the Gospel ended, with the risen Jesus teaching for forty days and then ascending. Before he goes, he promises the Holy Spirit and gives the program of the book: his disciples will be his witnesses in Jerusalem, in all Judea and Samaria, and to the ends of the earth.",

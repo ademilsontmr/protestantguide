@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/joshua";
 
 const intro: BibleBookIntro = {
   "slug": "joshua",
+  reflections,
   "summary": "Joshua tells how Israel crossed the Jordan, took Canaan under Moses' successor, divided the land among the tribes and renewed the covenant.",
   "overview": [
     "Joshua continues the story where Deuteronomy ends. Moses is dead, and God commands his assistant Joshua to be strong and courageous and lead Israel across the Jordan. Two spies are hidden in Jericho by Rahab, a Canaanite woman who confesses faith in Israel's God and is spared. The Jordan stops flowing as the priests carry the ark into it, and the people cross on dry ground and set up memorial stones at Gilgal, where the men are circumcised and the manna ends.",

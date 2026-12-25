@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/jonah";
 
 const intro: BibleBookIntro = {
   "slug": "jonah",
+  reflections,
   "summary": "Jonah runs from God's call to Nineveh, is swallowed by a great fish, and is then angered by mercy, revealing a God who cares even for enemies.",
   "overview": [
     "Jonah son of Amittai is the prophet who, according to 2 Kings 14:25, foretold the expansion of Israel's borders under Jeroboam II in the eighth century BC. The book that bears his name is a story about him rather than a collection of his sermons. God tells him to go to Nineveh, the great city of Assyria, Israel's brutal enemy, and preach against it. Jonah instead boards a ship at Joppa bound for Tarshish, in the opposite direction.",

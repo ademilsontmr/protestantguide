@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/nahum";
 
 const intro: BibleBookIntro = {
   "slug": "nahum",
+  reflections,
   "summary": "Nahum announces the fall of Nineveh, the proud Assyrian capital, as the Lord’s just verdict and as good news of comfort for oppressed Judah.",
   "overview": [
     "Nahum is a single sustained oracle against Nineveh, the capital of Assyria. About a century earlier Jonah had preached there and the city had repented. By Nahum’s day Assyria had destroyed the northern kingdom of Israel, deported its people, and kept Judah under heavy tribute. Nahum, whose name means “comfort,” tells Judah that the oppressor’s time is up.",

@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/revelation";
 
 const intro: BibleBookIntro = {
   "slug": "revelation",
+  reflections,
   "summary": "Revelation is John's vision on Patmos: Christ among his churches, the Lamb on the throne, judgment on evil, and the new heavens and new earth.",
   "overview": [
     "Revelation is the last book of the Bible and its only full book of apocalyptic prophecy. John, exiled on the island of Patmos for the word of God, is in the Spirit on the Lord's day when he sees the risen Christ standing among seven golden lampstands. Christ dictates messages to seven churches in the province of Asia: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia and Laodicea. Each receives praise, rebuke or both, and a promise to the one who overcomes.",

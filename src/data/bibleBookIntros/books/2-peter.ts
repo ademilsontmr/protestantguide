@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/2-peter";
 
 const intro: BibleBookIntro = {
   "slug": "2-peter",
+  reflections,
   "summary": "2 Peter is the apostle's farewell: grow in grace, trust the sure prophetic word, reject false teachers, and wait for the day of the Lord in holiness.",
   "overview": [
     "Second Peter presents itself as a farewell letter. Peter knows that the putting off of his earthly tent is near, as the Lord Jesus had shown him, and he wants believers to remember the truth after his departure (1:12–15). He calls it his second letter to them (3:1), probably referring to 1 Peter.",

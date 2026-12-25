@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/haggai";
 
 const intro: BibleBookIntro = {
   "slug": "haggai",
+  reflections,
   "summary": "Haggai urges the returned exiles to stop neglecting God’s house and rebuild the temple in 520 BC, promising God’s presence and future glory.",
   "overview": [
     "Haggai is one of the most precisely dated books in the Bible. Its four messages were all given within about four months in 520 BC, the second year of the Persian king Darius. Nearly twenty years earlier the first exiles had returned from Babylon and laid the foundation of the temple, but opposition and discouragement stalled the work. The people built their own houses instead and told themselves the time was not right.",

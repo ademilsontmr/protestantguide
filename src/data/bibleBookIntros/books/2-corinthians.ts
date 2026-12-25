@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/2-corinthians";
 
 const intro: BibleBookIntro = {
   "slug": "2-corinthians",
+  reflections,
   "summary": "Paul's most personal letter defends his ministry to a wounded church in Corinth, finds God's power in weakness, and urges generous giving.",
   "overview": [
     "After 1 Corinthians, Paul's relationship with the church in Corinth grew worse. He made a hurried visit he calls painful (2:1), then wrote a severe letter out of much anguish and with many tears (2:4) instead of coming again. Anxious for news, he left Troas for Macedonia, where Titus finally met him with the report that most of the church had repented (7:5–7). Second Corinthians was written in relief but also in conflict, because newcomers whom Paul sarcastically calls the very best apostles (11:5) were questioning his credentials, his speaking and his refusal to accept payment.",

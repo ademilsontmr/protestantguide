@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/exodus";
 
 const intro: BibleBookIntro = {
   "slug": "exodus",
+  reflections,
   "summary": "Exodus tells how God freed Israel from slavery in Egypt through Moses, gave his law at Mount Sinai and came to dwell among his people.",
   "overview": [
     "Exodus picks up centuries after Genesis. Jacob's descendants have multiplied in Egypt, and a new Pharaoh enslaves them and orders their baby boys killed. Moses is rescued from the Nile, raised in Pharaoh's household, flees to Midian after killing an Egyptian, and meets God in a burning bush. The Lord reveals his name and sends Moses and Aaron back to demand that Pharaoh let his people go.",

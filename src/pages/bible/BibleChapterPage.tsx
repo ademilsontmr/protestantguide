@@ -4,6 +4,8 @@ import { ChevronLeft, ChevronRight, Loader2 } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { ChapterGuideDetails, ChapterGuideIntro } from "@/components/bible/ChapterGuide";
+import { ChapterReflection } from "@/components/bible/ChapterReflection";
+import { ChapterReading } from "@/components/bible/ChapterReading";
 import { getBibleChapterGuide } from "@/data/bibleChapterGuides";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
@@ -15,7 +17,7 @@ import { SITE_ROUTES } from "@/lib/siteNav";
 import NotFound from "@/pages/NotFound";
 import { ChapterBookContext } from "@/components/bible/BookIntro";
 import { useBookIntro } from "@/data/bibleBookIntros";
-import { BOOK_INTROS_UPDATED, chapterPageDescription } from "@/lib/bibleBookContext";
+import { chapterPageDescription, chapterPageUpdated, getChapterReflection } from "@/lib/bibleBookContext";
 import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from "@/lib/structuredData";
 import { BIBLE_TEXT_DATE, absoluteUrl } from "@/lib/site";
 import { ShareBox, ShareButtons } from "@/components/content/ShareButtons";
@@ -61,6 +63,7 @@ function BibleChapterView({ book, chapterNumber }: { book: BibleBookMeta; chapte
         : undefined;
   const testament = testamentLabel(book.testament);
   const guide = getBibleChapterGuide(book.slug, chapterNumber);
+  const reflection = getChapterReflection(book.slug, chapterNumber);
   const shareUrl = absoluteUrl(bibleChapterPath(book.slug, chapterNumber));
   const shareTitle = guide ? guide.heading : `${book.name} ${chapterNumber} (World English Bible)`;
 
@@ -77,7 +80,7 @@ function BibleChapterView({ book, chapterNumber }: { book: BibleBookMeta; chapte
             description: chapterPageDescription(book, chapterNumber),
             path: bibleChapterPath(book.slug, chapterNumber),
             datePublished: BIBLE_TEXT_DATE,
-            dateModified: [BOOK_INTROS_UPDATED, guide?.updated ?? BIBLE_TEXT_DATE].sort().at(-1)!,
+            dateModified: chapterPageUpdated(book.slug, chapterNumber),
           }),
           breadcrumbJsonLd([
             { name: "Home", path: "/" },
@@ -146,6 +149,14 @@ function BibleChapterView({ book, chapterNumber }: { book: BibleBookMeta; chapte
 
         <ChapterBookContext book={book} chapter={chapterNumber} />
 
+        {reflection && (
+          <ChapterReflection
+            reflection={reflection}
+            chapterName={`${book.slug === "psalms" ? "Psalm" : book.name} ${chapterNumber}`}
+            verses={data?.verses}
+          />
+        )}
+
         <ShareBox
           url={shareUrl}
           title={shareTitle}
@@ -181,6 +192,8 @@ function BibleChapterView({ book, chapterNumber }: { book: BibleBookMeta; chapte
             <span />
           )}
         </nav>
+
+        <ChapterReading book={book} chapter={chapterNumber} />
       </SiteShell>
     </>
   );

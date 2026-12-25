@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/song-of-solomon";
 
 const intro: BibleBookIntro = {
   "slug": "song-of-solomon",
+  reflections,
   "summary": "Song of Solomon is a collection of love poetry celebrating desire, longing and faithful love between a bride and her beloved king.",
   "overview": [
     "The book's Hebrew title, the Song of Songs, means the greatest of songs, and it is described as Solomon's. It is lyric poetry with several voices: the woman, called the Shulammite in 6:13; her beloved, who is presented as a king and also as a shepherd; and the daughters of Jerusalem, who act like a chorus. It opens with her longing for his kisses and her admission that she is dark from working in the vineyards her brothers assigned her. The lovers praise one another with images drawn from the land: gazelles and doves, lilies and pomegranates, vineyards, spices and the cedars of Lebanon.",

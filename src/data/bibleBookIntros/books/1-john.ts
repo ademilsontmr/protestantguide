@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/1-john";
 
 const intro: BibleBookIntro = {
   "slug": "1-john",
+  reflections,
   "summary": "1 John gives believers assurance: God is light and love, and those who walk in the light, love one another and confess Jesus can know they have life.",
   "overview": [
     "First John has no greeting, no named author and no named recipients, but from early times it has been attributed to the apostle John, and its vocabulary of light and darkness, truth, love, abiding and eternal life closely matches John's Gospel. The writer speaks as an eyewitness who has heard, seen and touched the Word of life (1:1). He writes as a pastor to his “little children,” most likely churches around Ephesus late in the first century.",

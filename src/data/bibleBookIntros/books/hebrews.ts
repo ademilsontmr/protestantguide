@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/hebrews";
 
 const intro: BibleBookIntro = {
   "slug": "hebrews",
+  reflections,
   "summary": "Hebrews urges wavering believers not to drift back: Jesus is greater than angels, Moses and the priesthood, and his once-for-all sacrifice is enough.",
   "overview": [
     "Hebrews reads more like a sermon than a letter, and the writer calls it a word of exhortation (13:22). Its first readers were believers, most likely Jewish Christians, who had once endured public abuse and the loss of property with joy but were now tired, under pressure and tempted to drift away or fall back on the old system of temple, priesthood and sacrifice. The writer answers by showing that Jesus is better.",

@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/zechariah";
 
 const intro: BibleBookIntro = {
   "slug": "zechariah",
+  reflections,
   "summary": "Zechariah encourages the returned exiles with night visions and prophecies of a humble King, a pierced Shepherd and the Lord’s final reign.",
   "overview": [
     "Zechariah began to prophesy in 520 BC, two months after Haggai, to the same small community rebuilding the temple in Jerusalem. He was the son of Berechiah and grandson of Iddo, probably from a priestly family. Haggai mainly told the people to build; Zechariah lifted their eyes to what God was going to do, and his book is quoted often in the New Testament accounts of Jesus’ last week.",

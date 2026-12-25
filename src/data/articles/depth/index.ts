@@ -16,10 +16,6 @@ import { ARTICLE_DEPTH_MICRO6 } from "./articleDepthMicro6";
 import { ARTICLE_DEPTH_MICRO7 } from "./articleDepthMicro7";
 import { ARTICLE_DEPTH_MICRO8 } from "./articleDepthMicro8";
 import { ARTICLE_DEPTH_MICRO9 } from "./articleDepthMicro9";
-import { DENOMINATION_FAMILY_DEPTH } from "../protestantDenominationFamilies/denominationDepth";
-import { DENOMINATION_DEPTH_LONGFORM } from "../protestantDenominationFamilies/denominationDepthLongform";
-import { DENOMINATION_DEPTH_NARRATIVE } from "../protestantDenominationFamilies/denominationDepthNarrative";
-import { DENOMINATION_DEPTH_FIELD_GUIDE } from "../protestantDenominationFamilies/denominationDepthFieldGuide";
 
 function mergeDepth(): Record<string, ContentBlock[]> {
   const merged: Record<string, ContentBlock[]> = {
@@ -64,18 +60,6 @@ function mergeDepth(): Record<string, ContentBlock[]> {
   }
   for (const [slug, micro] of Object.entries(ARTICLE_DEPTH_MICRO9)) {
     merged[slug] = [...(merged[slug] ?? []), ...micro];
-  }
-  for (const [slug, depth] of Object.entries(DENOMINATION_FAMILY_DEPTH)) {
-    merged[slug] = [...(merged[slug] ?? []), ...depth];
-  }
-  for (const [slug, depth] of Object.entries(DENOMINATION_DEPTH_LONGFORM)) {
-    merged[slug] = [...(merged[slug] ?? []), ...depth];
-  }
-  for (const [slug, depth] of Object.entries(DENOMINATION_DEPTH_NARRATIVE)) {
-    merged[slug] = [...(merged[slug] ?? []), ...depth];
-  }
-  for (const [slug, depth] of Object.entries(DENOMINATION_DEPTH_FIELD_GUIDE)) {
-    merged[slug] = [...(merged[slug] ?? []), ...depth];
   }
   return merged;
 }

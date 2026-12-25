@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/matthew";
 
 const intro: BibleBookIntro = {
   "slug": "matthew",
+  reflections,
   "summary": "Matthew presents Jesus as the promised Messiah, Son of David and King, whose teaching, death and resurrection fulfill the Scriptures of Israel.",
   "overview": [
     "Matthew opens the New Testament with a family tree that runs from Abraham through David to Jesus, announcing at once that Jesus is the long-awaited King of Israel. The birth narrative follows Joseph: an angel’s message in a dream, the visit of the Magi from the east, Herod’s massacre in Bethlehem, and the flight to Egypt. Again and again Matthew notes that these things happened to fulfill what the prophets had said.",

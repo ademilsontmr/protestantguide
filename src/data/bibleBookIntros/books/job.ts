@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/job";
 
 const intro: BibleBookIntro = {
   "slug": "job",
+  reflections,
   "summary": "Job is a poetic drama about a righteous man who loses everything, wrestles with God and his friends over suffering, and meets God in the whirlwind.",
   "overview": [
     "Job opens and closes in prose, with a long poetic center. Job of Uz is blameless and upright, fears God, and is the greatest man in the East. In a heavenly council the accuser, often called Satan, claims Job serves God only because God has blessed him. God permits a test. In one day Job loses his oxen, donkeys, sheep, camels, servants and all ten children; then he is struck with painful sores. He worships and refuses to curse God. Three friends, Eliphaz, Bildad and Zophar, come and sit with him in silence for seven days.",

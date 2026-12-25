@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/2-kings";
 
 const intro: BibleBookIntro = {
   "slug": "2-kings",
+  reflections,
   "summary": "2 Kings follows Israel and Judah from Elijah's departure to the fall of Samaria and Jerusalem, showing how persistent unfaithfulness led to exile.",
   "overview": [
     "2 Kings picks up exactly where 1 Kings stops; in the Hebrew Bible the two were a single book. It opens with King Ahaziah of Israel injured and consulting a foreign god, and with Elijah taken up into heaven in a whirlwind while Elisha watches and receives his mantle. Elisha's ministry fills much of chapters 2 to 8: he raises the Shunammite woman's son, feeds a hundred men with twenty loaves, makes an axe head float, sees the hills full of horses and chariots of fire at Dothan, and tells the Syrian commander Naaman to wash in the Jordan, where his leprosy is healed.",

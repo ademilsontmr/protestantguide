@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/james";
 
 const intro: BibleBookIntro = {
   "slug": "james",
+  reflections,
   "summary": "James is a practical letter on living faith: endure trials, guard your tongue, refuse favoritism, and show that real faith works itself out in deeds.",
   "overview": [
     "James writes to “the twelve tribes which are in the Dispersion” (1:1), Jewish believers scattered beyond Judea, many of them poor and pressed by wealthy landowners and courts. The writer is almost certainly James the brother of Jesus, who did not believe during Jesus' ministry, saw the risen Lord, and became the leading figure in the Jerusalem church at the council of Acts 15. His letter is short, direct and full of vivid images that echo Jesus' Sermon on the Mount.",

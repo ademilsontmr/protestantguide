@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/isaiah";
 
 const intro: BibleBookIntro = {
   "slug": "isaiah",
+  reflections,
   "summary": "Isaiah warns Judah of judgment for its sin, comforts the exiles with promises of return, and foretells the Servant of the Lord who suffers for his people.",
   "overview": [
     "Isaiah son of Amoz prophesied in Jerusalem during the reigns of Uzziah, Jotham, Ahaz and Hezekiah (1:1), roughly 740 to 700 BC, while Assyria was swallowing the nations around Judah. Chapter 6 records his call in the year King Uzziah died: a vision of the Lord on a high throne, seraphim calling out that he is holy, and a burning coal touching the prophet's lips. In chapters 7–12 Isaiah confronts King Ahaz, who was frightened by an alliance of Aram and northern Israel, urges him to trust the Lord instead of Assyria, and gives the sign of Immanuel. Chapters 13–23 announce judgment on the nations from Babylon to Tyre, and chapters 24–27 widen the view to the whole earth.",

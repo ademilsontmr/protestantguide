@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/obadiah";
 
 const intro: BibleBookIntro = {
   "slug": "obadiah",
+  reflections,
   "summary": "Obadiah, the shortest book of the Old Testament, condemns Edom for gloating over Jerusalem's fall and declares that the kingdom will be the Lord's.",
   "overview": [
     "Obadiah is a single chapter of 21 verses, a vision concerning Edom. The Edomites were descendants of Esau, Jacob's twin brother, and lived in the rugged heights southeast of the Dead Sea. Confident in their rocky strongholds and their wise men, they thought no one could bring them down. God answers that even if they soared like the eagle and set their nest among the stars, he would bring them down (verse 4), and their allies would turn against them.",

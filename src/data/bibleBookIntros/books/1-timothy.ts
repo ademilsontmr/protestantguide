@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/1-timothy";
 
 const intro: BibleBookIntro = {
   "slug": "1-timothy",
+  reflections,
   "summary": "Paul instructs his co-worker Timothy, left in Ephesus, about false teaching, prayer, church leaders, care for widows, and godliness with contentment.",
   "overview": [
     "Timothy, from Lystra, was the son of a Jewish believing mother and a Greek father (Acts 16:1–3), and he became one of Paul's most trusted companions. When Paul went on to Macedonia, he urged Timothy to stay in Ephesus and charge certain people not to teach a different doctrine (1:3). This letter, with 2 Timothy and Titus, is known as the Pastoral Epistles. The travels it assumes do not fit easily into the account in Acts, so many conservative scholars place it after Paul's release from his first Roman imprisonment.",

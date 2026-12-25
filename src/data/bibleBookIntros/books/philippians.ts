@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/philippians";
 
 const intro: BibleBookIntro = {
   "slug": "philippians",
+  reflections,
   "summary": "Writing from prison, Paul thanks the church at Philippi, points to Christ's humility as the pattern for unity, and calls believers to rejoice in the Lord.",
   "overview": [
     "Philippi, a Roman colony in Macedonia, was the first city in Europe where Paul planted a church, around AD 50 (Acts 16). Its first believers included Lydia, a dealer in purple cloth, and a jailer who was converted after an earthquake shook open the prison where Paul and Silas were held. The church loved Paul and supported him financially more than once. Now Paul is in chains again, and the Philippians have sent Epaphroditus with a gift. Epaphroditus fell ill almost to the point of death but recovered, and Paul sends him home with this letter.",

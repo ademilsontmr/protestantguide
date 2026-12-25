@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/malachi";
 
 const intro: BibleBookIntro = {
   "slug": "malachi",
+  reflections,
   "summary": "Malachi, the last Old Testament prophet, confronts careless worship and broken covenants, and promises a messenger who prepares the Lord’s way.",
   "overview": [
     "Malachi is the final book of the Old Testament in the Protestant order. The temple had been rebuilt for some decades, the people were back in the land, and the exciting promises of Haggai and Zechariah seemed slow to arrive. Spiritual life had gone stale. The problems Malachi addresses, corrupt priests, marriages to pagan wives, divorce and unpaid tithes, closely match those Nehemiah faced, so the book likely comes from about the same period.",

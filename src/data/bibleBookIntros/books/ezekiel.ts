@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/ezekiel";
 
 const intro: BibleBookIntro = {
   "slug": "ezekiel",
+  reflections,
   "summary": "Ezekiel, a priest exiled to Babylon, sees God's glory leave the temple, announces Jerusalem's fall, then envisions dry bones raised and a new temple.",
   "overview": [
     "Ezekiel son of Buzi was a priest taken to Babylon in 597 BC with King Jehoiachin, and he lived among the exiles by the Chebar canal. In the fifth year of that exile, about 593 BC, he saw the glory of the Lord: four living creatures, wheels full of eyes, and a throne with a radiant human-like figure (1). God appointed him a watchman for Israel (3:17). His early messages were acted out in strange signs: he built a model of Jerusalem under siege, lay on his side for 390 days and then 40 more, and shaved his head and divided the hair (4–5). In chapters 8–11 he is carried in a vision to Jerusalem, sees idolatry inside the temple, and watches God's glory depart from it to the mountain east of the city (11:23).",

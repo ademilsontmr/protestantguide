@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/joel";
 
 const intro: BibleBookIntro = {
   "slug": "joel",
+  reflections,
   "summary": "Joel turns a devastating locust plague into a call to repentance, warns of the day of the Lord, and promises God's Spirit poured out on all people.",
   "overview": [
     "Nothing is known about Joel son of Pethuel except his name (1:1). His book begins with a national disaster: wave after wave of locusts has stripped the vines, fig trees and fields, and drought has followed. Farmers mourn, drinkers lose their wine, and even the grain and drink offerings for the house of the Lord have stopped. Joel calls the elders and priests to put on sackcloth, declare a fast, and cry out to the Lord, because the plague is a warning that the day of the Lord is near (1:15).",

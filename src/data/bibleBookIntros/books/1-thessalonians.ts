@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/1-thessalonians";
 
 const intro: BibleBookIntro = {
   "slug": "1-thessalonians",
+  reflections,
   "summary": "Paul encourages a young, persecuted church in Thessalonica, recalls his ministry among them, and teaches about holy living and the Lord's return.",
   "overview": [
     "Thessalonica was the capital of the Roman province of Macedonia and a busy city on the Via Egnatia. Paul, Silas and Timothy preached there on the second missionary journey, but opposition forced them to leave by night after a mob dragged Jason, their host, before the city officials (Acts 17:1–10). Paul worried about the new converts, who had turned to God from idols and at once faced suffering. From Athens he sent Timothy back to strengthen them, and when Timothy returned with good news of their faith and love, Paul wrote this letter, probably from Corinth.",

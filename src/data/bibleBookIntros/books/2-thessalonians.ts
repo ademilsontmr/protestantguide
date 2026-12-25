@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/2-thessalonians";
 
 const intro: BibleBookIntro = {
   "slug": "2-thessalonians",
+  reflections,
   "summary": "A short follow-up letter to Thessalonica that encourages a suffering church, corrects claims that the day of the Lord had come, and rebukes idleness.",
   "overview": [
     "Not long after 1 Thessalonians, Paul, Silas and Timothy wrote again to the church in Thessalonica. Persecution had continued, and the believers were bearing it with growing faith and love. But a new confusion had arisen: some were saying that the day of the Lord had already come, perhaps appealing to a spirit, a spoken message, or a letter falsely claiming to be from Paul (2:2). At the same time some members had stopped working and were living off others.",

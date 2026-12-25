@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/3-john";
 
 const intro: BibleBookIntro = {
   "slug": "3-john",
+  reflections,
   "summary": "3 John is a personal note praising Gaius for hosting traveling missionaries, rebuking proud Diotrephes, and commending Demetrius as a man of good report.",
   "overview": [
     "Third John is the shortest book in the Bible by word count in the original Greek. Like 2 John, it comes from “the elder,” traditionally the apostle John, but this time it is addressed to a named individual, his dear friend Gaius. It gives a rare, candid look at the life of a local church near the end of the first century, complete with a faithful host, an ambitious leader and a trusted messenger.",

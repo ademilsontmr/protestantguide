@@ -75,16 +75,10 @@ export function ArticleEditorialBox({
   );
 }
 
-export function ArticleUpdateBanner({
-  updated,
-  note,
-}: {
-  updated: string;
-  note: string;
-}) {
+export function ArticleUpdateBanner({ note }: { note: string }) {
   return (
     <div className="mb-8 rounded-lg border border-accent/25 bg-accent/10 px-4 py-3 text-sm leading-relaxed text-text">
-      <strong className="text-primary">Updated {formatArticleDate(updated)}:</strong> {note}
+      <strong className="text-primary">What changed:</strong> {note}
     </div>
   );
 }

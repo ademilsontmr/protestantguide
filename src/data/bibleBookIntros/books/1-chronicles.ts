@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/1-chronicles";
 
 const intro: BibleBookIntro = {
   "slug": "1-chronicles",
+  reflections,
   "summary": "1 Chronicles retells Israel's story from Adam to David for returned exiles, centering on David's kingship, the ark and preparations for the temple.",
   "overview": [
     "1 and 2 Chronicles were one book in the Hebrew Bible, and it stands last in the Jewish order of books. It was written after the exile for a small community back in Judah, rebuilding Jerusalem and its worship under Persian rule, who needed to know they were still the people of God's promises. It begins with nine chapters of genealogies, running from Adam through Abraham and Jacob to the twelve tribes, with special attention to Judah, David's tribe, and Levi, the tribe of priests and temple servants. Short notes break into the lists, such as the prayer of Jabez (4:9–10), and chapter 9 ends with those who resettled Jerusalem after the return.",

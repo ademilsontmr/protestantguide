@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/zephaniah";
 
 const intro: BibleBookIntro = {
   "slug": "zephaniah",
+  reflections,
   "summary": "Zephaniah warns of the great day of the Lord against Judah and the nations, then ends with a promise that God will rejoice over his people with singing.",
   "overview": [
     "Zephaniah prophesied in the days of Josiah, king of Judah. The opening verse traces his ancestry back four generations to a man named Hezekiah, very likely the godly king, which would make Zephaniah a member of the royal family. Judah was still living with the effects of King Manasseh’s long reign: worship of Baal, the stars of heaven and the god Molech, priests who mixed loyalties, and officials who assumed the Lord would do nothing either good or bad.",

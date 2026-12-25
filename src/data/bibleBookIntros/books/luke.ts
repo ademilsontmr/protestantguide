@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/luke";
 
 const intro: BibleBookIntro = {
   "slug": "luke",
+  reflections,
   "summary": "Luke’s carefully researched Gospel presents Jesus as the Savior of all people, seeking the lost, welcoming outsiders and fulfilling God’s promises.",
   "overview": [
     "Luke is the longest Gospel and the first volume of a two-part work that continues in Acts. Its author, traditionally Luke the physician and companion of Paul, explains in the preface that he has carefully investigated eyewitness accounts so that a man named Theophilus may know the certainty of what he has been taught. He anchors events in history, naming emperors, governors and high priests.",

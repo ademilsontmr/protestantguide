@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/nehemiah";
 
 const intro: BibleBookIntro = {
   "slug": "nehemiah",
+  reflections,
   "summary": "Nehemiah, a Persian court official, returns to Jerusalem, rebuilds its walls in 52 days despite opposition, and leads the people in covenant renewal.",
   "overview": [
     "Nehemiah is cupbearer to King Artaxerxes in the Persian citadel of Susa when he hears that Jerusalem's walls are broken down and its gates burned. He weeps, fasts and prays, confessing Israel's sin. Months later the king notices his sad face; Nehemiah prays silently and asks to be sent to rebuild the city. In the twentieth year of Artaxerxes, about 445 BC, he arrives with letters and an escort, inspects the ruined walls by night, and rallies the people. Chapter 3 lists families, priests, goldsmiths and perfumers each repairing a section, often the part near their own homes.",

@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/proverbs";
 
 const intro: BibleBookIntro = {
   "slug": "proverbs",
+  reflections,
   "summary": "Proverbs collects wise sayings, mostly from Solomon, teaching that the fear of the Lord is the beginning of knowledge for everyday life.",
   "overview": [
     "Proverbs opens with a statement of purpose: to give wisdom, instruction and discernment to the simple and the young, and to add learning to the wise. Its motto follows in 1:7: the fear of the Lord is the beginning of knowledge. Chapters 1 to 9 are extended speeches from a father to his son. He warns against joining violent gangs, urges him to hold on to wisdom, and repeatedly warns against the adulterous woman whose path leads to death. Wisdom herself is pictured as a woman calling in the streets, present with God at creation (chapter 8), and contrasted with the foolish woman who invites passers-by into her house (chapter 9).",

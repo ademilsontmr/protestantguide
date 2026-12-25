@@ -1,7 +1,9 @@
 import type { BibleBookIntro } from "../types";
+import reflections from "../../bibleReflections/galatians";
 
 const intro: BibleBookIntro = {
   "slug": "galatians",
+  reflections,
   "summary": "Paul's urgent letter to the Galatian churches defends the gospel of grace: people are justified by faith in Christ, not by works of the law.",
   "overview": [
     "Galatians is Paul's most heated letter. He had preached to Gentiles in Galatia, in central Asia Minor, and they had received the Spirit by faith. After he left, teachers arrived insisting that Gentile believers must be circumcised and keep the law of Moses to belong fully to God's people. Paul skips his usual thanksgiving and expresses astonishment that the Galatians are so quickly turning from the one who called them to a different gospel, which is really no gospel at all.",
