@@ -119,6 +119,7 @@ export function buildFaithGuidePdf(portrait: FaithPortrait, name: string, fonts:
     doc.circle(cx, cy, radius, "F");
   };
 
+  const numberedPages = new Set<number>();
   const pageChrome = (label: string) => {
     font("bold", 8, GOLD_INK);
     doc.text(label.toUpperCase(), LEFT, 20, { charSpace: 0.35 });
@@ -126,8 +127,23 @@ export function buildFaithGuidePdf(portrait: FaithPortrait, name: string, fonts:
     doc.setLineWidth(0.2);
     doc.line(LEFT, H - 17, W - LEFT, H - 17);
     font("regular", 8.5, MUTED);
-    doc.text(`Prepared for ${userName}`.slice(0, 70), LEFT, H - 11.5);
+    // One line that stops short of the site address.
+    doc.text(wrap(`Prepared for ${userName}`, "regular", 8.5, WIDTH * 0.65)[0], LEFT, H - 11.5);
     doc.text(String(doc.getNumberOfPages()), W - LEFT, H - 11.5, { align: "right" });
+    numberedPages.add(doc.getNumberOfPages());
+  };
+
+  /** Pages with a full navy background, where the site address is printed in white. */
+  const darkPages = new Set<number>();
+
+  /** Site address in the bottom right corner of every page, just before the page number where there is one. */
+  const stampSite = () => {
+    for (let page = 1; page <= doc.getNumberOfPages(); page++) {
+      doc.setPage(page);
+      font("bold", 8.5, darkPages.has(page) ? WHITE : NAVY);
+      const right = W - LEFT - (numberedPages.has(page) ? 7 : 0);
+      doc.textWithLink(SITE_DOMAIN, right - doc.getTextWidth(SITE_DOMAIN), H - 11.5, { url: SITE_URL });
+    }
   };
 
   const track = (title: string, part = false) => contents.push({ title, page: doc.getNumberOfPages(), part });
@@ -297,6 +313,7 @@ export function buildFaithGuidePdf(portrait: FaithPortrait, name: string, fonts:
   // ---- Full-page designs -----------------------------------------------------------------------
 
   const cover = () => {
+    darkPages.add(1);
     fill(DEEP);
     doc.rect(0, 0, W, H, "F");
     sunrise(W / 2, 172, 25);
@@ -327,6 +344,7 @@ export function buildFaithGuidePdf(portrait: FaithPortrait, name: string, fonts:
   const partOpener = (part: GuidePart) => {
     doc.addPage();
     track(part.title, true);
+    darkPages.add(doc.getNumberOfPages());
     fill(NAVY);
     doc.rect(0, 0, W, H, "F");
     sunrise(W - 38, 40, 13, 0.75);
@@ -563,6 +581,7 @@ export function buildFaithGuidePdf(portrait: FaithPortrait, name: string, fonts:
   // Blessing
   doc.addPage();
   track("A blessing");
+  darkPages.add(doc.getNumberOfPages());
   fill(DEEP);
   doc.rect(0, 0, W, H, "F");
   sunrise(W / 2, 62, 15);
@@ -580,10 +599,9 @@ export function buildFaithGuidePdf(portrait: FaithPortrait, name: string, fonts:
     WIDTH - 6
   );
   lines(colophon, W / 2, H - 56, 9.6, 4.9, "center");
-  font("bold", 10.5, WHITE);
-  doc.textWithLink(SITE_DOMAIN, W / 2 - doc.getTextWidth(SITE_DOMAIN) / 2, H - 17, { url: SITE_URL });
 
   paintContents();
+  stampSite();
   return doc;
 }
 
