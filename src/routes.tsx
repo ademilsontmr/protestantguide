@@ -6,6 +6,7 @@ import type { QueryClient } from "@tanstack/react-query";
 import { articleBodyQuery } from "@/lib/articleBody";
 import { bibleChapterQuery } from "@/lib/bibleApi";
 import { getBibleBook } from "@/lib/bibleBooks";
+import { GUIDE_CATEGORIES, guideCategoryPath } from "@/lib/guideCategories";
 import { PILLARS } from "@/lib/pillars";
 import { lazyPage, type PreloadablePage } from "@/lib/lazyPage";
 
@@ -48,6 +49,9 @@ export const appRoutes = (
     <Route path="/bible/:book" element={<BibleBookRoute />} />
 
     <Route path="/bible-guides" element={<BibleGuidesPage />} />
+    {GUIDE_CATEGORIES.map((c) => (
+      <Route key={`${c.id}-guides`} path={guideCategoryPath(c.id)} element={<BibleGuidesPage category={c.id} />} />
+    ))}
     {PILLARS.filter((p) => p.id !== "bible" && p.id !== "bible-guides").map((pillar) => (
       <Route key={pillar.id} path={pillar.path} element={<PillarHubPage />} />
     ))}
@@ -105,6 +109,7 @@ function preloadPageText(pathname: string, queryClient: QueryClient): Promise<un
     if (!book || !Number.isInteger(n) || n < 1 || n > book.chapters) return undefined;
     return queryClient.prefetchQuery(bibleChapterQuery(book, n));
   }
+  if (GUIDE_CATEGORIES.some((c) => guideCategoryPath(c.id) === `/${section}/${slug}`)) return undefined;
   const pillar = PILLARS.find((p) => p.path === `/${section}`);
   return pillar && queryClient.prefetchQuery(articleBodyQuery(pillar.id, slug));
 }

@@ -11,9 +11,9 @@ export function parseGuidesPageParam(raw: string | null, totalPages: number): nu
   return parsed;
 }
 
-export function guidesPageUrl(page: number): string {
-  if (page <= 1) return "/bible-guides/";
-  return `/bible-guides/?page=${page}`;
+/** `basePath` is the listing's own path, without a trailing slash: all guides or one category. */
+export function guidesPageUrl(page: number, basePath: string): string {
+  return page <= 1 ? `${basePath}/` : `${basePath}/?page=${page}`;
 }
 
 /** Up to 7 page buttons with ellipsis for large page counts. */

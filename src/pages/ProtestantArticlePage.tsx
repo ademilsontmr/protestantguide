@@ -27,6 +27,7 @@ import {
   getArticleUpdated,
   withCatholicContext,
 } from "@/lib/articleEeat";
+import { guideTrail } from "@/lib/guideCategories";
 import NotFound from "@/pages/NotFound";
 import { absoluteUrl, pageTitle } from "@/lib/site";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
@@ -61,7 +62,7 @@ export default function ProtestantArticlePage() {
   const jsonLd = [
     breadcrumbJsonLd([
       { name: "Home", path: "/" },
-      { name: pillarMeta.navLabel, path: pillarMeta.path },
+      ...guideTrail(pillarMeta),
       { name: article.title, path },
     ]),
     ...articleWithPersonJsonLd({
@@ -106,9 +107,12 @@ export default function ProtestantArticlePage() {
 
           <header className="mb-6">
             <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-text-muted">
-              <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent-ink">
+              <Link
+                to={guideTrail(pillarMeta).at(-1)!.path}
+                className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent-ink hover:bg-accent/20"
+              >
                 {pillarMeta.navLabel}
-              </span>
+              </Link>
               <span className="flex items-center gap-1">
                 <Clock className="h-4 w-4" />
                 {readMinutes} min read

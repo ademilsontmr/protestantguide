@@ -7,7 +7,8 @@ type PageSEOProps = {
   description: string;
   path: string;
   keywords?: string;
-  noindex?: boolean;
+  /** "follow" keeps the page out of search results but lets crawlers follow its links. */
+  noindex?: boolean | "follow";
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   ogType?: string;
 };
@@ -31,7 +32,7 @@ export function PageSEO({
       {keywords && <meta name="keywords" content={keywords} />}
       <link rel="canonical" href={url} />
       {noindex ? (
-        <meta name="robots" content="noindex, nofollow" />
+        <meta name="robots" content={noindex === "follow" ? "noindex, follow" : "noindex, nofollow"} />
       ) : (
         <meta
           name="robots"

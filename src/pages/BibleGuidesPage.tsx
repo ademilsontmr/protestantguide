@@ -5,10 +5,18 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { ArticleBreadcrumbs } from "@/components/content/ArticleEeat";
 import { GuidesPagination } from "@/components/guides/GuidesPagination";
-import { ARTICLE_CATALOG, getArticleMetasSorted } from "@/data/articleCatalog";
+import { getArticleMetasSorted } from "@/data/articleCatalog";
 import { articlePath, type ArticleMeta } from "@/data/articleTypes";
-import { NAV_PILLARS, getPillar } from "@/lib/pillars";
+import {
+  BIBLE_GUIDES_PATH,
+  GUIDE_CATEGORIES,
+  guideCategoryLink,
+  guideCategoryPath,
+  guideTrail,
+} from "@/lib/guideCategories";
+import { NAV_PILLARS, getPillar, type PillarId } from "@/lib/pillars";
 import { absoluteUrl, linkTo } from "@/lib/site";
+import { cn } from "@/lib/utils";
 import { breadcrumbJsonLd } from "@/lib/structuredData";
 import {
   GUIDES_PAGE_SIZE,
@@ -18,35 +26,46 @@ import {
 } from "@/lib/guidesPagination";
 import { formatArticleDate, getArticleUpdated } from "@/lib/articleEeat";
 
-export const BIBLE_GUIDES_PATH = "/bible-guides";
-
-/** `/bible-guides/`: every guide on the site, newest first, paginated. */
-export default function BibleGuidesPage() {
+/**
+ * `/bible-guides/`: every guide on the site, newest first, paginated.
+ * `/bible-guides/<category>/`: the same list for one category. These repeat what the section pages (`/prayers/`)
+ * already list, so they stay out of search results and the sitemap.
+ */
+export default function BibleGuidesPage({ category }: { category?: PillarId }) {
   const [searchParams] = useSearchParams();
-  const sorted = getArticleMetasSorted();
+  const all = getArticleMetasSorted();
+  const sorted = category ? all.filter((a) => a.pillar === category) : all;
+  const basePath = category ? guideCategoryPath(category) : BIBLE_GUIDES_PATH;
   const totalPages = getGuidesTotalPages(sorted.length);
   const currentPage = parseGuidesPageParam(searchParams.get("page"), totalPages);
   const pageArticles = sorted.slice((currentPage - 1) * GUIDES_PAGE_SIZE, currentPage * GUIDES_PAGE_SIZE);
-  const pillar = getPillar("bible-guides");
+  const pillar = getPillar(category ?? "bible-guides")!;
+  const heading = category ? pillar.navLabel : "All Bible guides";
   const topicLabels = NAV_PILLARS.map((p) => p.navLabel);
   const topicList = `${topicLabels.slice(0, -1).join(", ")}, and ${topicLabels[topicLabels.length - 1]}`;
 
+  const seoName = category ? `Bible Guides: ${pillar.navLabel}` : "Bible Guides";
   const seoTitle =
     currentPage > 1
-      ? `Bible Guides, Page ${currentPage} of ${totalPages} | Protestant Guide`
-      : "Bible Guides: All Protestant Bible Guides | Protestant Guide";
+      ? `${seoName}, Page ${currentPage} of ${totalPages} | Protestant Guide`
+      : category
+        ? `${seoName} | Protestant Guide`
+        : "Bible Guides: All Protestant Bible Guides | Protestant Guide";
+  const seoDescription = category
+    ? `Browse all ${sorted.length} ${pillar.navLabel} guides on Protestant Guide, newest first.`
+    : `Browse all ${sorted.length} Protestant Bible guides: verse meanings, prayers, devotionals, Bible study, Reformation history, and Christian living.`;
 
-  const pathForSeo = currentPage > 1 ? `${BIBLE_GUIDES_PATH}?page=${currentPage}` : BIBLE_GUIDES_PATH;
+  const pathForSeo = currentPage > 1 ? `${basePath}?page=${currentPage}` : basePath;
   const crumbs = [
     { name: "Home", path: "/" },
-    { name: "Bible Guides", path: BIBLE_GUIDES_PATH },
+    ...guideTrail(pillar),
   ];
 
   const collectionJsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "All Bible guides",
-    description: `Every Protestant Guide article on ${topicList}, newest first.`,
+    name: heading,
+    description: category ? seoDescription : `Every Protestant Guide article on ${topicList}, newest first.`,
     url: absoluteUrl(pathForSeo),
     inLanguage: "en-US",
     mainEntity: {
@@ -65,30 +84,41 @@ export default function BibleGuidesPage() {
     <>
       <PageSEO
         title={seoTitle}
-        description={`Browse all ${ARTICLE_CATALOG.length} Protestant Bible guides: verse meanings, prayers, devotionals, Bible study, Reformation history, and Christian living.`}
-        keywords={pillar?.keywords}
+        description={seoDescription}
+        keywords={category ? undefined : pillar.keywords}
+        noindex={category ? "follow" : false}
         path={pathForSeo}
         jsonLd={[collectionJsonLd, breadcrumbJsonLd(crumbs)]}
       />
       {currentPage > 1 && (
         <Helmet>
-          <link rel="prev" href={absoluteUrl(guidesPageUrl(currentPage - 1))} />
+          <link rel="prev" href={absoluteUrl(guidesPageUrl(currentPage - 1, basePath))} />
         </Helmet>
       )}
       {currentPage < totalPages && (
         <Helmet>
-          <link rel="next" href={absoluteUrl(guidesPageUrl(currentPage + 1))} />
+          <link rel="next" href={absoluteUrl(guidesPageUrl(currentPage + 1, basePath))} />
         </Helmet>
       )}
 
       <SiteShell mainClassName="mx-auto w-full max-w-6xl px-4 py-10 md:py-14">
-        <ArticleBreadcrumbs items={[{ label: "Home", to: "/" }, { label: "Bible Guides", to: null }]} />
+        <ArticleBreadcrumbs items={crumbs.map((c, i) => ({ label: c.name, to: i < crumbs.length - 1 ? c.path : null }))} />
 
         <header className="mb-10 max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-widest text-accent-ink">Bible Guides</p>
-          <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">All Bible guides</h1>
+          <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">{heading}</h1>
           <p className="mt-4 text-base leading-relaxed text-text-muted md:text-lg">
-            {ARTICLE_CATALOG.length} articles across {topicList}.
+            {category ? (
+              <>
+                {sorted.length} guides in this category. To see them grouped by subject, open{" "}
+                <Link to={linkTo(pillar.path)} className="font-medium text-primary underline underline-offset-2">
+                  the {pillar.navLabel} page
+                </Link>
+                .
+              </>
+            ) : (
+              `${sorted.length} articles across ${topicList}.`
+            )}
           </p>
           <p className="mt-2 text-sm text-text-muted" aria-live="polite">
             Newest guides first · page {currentPage} of {totalPages} · showing {pageArticles.length} of{" "}
@@ -96,54 +126,63 @@ export default function BibleGuidesPage() {
           </p>
         </header>
 
+        <nav aria-label="Guide categories" className="mb-8">
+          <ul className="flex flex-wrap gap-2">
+            {[
+              { label: "All guides", path: BIBLE_GUIDES_PATH, active: !category },
+              ...GUIDE_CATEGORIES.map((c) => ({
+                label: c.navLabel,
+                path: guideCategoryPath(c.id),
+                active: c.id === category,
+              })),
+            ].map((item) => (
+              <li key={item.path}>
+                <Link
+                  to={linkTo(item.path)}
+                  aria-current={item.active ? "page" : undefined}
+                  className={cn(
+                    "inline-block rounded-full border px-4 py-2 text-sm font-medium",
+                    item.active
+                      ? "border-primary bg-primary text-primary-foreground"
+                      : "border-border bg-surface text-foreground/80 hover:border-primary hover:text-primary"
+                  )}
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
         <section aria-labelledby="guides-page-heading">
           <h2 id="guides-page-heading" className="sr-only">
-            {currentPage > 1 ? `Bible guides, page ${currentPage}` : "Latest Bible guides"}
+            {currentPage > 1 ? `${heading}, page ${currentPage}` : "Latest guides"}
           </h2>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {pageArticles.map((article) => (
-              <GuideCard
-                key={`${article.pillar}-${article.slug}`}
-                article={article}
-                pillarLabel={getPillar(article.pillar)?.navLabel}
-              />
+              <GuideCard key={`${article.pillar}-${article.slug}`} article={article} />
             ))}
           </div>
-          <GuidesPagination currentPage={currentPage} totalPages={totalPages} />
+          <GuidesPagination currentPage={currentPage} totalPages={totalPages} basePath={basePath} />
         </section>
-
-        {currentPage === 1 && (
-          <section className="mt-14 border-t border-border pt-10" aria-labelledby="browse-pillars">
-            <h2 id="browse-pillars" className="font-display mb-6 text-xl font-bold text-primary">
-              Browse by topic
-            </h2>
-            <ul className="flex flex-wrap gap-2">
-              {NAV_PILLARS.map((p) => (
-                <li key={p.id}>
-                  <Link
-                    to={linkTo(p.path)}
-                    className="rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-foreground/80 hover:border-primary hover:text-primary"
-                  >
-                    {p.navLabel}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
       </SiteShell>
     </>
   );
 }
 
-function GuideCard({ article, pillarLabel }: { article: ArticleMeta; pillarLabel?: string }) {
+function GuideCard({ article }: { article: ArticleMeta }) {
+  const category = guideCategoryLink(article);
   const lastUpdated = getArticleUpdated(article);
   const showUpdated = lastUpdated !== article.published;
 
   return (
     <article className="flex h-full flex-col rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:shadow-soft">
-      {pillarLabel && (
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent-ink">{pillarLabel}</p>
+      {category && (
+        <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent-ink">
+          <Link to={category.to} className="hover:underline">
+            {category.label}
+          </Link>
+        </p>
       )}
       <h3 className="font-display text-lg font-semibold text-primary">
         <Link to={articlePath(article)} className="hover:underline">

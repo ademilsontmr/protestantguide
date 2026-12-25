@@ -13,9 +13,10 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 type GuidesPaginationProps = {
   currentPage: number;
   totalPages: number;
+  basePath: string;
 };
 
-export function GuidesPagination({ currentPage, totalPages }: GuidesPaginationProps) {
+export function GuidesPagination({ currentPage, totalPages, basePath }: GuidesPaginationProps) {
   if (totalPages <= 1) return null;
 
   const items = getVisibleGuidesPages(currentPage, totalPages);
@@ -36,7 +37,7 @@ export function GuidesPagination({ currentPage, totalPages }: GuidesPaginationPr
             </span>
           ) : (
             <Link
-              to={guidesPageUrl(currentPage - 1)}
+              to={guidesPageUrl(currentPage - 1, basePath)}
               className={cn(buttonVariants({ variant: "ghost", size: "default" }), "gap-1 pl-2.5")}
               aria-label="Previous page"
             >
@@ -54,7 +55,7 @@ export function GuidesPagination({ currentPage, totalPages }: GuidesPaginationPr
           ) : (
             <PaginationItem key={item}>
               <Link
-                to={guidesPageUrl(item)}
+                to={guidesPageUrl(item, basePath)}
                 aria-current={item === currentPage ? "page" : undefined}
                 className={cn(
                   buttonVariants({
@@ -80,7 +81,7 @@ export function GuidesPagination({ currentPage, totalPages }: GuidesPaginationPr
             </span>
           ) : (
             <Link
-              to={guidesPageUrl(currentPage + 1)}
+              to={guidesPageUrl(currentPage + 1, basePath)}
               className={cn(buttonVariants({ variant: "ghost", size: "default" }), "gap-1 pr-2.5")}
               aria-label="Next page"
             >

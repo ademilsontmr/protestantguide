@@ -25,7 +25,9 @@ import DenominationQuizPage from "@/pages/DenominationQuizPage";
 import BibleBookPage from "@/pages/bible/BibleBookPage";
 import { listBibleBooks } from "@/lib/bibleBooks";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
+import { linkTo } from "@/lib/site";
 import { SITE_ROUTES } from "@/lib/siteNav";
+import { GUIDE_CATEGORIES, guideCategoryPath } from "@/lib/guideCategories";
 import { PILLARS } from "@/lib/pillars";
 import { AppTree } from "@/App";
 import { preloadRoute } from "@/routes";
@@ -53,6 +55,10 @@ function staticRoutes(): [string, ReactElement][] {
     [SITE_ROUTES.donate, <DonatePage />],
     [SITE_ROUTES.quiz, <QuizPage />],
     [SITE_ROUTES.bibleGuides, <BibleGuidesPage />],
+    ...GUIDE_CATEGORIES.map((c): [string, ReactElement] => [
+      linkTo(guideCategoryPath(c.id)),
+      <BibleGuidesPage category={c.id} />,
+    ]),
     [SITE_ROUTES.bible, <BibleIndexPage />],
     [SITE_ROUTES.denominationQuiz, <DenominationQuizPage />],
   ];

@@ -1,4 +1,5 @@
 import type { ProtestantArticle } from "@/data/articleTypes";
+import { guideTrail } from "@/lib/guideCategories";
 import type { Pillar } from "@/lib/pillars";
 
 export type ArticleSource = { label: string; url: string };
@@ -191,7 +192,7 @@ function slugifyHeading(text: string): string {
 export function articleBreadcrumbs(pillar: Pillar, articleTitle: string) {
   return [
     { label: "Home", to: "/" },
-    { label: pillar.navLabel, to: pillar.path },
+    ...guideTrail(pillar).map((c) => ({ label: c.name, to: c.path })),
     { label: articleTitle, to: null as string | null },
   ];
 }

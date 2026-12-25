@@ -50,7 +50,9 @@ export function hasOgImage(path: string): boolean {
 
 /** Site-relative file for a route: "/" → /og/home.jpg, "/bible/john/3/" → /og/bible/john/3.jpg. */
 export function ogImageFile(path: string): string {
-  const seg = routeSegments(path);
+  let seg = routeSegments(path);
+  // A Bible Guides category (/bible-guides/prayers/) shares the card of its section page (/prayers/).
+  if (seg[0] === "bible-guides" && PILLAR_IDS.has(seg[1])) seg = [seg[1]];
   return `/og/${seg.length ? seg.join("/") : "home"}.jpg`;
 }
 
