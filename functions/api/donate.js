@@ -12,6 +12,8 @@ export async function onRequestGet(context) {
 
   const params = new URLSearchParams();
   params.set("mode", "payment");
+  // The site is in English only; without this Stripe follows the browser language.
+  params.set("locale", "en");
   params.set("line_items[0][quantity]", "1");
   params.set("line_items[0][price]", env.STRIPE_DONATION_PRICE_ID || DEFAULT_PRICE_ID);
   params.set("submit_type", "donate");

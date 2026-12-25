@@ -273,6 +273,9 @@ const GIVING_STEPS = [
   "Ask a trusted friend where they see you growing tired, and listen.",
 ];
 
+/** First lines of the letter, also shown at checkout. */
+export const LETTER_OPENING = "Thank you for your honesty. Answering thirty questions about your soul takes courage.";
+
 const SEASONS: Record<ResultLevel["title"], { heading: string; letter: string[] }> = {
   "Mature Disciple": {
     heading: "a season of bearing fruit",

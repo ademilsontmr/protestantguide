@@ -48,13 +48,10 @@ export function useQuizSession() {
     }
   }, []);
 
-  const updateUserData = useCallback(
-    async (name: string, phone: string, email?: string) => {
+  const saveName = useCallback(
+    async (name: string) => {
       const updated = patchQuizSession({
-        user_name: name,
-        user_whatsapp: phone,
-        user_email: email ?? null,
-        completed_at: nowIso(),
+        user_name: name || null,
       });
       if (updated) setSession(updated);
       return Boolean(updated);
@@ -84,13 +81,9 @@ export function useQuizSession() {
     error,
     createSession,
     updateAnswers,
-    updateUserData,
+    saveName,
     markAsPaid,
     clearSession,
     refreshSession,
   };
-}
-
-function nowIso() {
-  return new Date().toISOString();
 }

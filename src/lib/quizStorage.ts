@@ -5,10 +5,7 @@ export const QUIZ_SESSION_STORAGE_KEY = "faith_quiz_session";
 export interface StoredQuizSession {
   id: string;
   user_name: string | null;
-  user_email: string | null;
-  user_whatsapp: string | null;
   answers: number[];
-  completed_at: string | null;
   paid: boolean;
   test_type: string;
   created_at: string;
@@ -63,10 +60,7 @@ export function createQuizSession(): StoredQuizSession {
   const session: StoredQuizSession = {
     id: newSessionId(),
     user_name: null,
-    user_email: null,
-    user_whatsapp: null,
     answers: [],
-    completed_at: null,
     paid: false,
     test_type: QUIZ_TEST_TYPE,
     created_at: nowIso(),

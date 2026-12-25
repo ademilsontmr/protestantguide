@@ -56,30 +56,29 @@ const QuizPage = () => {
     if (initRef.current) return;
     initRef.current = true;
 
+    const stored = readQuizSession();
+    const finished = (stored?.answers.length ?? 0) >= TOTAL;
+
+    // Menu links ask for a fresh start. A finished quiz is still kept, because it may be paid for:
+    // the results page and the choice below are where the person can decide to erase it.
+    if (stored?.paid && finished) {
+      navigate("/quiz-results", { replace: true });
+      return;
+    }
+
+    if (stored && finished) {
+      setAnswers(stored.answers);
+      setShowCompletedChoice(true);
+      return;
+    }
+
     if (startFresh) {
       beginFreshQuiz();
       return;
     }
 
-    const stored = readQuizSession();
     if (!stored) {
       void createSession();
-      return;
-    }
-
-    if (stored.completed_at) {
-      beginFreshQuiz();
-      return;
-    }
-
-    if (stored.paid && stored.answers.length >= TOTAL) {
-      navigate("/quiz-results", { replace: true });
-      return;
-    }
-
-    if (stored.answers.length >= TOTAL) {
-      setAnswers(stored.answers);
-      setShowCompletedChoice(true);
       return;
     }
 

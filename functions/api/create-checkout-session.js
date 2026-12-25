@@ -21,6 +21,8 @@ export async function onRequestPost(context) {
 
     const params = new URLSearchParams();
     params.set("mode", "payment");
+    // The site is in English only; without this Stripe follows the browser language.
+    params.set("locale", "en");
     params.set("line_items[0][quantity]", "1");
     params.set("line_items[0][price]", priceId);
     params.set("cancel_url", `${SITE}/checkout`);

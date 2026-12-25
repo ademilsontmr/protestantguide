@@ -22,7 +22,7 @@ export const quizJourneyMilestones: Record<QuizJourneyId, QuizJourneyMilestone> 
       "You've been thoughtful and honest. That kind of reflection is exactly what helps believers grow in Scripture, prayer, and everyday obedience.",
     bullets: [
       "Your answers are shaping a personalized faith profile",
-      "Most people pause here — you kept going",
+      "There are no wrong answers here, only honest ones",
       "Only 20 questions left to unlock your full breakdown",
     ],
     cta: "Continue my assessment",
@@ -35,8 +35,8 @@ export const quizJourneyMilestones: Record<QuizJourneyId, QuizJourneyMilestone> 
     subtitle:
       "Finishing strong matters. The last stretch covers church life, witness, and spiritual habits — the areas that often reveal where God wants to deepen your walk next.",
     bullets: [
-      "You're among the few who reach this point",
-      "Your full pillar scores & PDF guide are almost ready",
+      "Take the time you need; your answers are saved on this device",
+      "They will shape your personal letter, plan and PDF guide",
       "Just 10 questions stand between you and your results",
     ],
     cta: "Finish the last 10 questions",
