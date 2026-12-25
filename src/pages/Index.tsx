@@ -7,7 +7,6 @@ import { BlogPreviewSection } from "@/components/landing/BlogPreviewSection";
 import { FeaturedGuidesSection } from "@/components/landing/FeaturedGuidesSection";
 import { BenefitsSection } from "@/components/landing/BenefitsSection";
 import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
-import { TestimonialsSection } from "@/components/landing/TestimonialsSection";
 import { FinalCTASection } from "@/components/landing/FinalCTASection";
 import { Footer } from "@/components/landing/Footer";
 import { HOME_PAGE_KEYWORDS } from "@/lib/staticPageKeywords";
@@ -31,7 +30,6 @@ const Index = () => {
           <FeaturedGuidesSection />
           <BenefitsSection />
           <HowItWorksSection />
-          <TestimonialsSection />
           <FinalCTASection />
         </main>
         <Footer />

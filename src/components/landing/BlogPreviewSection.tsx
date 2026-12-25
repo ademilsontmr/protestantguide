@@ -60,14 +60,14 @@ export function BlogPreviewSection() {
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-border bg-secondary/70 px-4 py-1.5 text-sm text-primary">
             <BookOpen className="h-4 w-4" />
-            Popular guides
+            Start here
           </div>
           <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
-            Protestant teaching people search for
+            Good places to begin
           </h2>
           <p className="mt-3 text-text-muted">
-            High-intent topics for Google and Bing—Bible overview, prayer, Reformation faith, and
-            daily discipleship.
+            One guide from each section: how the Bible fits together, how Jesus taught us to pray, what
+            Protestants believe, and how faith meets an ordinary week.
           </p>
         </div>
 

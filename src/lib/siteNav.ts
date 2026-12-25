@@ -22,7 +22,6 @@ export const SITE_ROUTES = {
   terms: linkTo("/terms"),
   privacy: linkTo("/privacy"),
   howItWorks: "/#how-it-works",
-  testimonials: "/#testimonials",
   prayers: linkTo("/prayers"),
   devotionals: linkTo("/devotionals"),
   bibleStudy: linkTo("/bible-study"),

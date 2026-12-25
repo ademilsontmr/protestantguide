@@ -18,17 +18,37 @@
     <meta name="theme-color" content="#0D4B92" />
     <meta name="google-adsense-account" content="ca-pub-7369074864505211" />
     <!--
-      AdSense loads on window "load": started earlier, Auto ads inserts its probes before the page's
-      layout settles and Lighthouse records a whole-body layout shift (CLS ~0.25).
+      AdSense runs only on reading pages, never on the quiz, checkout, results, payment confirmation, contact
+      or legal pages. It starts on window "load": started earlier, Auto ads inserts its probes before the
+      page's layout settles and Lighthouse records a whole-body layout shift (CLS ~0.25).
+      In-app navigation goes through AdFreePages in src/App.tsx.
     -->
     <script>
-      addEventListener("load", function () {
-        var s = document.createElement("script");
-        s.async = true;
-        s.crossOrigin = "anonymous";
-        s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7369074864505211";
-        document.head.appendChild(s);
-      });
+      (function () {
+        var content =
+          /^\/(?:$|(?:bible|bible-guides|bible-study|bible-verses|christian-living|daily-verse|devotionals|prayers|protestantism|random-bible-verse|which-protestant-denomination-am-i)(?:\/|$))/;
+        var ready = false;
+        var loaded = false;
+        window.siteAds = {
+          needsReload: function (path) {
+            return loaded && !content.test(path);
+          },
+          load: function () {
+            if (!ready || loaded || !content.test(location.pathname)) return;
+            loaded = true;
+            var s = document.createElement("script");
+            s.async = true;
+            s.crossOrigin = "anonymous";
+            s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7369074864505211";
+            document.head.appendChild(s);
+          },
+        };
+        addEventListener("load", function () {
+          ready = true;
+          var nav = performance.getEntriesByType("navigation")[0];
+          if (!nav || nav.responseStatus !== 404) window.siteAds.load();
+        });
+      })();
     </script>
     <link rel="preload" href="/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />

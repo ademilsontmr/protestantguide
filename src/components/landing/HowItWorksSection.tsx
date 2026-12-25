@@ -5,20 +5,20 @@ const steps = [
   {
     number: "01",
     icon: Compass,
-    title: "Pick a pillar",
+    title: "Choose where to start",
     description: "Start with the Holy Bible, prayer, devotionals, study, Protestantism, or Christian living.",
   },
   {
     number: "02",
     icon: BookOpen,
-    title: "Read Scripture-first guides",
-    description: "Every article uses Protestant theology and English keywords people actually search.",
+    title: "Read with some help",
+    description: "Each chapter has its setting explained and a short reflection. Guides go further into verses, prayers, and beliefs.",
   },
   {
     number: "03",
     icon: Search,
-    title: "Go deeper daily",
-    description: "Follow internal links, reading plans, and optional faith quiz for personal reflection.",
+    title: "Keep going",
+    description: "Follow a reading plan, come back for the verse of the day, or take the optional faith quiz.",
   },
 ];
 
@@ -34,7 +34,7 @@ export function HowItWorksSection() {
             How Protestant Guide works
           </h2>
           <p className="mt-3 text-text-muted">
-            Built for discovery in Google and Bing—and for growing in Christ through the Bible.
+            Three simple steps, whether you are opening the Bible for the first time or the hundredth.
           </p>
         </div>
 

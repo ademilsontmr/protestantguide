@@ -23,8 +23,8 @@ export function PillarsSection() {
             Six pillars of the site
           </h2>
           <p className="mt-3 text-text-muted">
-            Every guide is organized for search engines and real readers—English-first, Protestant,
-            and rooted in the 66-book canon.
+            Read Scripture, learn to pray it, and see how Protestants have understood it. Pick the
+            section that fits what you need today.
           </p>
         </div>
 

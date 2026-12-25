@@ -107,7 +107,7 @@ export const PILLARS: Pillar[] = [
       "Practical biblical teaching on marriage, parenting, work, mental health, and discipleship in everyday Protestant Christian life.",
     h1: "Christian Living",
     intro:
-      "Ten in-depth guides: family worship, marriage covenant, grief and forgiveness Scriptures, mental health, kids' discipleship, and everyday work as worship—for U.S. believers between Sundays.",
+      "In-depth guides: family worship, the marriage covenant, grief and forgiveness Scriptures, mental health, kids' discipleship, and everyday work as worship—for U.S. believers between Sundays.",
     keywords: "Christian living, biblical marriage, faith and anxiety, Christian parenting",
   },
 ];

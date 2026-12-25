@@ -36,6 +36,29 @@ function CanonicalTrailingSlash() {
   return null;
 }
 
+declare global {
+  interface Window {
+    /** Defined inline in index.html, which also holds the list of pages that carry ads. */
+    siteAds?: { needsReload: (path: string) => boolean; load: () => void };
+  }
+}
+
+/**
+ * Ads belong on reading pages only. Once loaded, the AdSense script cannot be removed, so moving from an
+ * article to the quiz, checkout or a legal page reloads it clean, before that page starts any work.
+ */
+function AdFreePages({ children }: { children: ReactNode }) {
+  const { pathname } = useLocation();
+  const reload = typeof window !== "undefined" && window.siteAds?.needsReload(pathname) === true;
+
+  useEffect(() => {
+    if (reload) window.location.reload();
+    else window.siteAds?.load();
+  }, [pathname, reload]);
+
+  return reload ? <div className="min-h-screen bg-background" /> : children;
+}
+
 type RouterWrapper = (children: ReactNode) => ReactNode;
 
 /**
@@ -51,13 +74,13 @@ export function AppTree({ router, queryClient }: { router: RouterWrapper; queryC
           <Toaster />
           <Sonner />
           {router(
-            <>
+            <AdFreePages>
               <CanonicalTrailingSlash />
               <ScrollToTop />
               <Suspense fallback={<div className="min-h-screen bg-background" />}>
                 <Routes>{appRoutes}</Routes>
               </Suspense>
-            </>
+            </AdFreePages>
           )}
         </TooltipProvider>
       </QueryClientProvider>

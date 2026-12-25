@@ -1,27 +1,27 @@
-import { BookOpen, Heart, Scroll, Search, Sparkles, Users } from "lucide-react";
+import { BookOpen, Heart, MessageCircle, Scroll, Sparkles, Users } from "lucide-react";
 
 const benefits = [
   {
     icon: BookOpen,
     title: "Holy Bible first",
     description:
-      "Every pillar points back to the 66-book Protestant canon and Christ-centered reading.",
+      "The full text of all 66 books, free to read online in the World English Bible.",
   },
   {
-    icon: Search,
-    title: "SEO-friendly structure",
+    icon: MessageCircle,
+    title: "A reflection on every chapter",
     description:
-      "Clear URLs, titles, and meta descriptions aligned with how people search on Google and Bing.",
+      "All 1,189 chapters come with a short reflection on that chapter and a question to think about.",
   },
   {
     icon: Scroll,
     title: "Bible study depth",
-    description: "Book guides, doctrines, and topical studies without Catholic sacramental framework.",
+    description: "Book guides, doctrines, and topical studies that show the passages they rest on.",
   },
   {
     icon: Heart,
     title: "Prayer & devotionals",
-    description: "Daily habits and Scripture-based prayers for real life—not rote tradition alone.",
+    description: "Reading plans, short devotionals, and prayers drawn from Scripture for ordinary days and hard ones.",
   },
   {
     icon: Users,
@@ -44,7 +44,7 @@ export function BenefitsSection() {
             Why Protestant Guide?
           </h2>
           <p className="mt-4 text-text-muted">
-            A Protestant, English-first site organized for discovery, discipleship, and search visibility.
+            A place to read the Bible, understand it, and live by it, written from a Protestant point of view.
           </p>
         </div>
 

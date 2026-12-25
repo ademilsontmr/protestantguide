@@ -10,13 +10,13 @@ const guides = [
   },
   {
     title: "The Five Solas",
-    description: "Core Reformation truths every Protestant searcher should know.",
+    description: "Scripture alone, grace alone, faith alone, Christ alone, and glory to God alone, explained one by one.",
     to: "/protestantism/five-solas-explained/",
     icon: Church,
   },
   {
     title: "Gospel of John Study",
-    description: "Outline, themes, and group questions for one of the most searched Bible books.",
+    description: "Outline, themes, and discussion questions for reading John alone or with a group.",
     to: "/bible-study/book-of-john-study-guide/",
     icon: Scroll,
   },
@@ -31,7 +31,7 @@ export function FeaturedGuidesSection() {
             Free Protestant resources
           </p>
           <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
-            Guides built for Bible search intent
+            New to the Bible? Try these three
           </h2>
           <p className="mt-4 text-text-muted leading-relaxed">
             Start with the{" "}
