@@ -51,7 +51,8 @@ export async function onRequestPost(context) {
     const data = await stripeRes.json();
     if (!stripeRes.ok || !data.url) {
       const message = (data.error && data.error.message) || "Could not start Stripe checkout.";
-      return json({ error: message }, 502);
+      // 424, not 502: Cloudflare replaces the body of a 502 with its own error page.
+      return json({ error: message }, 424);
     }
 
     return json({ url: data.url });

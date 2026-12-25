@@ -25,7 +25,8 @@ export async function onRequestGet(context) {
     );
     const data = await stripeRes.json();
     if (!stripeRes.ok) {
-      return json({ paid: false, error: (data.error && data.error.message) || "Could not verify payment." }, 502);
+      // 424, not 502: Cloudflare replaces the body of a 502 with its own error page.
+      return json({ paid: false, error: (data.error && data.error.message) || "Could not verify payment." }, 424);
     }
 
     // The product check also accepts sessions paid before a price change.
