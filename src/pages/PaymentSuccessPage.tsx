@@ -9,14 +9,20 @@ import { markQuizPaid, readQuizSession } from "@/lib/quizStorage";
 import { SITE_EMAIL } from "@/lib/site";
 import { QuizFlowFooter } from "@/components/quiz/QuizFlowFooter";
 
+const VERIFY_TIMEOUT_MS = 15000;
+
 const PaymentSuccessPage = () => {
   const navigate = useNavigate();
   const [ready, setReady] = useState(false);
   const [missingQuiz, setMissingQuiz] = useState(false);
   const [paymentError, setPaymentError] = useState<string | null>(null);
+  const [canRetry, setCanRetry] = useState(false);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     let timer = 0;
+    let cancelled = false;
+    const controller = new AbortController();
     const sessionId = new URLSearchParams(window.location.search).get("session_id");
 
     async function unlock() {
@@ -33,22 +39,48 @@ const PaymentSuccessPage = () => {
         return;
       }
 
-      const res = await fetch(`/api/verify-checkout?session_id=${encodeURIComponent(sessionId)}`);
-      const data = (await res.json()) as { paid?: boolean; error?: string };
-      if (!res.ok || !data.paid) {
-        setPaymentError(data.error || "Payment is not confirmed yet.");
-        setReady(true);
-        return;
-      }
+      setCanRetry(true);
+      const timeout = window.setTimeout(() => controller.abort(), VERIFY_TIMEOUT_MS);
+      try {
+        const res = await fetch(`/api/verify-checkout?session_id=${encodeURIComponent(sessionId)}`, {
+          signal: controller.signal,
+        });
+        const data = (await res.json()) as { paid?: boolean; error?: string };
+        if (cancelled) return;
+        if (!res.ok || !data.paid) {
+          setPaymentError(data.error || "Payment is not confirmed yet.");
+          setReady(true);
+          return;
+        }
 
-      markQuizPaid();
-      setReady(true);
-      timer = window.setTimeout(() => navigate("/quiz-results", { replace: true }), 1200);
+        markQuizPaid();
+        setReady(true);
+        timer = window.setTimeout(() => navigate("/quiz-results", { replace: true }), 1200);
+      } catch (err) {
+        if (cancelled) return;
+        console.error("Could not verify payment:", err);
+        setPaymentError(
+          "We could not reach the payment service. If you already paid, do not pay again: check your connection and try again."
+        );
+        setReady(true);
+      } finally {
+        window.clearTimeout(timeout);
+      }
     }
 
     void unlock();
-    return () => window.clearTimeout(timer);
-  }, [navigate]);
+    return () => {
+      cancelled = true;
+      controller.abort();
+      window.clearTimeout(timer);
+    };
+  }, [navigate, attempt]);
+
+  const retry = () => {
+    setPaymentError(null);
+    setReady(false);
+    setAttempt((n) => n + 1);
+  };
 
   return (
     <>
@@ -120,7 +152,21 @@ const PaymentSuccessPage = () => {
             {ready && !missingQuiz && paymentError && (
               <>
                 <p className="text-muted-foreground">{paymentError}</p>
-                <Button onClick={() => navigate("/checkout")} className="w-full">
+                {canRetry && (
+                  <>
+                    <Button onClick={retry} className="w-full">
+                      Try again
+                    </Button>
+                    <p className="text-sm text-muted-foreground">
+                      Were you charged and still see this message? Contact {SITE_EMAIL}.
+                    </p>
+                  </>
+                )}
+                <Button
+                  onClick={() => navigate("/checkout")}
+                  variant={canRetry ? "outline" : "default"}
+                  className="w-full"
+                >
                   Return to checkout
                 </Button>
               </>

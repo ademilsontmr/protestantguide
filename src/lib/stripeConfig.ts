@@ -1,7 +1,5 @@
-/** Stripe catalog — Protestant Faith Assessment (SmartX Digital / Protestant Guide). */
+/** Quiz offer shown at checkout. The Stripe price charged is set in functions/_shared/quizProduct.js. */
 export const STRIPE_FAITH_QUIZ = {
-  productId: import.meta.env.VITE_STRIPE_PRODUCT_ID ?? "prod_Vij9E0T8eRYEI9",
-  priceId: import.meta.env.VITE_STRIPE_PRICE_ID ?? "price_1UhHhfQVTLesvEF7YiwZ3hHk",
   publishableKey: import.meta.env.VITE_STRIPE_PUBLISHABLE_KEY ?? "",
   amountUsd: 15.9,
   currency: "usd" as const,

@@ -1,6 +1,6 @@
+import { quizProduct } from "../_shared/quizProduct.js";
+
 const SITE = "https://protestantguide.com";
-const DEFAULT_PRODUCT_ID = "prod_Vij9E0T8eRYEI9";
-const DEFAULT_PRICE_ID = "price_1UhHhfQVTLesvEF7YiwZ3hHk";
 
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), {
@@ -17,14 +17,7 @@ export async function onRequestPost(context) {
     }
 
     const body = await context.request.json().catch(() => ({}));
-    const priceId =
-      typeof body.priceId === "string" && body.priceId.startsWith("price_")
-        ? body.priceId
-        : context.env.STRIPE_PRICE_ID || DEFAULT_PRICE_ID;
-    const productId =
-      typeof body.productId === "string" && body.productId.startsWith("prod_")
-        ? body.productId
-        : context.env.STRIPE_PRODUCT_ID || DEFAULT_PRODUCT_ID;
+    const { priceId, productId } = quizProduct(context.env);
 
     const params = new URLSearchParams();
     params.set("mode", "payment");

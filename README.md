@@ -118,7 +118,7 @@ The quiz has no backend database. Progress and answers are stored in `localStora
    `POST /api/create-checkout-session` (`functions/api/create-checkout-session.js`), which creates a
    Stripe Checkout Session and returns its URL.
 3. Stripe redirects to `/payment-success?session_id=...`. The page calls
-   `GET /api/verify-checkout`, which asks Stripe whether that session was paid, then marks the quiz
+   `GET /api/verify-checkout`, which asks Stripe whether that session was paid and was for the quiz, then marks the quiz
    as paid locally and sends the visitor to `/quiz-results/`.
 4. `/quiz-results/` shows the full result and lets the visitor download a PDF guide generated in the
    browser (`src/utils/generateProtestantGuidePDF.ts`).
@@ -133,7 +133,6 @@ Copy `.env.example` to `.env` for local builds. Build-time variables (exposed to
 
 | Variable | Use |
 |---|---|
-| `VITE_STRIPE_PRODUCT_ID`, `VITE_STRIPE_PRICE_ID` | Quiz product and price sent to the checkout function |
 | `VITE_STRIPE_PUBLISHABLE_KEY` | Stripe publishable key (optional) |
 | `VITE_DONATE_STRIPE_URL`, `VITE_DONATE_PAYPAL_URL` | Override the donation links (optional) |
 | `VITE_STRIPE_PAYMENT_LINK_URL` | Legacy Payment Link; not used by the current checkout |
@@ -143,7 +142,7 @@ Runtime variables, set in the Cloudflare Pages project (never in `.env` committe
 | Variable | Use |
 |---|---|
 | `STRIPE_SECRET_KEY` | Required by all three functions |
-| `STRIPE_PRICE_ID`, `STRIPE_PRODUCT_ID` | Override the quiz price and product |
+| `STRIPE_PRICE_ID`, `STRIPE_PRODUCT_ID` | Override the quiz price and product (defaults in `functions/_shared/quizProduct.js`) |
 | `STRIPE_DONATION_PRICE_ID`, `STRIPE_DONATION_PRODUCT_ID` | Override the donation price and product |
 
 Site-wide constants (domain, name, contact email, title length) are in `src/lib/site.ts`.

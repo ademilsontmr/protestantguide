@@ -32,8 +32,6 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
           email: customerData.email,
           name: customerData.name,
           quizSessionId,
-          productId: STRIPE_FAITH_QUIZ.productId,
-          priceId: STRIPE_FAITH_QUIZ.priceId,
         }),
       });
       const raw = await res.text();

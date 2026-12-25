@@ -1,3 +1,5 @@
+import { quizProduct } from "../_shared/quizProduct.js";
+
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), {
     status,
@@ -18,7 +20,7 @@ export async function onRequestGet(context) {
     }
 
     const stripeRes = await fetch(
-      `https://api.stripe.com/v1/checkout/sessions/${encodeURIComponent(sessionId)}`,
+      `https://api.stripe.com/v1/checkout/sessions/${encodeURIComponent(sessionId)}?expand[]=line_items`,
       { headers: { Authorization: `Bearer ${secret}` } }
     );
     const data = await stripeRes.json();
@@ -26,7 +28,19 @@ export async function onRequestGet(context) {
       return json({ paid: false, error: (data.error && data.error.message) || "Could not verify payment." }, 502);
     }
 
-    const paid = data.payment_status === "paid" || data.status === "complete";
+    // The product check also accepts sessions paid before a price change.
+    const { priceId, productId } = quizProduct(context.env);
+    const items = (data.line_items && data.line_items.data) || [];
+    const isQuiz = items.some(({ price }) => price && (price.id === priceId || price.product === productId));
+    if (!isQuiz) {
+      return json({ paid: false, error: "This payment is not for the faith quiz." });
+    }
+
+    // status "complete" is not enough: delayed payment methods complete checkout before the money arrives.
+    const paid = data.payment_status === "paid" || data.payment_status === "no_payment_required";
+    if (!paid && data.status === "complete") {
+      return json({ paid: false, error: "Your payment is still processing. Please check again later; there is no need to pay again." });
+    }
     return json({ paid });
   } catch (error) {
     const message = error instanceof Error ? error.message : "Verify function failed.";
