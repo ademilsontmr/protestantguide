@@ -318,8 +318,8 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
     {
       id: "basic-doctrines",
       title: "Basic Christian doctrines",
-      description: "The Trinity, the Holy Spirit, baptism, heaven, and the end times from a Protestant view.",
-      articleSlugs: ["romans-road-to-salvation", "what-is-the-trinity", "who-is-the-holy-spirit", "what-is-baptism", "what-is-heaven", "rapture-and-end-times"],
+      description: "The Trinity, the incarnation, the Holy Spirit, baptism, heaven, and the end times from a Protestant view.",
+      articleSlugs: ["romans-road-to-salvation", "what-is-the-trinity", "why-did-god-become-man", "who-is-the-holy-spirit", "what-is-baptism", "what-is-heaven", "rapture-and-end-times"],
     },
     {
       id: "reformation",

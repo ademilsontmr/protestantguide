@@ -121,7 +121,7 @@ export default function ProtestantArticlePage() {
 
           <div className="min-w-0">
               <ArticleEditorialBox published={article.published} updated={updated} />
-              <ArticleUpdateBanner note={updateNote} />
+              {updated !== article.published && <ArticleUpdateBanner note={updateNote} />}
               {isDenominationsHub && <ProtestantDenominationsHub />}
               {full ? (
                 <>

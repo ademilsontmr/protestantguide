@@ -569,6 +569,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
+      { label: "Why did God become man?", path: "/protestantism/why-did-god-become-man" },
       { label: "Christmas Bible verses and readings in order", path: "/bible-guides/christmas-bible-verses" },
       { label: "Advent Bible reading plan", path: "/devotionals/advent-bible-reading-plan" },
       { label: "Is Jesus God? What the Bible says", path: "/bible-study/is-jesus-god" },
@@ -847,6 +848,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     related: [
+      { label: "Why did God become man?", path: "/protestantism/why-did-god-become-man" },
       { label: "Christmas Bible verses", path: "/bible-guides/christmas-bible-verses" },
       { label: "Is Christmas in the Bible?", path: "/protestantism/is-christmas-in-the-bible" },
       { label: "Is Jesus God?", path: "/bible-study/is-jesus-god" },

@@ -85,20 +85,37 @@ function samePath(a: string, b: string): boolean {
   return strip(a) === strip(b);
 }
 
+const LETTER = /\p{L}/u;
+
+/**
+ * Finds a phrase as whole words and returns where it starts and ends. A plural ending joins the link
+ * ("Baptist churches"), except "the Gospels", which are the four books and not the gospel message.
+ */
+function findPhrase(lower: string, phrase: string, from: number): { index: number; end: number } | null {
+  for (let index = lower.indexOf(phrase, from); index !== -1; index = lower.indexOf(phrase, index + 1)) {
+    if (index > 0 && LETTER.test(lower[index - 1])) continue;
+    const end = index + phrase.length;
+    const plural = phrase.endsWith("gospel") ? "" : (/^(?:es|s)(?!\p{L})/u.exec(lower.slice(end, end + 3))?.[0] ?? "");
+    if (!plural && end < lower.length && LETTER.test(lower[end])) continue;
+    return { index, end: end + plural.length };
+  }
+  return null;
+}
+
 function applyPhraseLinks(text: string, selfPath: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   let cursor = 0;
   const lower = text.toLowerCase();
 
   while (cursor < text.length) {
-    let best: { index: number; phrase: string; path: string } | null = null;
+    let best: { index: number; end: number; phrase: string; path: string } | null = null;
 
     for (const { phrase, path } of PHRASE_LINKS) {
       if (samePath(path, selfPath)) continue;
-      const idx = lower.indexOf(phrase.toLowerCase(), cursor);
-      if (idx === -1) continue;
-      if (best === null || idx < best.index || (idx === best.index && phrase.length > best.phrase.length)) {
-        best = { index: idx, phrase, path };
+      const found = findPhrase(lower, phrase.toLowerCase(), cursor);
+      if (!found) continue;
+      if (best === null || found.index < best.index || (found.index === best.index && phrase.length > best.phrase.length)) {
+        best = { ...found, phrase, path };
       }
     }
 
@@ -111,9 +128,9 @@ function applyPhraseLinks(text: string, selfPath: string): ReactNode[] {
       nodes.push(text.slice(cursor, best.index));
     }
 
-    const original = text.slice(best.index, best.index + best.phrase.length);
+    const original = text.slice(best.index, best.end);
     nodes.push(linkForPath(best.path, original));
-    cursor = best.index + best.phrase.length;
+    cursor = best.end;
   }
 
   return nodes;

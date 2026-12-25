@@ -65,8 +65,12 @@ export function ArticleEditorialBox({
           <p className="text-xs font-medium uppercase tracking-wide text-text-muted">Editorial Team</p>
           <p className="mt-3 text-sm text-text-muted">
             <span className="font-medium text-text">Published</span> {formatArticleDate(published)}
-            <span className="mx-2 text-border">·</span>
-            <span className="font-medium text-text">Updated</span> {formatArticleDate(updated)}
+            {updated !== published && (
+              <>
+                <span className="mx-2 text-border">·</span>
+                <span className="font-medium text-text">Updated</span> {formatArticleDate(updated)}
+              </>
+            )}
           </p>
           <p className="mt-3 text-sm leading-relaxed text-text-muted">{EDITORIAL_MISSION}</p>
         </div>
