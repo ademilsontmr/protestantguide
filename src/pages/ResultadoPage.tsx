@@ -17,15 +17,18 @@ const ResultadoPage = () => {
     refreshSession();
   }, [refreshSession]);
 
+  const seo = (
+    <PageSEO
+      title="Quiz Results | Protestant Guide"
+      description="View your full Protestant faith quiz results on Protestant Guide."
+      path="/quiz-results"
+      noindex
+      keywords={getStaticPageKeywords("/quiz-results")}
+    />
+  );
   const resultadoMeta = (
     <>
-      <PageSEO
-        title="Quiz Results | Protestant Guide"
-        description="View your full Protestant faith quiz results on Protestant Guide."
-        path="/quiz-results"
-        noindex
-        keywords={getStaticPageKeywords("/quiz-results")}
-      />
+      {seo}
       <h1 className="sr-only">Your Protestant faith quiz results</h1>
     </>
   );
@@ -103,26 +106,19 @@ const ResultadoPage = () => {
 
   return (
     <>
-      {resultadoMeta}
+      {seo}
       <div className="min-h-screen bg-background">
-        <div className="fixed inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2" />
-          <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2" />
-        </div>
-
-        <div className="relative min-h-screen flex flex-col">
-          <main className="flex-1 flex flex-col justify-center py-8">
-            <ResultScreen
-              score={normalizedScore}
-              level={resultLevel}
-              userName={userName}
-              answers={answers}
-              onRestart={handleRestart}
-            />
-          </main>
-
-          <QuizFlowFooter />
-        </div>
+        <main>
+          <ResultScreen
+            score={normalizedScore}
+            level={resultLevel}
+            userName={userName}
+            answers={answers}
+            sessionId={session.id}
+            onRestart={handleRestart}
+          />
+        </main>
+        <QuizFlowFooter />
       </div>
     </>
   );

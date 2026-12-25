@@ -2,10 +2,10 @@ import { CheckCircle2, Shield, Sparkles } from "lucide-react";
 import { STRIPE_FAITH_QUIZ } from "@/lib/stripeConfig";
 
 const INCLUDED = [
-  "Full score breakdown across 6 faith pillars",
+  "A caring portrait of 5 areas of your walk with God",
   "Personal strengths & gentle growth opportunities",
   "Scripture-backed next steps tailored to your answers",
-  "Downloadable PDF guide + 7-day spiritual habit plan",
+  "A 40-page PDF guide written around your answers, with 7-day and 30-day plans",
   "Lifetime access on this device — revisit anytime",
 ] as const;
 

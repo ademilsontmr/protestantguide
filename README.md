@@ -44,12 +44,12 @@ src/
     articles/             article bodies, one file per topic group (biographies/ for people)
     protestantArticles.ts collects every article (build time only)
     bibleBookIntros/      introductions for the 66 books
-    bibleChapterGuides.ts, quizQuestions.ts, quizResultContent.ts, ...
+    bibleChapterGuides.ts, quizQuestions.ts, faithGuide/ (quiz results and PDF text), ...
     generated/            build output of `npm run catalog` (gitignored)
   lib/                    site config (site.ts, pillars.ts, siteNav.ts), SEO helpers
                           (structuredData.ts, sitePageKeywords.ts), quiz storage, Bible helpers
   prerender/              server entry and HTML helpers used by the prerender step
-  utils/                  quiz PDF generator (generateProtestantGuidePDF.ts)
+  utils/                  quiz PDF generator (faithGuidePdf.ts)
 functions/api/            Cloudflare Pages Functions (Stripe)
 scripts/                  build steps, audits and maintenance tools
 data/                     web-bible-chapters.json.gz, the vendored WEB Bible text
@@ -121,7 +121,7 @@ The quiz has no backend database. Progress and answers are stored in `localStora
    `GET /api/verify-checkout`, which asks Stripe whether that session was paid and was for the quiz, then marks the quiz
    as paid locally and sends the visitor to `/quiz-results/`.
 4. `/quiz-results/` shows the full result and lets the visitor download a PDF guide generated in the
-   browser (`src/utils/generateProtestantGuidePDF.ts`).
+   browser (`src/utils/faithGuidePdf.ts`).
 
 Donations use `GET /api/donate` (`functions/api/donate.js`), which opens a Stripe Checkout Session for
 a pay-what-you-want price. PayPal and Stripe links on `/donate/` are configured in
