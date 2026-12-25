@@ -2,6 +2,10 @@ import { loadBookIntro } from "@/data/bibleBookIntros";
 import { createRoutesFromChildren, matchRoutes, Navigate, Route } from "react-router-dom";
 import type { ReactElement } from "react";
 import Index from "./pages/Index";
+import type { QueryClient } from "@tanstack/react-query";
+import { articleBodyQuery } from "@/lib/articleBody";
+import { bibleChapterQuery } from "@/lib/bibleApi";
+import { getBibleBook } from "@/lib/bibleBooks";
 import { PILLARS } from "@/lib/pillars";
 import { lazyPage, type PreloadablePage } from "@/lib/lazyPage";
 
@@ -89,4 +93,27 @@ export function preloadRoute(pathname: string): Promise<unknown> {
     }),
     bibleBook ? loadBookIntro(bibleBook) : undefined,
   ]);
+}
+
+/** The Scripture or article text a page fetches; a failure is left for the page itself to report. */
+function preloadPageText(pathname: string, queryClient: QueryClient): Promise<unknown> | undefined {
+  const [section, slug, chapter] = pathname.split("/").filter(Boolean);
+  if (!slug) return undefined;
+  if (section === "bible") {
+    const book = getBibleBook(slug);
+    const n = Number(chapter);
+    if (!book || !Number.isInteger(n) || n < 1 || n > book.chapters) return undefined;
+    return queryClient.prefetchQuery(bibleChapterQuery(book, n));
+  }
+  const pillar = PILLARS.find((p) => p.path === `/${section}`);
+  return pillar && queryClient.prefetchQuery(articleBodyQuery(pillar.id, slug));
+}
+
+const TEXT_WAIT_MS = 5000;
+
+/** Everything needed to draw the page at `pathname` in one step. Rejects only if its code cannot load. */
+export async function preloadPage(pathname: string, queryClient: QueryClient): Promise<void> {
+  const text = preloadPageText(pathname, queryClient);
+  await preloadRoute(pathname);
+  if (text) await Promise.race([text, new Promise((done) => setTimeout(done, TEXT_WAIT_MS))]);
 }

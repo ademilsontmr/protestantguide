@@ -29,10 +29,16 @@ export function loadBookIntro(slug: string): Promise<BibleBookIntro | undefined>
   if (!load) return Promise.resolve(undefined);
   let p = pending.get(slug);
   if (!p) {
-    p = load().then((m) => {
-      cache.set(slug, m.default);
-      return m.default;
-    });
+    p = load().then(
+      (m) => {
+        cache.set(slug, m.default);
+        return m.default;
+      },
+      (e) => {
+        pending.delete(slug); // a failed download can be tried again
+        throw e;
+      }
+    );
     pending.set(slug, p);
   }
   return p;

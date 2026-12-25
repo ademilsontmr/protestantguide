@@ -1,3 +1,5 @@
+import { queryOptions } from "@tanstack/react-query";
+import { bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { BIBLE_TRANSLATION_LABEL } from "@/data/bibleIndex";
 import type { BibleBookMeta } from "@/data/bibleIndex";
 
@@ -70,3 +72,11 @@ export async function fetchBibleChapter(book: BibleBookMeta, chapter: number): P
     return fetchFromBibleApi(book, chapter);
   }
 }
+
+export const bibleChapterQuery = (book: BibleBookMeta, chapter: number) =>
+  queryOptions({
+    queryKey: ["bible-chapter", book.slug, chapter],
+    queryFn: () => fetchBibleChapter(book, chapter),
+    initialData: () => readPrerenderedChapter(bibleChapterPath(book.slug, chapter)),
+    staleTime: 1000 * 60 * 60 * 24,
+  });

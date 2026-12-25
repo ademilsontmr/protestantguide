@@ -9,7 +9,7 @@ import { ChapterReading } from "@/components/bible/ChapterReading";
 import { getBibleChapterGuide } from "@/data/bibleChapterGuides";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
-import { fetchBibleChapter, readPrerenderedChapter } from "@/lib/bibleApi";
+import { bibleChapterQuery } from "@/lib/bibleApi";
 import { getBibleBook, listBibleBooks, testamentLabel } from "@/lib/bibleBooks";
 import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
@@ -37,12 +37,7 @@ export default function BibleChapterPage() {
 }
 
 function BibleChapterView({ book, chapterNumber }: { book: BibleBookMeta; chapterNumber: number }) {
-  const { data, isLoading, isError, refetch } = useQuery({
-    queryKey: ["bible-chapter", book.slug, chapterNumber],
-    queryFn: () => fetchBibleChapter(book, chapterNumber),
-    initialData: () => readPrerenderedChapter(bibleChapterPath(book.slug, chapterNumber)),
-    staleTime: 1000 * 60 * 60 * 24,
-  });
+  const { data, isLoading, isError, refetch } = useQuery(bibleChapterQuery(book, chapterNumber));
 
   // Previous/next chapter, crossing into the neighbouring book at either end (Genesis 50 -> Exodus 1).
   const books = listBibleBooks();

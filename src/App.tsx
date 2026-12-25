@@ -7,19 +7,10 @@ import { BrowserRouter, Routes, useLocation, useNavigate } from "react-router-do
 import { canonicalPathname } from "@/lib/site";
 import { HelmetProvider } from "react-helmet-async";
 import { SiteHead } from "./components/SiteHead";
+import { PageStage } from "./components/PageStage";
 import { appRoutes } from "./routes";
 
 const queryClient = new QueryClient();
-
-function ScrollToTop() {
-  const { pathname, search } = useLocation();
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname, search]);
-
-  return null;
-}
 
 /** Keep address bar URL aligned with canonical / og:url (trailing slash on routes). */
 function CanonicalTrailingSlash() {
@@ -34,29 +25,6 @@ function CanonicalTrailingSlash() {
   }, [pathname, search, hash, navigate]);
 
   return null;
-}
-
-declare global {
-  interface Window {
-    /** Defined inline in index.html, which also holds the list of pages that carry ads. */
-    siteAds?: { needsReload: (path: string) => boolean; load: () => void };
-  }
-}
-
-/**
- * Ads belong on reading pages only. Once loaded, the AdSense script cannot be removed, so moving from an
- * article to the quiz, checkout or a legal page reloads it clean, before that page starts any work.
- */
-function AdFreePages({ children }: { children: ReactNode }) {
-  const { pathname } = useLocation();
-  const reload = typeof window !== "undefined" && window.siteAds?.needsReload(pathname) === true;
-
-  useEffect(() => {
-    if (reload) window.location.reload();
-    else window.siteAds?.load();
-  }, [pathname, reload]);
-
-  return reload ? <div className="min-h-screen bg-background" /> : children;
 }
 
 type RouterWrapper = (children: ReactNode) => ReactNode;
@@ -74,13 +42,16 @@ export function AppTree({ router, queryClient }: { router: RouterWrapper; queryC
           <Toaster />
           <Sonner />
           {router(
-            <AdFreePages>
+            <>
               <CanonicalTrailingSlash />
-              <ScrollToTop />
-              <Suspense fallback={<div className="min-h-screen bg-background" />}>
-                <Routes>{appRoutes}</Routes>
-              </Suspense>
-            </AdFreePages>
+              <PageStage>
+                {(location) => (
+                  <Suspense fallback={<div className="min-h-screen bg-background" />}>
+                    <Routes location={location}>{appRoutes}</Routes>
+                  </Suspense>
+                )}
+              </PageStage>
+            </>
           )}
         </TooltipProvider>
       </QueryClientProvider>

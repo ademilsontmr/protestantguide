@@ -17,10 +17,16 @@ export function lazyPage(load: () => Promise<PageModule>): PreloadablePage {
   let pending: Promise<PageModule> | null = null;
 
   const preload = () =>
-    (pending ??= load().then((m) => {
-      Loaded = m.default;
-      return m;
-    }));
+    (pending ??= load().then(
+      (m) => {
+        Loaded = m.default;
+        return m;
+      },
+      (e) => {
+        pending = null; // a failed download can be tried again
+        throw e;
+      }
+    ));
 
   const Lazy = lazy(preload);
 
