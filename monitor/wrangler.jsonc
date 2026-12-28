@@ -1,0 +1,14 @@
+{
+  "name": "protestantguide-monitor",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false, // one address only
+  // Every hour: is the site online, and did the articles of the day arrive? (docs/daily.md)
+  "triggers": { "crons": ["20 * * * *"] },
+  "vars": { "SITE": "https://protestantguide.com" },
+  // One small key with the last 60 checks. Without an id, Wrangler creates the namespace on the first deploy.
+  "kv_namespaces": [{ "binding": "KV" }],
+  "observability": { "enabled": true }
+  // Secrets, never written here: ADMIN_PASSWORD, DEPLOY_HOOK_URL
+}

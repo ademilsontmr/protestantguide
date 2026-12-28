@@ -152,6 +152,13 @@ Site-wide constants (domain, name, contact email, title length) are in `src/lib/
 A scheduled Claude task delivers one new and one improved article a day; `.github/workflows/daily.yml` checks, builds and
 publishes them, and the yearly articles are renewed for the next year. Rules, queue and calendar: [docs/daily.md](docs/daily.md).
 
+## Control panel
+
+`monitor/` is a separate Cloudflare Worker (`protestantguide-monitor`). Every hour it reads `/status.json`
+(`scripts/emit-status.mjs`), opens the site and warns when the articles of the day are late. Test:
+`node --test monitor/monitor.test.mjs`. Secrets, set in Cloudflare and never here: `ADMIN_PASSWORD` (12 characters or
+more) and `DEPLOY_HOOK_URL` (the button "Publicar de novo").
+
 ## Deployment
 
 Cloudflare Pages builds `main` with `npm run build` and serves `dist/`, with the functions in
