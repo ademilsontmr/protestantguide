@@ -1,13 +1,16 @@
 // Decisions of the monitor, free of Cloudflare specifics so they can be tested anywhere (monitor/monitor.test.mjs).
 const MIN = 6e4, H = 60 * MIN;
 export const KEEP = 60, BUILD_TIMEOUT = 40 * MIN;
-export const HOUR = 3; // Brasília time, as in the scheduled task (docs/daily.md)
+export const HOUR = 5; // New York, as in the scheduled task
 export const LATE = 120 * MIN; // writing, checks and publishing take less than this
 
 /** Day in Brasília (UTC-3 all year: Brazil has no daylight saving time). */
 export const day = (t) => new Date(t - 3 * H).toISOString().slice(0, 10);
+const NY_HOUR = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' });
+/** HOUR o'clock in New York on a date, in standard or daylight saving time. */
+const at = (date) => { const x = Date.parse(`${date}T${String(HOUR + 5).padStart(2, '0')}:00:00Z`); return x - (Number(NY_HOUR.format(x)) - HOUR) * H; };
 /** The moment the robot starts on the day of t. */
-export const start = (t) => Date.parse(`${day(t)}T00:00:00-03:00`) + HOUR * H;
+export const start = (t) => at(day(t));
 
 /** Today's two articles: published, waiting, writing (the hour has come), late, or none (the robot found no new subject). */
 export function today(diario, t) {
@@ -19,7 +22,7 @@ export function today(diario, t) {
   });
 }
 /** The next time the robot starts; tomorrow when today's articles are already out. */
-export function nextRun(t, diario = []) { const s = start(t); return s > t && !diario.some((a) => day(Date.parse(a.t)) === day(t)) ? s : s + 24 * H; }
+export function nextRun(t, diario = []) { const s = start(t); return s > t && !diario.some((a) => day(Date.parse(a.t)) === day(t)) ? s : start(s + 24 * H); }
 
 /** One check: is the site online and does its newest article open? Asks for a new build when `build` is true. */
 export async function run({ kv, site, hook, t = Date.now(), fetcher = fetch, kind = 'hora', build = false }) {

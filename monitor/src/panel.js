@@ -1,5 +1,5 @@
 // The panel: today's articles, pages created or changed, and the health of the site.
-import { day, HOUR, nextRun, today } from './core.js';
+import { day, nextRun, today } from './core.js';
 import { CSS } from './style.js';
 
 const TZ = 'America/Sao_Paulo', DAY = 864e5;
@@ -65,7 +65,7 @@ export function panel({ S, status, error, t: now, msg, ready, site }) {
   const outcome = runs.find((r) => r.result && r.result !== 'publicando');
   const alerts = [
     error && `Não consegui ler o site: ${e(error)}`,
-    slots.some((s) => s.state === 'late') && `Os artigos de hoje, previstos para ${HOUR}h, não chegaram. ${link(ROUTINES, 'Ver a tarefa')} · ${link(ACTIONS, 'Ver o robô no GitHub')}`,
+    slots.some((s) => s.state === 'late') && `Os artigos de hoje, previstos para ${clock(slots[0].start)}, não chegaram. ${link(ROUTINES, 'Ver a tarefa')} · ${link(ACTIONS, 'Ver o robô no GitHub')}`,
     !last && 'A primeira verificação ainda não rodou.',
     last && now - last.t > 3 * 36e5 && `A verificação de hora em hora está atrasada. A última foi ${relative(last.t, now)}.`,
     last?.errors.length > 0 && `A última verificação encontrou: ${e(last.errors.join('; '))}`,
@@ -83,7 +83,7 @@ export function panel({ S, status, error, t: now, msg, ready, site }) {
 ${msg ? `<p class="info" role="status">${e(msg)}</p>` : ''}${off ? `<p class="info">Uma publicação está em andamento desde ${when(S.pending)}.</p>` : ''}
 <div class="state${alerts.length ? ' bad' : ''}" role="status">${alerts.length ? `Precisa de atenção<ul>${alerts.map((a) => `<li>${a}</li>`).join('')}</ul>` : 'Tudo em dia. Nada precisa da sua revisão.'}</div>
 <div class="box kpis">${kpi('Artigos de hoje', status ? `${done} de ${slots.length}` : '–', status ? 'Um novo e um melhorado' : 'Sem dados do site', slots.some((s) => s.state === 'late'))}${kpi('Próxima publicação', relative(next, now), when(next))}${kpi('Mudanças em páginas, 7 dias', pages ? n(pages.a + pages.b) : '–', pages ? counts(pages.a, pages.b) || 'Nenhuma' : 'Sem dados do site')}${kpi('Última verificação', last ? relative(last.t, now) : 'Nunca', last ? `${when(last.t)}, ${e(last.action.toLowerCase())}` : 'Ainda não rodou', last?.errors.length)}</div>
-<h2>Artigos de hoje</h2>${table(['Tipo', 'Situação', 'Artigo'], slots.map((s) => { const [kind, text] = STATES[s.state]; return [`<b>${s.name}</b><br><small>${HOUR}h</small>`, `<span class="tag ${kind}">${text}</span>`, s.article ? `${link(`${site}${s.article.path}`, s.article.title)}<br><small>${when(Date.parse(s.article.t))}</small>` : '–']; }), 'Aparece quando o site responder.')}
+<h2>Artigos de hoje</h2>${table(['Tipo', 'Situação', 'Artigo'], slots.map((s) => { const [kind, text] = STATES[s.state]; return [`<b>${s.name}</b><br><small>${clock(s.start)}</small>`, `<span class="tag ${kind}">${text}</span>`, s.article ? `${link(`${site}${s.article.path}`, s.article.title)}<br><small>${when(Date.parse(s.article.t))}</small>` : '–']; }), 'Aparece quando o site responder.')}
 <p class="sub" style="margin-top:.8rem">${link(ROUTINES, 'Tarefa que escreve')} · ${link(ACTIONS, 'Robô que confere e publica')}</p>
 ${pages?.html ?? ''}
 <h2>Conteúdo do site</h2><p class="sub">${n(status?.pages)} páginas no mapa do site. Última publicação: ${when(status && Date.parse(status.built))}.</p>${table(['Seção', 'Páginas', 'Validade'], (content ?? []).map(([a, b, c]) => [`<b>${a}</b>`, n(b), c]), 'Aparece quando o site responder.')}

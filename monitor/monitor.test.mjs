@@ -13,19 +13,20 @@ const site = (o = {}, seen = []) => async (u, init) => { seen.push([String(u), i
 
 test('the day and the hour are of Brasília', () => {
   assert.equal(day(T('2026-12-28T02:30:00Z')), '2026-12-27');
-  assert.equal(start(T('2026-12-28T02:30:00Z')), T('2026-12-27T06:00:00Z'));
+  assert.equal(start(T('2026-12-28T02:30:00Z')), T('2026-12-27T10:00:00Z'));
+  assert.equal(start(T('2027-07-01T15:00:00Z')), T('2027-07-01T09:00:00Z')); // daylight saving time in New York
 });
 test('state of the two articles', () => {
   const s = (t, d = []) => today(d, T(t)).map((x) => x.state).join();
-  assert.equal(s('2026-12-28T05:00:00Z'), 'waiting,waiting');
-  assert.equal(s('2026-12-28T06:30:00Z'), 'writing,writing');
-  assert.equal(s('2026-12-28T08:30:00Z'), 'late,late');
-  assert.equal(s('2026-12-28T08:30:00Z', [article('2026-12-28T06:40:00Z'), article('2026-12-28T06:40:00Z', 'melhorado')]), 'published,published');
-  assert.equal(s('2026-12-28T08:30:00Z', [article('2026-12-28T06:40:00Z', 'melhorado')]), 'none,published');
-  assert.equal(s('2026-12-28T08:30:00Z', [article('2026-12-27T06:40:00Z')]), 'late,late');
-  assert.equal(nextRun(T('2026-12-28T05:00:00Z')), T('2026-12-28T06:00:00Z'));
-  assert.equal(nextRun(T('2026-12-28T08:00:00Z')), T('2026-12-29T06:00:00Z'));
-  assert.equal(nextRun(T('2026-12-28T05:45:00Z'), [article('2026-12-28T05:30:00Z')]), T('2026-12-29T06:00:00Z'));
+  assert.equal(s('2026-12-28T09:00:00Z'), 'waiting,waiting');
+  assert.equal(s('2026-12-28T10:30:00Z'), 'writing,writing');
+  assert.equal(s('2026-12-28T12:30:00Z'), 'late,late');
+  assert.equal(s('2026-12-28T12:30:00Z', [article('2026-12-28T10:40:00Z'), article('2026-12-28T10:40:00Z', 'melhorado')]), 'published,published');
+  assert.equal(s('2026-12-28T12:30:00Z', [article('2026-12-28T10:40:00Z', 'melhorado')]), 'none,published');
+  assert.equal(s('2026-12-28T12:30:00Z', [article('2026-12-27T10:40:00Z')]), 'late,late');
+  assert.equal(nextRun(T('2026-12-28T09:00:00Z')), T('2026-12-28T10:00:00Z'));
+  assert.equal(nextRun(T('2026-12-28T12:00:00Z')), T('2026-12-29T10:00:00Z'));
+  assert.equal(nextRun(T('2026-12-28T09:45:00Z'), [article('2026-12-28T09:30:00Z')]), T('2026-12-29T10:00:00Z'));
 });
 test('a check records errors, and a build ends as published or failed', async () => {
   const kv = memory(), base = { kv, site: 'https://x.test' };
