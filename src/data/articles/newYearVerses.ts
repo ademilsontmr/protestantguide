@@ -174,7 +174,7 @@ export const newYearVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "One verse on January 1 is a good start; a daily habit is better. Pick one passage above to memorize this week, write it where you will see it each morning, and pair it with a reading plan. Our [Bible reading plan for 2027](/devotionals/bible-reading-plan-2027) takes you through Scripture in a year, the [chronological plan](/devotionals/chronological-bible-reading-plan-2027) reads events in the order they happened, and the [New Testament plan](/devotionals/new-testament-reading-plan-2027) needs only one chapter each weekday.",
+        text: "One verse on January 1 is a good start; a daily habit is better. Pick one passage above to memorize this week, write it where you will see it each morning, and pair it with a reading plan. Our [Bible reading plan](/devotionals/bible-reading-plan) takes you through Scripture in a year, the [chronological plan](/devotionals/chronological-bible-reading-plan) reads events in the order they happened, and the [New Testament plan](/devotionals/new-testament-reading-plan) needs only one chapter each weekday.",
       },
     ],
   },

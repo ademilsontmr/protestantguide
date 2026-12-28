@@ -143,7 +143,7 @@ const CURATED: PhraseLink[] = [
   { phrase: "Christmas Bible verses", path: "/bible-guides/christmas-bible-verses" },
   { phrase: "Advent Bible reading plan", path: "/devotionals/advent-bible-reading-plan" },
   { phrase: "Advent plan", path: "/devotionals/advent-bible-reading-plan" },
-  { phrase: "2027 Bible reading plan", path: "/devotionals/bible-reading-plan-2027" },
+  { phrase: "2027 Bible reading plan", path: "/devotionals/bible-reading-plan" },
   { phrase: "why God allows suffering", path: "/christian-living/why-does-god-allow-suffering" },
   { phrase: "problem of evil", path: "/christian-living/why-does-god-allow-suffering" },
   { phrase: "whether God exists", path: "/bible-study/does-god-exist" },

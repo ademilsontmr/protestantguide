@@ -636,7 +636,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
     ],
     related: [
       { label: "Christmas Bible verses and readings in order", path: "/bible-guides/christmas-bible-verses" },
-      { label: "Bible reading plan 2027", path: "/devotionals/bible-reading-plan-2027" },
+      { label: "Bible reading plan", path: "/devotionals/bible-reading-plan" },
     ],
   },
 

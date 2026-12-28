@@ -322,7 +322,7 @@ export const januarySeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "If you want to keep reading after the fast ends, roll straight into one of our [2027 Bible reading plans](/devotionals/bible-reading-plan-2027).",
+        text: "If you want to keep reading after the fast ends, roll straight into one of our [Bible reading plans](/devotionals/bible-reading-plan).",
       },
       {
         type: "h2",
@@ -491,7 +491,7 @@ export const januarySeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "James warns against boasting about next year's plans, \"whereas you don't know what your life will be like tomorrow\" (James 4:14), and teaches us to say, \"If the Lord wills, we will both live, and do this or that\" (James 4:15). That does not forbid goals; it puts them under God. Try writing each resolution as a request: instead of \"I will read the Bible every day,\" pray, \"Lord, give me a hunger for your Word and help me read it daily.\" Then pair the prayer with a plan, such as one of our [2027 Bible reading plans](/devotionals/bible-reading-plan-2027) or a season of [prayer and fasting](/christian-living/what-does-the-bible-say-about-fasting).",
+        text: "James warns against boasting about next year's plans, \"whereas you don't know what your life will be like tomorrow\" (James 4:14), and teaches us to say, \"If the Lord wills, we will both live, and do this or that\" (James 4:15). That does not forbid goals; it puts them under God. Try writing each resolution as a request: instead of \"I will read the Bible every day,\" pray, \"Lord, give me a hunger for your Word and help me read it daily.\" Then pair the prayer with a plan, such as one of our [Bible reading plans](/devotionals/bible-reading-plan) or a season of [prayer and fasting](/christian-living/what-does-the-bible-say-about-fasting).",
       },
       {
         type: "p",

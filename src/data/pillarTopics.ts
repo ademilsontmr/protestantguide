@@ -230,9 +230,9 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       articleSlugs: [
         "advent-bible-reading-plan",
         "daniel-fast-21-days",
-        "bible-reading-plan-2027",
-        "chronological-bible-reading-plan-2027",
-        "new-testament-reading-plan-2027",
+        "bible-reading-plan",
+        "chronological-bible-reading-plan",
+        "new-testament-reading-plan",
         "one-year-bible-reading-plan",
         "90-day-new-testament-devotional",
         "daily-bible-verse-habit",

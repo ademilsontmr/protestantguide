@@ -143,6 +143,14 @@
 /devotionals/bible-verse-of-the-day /daily-verse/ 301
 /devotionals/bible-verse-of-the-day/ /daily-verse/ 301
 
+# Year removed from the yearly pages on 2026-12-28: the address stays, the title and the text change every year
+/devotionals/bible-reading-plan-2027 /devotionals/bible-reading-plan/ 301
+/devotionals/bible-reading-plan-2027/ /devotionals/bible-reading-plan/ 301
+/devotionals/chronological-bible-reading-plan-2027 /devotionals/chronological-bible-reading-plan/ 301
+/devotionals/chronological-bible-reading-plan-2027/ /devotionals/chronological-bible-reading-plan/ 301
+/devotionals/new-testament-reading-plan-2027 /devotionals/new-testament-reading-plan/ 301
+/devotionals/new-testament-reading-plan-2027/ /devotionals/new-testament-reading-plan/ 301
+
 # Catch-all for remaining Portuguese /blog/ URLs. Keep it LAST: Cloudflare Pages counts every rule after a
 # splat as dynamic (max 100) and silently skips the rest of the file.
 /blog/* /bible-guides/ 301

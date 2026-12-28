@@ -407,13 +407,13 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "A month of daily Advent readings often leaves people with a habit they don’t want to lose. In January, you can carry it forward with our [2027 Bible reading plan](/devotionals/bible-reading-plan-2027), which covers the entire Bible in twelve months, or, if you want something lighter, with the daily Bible verse habit guide.",
+        text: "A month of daily Advent readings often leaves people with a habit they don’t want to lose. In January, you can carry it forward with our [Bible reading plan](/devotionals/bible-reading-plan), which covers the entire Bible in twelve months, or, if you want something lighter, with the daily Bible verse habit guide.",
       },
     ],
   },
   {
     pillar: "devotionals",
-    slug: "bible-reading-plan-2027",
+    slug: "bible-reading-plan",
     title: "Bible Reading Plan 2027: Free Daily Schedule for the Year",
     description:
       "Free Bible reading plan for 2027 with a day-by-day schedule from January 1 to December 31: an Old and a New Testament reading every day, in canonical order.",
@@ -1018,7 +1018,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Reading the entire Bible in a year is one good path, not the only one. If you would rather follow the story as it happened, use the [chronological Bible reading plan for 2027](/devotionals/chronological-bible-reading-plan-2027). If three chapters a day feels like too much for this season of life, the [New Testament reading plan for 2027](/devotionals/new-testament-reading-plan-2027) takes one chapter each weekday, or start with our 90-day New Testament devotional. Our one-year Bible reading plan guide explains other approaches in more depth, including chronological and topical plans. Every chapter on this schedule opens in the free Holy Bible reader, so you can begin with [Genesis 1](/bible/genesis/1) today.",
+        text: "Reading the entire Bible in a year is one good path, not the only one. If you would rather follow the story as it happened, use the [chronological Bible reading plan](/devotionals/chronological-bible-reading-plan). If three chapters a day feels like too much for this season of life, the [New Testament reading plan](/devotionals/new-testament-reading-plan) takes one chapter each weekday, or start with our 90-day New Testament devotional. Our one-year Bible reading plan guide explains other approaches in more depth, including chronological and topical plans. Every chapter on this schedule opens in the free Holy Bible reader, so you can begin with [Genesis 1](/bible/genesis/1) today.",
       },
       {
         type: "h2",
@@ -1032,7 +1032,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
   },
   {
     pillar: "devotionals",
-    slug: "chronological-bible-reading-plan-2027",
+    slug: "chronological-bible-reading-plan",
     title: "Chronological Bible Reading Plan 2027: Daily Schedule",
     description: "Read the Bible in the order events happened during 2027: a free chronological plan with a daily schedule covering all 1,189 chapters from January 1.",
     keywords: "chronological bible reading plan 2027, read the bible chronologically in a year, chronological order of the bible, 2027 chronological bible schedule, historical order bible plan",
@@ -1588,7 +1588,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "If a chronological plan sounds like too much jumping around, our [2027 Bible reading plan](/devotionals/bible-reading-plan-2027) reads the Old and New Testaments side by side in their normal order. Every passage listed here opens in the free Holy Bible reader, starting with [Genesis 1](/bible/genesis/1).",
+        text: "If a chronological plan sounds like too much jumping around, our [Bible reading plan](/devotionals/bible-reading-plan) reads the Old and New Testaments side by side in their normal order. Every passage listed here opens in the free Holy Bible reader, starting with [Genesis 1](/bible/genesis/1).",
       },
       {
         type: "h2",
@@ -1602,7 +1602,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
   },
   {
     pillar: "devotionals",
-    slug: "new-testament-reading-plan-2027",
+    slug: "new-testament-reading-plan",
     title: "New Testament Reading Plan 2027: One Chapter a Weekday",
     description: "Read the whole New Testament in 2027 with one chapter each weekday: 260 chapters, 52 weeks, weekends free. Free weekly schedule from January 1.",
     keywords: "new testament reading plan 2027, one chapter a day new testament, read the new testament in a year, weekday bible reading plan, 260 day new testament plan",
@@ -1734,7 +1734,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Ready for more after this year? The [2027 Bible reading plan](/devotionals/bible-reading-plan-2027) covers the whole Bible with an Old and a New Testament reading every day, and the [chronological plan](/devotionals/chronological-bible-reading-plan-2027) follows the story in historical order. You can open [Matthew 1](/bible/matthew/1) in the Holy Bible reader and begin today.",
+        text: "Ready for more after this year? The [Bible reading plan](/devotionals/bible-reading-plan) covers the whole Bible with an Old and a New Testament reading every day, and the [chronological plan](/devotionals/chronological-bible-reading-plan) follows the story in historical order. You can open [Matthew 1](/bible/matthew/1) in the Holy Bible reader and begin today.",
       },
       {
         type: "h2",

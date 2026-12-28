@@ -235,7 +235,7 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "turn-the-other-cheek-meaning",
   ],
   "devotionals/daniel-fast-21-days": [
-    "bible-reading-plan-2027",
+    "bible-reading-plan",
     "one-year-bible-reading-plan",
     "advent-bible-reading-plan",
     "daily-bible-verse-habit",
@@ -261,27 +261,27 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "bible-verses-about-hope",
   ],
   "devotionals/advent-bible-reading-plan": [
-    "bible-reading-plan-2027",
-    "new-testament-reading-plan-2027",
+    "bible-reading-plan",
+    "new-testament-reading-plan",
     "one-year-bible-reading-plan",
     "evening-devotional-reflection",
   ],
-  "devotionals/bible-reading-plan-2027": [
-    "chronological-bible-reading-plan-2027",
-    "new-testament-reading-plan-2027",
+  "devotionals/bible-reading-plan": [
+    "chronological-bible-reading-plan",
+    "new-testament-reading-plan",
     "one-year-bible-reading-plan",
     "advent-bible-reading-plan",
   ],
-  "devotionals/chronological-bible-reading-plan-2027": [
-    "bible-reading-plan-2027",
-    "new-testament-reading-plan-2027",
+  "devotionals/chronological-bible-reading-plan": [
+    "bible-reading-plan",
+    "new-testament-reading-plan",
     "one-year-bible-reading-plan",
     "daily-bible-verse-habit",
   ],
-  "devotionals/new-testament-reading-plan-2027": [
-    "bible-reading-plan-2027",
+  "devotionals/new-testament-reading-plan": [
+    "bible-reading-plan",
     "90-day-new-testament-devotional",
-    "chronological-bible-reading-plan-2027",
+    "chronological-bible-reading-plan",
     "daily-bible-verse-habit",
   ],
   "bible-guides/what-is-the-bible": [
@@ -447,7 +447,7 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
   ],
   devotionals: [
     "advent-bible-reading-plan",
-    "bible-reading-plan-2027",
+    "bible-reading-plan",
     "random-vs-daily-bible-verse",
     "one-year-bible-reading-plan",
     "daily-bible-verse-habit",
