@@ -5,13 +5,15 @@ import { panel } from './panel.js';
 const HEAD = { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'referrer-policy': 'same-origin', 'content-security-policy': "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'" };
 const digest = async (s) => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
 
-/** Basic authentication: any user name, the password in ADMIN_PASSWORD. */
+const USER = 'admin'; // phones may type it as "Admin "
+/** Basic authentication: the user admin with the password in ADMIN_PASSWORD. */
 export async function allowed(request, password) {
   const h = request.headers.get('authorization') ?? '';
   if (!password || password.length < 12 || !h.startsWith('Basic ')) return false;
   let given;
   try { given = new TextDecoder().decode(Uint8Array.from(atob(h.slice(6)), (c) => c.charCodeAt(0))); } catch { return false; }
-  const [a, b] = await Promise.all([digest(given.slice(given.indexOf(':') + 1)), digest(password)]);
+  const colon = given.indexOf(':'), user = given.slice(0, Math.max(0, colon)).trim().toLowerCase();
+  const [a, b] = await Promise.all([digest(`${user}:${given.slice(colon + 1)}`), digest(`${USER}:${password}`)]);
   let d = 0;
   for (let i = 0; i < a.length; i++) d |= a[i] ^ b[i];
   return d === 0;

@@ -45,9 +45,11 @@ test('the panel escapes titles and works without data', () => {
   assert.ok(!html.includes('<b>A<') && !html.includes('<b>A &') && html.includes('Tudo em dia') && html.includes('e mais 41') && html.includes('2 de 2') && html.includes('07:40'));
   assert.ok(panel({ ...base, S: { runs: [], pending: null }, status: null, error: 'HTTP 500' }).includes('Não consegui ler o site'));
 });
-test('only the password opens it', async () => {
-  const ask = (p) => new Request('https://p.test/', p ? { headers: { authorization: `Basic ${btoa(`x:${p}`)}` } } : {});
+test('only the user admin with the password opens it', async () => {
+  const ask = (p, user = 'admin') => new Request('https://p.test/', p ? { headers: { authorization: `Basic ${btoa(`${user}:${p}`)}` } } : {});
   assert.equal(await allowed(ask('twelve-chars-ok'), 'twelve-chars-ok'), true);
+  assert.equal(await allowed(ask('twelve-chars-ok', 'Admin '), 'twelve-chars-ok'), true);
+  for (const user of ['', 'x', 'root']) assert.equal(await allowed(ask('twelve-chars-ok', user), 'twelve-chars-ok'), false);
   assert.equal(await allowed(ask('wrong'), 'twelve-chars-ok'), false);
   assert.equal(await allowed(ask('short'), 'short'), false);
   assert.equal((await worker.fetch(ask(), { ADMIN_PASSWORD: 'twelve-chars-ok' })).status, 401);

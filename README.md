@@ -163,7 +163,7 @@ search box on `/bible-guides/` covers articles, Bible books and chapters, and ru
 `monitor/` is a separate Cloudflare Worker (`protestantguide-monitor`). Every hour it reads `/status.json`
 (`scripts/emit-status.mjs`), opens the site and warns when the articles of the day are late. Test:
 `node --test monitor/monitor.test.mjs`. Secrets, set in Cloudflare and never here: `ADMIN_PASSWORD` (12 characters or
-more) and `DEPLOY_HOOK_URL` (the button "Publicar de novo").
+more; the user name is `admin`) and `DEPLOY_HOOK_URL` (the button "Publicar de novo").
 
 ## Deployment
 
