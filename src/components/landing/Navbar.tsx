@@ -1,13 +1,14 @@
-import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { BrandLogo } from "@/components/BrandLogo";
 import {
   BIBLE_GUIDES_NAV_LINK,
   DONATE_NAV_LINK,
   MAIN_NAV_LINKS,
+  MOBILE_MENU_LINKS,
   QUIZ_CTA,
   VERSE_OF_THE_DAY_NAV_LINK,
 } from "@/lib/siteNav";
+import { Sheet, SheetClose, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { PILLARS } from "@/lib/pillars";
 import { cn } from "@/lib/utils";
 
@@ -27,7 +28,6 @@ function sectionPath(pathname: string): string {
 const ACTIVE_LINK = "text-primary underline decoration-accent decoration-2 underline-offset-8";
 
 export function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
   const { pathname } = useLocation();
   const section = sectionPath(pathname);
   const linkState = (to: string) => {
@@ -65,7 +65,7 @@ export function Navbar() {
           <Link
             to={DONATE_NAV_LINK.to}
             className={cn(
-              "hidden items-center whitespace-nowrap rounded-full bg-primary px-3.5 py-1.5 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-button-hover sm:inline-flex lg:hidden xl:inline-flex"
+              "hidden items-center whitespace-nowrap rounded-full bg-[#3C7E44] px-3.5 py-1.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#336C3A] sm:inline-flex lg:hidden xl:inline-flex"
             )}
           >
             {DONATE_NAV_LINK.label}
@@ -81,71 +81,65 @@ export function Navbar() {
           </Link>
           <Link
             to={DONATE_NAV_LINK.to}
-            className="rounded-full bg-primary px-2 py-1.5 text-[11px] font-semibold leading-none text-primary-foreground shadow-sm transition hover:bg-button-hover sm:hidden"
+            className="inline-flex h-9 items-center rounded-full bg-[#3C7E44] px-2.5 text-xs font-semibold min-[400px]:px-3 min-[400px]:text-[13px] text-white shadow-sm transition hover:bg-[#336C3A] sm:hidden"
           >
             Donate
           </Link>
           <Link
             to={QUIZ_CTA.to}
             state={{ startFresh: true }}
-            className="rounded-full bg-gradient-accent px-2 py-1.5 text-[11px] font-semibold leading-none text-accent-foreground sm:hidden"
+            className="inline-flex h-9 items-center rounded-full bg-gradient-accent px-2.5 text-xs font-semibold max-[359px]:hidden min-[400px]:px-3 min-[400px]:text-[13px] text-accent-foreground sm:hidden"
           >
             Quiz
           </Link>
-          <button
-            type="button"
-            className="min-h-11 min-w-11 rounded-md border border-border px-2 text-xs text-foreground sm:px-3 sm:text-sm lg:hidden"
-            aria-expanded={isOpen}
-            aria-controls="mobile-nav"
-            onClick={() => setIsOpen((open) => !open)}
-          >
-            Menu
-          </button>
+          <Sheet>
+            <SheetTrigger asChild>
+              <button
+                type="button"
+                className="inline-flex h-10 items-center rounded-xl border border-border bg-surface px-2.5 text-[13px] text-foreground transition-colors hover:bg-background-muted min-[400px]:px-3 sm:text-sm lg:hidden"
+              >
+                Menu
+              </button>
+            </SheetTrigger>
+            <SheetContent side="right" className="w-72 overflow-y-auto" aria-describedby={undefined}>
+              <SheetTitle className="font-display text-primary">Protestant Guide</SheetTitle>
+              <nav aria-label="Menu" className="mt-6 flex flex-col">
+                {MOBILE_MENU_LINKS.map((item) => {
+                  const { stateClass, ...aria } = linkState(item.to);
+                  return (
+                    <SheetClose asChild key={item.to}>
+                      <Link
+                        to={item.to}
+                        {...aria}
+                        className={cn("border-b border-border/60 py-3 transition-colors hover:text-primary", stateClass)}
+                      >
+                        {item.label}
+                      </Link>
+                    </SheetClose>
+                  );
+                })}
+                <SheetClose asChild>
+                  <Link
+                    to={QUIZ_CTA.to}
+                    state={{ startFresh: true }}
+                    className="mt-6 rounded-full bg-gradient-accent py-2.5 text-center text-sm font-semibold text-accent-foreground shadow-sm"
+                  >
+                    {QUIZ_CTA.label}
+                  </Link>
+                </SheetClose>
+                <SheetClose asChild>
+                  <Link
+                    to={DONATE_NAV_LINK.to}
+                    className="mt-2 rounded-full bg-[#3C7E44] py-2.5 text-center text-sm font-semibold text-white shadow-sm"
+                  >
+                    {DONATE_NAV_LINK.label}
+                  </Link>
+                </SheetClose>
+              </nav>
+            </SheetContent>
+          </Sheet>
         </div>
       </div>
-
-      {isOpen && (
-        <nav
-          id="mobile-nav"
-          aria-label="Mobile"
-          className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border lg:hidden"
-        >
-          <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 text-sm font-medium">
-            {SECTION_LINKS.map((item) => {
-              const { stateClass, ...aria } = linkState(item.to);
-              return (
-                <li key={item.to}>
-                  <Link
-                    to={item.to}
-                    {...aria}
-                    className={cn("block py-2.5 text-center transition-colors hover:text-primary", stateClass)}
-                    onClick={() => setIsOpen(false)}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              );
-            })}
-            <li className="mt-2 flex flex-col gap-2 px-2">
-              <Link
-                to={DONATE_NAV_LINK.to}
-                className="block rounded-full bg-primary py-2.5 text-center text-sm font-semibold text-primary-foreground shadow-sm"
-                onClick={() => setIsOpen(false)}
-              >
-                {DONATE_NAV_LINK.label}
-              </Link>
-              <Link
-                to={QUIZ_CTA.to}
-                state={{ startFresh: true }}
-                className="block rounded-full bg-gradient-accent py-2.5 text-center text-sm font-semibold text-accent-foreground shadow-sm"
-                onClick={() => setIsOpen(false)}
-              >
-                {QUIZ_CTA.label}
-              </Link>
-            </li>
-          </ul>
-        </nav>
-      )}
     </header>
   );
 }

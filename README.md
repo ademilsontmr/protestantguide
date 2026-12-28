@@ -152,6 +152,12 @@ Site-wide constants (domain, name, contact email, title length) are in `src/lib/
 A scheduled Claude task delivers one new and one improved article a day; `.github/workflows/daily.yml` checks, builds and
 publishes them, and the yearly articles are renewed for the next year. Rules, queue and calendar: [docs/daily.md](docs/daily.md).
 
+## Small screens and search
+
+The look follows guidecatholic.com: `MobileTabBar` is fixed at the bottom below the `lg` width (not on the quiz and
+payment pages), and the side menu lists what the bar does not have (`MOBILE_MENU_LINKS` in `src/lib/siteNav.ts`). The
+search box on `/bible-guides/` covers articles, Bible books and chapters, and runs in the browser (`src/lib/siteSearch.ts`).
+
 ## Control panel
 
 `monitor/` is a separate Cloudflare Worker (`protestantguide-monitor`). Every hour it reads `/status.json`

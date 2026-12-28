@@ -48,6 +48,17 @@ export const VERSE_OF_THE_DAY_NAV_LINK = {
   to: SITE_ROUTES.dailyVerse,
 } as const;
 
+/** The side menu of small screens: what the MobileTabBar at the bottom does not have. There, the list of guides is only "Search". */
+export const MOBILE_MENU_LINKS = [
+  { label: "Bible Study", to: SITE_ROUTES.bibleStudy },
+  { label: "Protestantism", to: SITE_ROUTES.protestantism },
+  { label: "Christian Living", to: SITE_ROUTES.christianLiving },
+  { label: "All Bible Guides", to: SITE_ROUTES.bibleGuides },
+  { label: "Bible Verses by Topic", to: SITE_ROUTES.bibleVerses },
+  { label: "Random Bible Verse", to: SITE_ROUTES.randomVerse },
+  { label: "Which Denomination Am I?", to: SITE_ROUTES.denominationQuiz },
+] as const;
+
 export const DONATE_NAV_LINK = {
   label: "Donate",
   to: SITE_ROUTES.donate,

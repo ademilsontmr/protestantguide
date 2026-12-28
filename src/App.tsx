@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, useLocation, useNavigate } from "react-router-do
 import { canonicalPathname } from "@/lib/site";
 import { HelmetProvider } from "react-helmet-async";
 import { SiteHead } from "./components/SiteHead";
+import { MobileTabBar } from "./components/MobileTabBar";
 import { PageStage } from "./components/PageStage";
 import { appRoutes } from "./routes";
 
@@ -51,6 +52,7 @@ export function AppTree({ router, queryClient }: { router: RouterWrapper; queryC
                   </Suspense>
                 )}
               </PageStage>
+              <MobileTabBar />
             </>
           )}
         </TooltipProvider>
