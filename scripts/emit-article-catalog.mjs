@@ -31,6 +31,8 @@ const catalog = PROTESTANT_ARTICLES.map((a) => {
   };
   if (a.updated) meta.updated = a.updated;
   if (a.updateNote) meta.updateNote = a.updateNote;
+  if (a.topic) meta.topic = a.topic;
+  if (a.related) meta.related = a.related;
   return meta;
 });
 

@@ -1,5 +1,5 @@
 import type { ArticleMeta } from "@/data/articleTypes";
-import { getArticleMeta as getArticle, getArticleMetasByPillar as getArticlesByPillar } from "@/data/articleCatalog";
+import { getArticleMeta as getArticle, getArticleMetasByPillar as getArticlesByPillar, getTopicSlugs } from "@/data/articleCatalog";
 import { PILLAR_TOPICS } from "@/data/pillarTopics";
 import type { PillarId } from "@/lib/pillars";
 
@@ -520,9 +520,9 @@ function mergeArticles(
 
 function relatedFromPillarTopic(article: Pick<ArticleMeta, "pillar" | "slug">, limit: number): ArticleMeta[] {
   const topics = PILLAR_TOPICS[article.pillar as PillarId] ?? [];
-  const topic = topics.find((t) => t.articleSlugs.includes(article.slug));
+  const topic = topics.find((t) => getTopicSlugs(article.pillar, t).includes(article.slug));
   if (!topic) return [];
-  return slugListToArticles(article.pillar, topic.articleSlugs, article.slug).slice(0, limit);
+  return slugListToArticles(article.pillar, getTopicSlugs(article.pillar, topic), article.slug).slice(0, limit);
 }
 
 function relatedFromPillarHub(article: Pick<ArticleMeta, "pillar" | "slug">, limit: number): ArticleMeta[] {
@@ -535,7 +535,7 @@ export function getRelatedArticles(article: Pick<ArticleMeta, "pillar" | "slug">
   const key = `${article.pillar}/${article.slug}`;
   let related: ArticleMeta[] = [];
 
-  const curated = RELATED_SLUGS[key];
+  const curated = RELATED_SLUGS[key] ?? getArticle(article.pillar, article.slug)?.related;
   if (curated?.length) {
     related = mergeArticles(related, slugListToArticles(article.pillar, curated, article.slug), limit);
   }

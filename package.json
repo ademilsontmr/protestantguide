@@ -27,6 +27,7 @@
     "audit:headings": "node scripts/audit-headings.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
     "catalog": "npx tsx scripts/emit-article-catalog.mjs",
+    "daily": "npx tsx scripts/daily.mjs",
     "predev": "npm run catalog"
   },
   "dependencies": {

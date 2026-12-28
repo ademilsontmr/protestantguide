@@ -147,6 +147,11 @@ Runtime variables, set in the Cloudflare Pages project (never in `.env` committe
 
 Site-wide constants (domain, name, contact email, title length) are in `src/lib/site.ts`.
 
+## Daily articles
+
+A scheduled Claude task delivers one new and one improved article a day; `.github/workflows/daily.yml` checks, builds and
+publishes them, and the yearly articles are renewed for the next year. Rules, queue and calendar: [docs/daily.md](docs/daily.md).
+
 ## Deployment
 
 Cloudflare Pages builds `main` with `npm run build` and serves `dist/`, with the functions in

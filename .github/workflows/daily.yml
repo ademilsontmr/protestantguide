@@ -1,0 +1,48 @@
+# Receives the articles of the day (docs/daily.md) from a claude/daily-<date> branch, checks them, builds the whole site
+# with them and puts them in main. The push to main starts the Cloudflare Pages build. If anything fails, main does not change.
+name: Daily articles
+on:
+  push:
+    branches: ["claude/daily-**"]
+permissions:
+  contents: write
+concurrency: daily-articles
+env:
+  TZ: America/New_York
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Take only the files of the day from the branch
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          git fetch -q --depth=1 origin "$SHA"
+          for f in daily/new.json daily/improve.json daily/renew.json; do
+            if git cat-file -e "$SHA:$f" 2>/dev/null; then git show "$SHA:$f" > "$f"; fi
+          done
+          ls -l daily
+      - run: npm ci --no-audit --no-fund
+      - run: npm run -s catalog
+      - run: npm run -s daily check
+      - name: Put them into the site
+        run: npm run -s daily register | tee "$RUNNER_TEMP/done"
+      - run: npm run build
+      - name: Publish
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/articles/daily.json public/sitemap.xml daily
+          git commit -qm "Daily articles: $(paste -sd, "$RUNNER_TEMP/done" | sed 's/,/, /g')"
+          git push origin HEAD:main
+          git push -q origin --delete "$BRANCH"

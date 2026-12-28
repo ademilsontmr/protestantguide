@@ -39,6 +39,7 @@ import { topicalVerseArticles4 } from "./articles/topicalVerses4";
 import { januarySeasonArticles } from "./articles/januarySeason";
 import { incarnationArticles } from "./articles/incarnation";
 import { trendingVerseGuideArticles } from "./articles/trendingVerseGuides";
+import dailyArticles from "./articles/daily.json";
 import { assertNoDuplicateBodies } from "../lib/assertUniqueArticleBodies";
 import { assertUniqueArticleKeywords } from "../lib/assertUniqueArticleKeywords";
 
@@ -120,9 +121,18 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...incarnationArticles,
 ];
 
-export const PROTESTANT_ARTICLES: ProtestantArticle[] = attachArticleDepth(
-  attachProtestantismTrends(attachChristianLivingLongform(BASE_ARTICLES))
+/** The daily routine (docs/daily.md): new articles, and whole texts that take the place of an older article. */
+const DAILY = new Map(
+  (dailyArticles as unknown as ProtestantArticle[]).map((a) => [`${a.pillar}/${a.slug}`, a])
 );
+
+const WRITTEN = attachArticleDepth(attachProtestantismTrends(attachChristianLivingLongform(BASE_ARTICLES)));
+const written = new Set(WRITTEN.map((a) => `${a.pillar}/${a.slug}`));
+
+export const PROTESTANT_ARTICLES: ProtestantArticle[] = [
+  ...WRITTEN.map((a) => DAILY.get(`${a.pillar}/${a.slug}`) ?? a),
+  ...[...DAILY.values()].filter((a) => !written.has(`${a.pillar}/${a.slug}`)),
+];
 
 assertNoDuplicateBodies(PROTESTANT_ARTICLES);
 assertUniqueArticleKeywords(PROTESTANT_ARTICLES);

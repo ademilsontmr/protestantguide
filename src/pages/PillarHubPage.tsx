@@ -4,7 +4,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { PILLARS, getPillarByPath, type PillarId } from "@/lib/pillars";
-import { getArticleMetasByPillar as getArticlesByPillar, getArticleMeta as getArticle, PILLAR_HUB_FAQ } from "@/data/articleCatalog";
+import { getArticleMetasByPillar as getArticlesByPillar, getArticleMeta as getArticle, getTopicSlugs, PILLAR_HUB_FAQ } from "@/data/articleCatalog";
 import { articlePath } from "@/data/articleTypes";
 import { PILLAR_TOPICS } from "@/data/pillarTopics";
 import { ArticleFaqSection } from "@/components/content/ArticleEeat";
@@ -110,7 +110,7 @@ export default function PillarHubPage() {
         </section>
 
         {topics.map((topic) => {
-          const topicArticles = topic.articleSlugs
+          const topicArticles = getTopicSlugs(pillar.id, topic)
             .map((slug) => getArticle(pillar.id, slug))
             .filter((a): a is NonNullable<typeof a> => Boolean(a));
           if (!topicArticles.length) return null;

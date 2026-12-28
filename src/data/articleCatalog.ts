@@ -4,6 +4,7 @@
  * Build-time code that needs bodies imports PROTESTANT_ARTICLES from ./protestantArticles instead.
  */
 import type { ArticleMeta } from "./articleTypes";
+import type { PillarTopic } from "./pillarTopics";
 import { ARTICLE_CATALOG, PILLAR_HUB_FAQ } from "./generated/articleCatalog.generated";
 
 export { ARTICLE_CATALOG, PILLAR_HUB_FAQ };
@@ -14,6 +15,12 @@ export function getArticleMeta(pillar: string, slug: string): ArticleMeta | unde
 
 export function getArticleMetasByPillar(pillar: string): ArticleMeta[] {
   return ARTICLE_CATALOG.filter((a) => a.pillar === pillar);
+}
+
+/** The articles of one section of a pillar page: the fixed list of pillarTopics.ts, then the daily articles that name it. */
+export function getTopicSlugs(pillar: string, topic: PillarTopic): string[] {
+  const daily = ARTICLE_CATALOG.filter((a) => a.pillar === pillar && a.topic === topic.id).map((a) => a.slug);
+  return [...new Set([...topic.articleSlugs, ...daily])];
 }
 
 /** Newest first: editorial date (updated ?? published), then tie-breakers. */
