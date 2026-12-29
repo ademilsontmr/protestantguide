@@ -1,0 +1,35 @@
+{
+  "lang": "en",
+  "geo": [
+    "US"
+  ],
+  "about": "protestants?|christians?|christianity|bible|churches|church|baptists?|southern baptist|methodists?|lutherans?|presbyterians?|anglicans?|episcopal\\w*|pentecostals?|evangelicals?|calvin\\w*|reformed|reformation|luther|gospel|psalms?|prayers?|pray|devotionals?|jesus|god|lent|easter|christmas|advent|communion|baptism|scripture|verses?|sermon|epistle",
+  "out": "near me|song|songs|lyrics|chords|movie|film|cast|series|images?|clip ?art|wallpaper|coloring|memes?|jokes?|crossword|quiz|jobs?|salary|scandal|abuse|lawsuit|arrest\\w*|trump|biden|vance|election|pdf|reddit|tattoo|shooting|killed|gifts?|tree|lights|football|basketball|score|game|games|school|university|college|hospital|health|insurance|store|shop|buy|amazon|street|god of war|god emperor|dune|download|app|dior|brothers|tagalog|in (spanish|hindi|tamil)|king jr|day off",
+  "seeds": [
+    "protestant",
+    "protestant vs catholic",
+    "do protestants",
+    "why do protestants",
+    "can protestants",
+    "what do protestants believe about",
+    "what do baptists believe about",
+    "what do methodists believe about",
+    "what do lutherans believe about",
+    "what do presbyterians believe about",
+    "do baptists",
+    "do lutherans",
+    "bible verses for",
+    "bible verses about",
+    "what does the bible say about",
+    "prayer for",
+    "morning prayer",
+    "prayer for the new year",
+    "devotional for",
+    "how to read the bible",
+    "bible reading plan {year}",
+    "lent for protestants",
+    "ash wednesday protestant",
+    "easter {year} christian",
+    "difference between baptist and"
+  ]
+}
