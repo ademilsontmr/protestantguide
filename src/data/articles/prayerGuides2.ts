@@ -221,7 +221,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The second habit was heaping up words: \"In praying, don't use vain repetitions, as the Gentiles do; for they think that they will be heard for their much speaking\" (verse 7). Then Jesus adds a line that lifts a great weight: \"your Father knows what things you need, before you ask him\" (verse 8). Prayer is not about briefing God or outlasting him. We come to him as his children, and our Father is glad to listen.",
+        text: "The second habit was heaping up words: \"In praying, don't use vain repetitions as the Gentiles do; for they think that they will be heard for their much speaking\" (verse 7). Then Jesus adds a line that lifts a great weight: \"your Father knows what things you need before you ask him\" (verse 8). Prayer is not about briefing God or outlasting him. We come to him as his children, and our Father is glad to listen.",
       },
       {
         type: "h2",
@@ -257,7 +257,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
         type: "ul",
         items: [
           "Adoration: worship God for his holiness, mercy, power, and faithfulness. The Psalms offer countless models.",
-          "Confession: acknowledge your sin honestly before God and accept his cleansing. \"If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness\" (1 John 1:9).",
+          "Confession: acknowledge your sin honestly before God and accept his cleansing. \"If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness\" (1 John 1:9).",
           "Thanksgiving: thank God for particular gifts, great and small. \"In everything give thanks, for this is the will of God in Christ Jesus toward you\" (1 Thessalonians 5:18).",
           "Supplication: present your requests and those of others. James urges, \"pray for one another, that you may be healed\" (James 5:16).",
         ],
@@ -280,7 +280,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jesus \"spoke a parable to them that they must always pray, and not give up\" (Luke 18:1), and he promised, \"Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you\" (Matthew 7:7). Perseverance does not mean persuading an unwilling God; it means remaining near a good God while we wait. Nearly every new pray-er runs into the hurdles below, and each has a practical answer:",
+        text: "Jesus \"spoke a parable to them that they must always pray and not give up\" (Luke 18:1), and he promised, \"Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you\" (Matthew 7:7). Perseverance does not mean persuading an unwilling God; it means remaining near a good God while we wait. Nearly every new pray-er runs into the hurdles below, and each has a practical answer:",
       },
       {
         type: "ul",
@@ -356,11 +356,11 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jesus kept this practice in plain view. When he fed the five thousand, \"he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves\" (Matthew 14:19). In John's account, \"Jesus took the loaves; and having given thanks, he distributed\" them (John 6:11). After he rose, at supper in Emmaus, \"he took the bread and gave thanks\" (Luke 24:30), and that familiar gesture opened the disciples' eyes. Paul did the same aboard a ship in a storm: he \"took bread, he gave thanks to God in the presence of all, then he broke it and began to eat\" (Acts 27:35), and his steady thankfulness heartened the terrified crew.",
+        text: "Jesus kept this practice in plain view. When he fed the five thousand, \"he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves\" (Matthew 14:19). In John's account, \"Jesus took the loaves, and having given thanks, he distributed\" them (John 6:11). After he rose, at supper in Emmaus, \"he took the bread and gave thanks\" (Luke 24:30), and that familiar gesture opened the disciples' eyes. Paul did the same aboard a ship in a storm: he took bread, and \"he gave thanks to God in the presence of all; then he broke it and began to eat\" (Acts 27:35), and his steady thankfulness heartened the terrified crew.",
       },
       {
         type: "p",
-        text: "Paul supplies the reasoning, too: \"every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving. For it is sanctified through the word of God and prayer\" (1 Timothy 4:4–5). Saying grace does not turn food into something sacred by magic. Rather, it accepts everyday food as God's gift and dedicates the meal to his glory, in line with \"whether therefore you eat, or drink, or whatever you do, do all to the glory of God\" (1 Corinthians 10:31).",
+        text: "Paul supplies the reasoning, too: \"every creature of God is good, and nothing is to be rejected if it is received with thanksgiving. For it is sanctified through the word of God and prayer\" (1 Timothy 4:4–5). Saying grace does not turn food into something sacred by magic. Rather, it accepts everyday food as God's gift and dedicates the meal to his glory, in line with \"whether therefore you eat or drink, or whatever you do, do all to the glory of God\" (1 Corinthians 10:31).",
       },
       {
         type: "h2",
@@ -473,7 +473,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         q: "Which Bible verse is best to read at bedtime?",
-        a: "A favorite is Psalm 4:8: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety.\" Psalm 3:5 and Proverbs 3:24 also bring comfort at night.",
+        a: "A favorite is Psalm 4:8: \"In peace I will both lay myself down and sleep, for you alone, Yahweh, make me live in safety.\" Psalm 3:5 and Proverbs 3:24 also bring comfort at night.",
       },
     ],
     sources: [
@@ -494,7 +494,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Among the Bible's best-loved verses for evening is David's: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety\" (Psalm 4:8). In the previous psalm he remembered, \"I laid myself down and slept. I awakened; for Yahweh sustains me\" (Psalm 3:5). Rest is God's gift: \"he gives sleep to his loved ones\" (Psalm 127:2). And while we close our eyes, God keeps watching: \"he who keeps Israel will neither slumber nor sleep\" (Psalm 121:4). For more on that promise, see our [Psalm 121 meaning](/bible-guides/psalm-121-meaning) study.",
+        text: "Among the Bible's best-loved verses for evening is David's: \"In peace I will both lay myself down and sleep, for you alone, Yahweh, make me live in safety\" (Psalm 4:8). In the previous psalm he remembered, \"I laid myself down and slept. I awakened, for Yahweh sustains me\" (Psalm 3:5). Rest is God's gift: \"he gives sleep to his loved ones\" (Psalm 127:2). And while we close our eyes, God keeps watching: \"he who keeps Israel will neither slumber nor sleep\" (Psalm 121:4). For more on that promise, see our [Psalm 121 meaning](/bible-guides/psalm-121-meaning) study.",
       },
       {
         type: "p",

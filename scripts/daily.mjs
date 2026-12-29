@@ -91,7 +91,7 @@ const letters = (s) => s.normalize("NFKD").replace(/[^a-z]/gi, "").toLowerCase()
 /** Every "quotation" (Book 1:2–3) must be the exact World English Bible text of those verses. Another translation is named: (John 3:7, KJV). */
 function quotes(g) {
   const bible = JSON.parse(zlib.gunzipSync(fs.readFileSync(at("data/web-bible-chapters.json.gz"))).toString("utf8")), wrong = [];
-  const REF = "((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+)(?::(\\d+)(?:[–-](\\d+))?)?(?!,? \\(?(?:KJV|ESV|NIV|CSB|NKJV|NASB|ASV|Geneva))";
+  const REF = "((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+)(?::(\\d+)(?:[–-](\\d+))?)?(?![\\d:–-])(?!,? \\(?(?:KJV|ESV|NIV|CSB|NKJV|NASB|ASV|Geneva))";
   for (const text of prose(g))
     for (const m of text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").matchAll(new RegExp(`(?:"([^"]{12,})"|“([^”]{12,})”)[.,;]? \\(${REF}`, "g"))) {
       const [, straight, curly, book, chapter, from, to] = m, id = `${book.toLowerCase().replace(/ /g, "-").replace(/^psalm$/, "psalms")}/${chapter}`;

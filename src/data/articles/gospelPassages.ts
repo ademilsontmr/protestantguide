@@ -92,7 +92,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "\"That if you will confess with your mouth that Jesus is Lord, and believe in your heart that God raised him from the dead, you will be saved. For with the heart, one believes resulting in righteousness; and with the mouth confession is made resulting in salvation.\" Paul pictures a response with two sides. In the heart, a person trusts that God raised Jesus, which includes trusting that his death truly dealt with sin and that he is alive today. With the mouth, that trust declares that Jesus is Lord. For Paul’s first readers that sentence carried risk, because the emperor insisted the title of lord belonged to him.",
+        text: "\"That if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes resulting in righteousness; and with the mouth confession is made resulting in salvation.\" Paul pictures a response with two sides. In the heart, a person trusts that God raised Jesus, which includes trusting that his death truly dealt with sin and that he is alive today. With the mouth, that trust declares that Jesus is Lord. For Paul’s first readers that sentence carried risk, because the emperor insisted the title of lord belonged to him.",
       },
       {
         type: "p",
@@ -199,7 +199,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "According to [Matthew 28](/bible/matthew/28), the eleven disciples meet the risen Jesus on a mountain in Galilee. Matthew candidly notes that on seeing him \"they bowed down to him, but some doubted.\" Jesus sends them anyway, without first demanding flawless faith. He commissions people who worship and still wrestle, which should hearten anyone who feels unready. The location is significant too. Earlier in his Gospel Matthew had described the area as \"Galilee of the Gentiles,\" an apt starting point for a mission aimed at every nation.",
+        text: "According to [Matthew 28](/bible/matthew/28), the eleven disciples meet the risen Jesus on a mountain in Galilee. Matthew candidly notes that on seeing him \"they bowed down to him; but some doubted.\" Jesus sends them anyway, without first demanding flawless faith. He commissions people who worship and still wrestle, which should hearten anyone who feels unready. The location is significant too. Earlier in his Gospel Matthew had described the area as \"Galilee of the Gentiles,\" an apt starting point for a mission aimed at every nation.",
       },
       {
         type: "h2",
@@ -259,7 +259,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Mark 16:15 gives a shorter form: \"He said to them, ‘Go into all the world, and preach the Good News to the whole creation.’\" It is worth knowing that this verse sits within Mark 16:9–20, a passage absent from the two oldest complete Greek manuscripts, both of which stop at verse 8. Most Bibles print the longer ending with an explanatory note. Many evangelical scholars consider it an early addition rather than Mark’s own conclusion, but its call to proclaim the gospel everywhere matches Matthew, Luke, and John exactly, so no teaching rests on it alone.",
+        text: "Mark 16:15 gives a shorter form: \"He said to them, ‘Go into all the world and preach the Good News to the whole creation.’\" It is worth knowing that this verse sits within Mark 16:9–20, a passage absent from the two oldest complete Greek manuscripts, both of which stop at verse 8. Most Bibles print the longer ending with an explanatory note. Many evangelical scholars consider it an early addition rather than Mark’s own conclusion, but its call to proclaim the gospel everywhere matches Matthew, Luke, and John exactly, so no teaching rests on it alone.",
       },
       {
         type: "h2",

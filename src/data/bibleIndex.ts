@@ -1,4 +1,4 @@
-/** Protestant canon (66 books) — chapter counts; text loaded via bible-api.com (WEB). */
+/** Protestant canon (66 books) — chapter counts; the text is data/web-bible-chapters.json.gz (WEB, from eBible.org). */
 export type BibleTestament = "old" | "new";
 
 export type BibleBookMeta = {

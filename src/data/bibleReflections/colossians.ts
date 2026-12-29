@@ -17,7 +17,7 @@ const colossians: BookReflections = {
     ], ask: "Which piece of the old clothing do you still reach for when you are under pressure?" },
     4: { title: "Mark is on his way", verse: 10, text: [
       "The end of this letter is a page of names, and there are stories folded inside them. Mark had once walked out on Paul, and Paul had refused to travel with him again. Now he is among the few who are a comfort to Paul in prison, and the church is told to welcome him. Onesimus was a runaway slave from Colossae, to judge from the letter to Philemon. Paul sends him home with the words “the faithful and beloved brother, who is one of you.”",
-      "Epaphras is there too, wrestling in prayer for the people back home. Luke the doctor sends greetings, and so does Demas, who will later leave. Paul asks them to pray, to be wise with outsiders, and to season their speech with salt. He signs with his own hand, and the chain is there when he does it: “remember my bonds.”",
+      "Epaphras is there too, wrestling in prayer for the people back home. Luke the doctor sends greetings, and so does Demas, who will later leave. Paul asks them to pray, to be wise with outsiders, and to season their speech with salt. He signs with his own hand, and the chain is there when he does it: “Remember my chains.”",
     ], ask: "Who once let you down and might now deserve to be welcomed back?" },
   },
 };

@@ -214,7 +214,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In the World English Bible, Jesus says: \"Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.\"",
+        text: "In the World English Bible, Jesus says: \"Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.\"",
       },
       {
         type: "h2",
@@ -226,7 +226,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Next comes the remarkable statement of verse 27: \"All things have been delivered to me by my Father. No one knows the Son, except the Father; neither does anyone know the Father, except the Son, and he to whom the Son desires to reveal him.\" The invitation arrives only after this. That sequence is significant: the one calling tired people to himself is the only one able to reveal the Father. His promise of rest rests on his unique relationship with God.",
+        text: "Next comes the remarkable statement of verse 27: \"All things have been delivered to me by my Father. No one knows the Son, except the Father; neither does anyone know the Father, except the Son and he to whom the Son desires to reveal him.\" The invitation arrives only after this. That sequence is significant: the one calling tired people to himself is the only one able to reveal the Father. His promise of rest rests on his unique relationship with God.",
       },
       {
         type: "h2",
@@ -250,7 +250,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "\"Take my yoke upon you, and learn from me\"",
+        text: "\"Take my yoke upon you and learn from me\"",
       },
       {
         type: "p",
@@ -388,7 +388,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Chapter 11 goes on to show what that faith looks like in real lives. The aim is to shepherd tired people, not to construct a theory. The writer wants struggling believers to realize that trusting God for unseen things is nothing odd; it is the ordinary pattern of God’s people through history, and it is the faith God approves. In the words of verse 2, \"by this, the elders obtained testimony.\"",
+        text: "Chapter 11 goes on to show what that faith looks like in real lives. The aim is to shepherd tired people, not to construct a theory. The writer wants struggling believers to realize that trusting God for unseen things is nothing odd; it is the ordinary pattern of God’s people through history, and it is the faith God approves. In the words of verse 2, \"by this, the elders obtained approval.\"",
       },
       {
         type: "h2",
@@ -420,7 +420,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The second phrase uses elenchos, a word that can mean persuasive evidence or the inner conviction it produces. Through faith, believers become convinced of realities invisible to the eye—God himself, his sovereign hand in history, and the heavenly homeland promised to his people. Verse 3 offers the first illustration: \"By faith, we understand that the universe has been framed by the word of God.\" No human witnessed creation, yet faith understands the cosmos did not make itself.",
+        text: "The second phrase uses elenchos, a word that can mean persuasive evidence or the inner conviction it produces. Through faith, believers become convinced of realities invisible to the eye—God himself, his sovereign hand in history, and the heavenly homeland promised to his people. Verse 3 offers the first illustration: \"By faith we understand that the universe has been framed by the word of God.\" No human witnessed creation, yet faith understands the cosmos did not make itself.",
       },
       {
         type: "h2",
@@ -770,7 +770,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Psalm 23:1 — \"Yahweh is my shepherd: I shall lack nothing.\"",
+          "Psalm 23:1 — \"Yahweh is my shepherd; I shall lack nothing.\"",
           "Matthew 6:33 — put the Kingdom first, and everyday necessities will be added.",
           "2 Corinthians 9:8 — God can make every grace overflow so that you abound in every good work.",
           "1 Timothy 6:6–8 — great gain comes from godliness joined with contentment.",

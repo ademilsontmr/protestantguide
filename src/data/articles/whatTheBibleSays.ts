@@ -96,7 +96,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "According to the New Testament, the old covenant's identity markers reach their fulfillment in Christ. Paul says, \"Let no one therefore judge you in eating, or in drinking, or with respect to a feast day or a new moon or a Sabbath day, which are a shadow of the things to come; but the body is Christ's\" (Colossians 2:16–17). Since the prohibition in verse 28 was linked to pagan grief rituals and to Israel's separate identity, most Protestant scholars classify it as ceremonial. The moral truth beneath it, that God's people must not take part in false worship, remains in force.",
+        text: "According to the New Testament, the old covenant's identity markers reach their fulfillment in Christ. Paul says, \"Let no one therefore judge you in eating or drinking, or with respect to a feast day or a new moon or a Sabbath day, which are a shadow of the things to come; but the body is Christ's\" (Colossians 2:16–17). Since the prohibition in verse 28 was linked to pagan grief rituals and to Israel's separate identity, most Protestant scholars classify it as ceremonial. The moral truth beneath it, that God's people must not take part in false worship, remains in force.",
       },
       {
         type: "h2",
@@ -117,7 +117,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Paul writes, \"Stand firm therefore in the liberty by which Christ has made us free\" (Galatians 5:1), and that freedom is genuine. Yet he quickly adds that liberty exists to serve love rather than to show off. Discussing food in another letter, he said: \"'All things are lawful for me,' but not all things are profitable. 'All things are lawful for me,' but not all things build up\" (1 Corinthians 10:23). He closed that argument with a rule that applies neatly to ink: \"Whether therefore you eat, or drink, or whatever you do, do all to the glory of God\" (1 Corinthians 10:31).",
+        text: "Paul writes, \"Stand firm therefore in the liberty by which Christ has made us free\" (Galatians 5:1), and that freedom is genuine. Yet he quickly adds that liberty exists to serve love rather than to show off. Discussing food in another letter, he said: \"'All things are lawful for me,' but not all things are profitable. 'All things are lawful for me,' but not all things build up\" (1 Corinthians 10:23). He closed that argument with a rule that applies neatly to ink: \"Whether therefore you eat or drink, or whatever you do, do all to the glory of God\" (1 Corinthians 10:31).",
       },
       {
         type: "p",
@@ -216,7 +216,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Malachi prophesied when Israelite husbands were casting off the women they had married in their youth. God rejected their offerings, saying \"Yahweh has been witness between you and the wife of your youth, against whom you have dealt treacherously, though she is your companion, and the wife of your covenant\" (Malachi 2:14). Then follows the much-quoted sentence: \"One who hates and divorces\", says Yahweh, the God of Israel, \"covers his garment with violence!\" (Malachi 2:16).",
+        text: "Malachi prophesied when Israelite husbands were casting off the women they had married in their youth. God rejected their offerings, saying \"Yahweh has been witness between you and the wife of your youth, against whom you have dealt treacherously, though she is your companion and the wife of your covenant\" (Malachi 2:14). Then follows the much-quoted sentence: \"One who hates and divorces\", says Yahweh, the God of Israel, \"covers his garment with violence!\" (Malachi 2:16).",
       },
       {
         type: "p",
@@ -232,7 +232,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "He went on: \"I tell you that whoever divorces his wife, except for sexual immorality, and marries another, commits adultery\" (Matthew 19:9; compare Matthew 5:32). So Jesus set a standard far higher than the casual divorce common in his day, while also stating an exception. Sexual betrayal ruptures the one-flesh bond in a way that can set the wronged spouse free. The complete conversation is in [Matthew 19](/bible/matthew/19).",
+        text: "He went on: \"I tell you that whoever divorces his wife, except for sexual immorality, and marries another commits adultery\" (Matthew 19:9; compare Matthew 5:32). So Jesus set a standard far higher than the casual divorce common in his day, while also stating an exception. Sexual betrayal ruptures the one-flesh bond in a way that can set the wronged spouse free. The complete conversation is in [Matthew 19](/bible/matthew/19).",
       },
       {
         type: "h2",
@@ -289,7 +289,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Some readers feel guilty about the part they played in a marriage that failed. Others bear injuries they did nothing to earn. The gospel addresses both. Writing to Corinthian believers, many with complicated histories, Paul said, \"Some of you were such, but you were washed. But you were sanctified. But you were justified in the name of the Lord Jesus, and in the Spirit of our God\" (1 Corinthians 6:11). The psalmist adds that God \"heals the broken in heart, and binds up their wounds\" (Psalm 147:3). If forgiving someone, or accepting forgiveness yourself, feels impossible, our [Bible verses about forgiveness](/christian-living/bible-verses-about-forgiveness) can be a place to begin.",
+        text: "Some readers feel guilty about the part they played in a marriage that failed. Others bear injuries they did nothing to earn. The gospel addresses both. Writing to Corinthian believers, many with complicated histories, Paul said, \"Some of you were such, but you were washed. You were sanctified. You were justified in the name of the Lord Jesus, and in the Spirit of our God\" (1 Corinthians 6:11). The psalmist adds that God \"heals the broken in heart, and binds up their wounds\" (Psalm 147:3). If forgiving someone, or accepting forgiveness yourself, feels impossible, our [Bible verses about forgiveness](/christian-living/bible-verses-about-forgiveness) can be a place to begin.",
       },
       {
         type: "ul",

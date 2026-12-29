@@ -97,7 +97,7 @@ export const wave2Solas: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Romans 4 uses Abraham as the test case. Abraham “believed God, and it was accounted to him for righteousness” (Genesis 15:6) years before circumcision or the law. Paul adds that God “justifies the ungodly” who simply trust him (4:5). Romans 5:1 draws the pastoral result: “Being therefore justified by faith, we have peace with God through our Lord Jesus Christ.”",
+        text: "Romans 4 uses Abraham as the test case. Abraham “believed God, and it was accounted to him for righteousness” (Romans 4:3, quoting Genesis 15:6) years before circumcision or the law. Paul adds that God “justifies the ungodly” who simply trust him (4:5). Romans 5:1 draws the pastoral result: “Being therefore justified by faith, we have peace with God through our Lord Jesus Christ.”",
       },
       {
         type: "p",
@@ -117,7 +117,7 @@ export const wave2Solas: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Imputation answers the question: on what basis can a holy God declare a sinner righteous? Protestants answer: on the basis of Christ’s righteousness, credited to the believer. 2 Corinthians 5:21 puts the exchange simply: God made Christ “to be sin on our behalf; so that in him we might become the righteousness of God.” Our sin is counted to him; his obedience is counted to us.",
+        text: "Imputation answers the question: on what basis can a holy God declare a sinner righteous? Protestants answer: on the basis of Christ’s righteousness, credited to the believer. 2 Corinthians 5:21 puts the exchange simply: God made Christ “to be sin on our behalf, so that in him we might become the righteousness of God.” Our sin is counted to him; his obedience is counted to us.",
       },
       {
         type: "p",
@@ -129,7 +129,7 @@ export const wave2Solas: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "James 2:24 says, “You see then that by works, a man is justified, and not only by faith” (WEB). Any honest treatment of sola fide has to face this verse. Protestant interpreters make three observations. First, James is attacking a “faith” that is mere agreement with no life, the kind demons have (2:19). Second, James uses “justified” to mean “shown to be righteous,” as Abraham’s offering of Isaac decades after Genesis 15 displayed the faith he already had. Third, Paul himself insists that faith works “through love” (Galatians 5:6).",
+        text: "James 2:24 says, “You see then that by works a man is justified, and not only by faith” (WEB). Any honest treatment of sola fide has to face this verse. Protestant interpreters make three observations. First, James is attacking a “faith” that is mere agreement with no life, the kind demons have (2:19). Second, James uses “justified” to mean “shown to be righteous,” as Abraham’s offering of Isaac decades after Genesis 15 displayed the faith he already had. Third, Paul himself insists that faith works “through love” (Galatians 5:6).",
       },
       {
         type: "p",
@@ -490,7 +490,7 @@ export const wave2Solas: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Paul writes: “For there is one God, and one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all” (1 Timothy 2:5–6, WEB). A mediator stands between two estranged parties to reconcile them. Only someone who fully belongs to both sides can do this perfectly. Jesus is true God and, as Paul stresses, truly “the man Christ Jesus.” He represents God to us and us to God.",
+        text: "Paul writes: “For there is one God and one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all” (1 Timothy 2:5–6, WEB). A mediator stands between two estranged parties to reconcile them. Only someone who fully belongs to both sides can do this perfectly. Jesus is true God and, as Paul stresses, truly “the man Christ Jesus.” He represents God to us and us to God.",
       },
       {
         type: "p",
@@ -650,7 +650,7 @@ export const wave2Solas: ProtestantArticle[] = [
       },
       {
         q: "How do you glorify God in ordinary work?",
-        a: "Protestants teach that any honest work done in faith, with skill and love for neighbor, glorifies God. That means doing the job well, treating coworkers and customers fairly, resting on the Sabbath, and seeing your work as service rather than self-promotion. Colossians 3:23 says to work heartily “as for the Lord, and not for men.”",
+        a: "Protestants teach that any honest work done in faith, with skill and love for neighbor, glorifies God. That means doing the job well, treating coworkers and customers fairly, resting on the Sabbath, and seeing your work as service rather than self-promotion. Colossians 3:23 says to work heartily “as for the Lord and not for men.”",
       },
       {
         q: "Why is soli Deo gloria considered the goal of the other solas?",
@@ -683,11 +683,11 @@ export const wave2Solas: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Hebrew word for glory, kavod, carries the sense of weight or heaviness: God’s glory is his real worth, the substance of who he is made visible. It filled the tabernacle (Exodus 40:34) and the temple (1 Kings 8:11). In the New Testament it is seen in Christ: “we saw his glory, such glory as of the one and only Son of the Father” (John 1:14, WEB). To “glorify” God is not to add anything to him but to recognize and reflect what is already there, the way a mirror reflects light.",
+        text: "The Hebrew word for glory, kavod, carries the sense of weight or heaviness: God’s glory is his real worth, the substance of who he is made visible. It filled the tabernacle (Exodus 40:34) and the temple (1 Kings 8:11). In the New Testament it is seen in Christ: “we saw his glory, such glory as of the only born Son of the Father” (John 1:14, WEB). To “glorify” God is not to add anything to him but to recognize and reflect what is already there, the way a mirror reflects light.",
       },
       {
         type: "p",
-        text: "Scripture also insists this glory is not shared with rivals. “I am Yahweh. That is my name. I will not give my glory to another” (Isaiah 42:8, WEB). The psalmist prays, “Not to us, Yahweh, not to us, but to your name give glory” (Psalm 115:1). And Paul, after eleven chapters on salvation in Romans, can only break into praise: “For of him, and through him, and to him, are all things. To him be the glory for ever! Amen” (Romans 11:36, WEB).",
+        text: "Scripture also insists this glory is not shared with rivals. “I am Yahweh. That is my name. I will not give my glory to another” (Isaiah 42:8, WEB). The psalmist prays, “Not to us, Yahweh, not to us, but to your name give glory” (Psalm 115:1). And Paul, after eleven chapters on salvation in Romans, can only break into praise: “For of him and through him and to him, are all things. To him be the glory for ever! Amen” (Romans 11:36, WEB).",
       },
       {
         type: "h2",
@@ -695,7 +695,7 @@ export const wave2Solas: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "“Whether therefore you eat, or drink, or whatever you do, do all to the glory of God” (1 Corinthians 10:31, WEB). The setting is surprisingly ordinary: whether Corinthian believers could eat meat that had been offered to idols. Paul answers that the food itself is not the issue; love for others and God’s honor are. So he applies God’s glory to the most mundane activity imaginable, a meal. If eating can be done to God’s glory, nothing is too small to count.",
+        text: "“Whether therefore you eat or drink, or whatever you do, do all to the glory of God” (1 Corinthians 10:31, WEB). The setting is surprisingly ordinary: whether Corinthian believers could eat meat that had been offered to idols. Paul answers that the food itself is not the issue; love for others and God’s honor are. So he applies God’s glory to the most mundane activity imaginable, a meal. If eating can be done to God’s glory, nothing is too small to count.",
       },
       {
         type: "p",

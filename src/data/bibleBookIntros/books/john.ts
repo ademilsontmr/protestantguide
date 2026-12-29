@@ -81,7 +81,7 @@ const intro: BibleBookIntro = {
     {
       "ref": "John 3:16",
       "chapter": 3,
-      "note": "God so loved the world that he gave his one and only Son, so that whoever believes in him should have eternal life."
+      "note": "God so loved the world that he gave his only born Son, so that whoever believes in him should have eternal life."
     },
     {
       "ref": "John 11:25",

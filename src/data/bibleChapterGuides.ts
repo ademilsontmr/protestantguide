@@ -125,7 +125,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       },
     ],
     keyVerses: [
-      { ref: "Psalm 23:1", note: "“Yahweh is my shepherd: I shall lack nothing.”" },
+      { ref: "Psalm 23:1", note: "“Yahweh is my shepherd; I shall lack nothing.”" },
       { ref: "Psalm 23:3", note: "He restores my soul and guides me for his name's sake." },
       { ref: "Psalm 23:4", note: "The valley of the shadow of death; “you are with me.”" },
       { ref: "Psalm 23:6", note: "Goodness and loving kindness all my days; dwelling in God's house forever." },
@@ -543,7 +543,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
         heading: "Simeon's song and the light for the nations",
         paragraphs: [
           "Simeon's words in verses 29–32 are sung in many churches as the Nunc Dimittis, from its first words in Latin. He calls the child a light for revelation to the nations and the glory of Israel, so the salvation born in Bethlehem is for every people, not one nation alone.",
-          "Simeon also warns Mary that her son is set for the falling and rising of many and that a sword will pierce her own soul. Even in the first weeks of Jesus' life, Luke points ahead to the cross. The joy of Christmas and the cost of redemption belong to the same story.",
+          "Simeon also warns Mary that her son is appointed for the falling and rising of many and that a sword will pierce her own soul. Even in the first weeks of Jesus' life, Luke points ahead to the cross. The joy of Christmas and the cost of redemption belong to the same story.",
         ],
       },
     ],
@@ -797,7 +797,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       {
         heading: "Summary of John 1",
         paragraphs: [
-          "The prologue (verses 1–18) introduces Jesus as the Word, the Greek Logos. He existed in the beginning, was with God, and was God. All things were made through him, and in him was the life that is the light of humanity. John the Baptist came as a witness to that light. The world did not recognize the Word and his own people did not receive him, but all who receive him are given the right to become God's children. Then comes the center of the passage: \"The Word became flesh, and lived among us\" (verse 14).",
+          "The prologue (verses 1–18) introduces Jesus as the Word, the Greek Logos. He existed in the beginning, was with God, and was God. All things were made through him, and in him was the life that is the light of humanity. John the Baptist came as a witness to that light. The world did not recognize the Word and his own people did not receive him, but all who receive him are given the right to become God's children. Then comes the center of the passage: \"The Word became flesh and lived among us\" (verse 14).",
           "Verses 19–34 record the testimony of John the Baptist. Questioned by priests and Levites from Jerusalem, he denies being the Christ, Elijah, or the Prophet and calls himself \"the voice of one crying in the wilderness.\" The next day he sees Jesus and says, \"Behold, the Lamb of God, who takes away the sin of the world!\" and testifies that he saw the Spirit descend on him.",
           "Verses 35–51 tell how the first disciples came to Jesus. Two of John's disciples follow him, one of them Andrew, who finds his brother Simon and brings him to Jesus, who renames him Cephas, or Peter. Jesus calls Philip, and Philip finds Nathanael, who doubts that anything good can come from Nazareth until Jesus shows he already knows him. Nathanael confesses, \"Rabbi, you are the Son of God! You are King of Israel!\" and Jesus promises he will see greater things.",
         ],
@@ -817,7 +817,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       {
         heading: "Grace and truth through Jesus Christ",
         paragraphs: [
-          "Verses 16–18 compare the two great moments of revelation. \"The law was given through Moses. Grace and truth were realized through Jesus Christ.\" John does not dismiss the law, which was God's gift, but shows its fulfillment. No one has seen God, yet \"the one and only Son, who is in the bosom of the Father, has declared him.\" If you want to know what God is like, look at Jesus.",
+          "Verses 16–18 compare the two great moments of revelation. \"The law was given through Moses. Grace and truth were realized through Jesus Christ.\" John does not dismiss the law, which was God's gift, but shows its fulfillment. No one has seen God, yet \"the only born Son, who is in the bosom of the Father, has declared him.\" If you want to know what God is like, look at Jesus.",
         ],
       },
     ],
@@ -1027,7 +1027,7 @@ export const BIBLE_CHAPTER_GUIDES: Record<string, BibleChapterGuide> = {
       {
         heading: "Can a Christian be angry without sinning?",
         paragraphs: [
-          "Verse 26 quotes Psalm 4:4: “Be angry, and don't sin.” Paul assumes that some anger is right, such as anger at injustice, but he puts two guards around it. Deal with it quickly, before the day ends, and do not let it become a foothold for the devil. By verse 31 the unresolved kind of anger, bitterness, wrath, and slander must be put away completely.",
+          "Verse 26 echoes Psalm 4:4: “Be angry, and don't sin.” Paul assumes that some anger is right, such as anger at injustice, but he puts two guards around it. Deal with it quickly, before the day ends, and do not let it become a foothold for the devil. By verse 31 the unresolved kind of anger, bitterness, wrath, and slander must be put away completely.",
         ],
       },
     ],

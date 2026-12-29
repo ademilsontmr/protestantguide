@@ -17,8 +17,8 @@ export const biographiesPart5: ProtestantArticle[] = [
     sources: [
       { label: "Britannica — Dwight L. Moody", url: "https://www.britannica.com/biography/Dwight-L-Moody" },
       {
-        label: "Christian History Institute — Dwight L. Moody (Christian History issue 25)",
-        url: "https://christianhistoryinstitute.org/magazine/issue/dwight-l-moody",
+        label: "Christian History — Dwight L. Moody (issue 25)",
+        url: "https://www.christianitytoday.com/christian-history/1990/issue-25/",
       },
       { label: "Moody Bible Institute", url: "https://www.moody.edu/" },
     ],
@@ -164,8 +164,8 @@ export const biographiesPart5: ProtestantArticle[] = [
     sources: [
       { label: "Britannica — William Carey", url: "https://www.britannica.com/biography/William-Carey" },
       {
-        label: "Christian History Institute — William Carey (Christian History issue 36)",
-        url: "https://christianhistoryinstitute.org/magazine/issue/william-carey",
+        label: "Christian History — William Carey (issue 36)",
+        url: "https://www.christianitytoday.com/christian-history/1992/issue-36/",
       },
       { label: "BMS World Mission", url: "https://www.bmsworldmission.org/" },
     ],
@@ -308,8 +308,8 @@ export const biographiesPart5: ProtestantArticle[] = [
     sources: [
       { label: "Britannica — Hudson Taylor", url: "https://www.britannica.com/biography/James-Hudson-Taylor" },
       {
-        label: "Christian History Institute — Hudson Taylor (Christian History issue 52)",
-        url: "https://christianhistoryinstitute.org/magazine/issue/hudson-taylor",
+        label: "Christian History — Hudson Taylor (issue 52)",
+        url: "https://www.christianitytoday.com/christian-history/1996/issue-52/",
       },
       { label: "OMF International", url: "https://omf.org/" },
     ],
@@ -413,7 +413,7 @@ export const biographiesPart5: ProtestantArticle[] = [
       { type: "h2", text: "Faith, prayer, and a missionary’s theology" },
       {
         type: "p",
-        text: "Taylor wrote no systematic theology, but his convictions were plainly evangelical: the lostness of those without Christ, the urgency of reaching them, God’s faithfulness to provide, and the need for a holy life united with Christ. He is credited with the maxim that God’s work done in God’s way will never lack God’s supply; whatever its exact wording, it summarizes how he lived. He grounded it in promises like Philippians 4:19: “my God shall supply all your need according to his riches in glory by Christ Jesus.”",
+        text: "Taylor wrote no systematic theology, but his convictions were plainly evangelical: the lostness of those without Christ, the urgency of reaching them, God’s faithfulness to provide, and the need for a holy life united with Christ. He is credited with the maxim that God’s work done in God’s way will never lack God’s supply; whatever its exact wording, it summarizes how he lived. He grounded it in promises like Philippians 4:19: “my God shall supply all your need according to his riches in glory by Christ Jesus” (KJV).",
       },
       {
         type: "p",

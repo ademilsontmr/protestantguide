@@ -85,7 +85,7 @@ export const christmasSeasonArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Before the wrapping paper flies, take one minute. Lord, this morning we celebrate the greatest gift ever given. As we open presents, remind us that \"God so loved the world, that he gave his one and only Son\" (John 3:16). Make us grateful rather than greedy, generous rather than distracted, and glad in the people you have given us. Let this day be full of laughter and full of you. Amen.",
+        text: "Before the wrapping paper flies, take one minute. Lord, this morning we celebrate the greatest gift ever given. As we open presents, remind us that \"God so loved the world, that he gave his only born Son\" (John 3:16). Make us grateful rather than greedy, generous rather than distracted, and glad in the people you have given us. Let this day be full of laughter and full of you. Amen.",
       },
       {
         type: "h2",
@@ -187,7 +187,7 @@ export const christmasSeasonArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Two Gospels describe the birth. Matthew 1–2 tells it from Joseph's side: the angel's message in a dream, the birth in Bethlehem, the visit of the wise men, and the escape to Egypt. Luke 1–2 tells it from Mary's: Gabriel's announcement, the journey for the census, the manger, and the shepherds. John 1:14 states its meaning in one line: \"The Word became flesh, and lived among us.\" Paul adds that \"when the fullness of the time came, God sent out his Son, born to a woman\" (Galatians 4:4). The event at the heart of Christmas is not a later legend; it is the hinge of the New Testament. For a chapter-by-chapter map of both accounts, see [where the Christmas story is in the Bible](/bible-guides/where-is-the-christmas-story-in-the-bible).",
+        text: "Two Gospels describe the birth. Matthew 1–2 tells it from Joseph's side: the angel's message in a dream, the birth in Bethlehem, the visit of the wise men, and the escape to Egypt. Luke 1–2 tells it from Mary's: Gabriel's announcement, the journey for the census, the manger, and the shepherds. John 1:14 states its meaning in one line: \"The Word became flesh and lived among us.\" Paul adds that \"when the fullness of the time came, God sent out his Son, born to a woman\" (Galatians 4:4). The event at the heart of Christmas is not a later legend; it is the hinge of the New Testament. For a chapter-by-chapter map of both accounts, see [where the Christmas story is in the Bible](/bible-guides/where-is-the-christmas-story-in-the-bible).",
       },
       {
         type: "p",
@@ -307,10 +307,10 @@ export const christmasSeasonArticles2: ProtestantArticle[] = [
         type: "ul",
         items: [
           "\"Glory to God in the highest, on earth peace, good will toward men.\" — Luke 2:14",
-          "\"They shall call his name Immanuel; which is, being interpreted, 'God with us.'\" — Matthew 1:23",
+          "\"They shall call his name Immanuel, which is, being interpreted, 'God with us.'\" — Matthew 1:23",
           "\"For a child is born to us. A son is given to us.\" — Isaiah 9:6",
           "\"Now thanks be to God for his unspeakable gift!\" — 2 Corinthians 9:15",
-          "\"The Word became flesh, and lived among us.\" — John 1:14",
+          "\"The Word became flesh and lived among us.\" — John 1:14",
           "\"For there is born to you today, in David's city, a Savior, who is Christ the Lord.\" — Luke 2:11",
         ],
       },
@@ -325,7 +325,7 @@ export const christmasSeasonArticles2: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "\"For God so loved the world, that he gave his one and only Son.\" (John 3:16) — Message: Of all God's gifts this year, our family is near the top of the list. Merry Christmas, with love.",
+          "\"For God so loved the world, that he gave his only born Son.\" (John 3:16) — Message: Of all God's gifts this year, our family is near the top of the list. Merry Christmas, with love.",
           "\"Yahweh has done great things for us, and we are glad.\" (Psalm 126:3) — Message: Looking back on this year, we can only say this verse with you. So grateful to celebrate his birth together.",
           "\"But Mary kept all these sayings, pondering them in her heart.\" (Luke 2:19) — Message: For the new parents: may you treasure every small moment of this first Christmas, just as Mary did.",
         ],
@@ -445,7 +445,7 @@ export const christmasSeasonArticles2: ProtestantArticle[] = [
         items: [
           "Isaiah 9:2 — \"The people who walked in darkness have seen a great light.\"",
           "John 1:5 — \"The light shines in the darkness, and the darkness hasn't overcome it.\"",
-          "Matthew 1:23 — \"They shall call his name Immanuel; which is, being interpreted, 'God with us.'\"",
+          "Matthew 1:23 — \"They shall call his name Immanuel, which is, being interpreted, 'God with us.'\"",
           "John 8:12 — \"I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.\"",
         ],
       },
@@ -460,7 +460,7 @@ export const christmasSeasonArticles2: ProtestantArticle[] = [
           "Psalm 147:3 — \"He heals the broken in heart, and binds up their wounds.\"",
           "Matthew 5:4 — \"Blessed are those who mourn, for they shall be comforted.\"",
           "Psalm 23:4 — \"Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me.\"",
-          "2 Corinthians 1:3–4 — \"the Father of mercies and God of all comfort; who comforts us in all our affliction, that we may be able to comfort those who are in any affliction.\"",
+          "2 Corinthians 1:3–4 — \"the Father of mercies and God of all comfort, who comforts us in all our affliction, that we may be able to comfort those who are in any affliction.\"",
           "Matthew 11:28 — \"Come to me, all you who labor and are heavily burdened, and I will give you rest.\"",
         ],
       },
@@ -485,7 +485,7 @@ export const christmasSeasonArticles2: ProtestantArticle[] = [
         items: [
           "1 Thessalonians 4:13–14 — \"we don't want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don't grieve like the rest, who have no hope. For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus.\"",
           "John 11:25–26 — \"I am the resurrection and the life. He who believes in me will still live, even if he dies.\"",
-          "Revelation 21:4 — \"He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more.\"",
+          "Revelation 21:4 — \"He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more.\"",
           "Psalm 30:5 — \"Weeping may stay for the night, but joy comes in the morning.\"",
         ],
       },

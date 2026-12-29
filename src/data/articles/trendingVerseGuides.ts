@@ -29,7 +29,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
       },
       {
         q: "Which Gospels tell the story of Jesus' birth?",
-        a: "Only Matthew and Luke narrate the birth. Mark begins with John the Baptist and Jesus as an adult. John does not narrate the birth but explains its meaning: \"The Word became flesh, and lived among us\" (John 1:14).",
+        a: "Only Matthew and Luke narrate the birth. Mark begins with John the Baptist and Jesus as an adult. John does not narrate the birth but explains its meaning: \"The Word became flesh and lived among us\" (John 1:14).",
       },
       {
         q: "Were there three wise men?",
@@ -85,7 +85,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luke writes as a careful historian (Luke 1:1–4), so he anchors the birth in world events: \"a decree went out from Caesar Augustus that all the world should be enrolled\" (Luke 2:1). Joseph, \"of the house and family of David,\" travels from Nazareth to Bethlehem with Mary, \"who was pledged to be married to him as wife, being pregnant\" (Luke 2:4–5). There \"she gave birth to her firstborn son. She wrapped him in bands of cloth, and laid him in a feeding trough, because there was no room for them in the inn\" (Luke 2:7).",
+        text: "Luke writes as a careful historian (Luke 1:1–4), so he anchors the birth in world events: \"a decree went out from Caesar Augustus that all the world should be enrolled\" (Luke 2:1). Joseph, \"of the house and family of David,\" travels from Nazareth to Bethlehem with Mary, \"who was pledged to be married to him as wife, being pregnant\" (Luke 2:4–5). There \"she gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn\" (Luke 2:7).",
       },
       {
         type: "p",
@@ -101,7 +101,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Matthew opens with a genealogy that traces Jesus through David back to Abraham, presenting him as the promised King and the offspring through whom all nations would be blessed. Then he tells of Joseph, a righteous man who planned to end his engagement quietly until an angel appeared in a dream: \"Joseph, son of David, don't be afraid to take to yourself Mary, your wife, for that which is conceived in her is of the Holy Spirit. She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins\" (Matthew 1:20–21). Matthew adds that this fulfilled Isaiah's word: \"They shall call his name Immanuel; which is, being interpreted, 'God with us'\" (Matthew 1:23).",
+        text: "Matthew opens with a genealogy that traces Jesus through David back to Abraham, presenting him as the promised King and the offspring through whom all nations would be blessed. Then he tells of Joseph, a righteous man who planned to end his engagement quietly until an angel appeared in a dream: \"Joseph, son of David, don't be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit. She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins\" (Matthew 1:20–21). Matthew adds that this fulfilled Isaiah's word: \"They shall call his name Immanuel, which is, being interpreted, 'God with us'\" (Matthew 1:23).",
       },
       {
         type: "p",
@@ -147,7 +147,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Mark skips the birth and begins with John the Baptist. John's Gospel does not narrate the night in Bethlehem but tells us who was born: \"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1), and \"The Word became flesh, and lived among us\" (John 1:14). Paul gives the same truth in one sentence: \"when the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law\" (Galatians 4:4–5). Christmas is not only the story of a baby; it is the incarnation of the eternal Son, who came to save sinners.",
+        text: "Mark skips the birth and begins with John the Baptist. John's Gospel does not narrate the night in Bethlehem but tells us who was born: \"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1), and \"The Word became flesh and lived among us\" (John 1:14). Paul gives the same truth in one sentence: \"when the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law\" (Galatians 4:4–5). Christmas is not only the story of a baby; it is the incarnation of the eternal Son, who came to save sinners.",
       },
       {
         type: "h2",
@@ -181,7 +181,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
     faq: [
       {
         q: "What Old Testament verse predicts that Jesus would be born in Bethlehem?",
-        a: "Micah 5:2: \"But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me that is to be ruler in Israel; whose goings out are from of old, from ancient times.\" The chief priests quoted it to Herod in Matthew 2:5–6.",
+        a: "Micah 5:2: \"But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times.\" The chief priests quoted it to Herod in Matthew 2:5–6.",
       },
       {
         q: "Does Isaiah 7:14 really predict a virgin birth?",
@@ -218,7 +218,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Before listing the passages, it helps to see that \"fulfilled\" works in two ways in the Gospels. Some texts are direct predictions: Micah names Bethlehem as the birthplace of Israel's ruler, and Jesus is born there. Others are patterns, or types: events in Israel's history that point beyond themselves and reach their full meaning in Christ. When Matthew applies \"Out of Egypt I called my son\" (Hosea 11:1) to Jesus, he knows Hosea was speaking of Israel's exodus. His point is that Jesus relives Israel's story faithfully as the true Son. Both kinds of fulfillment rest on the same conviction: \"however many are the promises of God, in him is the 'Yes'\" (2 Corinthians 1:20).",
+        text: "Before listing the passages, it helps to see that \"fulfilled\" works in two ways in the Gospels. Some texts are direct predictions: Micah names Bethlehem as the birthplace of Israel's ruler, and Jesus is born there. Others are patterns, or types: events in Israel's history that point beyond themselves and reach their full meaning in Christ. When Matthew applies Hosea 11:1 to Jesus, \"Out of Egypt I called my son\" (Matthew 2:15), he knows Hosea was speaking of Israel's exodus. His point is that Jesus relives Israel's story faithfully as the true Son. Both kinds of fulfillment rest on the same conviction: \"however many are the promises of God, in him is the 'Yes'\" (2 Corinthians 1:20).",
       },
       {
         type: "h2",
@@ -236,7 +236,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
         type: "ul",
         items: [
           "Abraham (Genesis 12:3): \"All the families of the earth will be blessed through you.\" Paul says the promised offspring is ultimately one person, \"which is Christ\" (Galatians 3:16), and Matthew opens by calling Jesus \"the son of Abraham\" (Matthew 1:1).",
-          "Judah (Genesis 49:10): \"The scepter will not depart from Judah... until he comes to whom it belongs. To him will the obedience of the peoples be.\" Jesus is born of the tribe of Judah (Hebrews 7:14; Revelation 5:5).",
+          "Judah (Genesis 49:10): \"The scepter will not depart from Judah... until he comes to whom it belongs. The obedience of the peoples will be to him.\" Jesus is born of the tribe of Judah (Hebrews 7:14; Revelation 5:5).",
           "A star and a scepter (Numbers 24:17): \"A star will come out of Jacob. A scepter will rise out of Israel.\" The image of a royal star stands behind the wise men's question about the newborn King (Matthew 2:2).",
           "David (2 Samuel 7:12–13): God promised David an offspring whose kingdom he would establish, \"and I will establish the throne of his kingdom forever.\" Gabriel told Mary, \"The Lord God will give him the throne of his father David... There will be no end to his Kingdom\" (Luke 1:32–33).",
         ],
@@ -267,7 +267,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "By the time of the exile, David's royal family looked like a felled tree. Isaiah promised new life from the stump: \"A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit. Yahweh's Spirit will rest on him\" (Isaiah 11:1–2). Jeremiah repeated the hope: \"I will raise to David a righteous Branch, and he will reign as king and deal wisely\" (Jeremiah 23:5). The genealogies in Matthew 1 and Luke 3 exist to show that Jesus is that Branch, descended from Jesse and David, born when the family had sunk into obscurity in a small town in Galilee.",
+        text: "By the time of the exile, David's royal family looked like a felled tree. Isaiah promised new life from the stump: \"A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit. Yahweh's Spirit will rest on him\" (Isaiah 11:1–2). Jeremiah repeated the hope: \"I will raise to David a righteous Branch; and he will reign as king and deal wisely\" (Jeremiah 23:5). The genealogies in Matthew 1 and Luke 3 exist to show that Jesus is that Branch, descended from Jesse and David, born when the family had sunk into obscurity in a small town in Galilee.",
       },
       {
         type: "h2",
@@ -275,7 +275,7 @@ export const trendingVerseGuideArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Micah 5:2 is the clearest geographical prophecy: \"But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me that is to be ruler in Israel; whose goings out are from of old, from ancient times.\" When Herod asked where the Messiah would be born, the chief priests answered without hesitation: \"In Bethlehem of Judea, for this is written through the prophet\" (Matthew 2:5–6). Luke shows how God brought it about through a Roman census that moved a couple from Nazareth to David's town (Luke 2:1–4). Micah's last line also matters: the ruler's \"goings out are from of old.\" The child born in Bethlehem did not begin to exist there.",
+        text: "Micah 5:2 is the clearest geographical prophecy: \"But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times.\" When Herod asked where the Messiah would be born, the chief priests answered without hesitation: \"In Bethlehem of Judea, for this is written through the prophet\" (Matthew 2:5–6). Luke shows how God brought it about through a Roman census that moved a couple from Nazareth to David's town (Luke 2:1–4). Micah's last line also matters: the ruler's \"goings out are from of old.\" The child born in Bethlehem did not begin to exist there.",
       },
       {
         type: "h2",

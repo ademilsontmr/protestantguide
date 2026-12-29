@@ -81,7 +81,7 @@ export const januarySeasonArticles: ProtestantArticle[] = [
         items: [
           "A normal fast: no food, but water. After his baptism Jesus \"fasted forty days and forty nights\" and \"was hungry afterward\" (Matthew 4:2). Hunger, not thirst, is mentioned.",
           "An absolute fast: no food and no water, kept only briefly. Facing the king, Esther asked the Jews of Susa to \"neither eat nor drink three days, night or day\" (Esther 4:16). Going without water is dangerous and the Bible never presents it as a long-term practice.",
-          "A partial fast: a restricted diet rather than none. Daniel mourned three weeks and says, \"I ate no pleasant bread. No meat or wine came into my mouth\" (Daniel 10:3). This is the basis of the modern Daniel Fast.",
+          "A partial fast: a restricted diet rather than none. Daniel mourned three weeks and says, \"I ate no pleasant food. No meat or wine came into my mouth\" (Daniel 10:3). This is the basis of the modern Daniel Fast.",
           "A corporate fast: a whole community called to fast together. Joel summons Judah to \"turn to me with all your heart, and with fasting\" (Joel 2:12); Ezra proclaimed a fast at the river Ahava before a dangerous journey (Ezra 8:21); even pagan Nineveh \"proclaimed a fast\" when Jonah preached (Jonah 3:5).",
           "A regular or appointed fast: Israel's Day of Atonement, when the people were to \"afflict your souls\" (Leviticus 16:29), is the only fast the Law of Moses required. Later Judaism added others, and by Jesus' day a Pharisee could boast, \"I fast twice a week\" (Luke 18:12).",
         ],
@@ -97,9 +97,9 @@ export const januarySeasonArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Repentance: Israel at Mizpah, Nineveh under Jonah's preaching, and Joel's call to \"tear your heart, and not your garments\" (Joel 2:13).",
+          "Repentance: Israel at Mizpah, Nineveh under Jonah's preaching, and Joel's call to \"tear your heart and not your garments\" (Joel 2:13).",
           "Grief: David and his men mourned and fasted for Saul and Jonathan (2 Samuel 1:12).",
-          "Seeking guidance and protection: Ezra's company \"fasted and begged our God for this: and he granted our request\" (Ezra 8:23).",
+          "Seeking guidance and protection: Ezra's company \"fasted and begged our God for this, and he granted our request\" (Ezra 8:23).",
           "Intercession in a crisis: Esther before the king; Nehemiah for Jerusalem; Daniel for his exiled people.",
           "Commissioning for ministry: in Antioch the church \"fasted and prayed and laid their hands on\" Barnabas and Saul before sending them out (Acts 13:3), and Paul and Barnabas appointed elders \"with fasting\" (Acts 14:23).",
           "Waiting on God: the widow Anna served in the temple \"with fastings and petitions night and day\" while she waited for the Messiah (Luke 2:37).",
@@ -111,7 +111,7 @@ export const januarySeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In the Sermon on the Mount Jesus places fasting beside giving and prayer as ordinary parts of devotion, and in each case he warns against doing it for an audience: \"when you fast, don't be like the hypocrites, with sad faces... But you, when you fast, anoint your head, and wash your face; so that you are not seen by men to be fasting, but by your Father who is in secret\" (Matthew 6:16–18). The hidden fast is the real one. Telling people about your fast so they think well of you, Jesus says, is a reward already collected.",
+        text: "In the Sermon on the Mount Jesus places fasting beside giving and prayer as ordinary parts of devotion, and in each case he warns against doing it for an audience: \"when you fast, don't be like the hypocrites, with sad faces... But you, when you fast, anoint your head and wash your face, so that you are not seen by men to be fasting, but by your Father who is in secret\" (Matthew 6:16–18). The hidden fast is the real one. Telling people about your fast so they think well of you, Jesus says, is a reward already collected.",
       },
       {
         type: "p",
@@ -216,11 +216,11 @@ export const januarySeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Two passages in Daniel stand behind the practice. In chapter 1, Daniel and his friends have been carried off to Babylon and assigned food from the king's table. \"Daniel purposed in his heart that he would not defile himself with the king's dainties, nor with the wine which he drank\" (Daniel 1:8). He asks for a ten-day test: \"let them give us vegetables to eat, and water to drink\" (Daniel 1:12). At the end, the four young men look healthier than the rest, and God gives them wisdom and understanding (Daniel 1:15–17).",
+        text: "Two passages in Daniel stand behind the practice. In chapter 1, Daniel and his friends have been carried off to Babylon and assigned food from the king's table. \"Daniel purposed in his heart that he would not defile himself with the king's delicacies, nor with the wine which he drank\" (Daniel 1:8). He asks for a ten-day test: \"let them give us vegetables to eat and water to drink\" (Daniel 1:12). At the end, the four young men look healthier than the rest, and God gives them wisdom and understanding (Daniel 1:15–17).",
       },
       {
         type: "p",
-        text: "In chapter 10, decades later, Daniel is an old man. \"In those days I, Daniel, was mourning three whole weeks. I ate no pleasant bread. No meat or wine came into my mouth. I didn't anoint myself at all, until three whole weeks were fulfilled\" (Daniel 10:2–3). At the end of those 21 days an angel tells him, \"from the first day that you set your heart to understand, and to humble yourself before your God, your words were heard\" (Daniel 10:12).",
+        text: "In chapter 10, decades later, Daniel is an old man. \"In those days I, Daniel, was mourning three whole weeks. I ate no pleasant food. No meat or wine came into my mouth. I didn't anoint myself at all, until three whole weeks were fulfilled\" (Daniel 10:2–3). At the end of those 21 days an angel tells him, \"from the first day that you set your heart to understand, and to humble yourself before your God, your words were heard\" (Daniel 10:12).",
       },
       {
         type: "p",
@@ -232,7 +232,7 @@ export const januarySeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The modern Daniel Fast food list is an application of those passages: vegetables and water from Daniel 1, no \"pleasant bread,\" meat, or wine from Daniel 10. Churches differ in the details, so follow your congregation's guidelines if you are fasting together. A typical list looks like this.",
+        text: "The modern Daniel Fast food list is an application of those passages: vegetables and water from Daniel 1, no \"pleasant food,\" meat, or wine from Daniel 10. Churches differ in the details, so follow your congregation's guidelines if you are fasting together. A typical list looks like this.",
       },
       {
         type: "ul",
@@ -491,7 +491,7 @@ export const januarySeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "James warns against boasting about next year's plans, \"whereas you don't know what your life will be like tomorrow\" (James 4:14), and teaches us to say, \"If the Lord wills, we will both live, and do this or that\" (James 4:15). That does not forbid goals; it puts them under God. Try writing each resolution as a request: instead of \"I will read the Bible every day,\" pray, \"Lord, give me a hunger for your Word and help me read it daily.\" Then pair the prayer with a plan, such as one of our [Bible reading plans](/devotionals/bible-reading-plan) or a season of [prayer and fasting](/christian-living/what-does-the-bible-say-about-fasting).",
+        text: "James warns against boasting about next year's plans, \"yet you don't know what your life will be like tomorrow\" (James 4:14), and teaches us to say, \"If the Lord wills, we will both live, and do this or that\" (James 4:15). That does not forbid goals; it puts them under God. Try writing each resolution as a request: instead of \"I will read the Bible every day,\" pray, \"Lord, give me a hunger for your Word and help me read it daily.\" Then pair the prayer with a plan, such as one of our [Bible reading plans](/devotionals/bible-reading-plan) or a season of [prayer and fasting](/christian-living/what-does-the-bible-say-about-fasting).",
       },
       {
         type: "p",

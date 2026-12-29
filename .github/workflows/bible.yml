@@ -1,0 +1,38 @@
+# Compares the Bible of the site with its publisher, eBible.org, every Monday (docs/daily.md). It never touches main: the
+# result goes to the bible-status branch, for the control panel, and the run fails when something differs.
+name: Official Bible text
+on:
+  schedule:
+    - cron: "50 11 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: bible
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run -s catalog
+      - run: node --test scripts/check-bible.test.mjs
+      - run: npm run -s check:bible -- "$RUNNER_TEMP/status.json"
+      - name: Replace the bible-status branch
+        if: always()
+        run: |
+          test -f "$RUNNER_TEMP/status.json" || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -f --orphan bible-status
+          git rm -rfq --cached .
+          cp "$RUNNER_TEMP/status.json" status.json
+          git add -f status.json
+          git commit -qm "[CF-Pages-Skip] Official Bible text"
+          git push -qf origin bible-status

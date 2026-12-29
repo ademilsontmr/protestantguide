@@ -436,7 +436,7 @@ export const wave2ConfessionsB: ProtestantArticle[] = [
       { type: "h3", text: "“The third day he rose again from the dead”" },
       {
         type: "p",
-        text: "The resurrection is bodily and historical. Paul calls it “of first importance” (1 Corinthians 15:3–4) and says that without it our faith is futile. Everything else in the creed depends on this line.",
+        text: "The resurrection is bodily and historical. Paul says he delivered it “first of all” (1 Corinthians 15:3–4), and he adds that without it our faith is futile. Everything else in the creed depends on this line.",
       },
       { type: "h3", text: "“He ascended into heaven… from thence he shall come to judge the quick and the dead”" },
       {
@@ -563,7 +563,7 @@ export const wave2ConfessionsB: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "I believe in one God the Father Almighty, Maker of heaven and earth, and of all things visible and invisible: and in one Lord Jesus Christ, the only-begotten Son of God, begotten of his Father before all worlds, God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father, by whom all things were made: who for us men, and for our salvation came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary, and was made man, and was crucified also for us under Pontius Pilate. He suffered and was buried, and the third day he rose again according to the Scriptures, and ascended into heaven, and sitteth on the right hand of the Father. And he shall come again with glory to judge both the quick and the dead: whose kingdom shall have no end. And I believe in the Holy Ghost, the Lord and giver of life, who proceedeth from the Father [and the Son], who with the Father and the Son together is worshipped and glorified, who spake by the Prophets. And I believe one Catholic and Apostolic Church. I acknowledge one Baptism for the remission of sins. And I look for the Resurrection of the dead, and the life of the world to come. Amen.",
+        text: "I believe in one God the Father Almighty, Maker of heaven and earth and of all things visible and invisible: and in one Lord Jesus Christ, the only-begotten Son of God, begotten of his Father before all worlds, God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father, by whom all things were made: who for us men, and for our salvation came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary, and was made man, and was crucified also for us under Pontius Pilate. He suffered and was buried, and the third day he rose again according to the Scriptures, and ascended into heaven, and sitteth on the right hand of the Father. And he shall come again with glory to judge both the quick and the dead: whose kingdom shall have no end. And I believe in the Holy Ghost, the Lord and giver of life, who proceedeth from the Father [and the Son], who with the Father and the Son together is worshipped and glorified, who spake by the Prophets. And I believe one Catholic and Apostolic Church. I acknowledge one Baptism for the remission of sins. And I look for the Resurrection of the dead, and the life of the world to come. Amen.",
       },
       {
         type: "p",

@@ -72,7 +72,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
       { type: "h2", text: "What do Protestants believe about Mary?" },
       {
         type: "p",
-        text: "Start with what is shared. The Protestant Reformers never threw out the ancient creeds, and the creeds put Mary at the center of the gospel story: Jesus was “born of the virgin Mary.” The angel’s greeting in Luke 1:28, Elizabeth’s blessing in Luke 1:42, and Mary’s own song, the Magnificat (Luke 1:46–55), are read and sung in Protestant churches every Advent. Her quiet “let it be to me according to your word” (Luke 1:38) is preached as the pattern of a believer’s response to God.",
+        text: "Start with what is shared. The Protestant Reformers never threw out the ancient creeds, and the creeds put Mary at the center of the gospel story: Jesus was “born of the virgin Mary.” The angel’s greeting in Luke 1:28, Elizabeth’s blessing in Luke 1:42, and Mary’s own song, the Magnificat (Luke 1:46–55), are read and sung in Protestant churches every Advent. Her quiet “let it be done to me according to your word” (Luke 1:38) is preached as the pattern of a believer’s response to God.",
       },
       {
         type: "p",
@@ -412,7 +412,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
       { type: "h2", text: "Does it matter whether purgatory exists?" },
       {
         type: "p",
-        text: "For Protestants it matters a great deal pastorally. At a Protestant funeral, the comfort offered is not that the departed will eventually be cleansed, but that they are already with the Lord because of what Christ has done. That assurance shapes how Protestants grieve, “not as those who have no hope” (1 Thessalonians 4:13). Catholics find their own comfort in purgatory, seeing it as God’s mercy that completes what was unfinished. Understanding both views lets Christians of each tradition speak to one another honestly and kindly, especially when they stand together at a graveside.",
+        text: "For Protestants it matters a great deal pastorally. At a Protestant funeral, the comfort offered is not that the departed will eventually be cleansed, but that they are already with the Lord because of what Christ has done. That assurance shapes how Protestants grieve, not “like the rest, who have no hope” (1 Thessalonians 4:13). Catholics find their own comfort in purgatory, seeing it as God’s mercy that completes what was unfinished. Understanding both views lets Christians of each tradition speak to one another honestly and kindly, especially when they stand together at a graveside.",
       },
     ],
   },
@@ -522,7 +522,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
       { type: "h2", text: "What does the Bible say about confessing sins?" },
       {
         type: "p",
-        text: "Two verses anchor the Protestant approach. “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9, WEB). Protestants take that as a promise to every believer, made directly to God, with no intermediary required beyond Christ. The second verse balances it: “Confess your offenses to one another, and pray for one another, that you may be healed” (James 5:16, WEB). Confession is not meant to be only private and vertical; it is also part of life in a church family.",
+        text: "Two verses anchor the Protestant approach. “If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness” (1 John 1:9, WEB). Protestants take that as a promise to every believer, made directly to God, with no intermediary required beyond Christ. The second verse balances it: “Confess your sins to one another and pray for one another, that you may be healed” (James 5:16, WEB). Confession is not meant to be only private and vertical; it is also part of life in a church family.",
       },
       {
         type: "ul",
@@ -530,7 +530,7 @@ export const protestantQuestionsB: ProtestantArticle[] = [
           "To God: Psalm 32:5, Psalm 51, 1 John 1:9.",
           "To one another: James 5:16; Matthew 5:23–24 on making things right with others.",
           "Within the church: Matthew 18:15–18 and John 20:22–23 on the church’s authority to forgive and retain sins.",
-          "Assurance: Romans 8:1, “There is therefore now no condemnation for those who are in Christ Jesus.”",
+          "Assurance: Romans 8:1, “There is therefore now no condemnation to those who are in Christ Jesus.”",
         ],
       },
       { type: "h2", text: "Can a Protestant pastor forgive sins?" },

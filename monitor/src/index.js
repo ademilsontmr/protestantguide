@@ -37,7 +37,9 @@ export default {
       return new Response(null, { status: 303, headers: { location: `/?m=${encodeURIComponent(log.action)}` } });
     }
     const read = async () => { const r = await fetch(`${env.SITE}/status.json?t=${Date.now()}`, { cf: { cacheTtl: 0 } }); if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); };
-    const [S, site] = await Promise.all([env.KV.get('state', 'json'), read().then((status) => ({ status }), (e) => ({ status: null, error: e.message }))]);
-    return new Response(panel({ S: S ?? { runs: [], pending: null }, ...site, t: Date.now(), msg: url.searchParams.get('m')?.slice(0, 200), ready: Boolean(env.DEPLOY_HOOK_URL), site: env.SITE }), { headers: HEAD });
+    // The weekly comparison with the publisher of the Bible text (.github/workflows/bible.yml).
+    const official = async () => { const r = await fetch(`https://raw.githubusercontent.com/${env.REPO}/bible-status/status.json`, { cf: { cacheTtl: 60 } }); if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); };
+    const [S, site, bible] = await Promise.all([env.KV.get('state', 'json'), read().then((status) => ({ status }), (e) => ({ status: null, error: e.message })), official().catch((e) => ({ unread: e.message }))]);
+    return new Response(panel({ S: S ?? { runs: [], pending: null }, ...site, bible, t: Date.now(), msg: url.searchParams.get('m')?.slice(0, 200), ready: Boolean(env.DEPLOY_HOOK_URL), site: env.SITE }), { headers: HEAD });
   },
 };

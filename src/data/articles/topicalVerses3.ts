@@ -105,11 +105,11 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
         type: "ul",
         items: [
           "1 Samuel 18:1 — \"the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul.\"",
-          "1 Samuel 23:16 — \"Jonathan, Saul's son, arose, and went to David into the woods, and strengthened his hand in God.\"",
+          "1 Samuel 23:16 — \"Jonathan, Saul's son, arose and went to David into the woods, and strengthened his hand in God.\"",
           "Ruth 1:16 — \"where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.\"",
           "Job 2:13 — \"So they sat down with him on the ground seven days and seven nights, and no one spoke a word to him, for they saw that his grief was very great.\"",
           "John 11:35–36 — \"Jesus wept. The Jews therefore said, 'See how much affection he had for him!'\"",
-          "2 Timothy 4:11 — \"Only Luke is with me. Take Mark, and bring him with you, for he is useful to me for service.\"",
+          "2 Timothy 4:11 — \"Only Luke is with me. Take Mark and bring him with you, for he is useful to me for service.\"",
         ],
       },
       {
@@ -128,7 +128,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
         type: "ul",
         items: [
           "John 15:13 — \"Greater love has no one than this, that someone lay down his life for his friends.\"",
-          "John 15:14 — \"You are my friends, if you do whatever I command you.\"",
+          "John 15:14 — \"You are my friends if you do whatever I command you.\"",
           "John 15:15 — \"No longer do I call you servants, for the servant doesn't know what his lord does. But I have called you friends, for everything that I heard from my Father, I have made known to you.\"",
           "James 2:23 — Abraham \"believed God, and it was accounted to him as righteousness,\" and \"he was called the friend of God.\"",
         ],
@@ -150,7 +150,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
         items: [
           "Ecclesiastes 4:9–10 — \"Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow.\"",
           "Ecclesiastes 4:12 — \"a threefold cord is not quickly broken.\"",
-          "Romans 12:10 — \"In love of the brothers be tenderly affectionate to one another; in honor preferring one another.\"",
+          "Romans 12:10 — \"In love of the brothers be tenderly affectionate to one another; in honor prefer one another.\"",
           "Romans 12:15 — \"Rejoice with those who rejoice. Weep with those who weep.\"",
           "Galatians 6:2 — \"Bear one another's burdens, and so fulfill the law of Christ.\"",
           "Colossians 3:13 — \"bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do.\"",
@@ -283,10 +283,10 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
         type: "ul",
         items: [
           "John 14:1–2 — \"Don't let your heart be troubled. Believe in God. Believe also in me. In my Father's house are many homes. If it weren't so, I would have told you. I am going to prepare a place for you.\"",
-          "John 14:3 — \"I will come again, and will receive you to myself; that where I am, you may be there also.\"",
+          "John 14:3 — \"I will come again and will receive you to myself; that where I am, you may be there also.\"",
           "John 11:25–26 — \"I am the resurrection and the life. He who believes in me will still live, even if he dies. Whoever lives and believes in me will never die. Do you believe this?\"",
           "Luke 23:43 — \"Assuredly I tell you, today you will be with me in Paradise.\"",
-          "John 3:16 — \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\"",
+          "John 3:16 — \"For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.\"",
         ],
       },
       {
@@ -318,7 +318,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
         items: [
           "1 Thessalonians 4:13–14 — \"we don't want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don't grieve like the rest, who have no hope. For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus.\"",
           "1 Thessalonians 4:17–18 — \"So we will be with the Lord forever. Therefore comfort one another with these words.\"",
-          "1 Corinthians 15:20 — \"But now Christ has been raised from the dead. He became the first fruits of those who are asleep.\"",
+          "1 Corinthians 15:20 — \"But now Christ has been raised from the dead. He became the first fruit of those who are asleep.\"",
           "1 Corinthians 15:42–43 — \"The body is sown perishable; it is raised imperishable. It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power.\"",
           "1 Corinthians 15:55, 57 — \"Death, where is your sting? Hades, where is your victory?\" ... \"But thanks be to God, who gives us the victory through our Lord Jesus Christ.\"",
           "Job 19:25–26 — \"I know that my Redeemer lives. In the end, he will stand upon the earth. After my skin is destroyed, then I will see God in my flesh.\"",
@@ -331,7 +331,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Paul never forbids the Thessalonians to mourn. What he rules out is mourning \"like the rest, who have no hope.\" Crying at a Christian funeral does not signal weak faith; it is love that has temporarily lost its object. The difference lies in what we see on the horizon. Christ’s rising is the \"first fruits\" (1 Corinthians 15:20), the opening sheaf that promises the full harvest. If your loss is recent, our fuller guide to [Bible verses for grief](/christian-living/bible-verses-for-grief) includes psalms of lament and help for the weeks after the funeral.",
+        text: "Paul never forbids the Thessalonians to mourn. What he rules out is mourning \"like the rest, who have no hope.\" Crying at a Christian funeral does not signal weak faith; it is love that has temporarily lost its object. The difference lies in what we see on the horizon. Christ’s rising is the \"first fruit\" (1 Corinthians 15:20), the opening sheaf that promises the full harvest. If your loss is recent, our fuller guide to [Bible verses for grief](/christian-living/bible-verses-for-grief) includes psalms of lament and help for the weeks after the funeral.",
       },
       {
         type: "h2",
@@ -347,8 +347,8 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
           "Philippians 1:21, 23 — \"For to me to live is Christ, and to die is gain.\" ... \"having the desire to depart and be with Christ, which is far better.\"",
           "2 Corinthians 5:8 — \"We are courageous, I say, and are willing rather to be absent from the body and to be at home with the Lord.\"",
           "Philippians 3:20–21 — \"For our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ, who will change the body of our humiliation to be conformed to the body of his glory.\"",
-          "Revelation 21:1 — \"I saw a new heaven and a new earth: for the first heaven and the first earth have passed away, and the sea is no more.\"",
-          "Revelation 21:3–4 — \"Behold, God's dwelling is with people ... He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more.\"",
+          "Revelation 21:1 — \"I saw a new heaven and a new earth, for the first heaven and the first earth have passed away, and the sea is no more.\"",
+          "Revelation 21:3–4 — \"Behold, God's dwelling is with people ... He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more.\"",
           "Revelation 22:4–5 — \"They will see his face, and his name will be on their foreheads. There will be no night.\"",
           "1 Corinthians 2:9 — \"Things which an eye didn't see, and an ear didn't hear, which didn't enter into the heart of man, these God has prepared for those who love him.\"",
           "Isaiah 25:8 — \"He has swallowed up death forever! The Lord Yahweh will wipe away tears from off all faces.\"",
@@ -454,7 +454,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "God instructed Israelite parents to keep his words on their own hearts and to \"teach them diligently to your children,\" talking of them at home, while traveling, at bedtime, and on waking (Deuteronomy 6:6–7). Learning Scripture was supposed to be woven into everyday family rhythms rather than saved for special occasions. Paul told Timothy that since childhood he had known the sacred writings that could make him \"wise for salvation through faith, which is in Christ Jesus\" (2 Timothy 3:15). His grandmother and mother sowed that Word when he was small, and it shaped him for life.",
+        text: "God instructed Israelite parents to keep his words on their own hearts and to \"teach them diligently to your children,\" talking of them at home, while traveling, at bedtime, and on waking (Deuteronomy 6:6–7). Learning Scripture was supposed to be woven into everyday family rhythms rather than saved for special occasions. Paul told Timothy that since childhood he had known the sacred writings that could make him \"wise for salvation through faith which is in Christ Jesus\" (2 Timothy 3:15). His grandmother and mother sowed that Word when he was small, and it shaped him for life.",
       },
       {
         type: "p",
@@ -470,8 +470,8 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
           "Genesis 1:1 — \"In the beginning, God created the heavens and the earth.\"",
           "1 John 4:8 — \"God is love.\"",
           "1 John 4:19 — \"We love him, because he first loved us.\"",
-          "Psalm 136:1 — \"Give thanks to Yahweh, for he is good; for his loving kindness endures forever.\"",
-          "John 3:16 — \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\"",
+          "Psalm 136:1 — \"Give thanks to Yahweh, for he is good, for his loving kindness endures forever.\"",
+          "John 3:16 — \"For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.\"",
           "Psalm 139:14 — \"I will give thanks to you, for I am fearfully and wonderfully made.\"",
           "Luke 1:37 — \"For nothing spoken by God is impossible.\"",
         ],
@@ -512,7 +512,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
         items: [
           "Psalm 56:3 — \"When I am afraid, I will put my trust in you.\"",
           "Joshua 1:9 — \"Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go.\"",
-          "Psalm 4:8 — \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety.\"",
+          "Psalm 4:8 — \"In peace I will both lay myself down and sleep, for you alone, Yahweh, make me live in safety.\"",
           "Isaiah 41:10 — \"Don't you be afraid, for I am with you. Don't be dismayed, for I am your God.\"",
           "Psalm 46:1 — \"God is our refuge and strength, a very present help in trouble.\"",
           "1 Peter 5:7 — \"casting all your worries on him, because he cares for you.\"",

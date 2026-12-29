@@ -27,7 +27,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     faq: [
       {
         q: "What are the exact words of John 3:16?",
-        a: "The World English Bible renders it: \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\"",
+        a: "The World English Bible renders it: \"For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.\"",
       },
       {
         q: "Who spoke John 3:16 — Jesus or John?",
@@ -60,7 +60,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Here is the wording from the World English Bible, a public-domain translation: \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\"",
+        text: "Here is the wording from the World English Bible, a public-domain translation: \"For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.\"",
       },
       {
         type: "h2",
@@ -96,7 +96,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "\"He gave his one and only Son\"",
+        text: "\"He gave his only born Son\"",
       },
       {
         type: "p",
@@ -267,7 +267,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "What follows verse 11 matters just as much: \"You shall call on me, and you shall go and pray to me, and I will listen to you. You shall seek me, and find me, when you search for me with all your heart.\" The richest gift in Jeremiah’s letter is not a ticket back to Jerusalem; it is the Lord himself. Captivity turned into a training ground for prayer. Daniel, who spent those decades in Babylon, read Jeremiah’s word about seventy years and answered it by confessing sin and seeking God (Daniel 9:2–3).",
+        text: "What follows verse 11 matters just as much: \"You shall call on me, and you shall go and pray to me, and I will listen to you. You shall seek me and find me, when you search for me with all your heart.\" The richest gift in Jeremiah’s letter is not a ticket back to Jerusalem; it is the Lord himself. Captivity turned into a training ground for prayer. Daniel, who spent those decades in Babylon, read Jeremiah’s word about seventy years and answered it by confessing sin and seeking God (Daniel 9:2–3).",
       },
       {
         type: "h2",
@@ -624,7 +624,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Two pictures appear. The first is \"I am the sheep's door\" (10:7). In certain Middle Eastern folds, the shepherd lay down across the entrance at night and became the gate himself. \"If anyone enters in by me, he will be saved, and will go in and go out, and will find pasture\" (10:9). The second is \"I am the good shepherd. The good shepherd lays down his life for the sheep\" (10:11). Behind this stands Ezekiel 34, where God denounces Israel’s self-serving shepherds and vows to tend his flock personally. Jesus is presenting himself as that very Shepherd.",
+        text: "Two pictures appear. The first is \"I am the sheep's door\" (10:7). In certain Middle Eastern folds, the shepherd lay down across the entrance at night and became the gate himself. \"If anyone enters in by me, he will be saved, and will go in and go out and will find pasture\" (10:9). The second is \"I am the good shepherd. The good shepherd lays down his life for the sheep\" (10:11). Behind this stands Ezekiel 34, where God denounces Israel’s self-serving shepherds and vows to tend his flock personally. Jesus is presenting himself as that very Shepherd.",
       },
       {
         type: "h2",

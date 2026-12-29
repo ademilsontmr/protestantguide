@@ -75,12 +75,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Genesis 14:2",
-    text: "they made war with Bera, king of Sodom, and with Birsha, king of Gomorrah, Shinab, king of Admah, and Shemeber, king of Zeboiim, and the king of Bela (also called Zoar).",
+    text: "they made war with Bera, king of Sodom; Birsha, king of Gomorrah; Shinab, king of Admah; Shemeber, king of Zeboiim; and the king of Bela (also called Zoar).",
     translation: "WEB",
   },
   {
     reference: "Genesis 15:3",
-    text: "Abram said, “Behold, to me you have given no children: and, behold, one born in my house is my heir.”",
+    text: "Abram said, “Behold, you have given no children to me: and, behold, one born in my house is my heir.”",
     translation: "WEB",
   },
   {
@@ -140,12 +140,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Genesis 27:3",
-    text: "Now therefore, please take your weapons, your quiver and your bow, and go out to the field, and take me venison.",
+    text: "Now therefore, please take your weapons, your quiver and your bow, and go out to the field, and get me venison.",
     translation: "WEB",
   },
   {
     reference: "Genesis 28:4",
-    text: "and give you the blessing of Abraham, to you, and to your offspring with you, that you may inherit the land where you travel, which God gave to Abraham.”",
+    text: "and give you the blessing of Abraham, to you and to your offspring with you, that you may inherit the land where you travel, which God gave to Abraham.”",
     translation: "WEB",
   },
   {
@@ -155,12 +155,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Genesis 30:6",
-    text: "Rachel said, “God has judged me, and has also heard my voice, and has given me a son.” Therefore called she his name Dan.",
+    text: "Rachel said, “God has judged me, and has also heard my voice, and has given me a son.” Therefore she called his name Dan.",
     translation: "WEB",
   },
   {
     reference: "Genesis 31:1",
-    text: "He heard the words of Laban’s sons, saying, “Jacob has taken away all that was our father’s. He has obtained all this wealth from that which was our father’s.”",
+    text: "Jacob heard Laban’s sons’ words, saying, “Jacob has taken away all that was our father’s. He has obtained all this wealth from that which was our father’s.”",
     translation: "WEB",
   },
   {
@@ -195,7 +195,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Genesis 38:2",
-    text: "Judah saw there a certain Canaanite man named Shua’s daughter. He took her, and went in to her.",
+    text: "There, Judah saw the daughter of a certain Canaanite man named Shua. He took her, and went in to her.",
     translation: "WEB",
   },
   {
@@ -210,7 +210,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Genesis 41:5",
-    text: "He slept and dreamed a second time: and behold, seven heads of grain came up on one stalk, healthy and good.",
+    text: "He slept and dreamed a second time; and behold, seven heads of grain came up on one stalk, healthy and good.",
     translation: "WEB",
   },
   {
@@ -235,7 +235,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Genesis 46:4",
-    text: "I will go down with you into Egypt. I will also surely bring you up again. Joseph will close your eyes.”",
+    text: "I will go down with you into Egypt. I will also surely bring you up again. Joseph’s hand will close your eyes.”",
     translation: "WEB",
   },
   {
@@ -245,7 +245,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Genesis 48:6",
-    text: "Your issue, whom you become the father of after them, will be yours. They will be called after the name of their brothers in their inheritance.",
+    text: "Your offspring, whom you become the father of after them, will be yours. They will be called after the name of their brothers in their inheritance.",
     translation: "WEB",
   },
   {
@@ -285,7 +285,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 6:2",
-    text: "God spoke to Moses, and said to him, “I am Yahweh;",
+    text: "God spoke to Moses, and said to him, “I am Yahweh.",
     translation: "WEB",
   },
   {
@@ -295,7 +295,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 8:4",
-    text: "and the frogs shall come up both on you, and on your people, and on all your servants.’”",
+    text: "The frogs shall come up both on you, and on your people, and on all your servants.”’”",
     translation: "WEB",
   },
   {
@@ -305,12 +305,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 10:6",
-    text: "Your houses shall be filled, and the houses of all your servants, and the houses of all the Egyptians; as neither your fathers nor your fathers’ fathers have seen, since the day that they were on the earth to this day.’” He turned, and went out from Pharaoh.",
+    text: "Your houses shall be filled, and the houses of all your servants, and the houses of all the Egyptians, as neither your fathers nor your fathers’ fathers have seen, since the day that they were on the earth to this day.’” He turned, and went out from Pharaoh.",
     translation: "WEB",
   },
   {
     reference: "Exodus 11:1",
-    text: "Yahweh said to Moses, “Yet one plague more will I bring on Pharaoh, and on Egypt; afterwards he will let you go. When he lets you go, he will surely thrust you out altogether.",
+    text: "Yahweh said to Moses, “I will bring yet one more plague on Pharaoh, and on Egypt; afterwards he will let you go. When he lets you go, he will surely thrust you out altogether.",
     translation: "WEB",
   },
   {
@@ -335,12 +335,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 16:6",
-    text: "Moses and Aaron said to all the children of Israel, “At evening, then you shall know that Yahweh has brought you out from the land of Egypt;",
+    text: "Moses and Aaron said to all the children of Israel, “At evening, you shall know that Yahweh has brought you out from the land of Egypt.",
     translation: "WEB",
   },
   {
     reference: "Exodus 17:1",
-    text: "All the congregation of the children of Israel traveled from the wilderness of Sin, by their journeys, according to Yahweh’s commandment, and encamped in Rephidim; but there was no water for the people to drink.",
+    text: "All the congregation of the children of Israel traveled from the wilderness of Sin, starting according to Yahweh’s commandment, and encamped in Rephidim; but there was no water for the people to drink.",
     translation: "WEB",
   },
   {
@@ -355,7 +355,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 20:4",
-    text: "“You shall not make for yourselves an idol, nor any image of anything that is in the heavens above, or that is in the earth beneath, or that is in the water under the earth:",
+    text: "“You shall not make for yourselves an idol, nor any image of anything that is in the heavens above, or that is on the earth beneath, or that is in the water under the earth:",
     translation: "WEB",
   },
   {
@@ -380,12 +380,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 25:3",
-    text: "This is the offering which you shall take from them: gold, silver, brass,",
+    text: "This is the offering which you shall take from them: gold, silver, bronze,",
     translation: "WEB",
   },
   {
     reference: "Exodus 26:4",
-    text: "You shall make loops of blue on the edge of the one curtain from the edge in the coupling; and likewise you shall make in the edge of the curtain that is outermost in the second coupling.",
+    text: "You shall make loops of blue on the edge of the one curtain from the edge in the coupling, and you shall do likewise on the edge of the curtain that is outermost in the second coupling.",
     translation: "WEB",
   },
   {
@@ -395,7 +395,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 28:6",
-    text: "“They shall make the ephod of gold, of blue, and purple, scarlet, and fine twined linen, the work of the skillful workman.",
+    text: "“They shall make the ephod of gold, blue, purple, scarlet, and fine twined linen, the work of the skillful workman.",
     translation: "WEB",
   },
   {
@@ -410,17 +410,17 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 31:3",
-    text: "and I have filled him with the Spirit of God, in wisdom, and in understanding, and in knowledge, and in all kinds of workmanship,",
+    text: "I have filled him with the Spirit of God, in wisdom, and in understanding, and in knowledge, and in all kinds of workmanship,",
     translation: "WEB",
   },
   {
     reference: "Exodus 32:4",
-    text: "He received what they handed him, fashioned it with an engraving tool, and made it a molten calf. Then they said, “These are your gods, Israel, which brought you up out of the land of Egypt.”",
+    text: "He received what they handed him, fashioned it with an engraving tool, and made it a molded calf. Then they said, “These are your gods, Israel, which brought you up out of the land of Egypt.”",
     translation: "WEB",
   },
   {
     reference: "Exodus 33:5",
-    text: "Yahweh said to Moses, “Tell the children of Israel, ‘You are a stiff-necked people. If I were to go up among you for one moment, I would consume you. Therefore now take off your jewelry from you, that I may know what to do to you.’”",
+    text: "Yahweh had said to Moses, “Tell the children of Israel, ‘You are a stiff-necked people. If I were to go up among you for one moment, I would consume you. Therefore now take off your jewelry from you, that I may know what to do to you.’”",
     translation: "WEB",
   },
   {
@@ -435,22 +435,22 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Exodus 36:2",
-    text: "Moses called Bezalel and Oholiab, and every wise-hearted man, in whose heart Yahweh had put wisdom, even everyone whose heart stirred him up to come to the work to do it:",
+    text: "Moses called Bezalel and Oholiab, and every wise-hearted man, in whose heart Yahweh had put wisdom, even everyone whose heart stirred him up to come to the work to do it.",
     translation: "WEB",
   },
   {
     reference: "Exodus 37:3",
-    text: "He cast four rings of gold for it, in its four feet; even two rings on its one side, and two rings on its other side.",
+    text: "He cast four rings of gold for it in its four feet—two rings on its one side, and two rings on its other side.",
     translation: "WEB",
   },
   {
     reference: "Exodus 38:4",
-    text: "He made for the altar a grating of a network of brass, under the ledge around it beneath, reaching halfway up.",
+    text: "He made for the altar a grating of a network of bronze, under the ledge around it beneath, reaching halfway up.",
     translation: "WEB",
   },
   {
     reference: "Exodus 39:5",
-    text: "The skillfully woven band that was on it, with which to fasten it on, was of the same piece, like its work; of gold, of blue, purple, scarlet, and fine twined linen; as Yahweh commanded Moses.",
+    text: "The skillfully woven band that was on it, with which to fasten it on, was of the same piece, like its work: of gold, of blue, purple, scarlet, and fine twined linen, as Yahweh commanded Moses.",
     translation: "WEB",
   },
   {
@@ -465,12 +465,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 2:2",
-    text: "He shall bring it to Aaron’s sons, the priests; and he shall take his handful of its fine flour, and of its oil, with all its frankincense; and the priest shall burn its memorial on the altar, an offering made by fire, of a pleasant aroma to Yahweh.",
+    text: "He shall bring it to Aaron’s sons, the priests. He shall take his handful of its fine flour, and of its oil, with all its frankincense, and the priest shall burn its memorial on the altar, an offering made by fire, of a pleasant aroma to Yahweh.",
     translation: "WEB",
   },
   {
     reference: "Leviticus 3:3",
-    text: "He shall offer of the sacrifice of peace offerings an offering made by fire to Yahweh; the fat that covers the innards, and all the fat that is on the innards,",
+    text: "He shall offer of the sacrifice of peace offerings an offering made by fire to Yahweh. The fat that covers the innards, and all the fat that is on the innards,",
     translation: "WEB",
   },
   {
@@ -480,17 +480,17 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 5:5",
-    text: "It shall be, when he is guilty of one of these, he shall confess that in which he has sinned:",
+    text: "It shall be, when he is guilty of one of these, he shall confess that in which he has sinned;",
     translation: "WEB",
   },
   {
     reference: "Leviticus 6:6",
-    text: "He shall bring his trespass offering to Yahweh, a ram without defect from the flock, according to your estimation, for a trespass offering, to the priest.",
+    text: "He shall bring his trespass offering to Yahweh: a ram without defect from the flock, according to your estimation, for a trespass offering, to the priest.",
     translation: "WEB",
   },
   {
     reference: "Leviticus 7:1",
-    text: "“‘This is the law of the trespass offering. It is most holy.",
+    text: "“‘This is the law of the trespass offering: It is most holy.",
     translation: "WEB",
   },
   {
@@ -510,12 +510,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 11:5",
-    text: "The cony, because he chews the cud but doesn’t have a parted hoof, he is unclean to you.",
+    text: "The hyrax, because it chews the cud but doesn’t have a parted hoof, is unclean to you.",
     translation: "WEB",
   },
   {
     reference: "Leviticus 12:6",
-    text: "“‘When the days of her purification are completed, for a son, or for a daughter, she shall bring to the priest at the door of the Tent of Meeting, a year old lamb for a burnt offering, and a young pigeon, or a turtledove, for a sin offering:",
+    text: "“‘When the days of her purification are completed for a son or for a daughter, she shall bring to the priest at the door of the Tent of Meeting, a year old lamb for a burnt offering, and a young pigeon or a turtledove, for a sin offering.",
     translation: "WEB",
   },
   {
@@ -525,7 +525,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 14:2",
-    text: "“This shall be the law of the leper in the day of his cleansing. He shall be brought to the priest,",
+    text: "“This shall be the law of the leper in the day of his cleansing: He shall be brought to the priest,",
     translation: "WEB",
   },
   {
@@ -535,7 +535,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 16:4",
-    text: "He shall put on the holy linen coat. He shall have the linen breeches on his body, and shall put on the linen sash, and he shall be clothed with the linen turban. They are the holy garments. He shall bathe his body in water, and put them on.",
+    text: "He shall put on the holy linen tunic. He shall have the linen trousers on his body, and shall put on the linen sash, and he shall be clothed with the linen turban. They are the holy garments. He shall bathe his body in water, and put them on.",
     translation: "WEB",
   },
   {
@@ -555,7 +555,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 20:2",
-    text: "“Moreover, you shall tell the children of Israel, ‘Anyone of the children of Israel, or of the strangers who live as foreigners in Israel, who gives any of his offspring to Molech; he shall surely be put to death. The people of the land shall stone him with stones.",
+    text: "“Moreover, you shall tell the children of Israel, ‘Anyone of the children of Israel, or of the strangers who live as foreigners in Israel, who gives any of his offspring to Molech shall surely be put to death. The people of the land shall stone that person with stones.",
     translation: "WEB",
   },
   {
@@ -565,7 +565,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 22:4",
-    text: "“‘Whoever of the offspring of Aaron is a leper or has an issue; he shall not eat of the holy things, until he is clean. Whoever touches anything that is unclean by the dead, or a man whose offspring goes from him;",
+    text: "“‘Whoever of the offspring of Aaron is a leper or has a discharge shall not eat of the holy things until he is clean. Whoever touches anything that is unclean by the dead, or a man who has a seminal emission,",
     translation: "WEB",
   },
   {
@@ -580,7 +580,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 25:1",
-    text: "Yahweh said to Moses in Mount Sinai,",
+    text: "Yahweh said to Moses on Mount Sinai,",
     translation: "WEB",
   },
   {
@@ -590,17 +590,17 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Leviticus 27:3",
-    text: "your valuation of a male from twenty years old even to sixty years old shall be fifty shekels of silver, after the shekel of the sanctuary.",
+    text: "your valuation of a male from twenty years old to sixty years old shall be fifty shekels of silver, according to the shekel of the sanctuary.",
     translation: "WEB",
   },
   {
     reference: "Numbers 1:4",
-    text: "With you there shall be a man of every tribe; everyone head of his fathers’ house.",
+    text: "With you there shall be a man of every tribe, each one head of his fathers’ house.",
     translation: "WEB",
   },
   {
     reference: "Numbers 2:5",
-    text: "Those who encamp next to him shall be the tribe of Issachar: and the prince of the children of Issachar shall be Nethanel the son of Zuar.",
+    text: "“Those who encamp next to him shall be the tribe of Issachar. The prince of the children of Issachar shall be Nethanel the son of Zuar.",
     translation: "WEB",
   },
   {
@@ -615,7 +615,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Numbers 5:2",
-    text: "“Command the children of Israel that they put out of the camp every leper, and everyone who has an issue, and whoever is unclean by the dead.",
+    text: "“Command the children of Israel that they put out of the camp every leper, everyone who has a discharge, and whoever is unclean by a corpse.",
     translation: "WEB",
   },
   {
@@ -635,7 +635,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Numbers 9:6",
-    text: "There were certain men, who were unclean because of the dead body of a man, so that they could not keep the Passover on that day, and they came before Moses and before Aaron on that day.",
+    text: "There were certain men who were unclean because of the dead body of a man, so that they could not keep the Passover on that day, and they came before Moses and Aaron on that day.",
     translation: "WEB",
   },
   {
@@ -665,7 +665,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Numbers 15:6",
-    text: "“‘Or for a ram, you shall prepare for a meal offering two tenths of an ephah of fine flour mixed with the third part of a hin of oil;",
+    text: "“‘For a ram, you shall prepare for a meal offering two tenths of an ephah of fine flour mixed with the third part of a hin of oil;",
     translation: "WEB",
   },
   {
@@ -680,7 +680,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Numbers 18:3",
-    text: "They shall keep your commands, and the duty of the whole Tent; only they shall not come near to the vessels of the sanctuary and to the altar, that they not die, neither they, nor you.",
+    text: "They shall keep your commands and the duty of the whole Tent; only they shall not come near to the vessels of the sanctuary and to the altar, that they not die, neither they nor you.",
     translation: "WEB",
   },
   {
@@ -740,12 +740,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Numbers 30:3",
-    text: "“Also when a woman vows a vow to Yahweh, and binds herself by a bond, being in her father’s house, in her youth,",
+    text: "“Also, when a woman vows a vow to Yahweh and binds herself by a pledge, being in her father’s house, in her youth,",
     translation: "WEB",
   },
   {
     reference: "Numbers 31:4",
-    text: "Of every tribe one thousand, throughout all the tribes of Israel, you shall send to the war.”",
+    text: "You shall send one thousand out of every tribe, throughout all the tribes of Israel, to the war.”",
     translation: "WEB",
   },
   {
@@ -765,22 +765,22 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Numbers 35:2",
-    text: "“Command the children of Israel to give to the Levites of the inheritance of their possession cities to dwell in. You shall give suburbs for the cities around them to the Levites.",
+    text: "“Command the children of Israel to give to the Levites cities to dwell in out of their inheritance. You shall give pasture lands for the cities around them to the Levites.",
     translation: "WEB",
   },
   {
     reference: "Numbers 36:3",
-    text: "If they are married to any of the sons of the other tribes of the children of Israel, then will their inheritance be taken away from the inheritance of our fathers, and will be added to the inheritance of the tribe to which they shall belong. So will it be taken away from the lot of our inheritance.",
+    text: "If they are married to any of the sons of the other tribes of the children of Israel, then their inheritance will be taken away from the inheritance of our fathers, and will be added to the inheritance of the tribe to which they shall belong. So it will be taken away from the lot of our inheritance.",
     translation: "WEB",
   },
   {
     reference: "Deuteronomy 1:4",
-    text: "after he had struck Sihon the king of the Amorites, who lived in Heshbon, and Og the king of Bashan, who lived in Ashtaroth, at Edrei.",
+    text: "after he had struck Sihon the king of the Amorites who lived in Heshbon, and Og the king of Bashan who lived in Ashtaroth, at Edrei.",
     translation: "WEB",
   },
   {
     reference: "Deuteronomy 2:5",
-    text: "Don’t contend with them; for I will not give you any of their land, no, not so much as for the sole of the foot to tread on; because I have given Mount Seir to Esau for a possession.",
+    text: "Don’t contend with them; for I will not give you any of their land, no, not so much as for the sole of the foot to tread on, because I have given Mount Seir to Esau for a possession.",
     translation: "WEB",
   },
   {
@@ -790,7 +790,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 4:1",
-    text: "Now, Israel, listen to the statutes and to the ordinances, which I teach you, to do them; that you may live, and go in and possess the land which Yahweh, the God of your fathers, gives you.",
+    text: "Now, Israel, listen to the statutes and to the ordinances which I teach you, to do them, that you may live and go in and possess the land which Yahweh, the God of your fathers, gives you.",
     translation: "WEB",
   },
   {
@@ -800,12 +800,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 6:3",
-    text: "Hear therefore, Israel, and observe to do it; that it may be well with you, and that you may increase mightily, as Yahweh, the God of your fathers, has promised to you, in a land flowing with milk and honey.",
+    text: "Hear therefore, Israel, and observe to do it, that it may be well with you, and that you may increase mightily, as Yahweh, the God of your fathers, has promised to you, in a land flowing with milk and honey.",
     translation: "WEB",
   },
   {
     reference: "Deuteronomy 7:4",
-    text: "For he will turn away your son from following me, that they may serve other gods. So Yahweh’s anger would be kindled against you, and he would destroy you quickly.",
+    text: "For that would turn away your sons from following me, that they may serve other gods. So Yahweh’s anger would be kindled against you, and he would destroy you quickly.",
     translation: "WEB",
   },
   {
@@ -815,7 +815,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 9:6",
-    text: "Know therefore, that Yahweh your God doesn’t give you this good land to possess for your righteousness; for you are a stiff-necked people.",
+    text: "Know therefore that Yahweh your God doesn’t give you this good land to possess for your righteousness, for you are a stiff-necked people.",
     translation: "WEB",
   },
   {
@@ -830,12 +830,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 12:3",
-    text: "You shall break down their altars, and dash their pillars in pieces, and burn their Asherah poles with fire. You shall cut down the engraved images of their gods. You shall destroy their name out of that place.",
+    text: "You shall break down their altars, dash their pillars in pieces, and burn their Asherah poles with fire. You shall cut down the engraved images of their gods. You shall destroy their name out of that place.",
     translation: "WEB",
   },
   {
     reference: "Deuteronomy 13:4",
-    text: "You shall walk after Yahweh your God, fear him, keep his commandments, and obey his voice, and you shall serve him, and cling to him.",
+    text: "You shall walk after Yahweh your God, fear him, keep his commandments, and obey his voice. You shall serve him, and cling to him.",
     translation: "WEB",
   },
   {
@@ -855,17 +855,17 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 17:2",
-    text: "If there is found among you, within any of your gates which Yahweh your God gives you, a man or woman who does that which is evil in Yahweh your God’s sight, in transgressing his covenant,",
+    text: "If there is found among you, within any of your gates which Yahweh your God gives you, a man or woman who does that which is evil in Yahweh your God’s sight in transgressing his covenant,",
     translation: "WEB",
   },
   {
     reference: "Deuteronomy 18:3",
-    text: "This shall be the priests’ due from the people, from those who offer a sacrifice, whether it be ox or sheep, that they shall give to the priest the shoulder, the two cheeks, and the inner parts.",
+    text: "This shall be the priests’ due from the people, from those who offer a sacrifice, whether it be ox or sheep, that they shall give to the priest: the shoulder, the two cheeks, and the inner parts.",
     translation: "WEB",
   },
   {
     reference: "Deuteronomy 19:4",
-    text: "This is the case of the man slayer who shall flee there and live. Whoever kills his neighbor unawares, and didn’t hate him in time past;",
+    text: "This is the case of the man slayer who shall flee there and live: Whoever kills his neighbor unintentionally, and didn’t hate him in time past—",
     translation: "WEB",
   },
   {
@@ -875,12 +875,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 21:6",
-    text: "All the elders of that city, who are nearest to the slain man, shall wash their hands over the heifer whose neck was broken in the valley.",
+    text: "All the elders of that city which is nearest to the slain man shall wash their hands over the heifer whose neck was broken in the valley.",
     translation: "WEB",
   },
   {
     reference: "Deuteronomy 22:1",
-    text: "You shall not see your brother’s ox or his sheep go astray, and hide yourself from them. You shall surely bring them again to your brother.",
+    text: "You shall not see your brother’s ox or his sheep go astray and hide yourself from them. You shall surely bring them again to your brother.",
     translation: "WEB",
   },
   {
@@ -890,7 +890,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 24:3",
-    text: "If the latter husband hates her, and write her a bill of divorce, and puts it in her hand, and sends her out of his house; or if the latter husband die, who took her to be his wife;",
+    text: "If the latter husband hates her, and writes her a certificate of divorce, puts it in her hand, and sends her out of his house; or if the latter husband dies, who took her to be his wife;",
     translation: "WEB",
   },
   {
@@ -925,7 +925,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 31:4",
-    text: "Yahweh will do to them as he did to Sihon and to Og, the kings of the Amorites, and to their land; whom he destroyed.",
+    text: "Yahweh will do to them as he did to Sihon and to Og, the kings of the Amorites, and to their land, when he destroyed them.",
     translation: "WEB",
   },
   {
@@ -940,12 +940,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Deuteronomy 34:1",
-    text: "Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, that is over against Jericho. Yahweh showed him all the land of Gilead, to Dan,",
+    text: "Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, that is opposite Jericho. Yahweh showed him all the land of Gilead to Dan,",
     translation: "WEB",
   },
   {
     reference: "Joshua 1:2",
-    text: "“Moses my servant is dead. Now therefore arise, go across this Jordan, you, and all these people, to the land which I am giving to them, even to the children of Israel.",
+    text: "“Moses my servant is dead. Now therefore arise, go across this Jordan, you and all these people, to the land which I am giving to them, even to the children of Israel.",
     translation: "WEB",
   },
   {
@@ -965,7 +965,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Joshua 5:6",
-    text: "For the children of Israel walked forty years in the wilderness, until all the nation, even the men of war who came out of Egypt, were consumed, because they didn’t listen to Yahweh’s voice. Yahweh swore to them that he wouldn’t let them see the land which Yahweh swore to their fathers that he would give us, a land flowing with milk and honey.",
+    text: "For the children of Israel walked forty years in the wilderness until all the nation, even the men of war who came out of Egypt, were consumed, because they didn’t listen to Yahweh’s voice. Yahweh swore to them that he wouldn’t let them see the land which Yahweh swore to their fathers that he would give us, a land flowing with milk and honey.",
     translation: "WEB",
   },
   {
@@ -985,7 +985,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Joshua 9:4",
-    text: "they also resorted to a ruse, and went and made as if they had been ambassadors, and took old sacks on their donkeys, and old, torn-up and bound up wine skins,",
+    text: "they also resorted to a ruse, and went and made as if they had been ambassadors, and took old sacks on their donkeys, and old, torn-up and bound up wineskins,",
     translation: "WEB",
   },
   {
@@ -1090,7 +1090,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Judges 6:1",
-    text: "The children of Israel did that which was evil in Yahweh’s sight: and Yahweh delivered them into the hand of Midian seven years.",
+    text: "The children of Israel did that which was evil in Yahweh’s sight, so Yahweh delivered them into the hand of Midian seven years.",
     translation: "WEB",
   },
   {
@@ -1100,12 +1100,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Judges 8:3",
-    text: "God has delivered into your hand the princes of Midian, Oreb and Zeeb! What was I able to do in comparison with you?” Then their anger was abated toward him, when he had said that.",
+    text: "God has delivered into your hand the princes of Midian, Oreb and Zeeb! What was I able to do in comparison with you?” Then their anger was abated toward him when he had said that.",
     translation: "WEB",
   },
   {
     reference: "Judges 9:4",
-    text: "They gave him seventy pieces of silver out of the house of Baal Berith, with which Abimelech hired vain and light fellows, who followed him.",
+    text: "They gave him seventy pieces of silver out of the house of Baal Berith, with which Abimelech hired vain and reckless fellows who followed him.",
     translation: "WEB",
   },
   {
@@ -1140,7 +1140,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Judges 16:5",
-    text: "The lords of the Philistines came up to her, and said to her, “Entice him, and see in which his great strength lies, and by what means we may prevail against him, that we may bind him to afflict him; and we will each give you eleven hundred pieces of silver.”",
+    text: "The lords of the Philistines came up to her and said to her, “Entice him, and see in which his great strength lies, and by what means we may prevail against him, that we may bind him to afflict him; and we will each give you eleven hundred pieces of silver.”",
     translation: "WEB",
   },
   {
@@ -1165,7 +1165,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Judges 21:4",
-    text: "On the next day, the people rose early, and built an altar there, and offered burnt offerings and peace offerings.",
+    text: "On the next day, the people rose early and built an altar there, and offered burnt offerings and peace offerings.",
     translation: "WEB",
   },
   {
@@ -1185,7 +1185,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "Ruth 4:2",
-    text: "He took ten men of the elders of the city, and said, “Sit down here,” and they sat down.",
+    text: "Boaz took ten men of the elders of the city, and said, “Sit down here,” and they sat down.",
     translation: "WEB",
   },
   {
@@ -1200,7 +1200,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Samuel 3:5",
-    text: "He ran to Eli, and said, “Here I am; for you called me.” He said, “I didn’t call. Lie down again.” He went and lay down.",
+    text: "He ran to Eli and said, “Here I am; for you called me.” He said, “I didn’t call. Lie down again.” He went and lay down.",
     translation: "WEB",
   },
   {
@@ -1230,17 +1230,17 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Samuel 9:5",
-    text: "When they had come to the land of Zuph, Saul said to his servant who was with him, “Come, and let us return, lest my father stop caring about the donkeys, and be anxious for us.”",
+    text: "When they had come to the land of Zuph, Saul said to his servant who was with him, “Come! Let’s return, lest my father stop caring about the donkeys and be anxious for us.”",
     translation: "WEB",
   },
   {
     reference: "1 Samuel 10:6",
-    text: "Then Yahweh’s Spirit will come mightily on you, and you will prophesy with them, and will be turned into another man.",
+    text: "Then Yahweh’s Spirit will come mightily on you, then you will prophesy with them and will be turned into another man.",
     translation: "WEB",
   },
   {
     reference: "1 Samuel 11:1",
-    text: "Then Nahash the Ammonite came up, and encamped against Jabesh Gilead: and all the men of Jabesh said to Nahash, “Make a covenant with us, and we will serve you.”",
+    text: "Then Nahash the Ammonite came up and encamped against Jabesh Gilead; and all the men of Jabesh said to Nahash, “Make a covenant with us, and we will serve you.”",
     translation: "WEB",
   },
   {
@@ -1255,7 +1255,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Samuel 14:4",
-    text: "Between the passes, by which Jonathan sought to go over to the Philistines’ garrison, there was a rocky crag on the one side, and a rocky crag on the other side: and the name of the one was Bozez, and the name of the other Seneh.",
+    text: "Between the passes, by which Jonathan sought to go over to the Philistines’ garrison, there was a rocky crag on the one side and a rocky crag on the other side; and the name of the one was Bozez, and the name of the other Seneh.",
     translation: "WEB",
   },
   {
@@ -1270,12 +1270,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Samuel 17:1",
-    text: "Now the Philistines gathered together their armies to battle; and they were gathered together at Socoh, which belongs to Judah, and encamped between Socoh and Azekah, in Ephesdammim.",
+    text: "Now the Philistines gathered together their armies to battle; and they were gathered together at Socoh, which belongs to Judah, and encamped between Socoh and Azekah in Ephesdammim.",
     translation: "WEB",
   },
   {
     reference: "1 Samuel 18:2",
-    text: "Saul took him that day, and would let him go no more home to his father’s house.",
+    text: "Saul took him that day, and wouldn’t let him go home to his father’s house any more.",
     translation: "WEB",
   },
   {
@@ -1335,7 +1335,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Samuel 30:2",
-    text: "and had taken captive the women and all who were in it, both small and great. They didn’t kill any, but carried them off, and went their way.",
+    text: "and had taken captive the women and all who were in it, both small and great. They didn’t kill any, but carried them off and went their way.",
     translation: "WEB",
   },
   {
@@ -1385,7 +1385,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Samuel 9:6",
-    text: "Mephibosheth, the son of Jonathan, the son of Saul, came to David, and fell on his face, and showed respect. David said, “Mephibosheth.” He answered, “Behold, your servant!”",
+    text: "Mephibosheth, the son of Jonathan, the son of Saul, came to David, fell on his face, and showed respect. David said, “Mephibosheth?” He answered, “Behold, your servant!”",
     translation: "WEB",
   },
   {
@@ -1400,7 +1400,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Samuel 12:3",
-    text: "but the poor man had nothing, except one little ewe lamb, which he had bought and raised. It grew up together with him, and with his children. It ate of his own food, drank of his own cup, and lay in his bosom, and was like a daughter to him.",
+    text: "but the poor man had nothing, except one little ewe lamb, which he had bought and raised. It grew up together with him and with his children. It ate of his own food, drank of his own cup, and lay in his bosom, and was like a daughter to him.",
     translation: "WEB",
   },
   {
@@ -1420,7 +1420,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Samuel 16:1",
-    text: "When David was a little past the top, behold, Ziba the servant of Mephibosheth met him with a couple of donkeys saddled, and on them two hundred loaves of bread, and one hundred clusters of raisins, and one hundred summer fruits, and a bottle of wine.",
+    text: "When David was a little past the top, behold, Ziba the servant of Mephibosheth met him with a couple of donkeys saddled, and on them two hundred loaves of bread, and one hundred clusters of raisins, and one hundred summer fruits, and a container of wine.",
     translation: "WEB",
   },
   {
@@ -1430,7 +1430,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Samuel 18:3",
-    text: "But the people said, “You shall not go out; for if we flee away, they will not care for us; neither if half of us die, will they care for us. But you are worth ten thousand of us. Therefore now it is better that you are ready to help us out of the city.”",
+    text: "But the people said, “You shall not go out, for if we flee away, they will not care for us, neither if half of us die, will they care for us. But you are worth ten thousand of us. Therefore now it is better that you are ready to help us out of the city.”",
     translation: "WEB",
   },
   {
@@ -1440,7 +1440,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Samuel 20:5",
-    text: "So Amasa went to call the men of Judah together; but he stayed longer than the set time which he had appointed him.",
+    text: "So Amasa went to call the men of Judah together, but he stayed longer than the set time which had been appointed to him.",
     translation: "WEB",
   },
   {
@@ -1470,7 +1470,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Kings 2:5",
-    text: "“Moreover you know also what Joab the son of Zeruiah did to me, even what he did to the two captains of the armies of Israel, to Abner the son of Ner, and to Amasa the son of Jether, whom he killed, and shed the blood of war in peace, and put the blood of war on his sash that was around his waist, and in his shoes that were on his feet.",
+    text: "“Moreover you know also what Joab the son of Zeruiah did to me, even what he did to the two captains of the armies of Israel, to Abner the son of Ner and to Amasa the son of Jether, whom he killed, and shed the blood of war in peace, and put the blood of war on his sash that was around his waist and in his sandals that were on his feet.",
     translation: "WEB",
   },
   {
@@ -1500,12 +1500,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Kings 8:5",
-    text: "King Solomon and all the congregation of Israel, who were assembled to him, were with him before the ark, sacrificing sheep and cattle, that could not be counted or numbered for multitude.",
+    text: "King Solomon and all the congregation of Israel, who were assembled to him, were with him before the ark, sacrificing sheep and cattle that could not be counted or numbered for multitude.",
     translation: "WEB",
   },
   {
     reference: "1 Kings 9:6",
-    text: "But if you turn away from following me, you or your children, and not keep my commandments and my statutes which I have set before you, but go and serve other gods, and worship them;",
+    text: "But if you turn away from following me, you or your children, and not keep my commandments and my statutes which I have set before you, but go and serve other gods and worship them,",
     translation: "WEB",
   },
   {
@@ -1515,7 +1515,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Kings 11:2",
-    text: "of the nations concerning which Yahweh said to the children of Israel, “You shall not go among them, neither shall they come among you; for surely they will turn away your heart after their gods.” Solomon joined to these in love.",
+    text: "of the nations concerning which Yahweh said to the children of Israel, “You shall not go among them, neither shall they come among you, for surely they will turn away your heart after their gods.” Solomon joined to these in love.",
     translation: "WEB",
   },
   {
@@ -1530,7 +1530,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Kings 14:5",
-    text: "Yahweh said to Ahijah, “Behold, Jeroboam’s wife is coming to inquire of you concerning her son; for he is sick. Tell her such and such; for it will be, when she comes in, that she will pretend to be another woman.”",
+    text: "Yahweh said to Ahijah, “Behold, Jeroboam’s wife is coming to inquire of you concerning her son, for he is sick. Tell her such and such; for it will be, when she comes in, that she will pretend to be another woman.”",
     translation: "WEB",
   },
   {
@@ -1560,7 +1560,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Kings 20:5",
-    text: "The messengers came again, and said, “Ben Hadad says, ‘I sent indeed to you, saying, “You shall deliver me your silver, and your gold, and your wives, and your children;",
+    text: "The messengers came again and said, “Ben Hadad says, ‘I sent indeed to you, saying, “You shall deliver me your silver, your gold, your wives, and your children;",
     translation: "WEB",
   },
   {
@@ -1575,17 +1575,17 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Kings 1:2",
-    text: "Ahaziah fell down through the lattice in his upper room that was in Samaria, and was sick. So he sent messengers, and said to them, “Go, inquire of Baal Zebub, the god of Ekron, whether I will recover of this sickness.”",
+    text: "Ahaziah fell down through the lattice in his upper room that was in Samaria, and was sick. So he sent messengers, and said to them, “Go, inquire of Baal Zebub, the god of Ekron, whether I will recover from this sickness.”",
     translation: "WEB",
   },
   {
     reference: "2 Kings 2:3",
-    text: "The sons of the prophets who were at Bethel came out to Elisha, and said to him, “Do you know that Yahweh will take away your master from your head today?” He said, “Yes, I know it. Hold your peace.”",
+    text: "The sons of the prophets who were at Bethel came out to Elisha, and said to him, “Do you know that Yahweh will take away your master from over you today?” He said, “Yes, I know it. Hold your peace.”",
     translation: "WEB",
   },
   {
     reference: "2 Kings 3:4",
-    text: "Now Mesha king of Moab was a sheep breeder; and he supplied the king of Israel with the wool of one hundred thousand lambs, and of one hundred thousand rams.",
+    text: "Now Mesha king of Moab was a sheep breeder; and he supplied the king of Israel with one hundred thousand lambs and the wool of one hundred thousand rams.",
     translation: "WEB",
   },
   {
@@ -1615,7 +1615,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Kings 9:4",
-    text: "So the young man, even the young man, the prophet, went to Ramoth Gilead.",
+    text: "So the young man, the young prophet, went to Ramoth Gilead.",
     translation: "WEB",
   },
   {
@@ -1645,7 +1645,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Kings 15:4",
-    text: "However the high places were not taken away. The people still sacrificed and burned incense in the high places.",
+    text: "However, the high places were not taken away. The people still sacrificed and burned incense in the high places.",
     translation: "WEB",
   },
   {
@@ -1655,7 +1655,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Kings 17:6",
-    text: "In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away to Assyria, and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes.",
+    text: "In the ninth year of Hoshea the king of Assyria took Samaria and carried Israel away to Assyria, and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes.",
     translation: "WEB",
   },
   {
@@ -1680,7 +1680,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Kings 22:5",
-    text: "Let them deliver it into the hand of the workmen who have the oversight of Yahweh’s house; and let them give it to the workmen who are in Yahweh’s house, to repair the damage to the house,",
+    text: "Let them deliver it into the hand of the workers who have the oversight of Yahweh’s house; and let them give it to the workers who are in Yahweh’s house, to repair the damage to the house,",
     translation: "WEB",
   },
   {
@@ -1690,12 +1690,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "2 Kings 24:1",
-    text: "In his days Nebuchadnezzar king of Babylon came up, and Jehoiakim became his servant three years. Then he turned and rebelled against him.",
+    text: "In his days Nebuchadnezzar king of Babylon came up, and Jehoiakim became his servant for three years. Then he turned and rebelled against him.",
     translation: "WEB",
   },
   {
     reference: "2 Kings 25:2",
-    text: "So the city was besieged until the eleventh year of king Zedekiah.",
+    text: "So the city was besieged until the eleventh year of King Zedekiah.",
     translation: "WEB",
   },
   {
@@ -1710,7 +1710,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Chronicles 3:5",
-    text: "and these were born to him in Jerusalem: Shimea, Shobab, Nathan, and Solomon, four, of Bathshua the daughter of Ammiel;",
+    text: "and these were born to him in Jerusalem: Shimea, Shobab, Nathan, and Solomon, four, by Bathshua the daughter of Ammiel;",
     translation: "WEB",
   },
   {
@@ -1720,12 +1720,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Chronicles 5:1",
-    text: "The sons of Reuben the firstborn of Israel (for he was the firstborn; but, because he defiled his father’s couch, his birthright was given to the sons of Joseph the son of Israel; and the genealogy is not to be listed according to the birthright.",
+    text: "The sons of Reuben the firstborn of Israel (for he was the firstborn, but because he defiled his father’s couch, his birthright was given to the sons of Joseph the son of Israel; and the genealogy is not to be listed according to the birthright.",
     translation: "WEB",
   },
   {
     reference: "1 Chronicles 6:2",
-    text: "The sons of Kohath: Amram, Izhar, and Hebron, and Uzziel.",
+    text: "The sons of Kohath: Amram, Izhar, Hebron, and Uzziel.",
     translation: "WEB",
   },
   {
@@ -1740,7 +1740,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Chronicles 9:5",
-    text: "Of the Shilonites: Asaiah the firstborn, and his sons.",
+    text: "Of the Shilonites: Asaiah the firstborn and his sons.",
     translation: "WEB",
   },
   {
@@ -1760,7 +1760,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Chronicles 13:3",
-    text: "Also, let us again bring the ark of our God back to us; for we didn’t seek it in the days of Saul.”",
+    text: "Also, let’s bring the ark of our God back to us again, for we didn’t seek it in the days of Saul.”",
     translation: "WEB",
   },
   {
@@ -1780,12 +1780,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Chronicles 17:1",
-    text: "When David lived in his house, David said to Nathan the prophet, “Behold, I dwell in a house of cedar, but the ark of Yahweh’s covenant is in a tent.”",
+    text: "When David was living in his house, David said to Nathan the prophet, “Behold, I live in a cedar house, but the ark of Yahweh’s covenant is in a tent.”",
     translation: "WEB",
   },
   {
     reference: "1 Chronicles 18:2",
-    text: "He defeated Moab; and the Moabites became servants to David, and brought tribute.",
+    text: "He defeated Moab; and the Moabites became servants to David and brought tribute.",
     translation: "WEB",
   },
   {
@@ -1800,7 +1800,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Chronicles 21:5",
-    text: "Joab gave up the sum of the census of the people to David. All those of Israel were one million one hundred thousand men who drew a sword; and in Judah were four hundred seventy thousand men who drew a sword.",
+    text: "Joab gave the sum of the census of the people to David. All those of Israel were one million one hundred thousand men who drew a sword; and in Judah were four hundred seventy thousand men who drew a sword.",
     translation: "WEB",
   },
   {
@@ -1815,12 +1815,12 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Chronicles 24:2",
-    text: "But Nadab and Abihu died before their father, and had no children: therefore Eleazar and Ithamar executed the priest’s office.",
+    text: "But Nadab and Abihu died before their father, and had no children; therefore Eleazar and Ithamar served as priests.",
     translation: "WEB",
   },
   {
     reference: "1 Chronicles 25:3",
-    text: "Of Jeduthun; the sons of Jeduthun: Gedaliah, Zeri, Jeshaiah, Shimei, Hashabiah, and Mattithiah, six, under the hands of their father Jeduthun, who prophesied in giving thanks and praising Yahweh with the harp.",
+    text: "Of Jeduthun, the sons of Jeduthun: Gedaliah, Zeri, Jeshaiah, Shimei, Hashabiah, and Mattithiah, six, under the hands of their father Jeduthun, who prophesied in giving thanks and praising Yahweh with the harp.",
     translation: "WEB",
   },
   {
@@ -1830,7 +1830,7 @@ export const SCRIPTURE_VERSES: ScriptureVerse[] = [
   },
   {
     reference: "1 Chronicles 27:5",
-    text: "The third captain of the army for the third month was Benaiah, the son of Jehoiada the priest, chief: and in his division were twenty-four thousand.",
+    text: "The third captain of the army for the third month was Benaiah, the son of Jehoiada the chief priest. In his division were twenty-four thousand.",
     translation: "WEB",
   },
 ];

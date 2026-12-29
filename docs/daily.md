@@ -11,6 +11,11 @@ the renewal takes the place of the improved article.
 An improved article is saved whole in `daily.json` and takes the place of the older text in `src/data/articles/`. To change
 such an article by hand, change it in `daily.json`.
 
+**The Bible text** comes from its publisher, eBible.org ("Yahweh" edition). Every Monday the GitHub Action "Official Bible text"
+(`scripts/check-bible.mjs`) compares every verse, one chapter of each book on the site and the quotations of the articles, and
+writes the result to the `bible-status` branch, which the control panel shows. When the publisher corrects a verse, run
+`npm run fetch:web-bible`, `npm run generate:scripture-pool` and `npm run check:bible`, and correct the quotations it lists.
+
 To stop, pause the task at claude.ai/code/routines. To undo a day, `git revert` its commit. The queue at the end comes from
 Search Console (Performance, 3 months, read on 2026-12-28); refresh it about once a month.
 

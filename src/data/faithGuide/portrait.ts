@@ -158,7 +158,7 @@ export const AREAS: Record<AreaKey, AreaInfo> = {
     verse: {
       ref: "Philippians 2:13",
       at: "philippians/2:13",
-      text: "For it is God who works in you both to will and to work, for his good pleasure.",
+      text: "For it is God who works in you both to will and to work for his good pleasure.",
     },
     prayer:
       "Father, you know the places where I keep falling. Thank you that my standing with you rests on Christ and not on my record. Give me your Spirit’s strength for one act of obedience today, and friends who will help me tomorrow. In Jesus’ name, amen.",
@@ -197,7 +197,7 @@ export const AREAS: Record<AreaKey, AreaInfo> = {
     verse: {
       ref: "Matthew 5:16",
       at: "matthew/5:16",
-      text: "Even so, let your light shine before men; that they may see your good works, and glorify your Father who is in heaven.",
+      text: "Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.",
     },
     prayer:
       "Father, thank you for whoever first told me about Jesus. Give me love for the people I see every day. Make my life honest, my words gentle and my hope easy to notice. Open one conversation this week, and give me courage to walk into it. In Jesus’ name, amen.",
@@ -435,7 +435,7 @@ export const BLESSING: Verse = {
 export const INVITATION_VERSE: Verse = {
   ref: "Romans 10:9",
   at: "romans/10:9",
-  text: "if you will confess with your mouth that Jesus is Lord, and believe in your heart that God raised him from the dead, you will be saved.",
+  text: "if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.",
 };
 
 export const INVITATION_PRAYER =

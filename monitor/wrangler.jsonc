@@ -6,7 +6,7 @@
   "preview_urls": false, // one address only
   // Every hour: is the site online, and did the articles of the day arrive? (docs/daily.md)
   "triggers": { "crons": ["20 * * * *"] },
-  "vars": { "SITE": "https://protestantguide.com" },
+  "vars": { "SITE": "https://protestantguide.com", "REPO": "ademilsontmr/protestantguide" },
   // One small key with the last 60 checks. Without an id, Wrangler creates the namespace on the first deploy.
   "kv_namespaces": [{ "binding": "KV" }],
   "observability": { "enabled": true }

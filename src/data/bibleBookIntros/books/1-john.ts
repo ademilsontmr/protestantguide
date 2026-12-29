@@ -74,7 +74,7 @@ const intro: BibleBookIntro = {
     {
       "ref": "1 John 4:9–10",
       "chapter": 4,
-      "note": "God's love was revealed in sending his one and only Son as the atoning sacrifice for our sins, not because we loved him first."
+      "note": "God's love was revealed in sending his only born Son as the atoning sacrifice for our sins, not because we loved him first."
     },
     {
       "ref": "1 John 5:13",

@@ -151,7 +151,7 @@ export const wave2Doctrines: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "It also guards pastors. When the whole congregation shares the priesthood, leaders are freed from the impossible role of being everyone’s link to God and can focus on equipping “the saints for the work of serving” (Ephesians 4:12, WEB). That balance, equal access and distinct callings, is one of the most lasting gifts the Reformation gave to everyday Christian life.",
+        text: "It also guards pastors. When the whole congregation shares the priesthood, leaders are freed from the impossible role of being everyone’s link to God and can focus on “the perfecting of the saints, to the work of serving” (Ephesians 4:12, WEB). That balance, equal access and distinct callings, is one of the most lasting gifts the Reformation gave to everyday Christian life.",
       },
     ],
   },

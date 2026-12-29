@@ -28,7 +28,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     faq: [
       {
         q: "What does Matthew 6:33 say?",
-        a: "The World English Bible renders it this way: \"But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well.\"",
+        a: "The World English Bible renders it this way: \"But seek first God's Kingdom and his righteousness; and all these things will be given to you as well.\"",
       },
       {
         q: "What does \"all these things\" refer to in Matthew 6:33?",
@@ -61,7 +61,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Here is the verse in the World English Bible: \"But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well.\"",
+        text: "Here is the verse in the World English Bible: \"But seek first God's Kingdom and his righteousness; and all these things will be given to you as well.\"",
       },
       {
         type: "h2",
@@ -169,7 +169,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     faq: [
       {
         q: "What does Psalm 46:10 say?",
-        a: "The World English Bible translates it: \"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.\"",
+        a: "The World English Bible translates it: \"Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.\"",
       },
       {
         q: "What is the meaning of \"be still\" in Psalm 46:10?",
@@ -198,7 +198,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Here is the verse in the World English Bible: \"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.\"",
+        text: "Here is the verse in the World English Bible: \"Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.\"",
       },
       {
         type: "h2",
@@ -371,7 +371,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jesus is more than a teacher of accurate ideas; he is the truth about God in human form. The opening of John's Gospel says the Word took on flesh, \"full of grace and truth,\" and that \"the one and only Son, who is in the bosom of the Father, has declared him.\" Anyone who wants to learn what God is like should look closely at Jesus.",
+        text: "Jesus is more than a teacher of accurate ideas; he is the truth about God in human form. The opening of John's Gospel says the Word took on flesh, \"full of grace and truth,\" and that \"the only born Son, who is in the bosom of the Father, has declared him.\" Anyone who wants to learn what God is like should look closely at Jesus.",
       },
       {
         type: "h3",
@@ -498,7 +498,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
         type: "ul",
         items: [
           "1. \"You shall have no other gods before me.\" (Exodus 20:3)",
-          "2. \"You shall not make for yourselves an idol, nor any image of anything that is in the heavens above, or that is in the earth beneath, or that is in the water under the earth.\" (Exodus 20:4–6)",
+          "2. \"You shall not make for yourselves an idol, nor any image of anything that is in the heavens above, or that is on the earth beneath, or that is in the water under the earth.\" (Exodus 20:4–6)",
           "3. \"You shall not misuse the name of Yahweh your God.\" (Exodus 20:7)",
           "4. \"Remember the Sabbath day, to keep it holy.\" (Exodus 20:8–11)",
           "5. \"Honor your father and your mother, that your days may be long in the land which Yahweh your God gives you.\" (Exodus 20:12)",
@@ -664,7 +664,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
           "\"Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.\" (5:3)",
           "\"Blessed are those who mourn, for they shall be comforted.\" (5:4)",
           "\"Blessed are the gentle, for they shall inherit the earth.\" (5:5)",
-          "\"Blessed are those who hunger and thirst after righteousness, for they shall be filled.\" (5:6)",
+          "\"Blessed are those who hunger and thirst for righteousness, for they shall be filled.\" (5:6)",
           "\"Blessed are the merciful, for they shall obtain mercy.\" (5:7)",
           "\"Blessed are the pure in heart, for they shall see God.\" (5:8)",
           "\"Blessed are the peacemakers, for they shall be called children of God.\" (5:9)",
@@ -714,7 +714,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "h3",
-        text: "Those who hunger and thirst after righteousness",
+        text: "Those who hunger and thirst for righteousness",
       },
       {
         type: "p",
@@ -758,7 +758,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Luke reports a comparable sermon given on a level place. His account contains four blessings, beginning \"Blessed are you who are poor, God's Kingdom is yours,\" and continuing with the hungry, those who weep, and those who are hated, then adds four woes: \"But woe to you who are rich! For you have received your consolation.\" Luke addresses the hearers directly and highlights literal poverty and hunger, whereas Matthew draws out the heart attitude underneath. Some scholars believe Jesus taught this material on more than one occasion, while others think two Gospel writers adapted one body of teaching for their audiences. In either case the accounts fit together well. Matthew keeps us from assuming poverty saves by itself, and Luke keeps us from turning genuine hunger and genuine wealth into mere metaphors.",
+        text: "Luke reports a comparable sermon given on a level place. His account contains four blessings, beginning \"Blessed are you who are poor, for God's Kingdom is yours,\" and continuing with the hungry, those who weep, and those who are hated, then adds four woes: \"But woe to you who are rich! For you have received your consolation.\" Luke addresses the hearers directly and highlights literal poverty and hunger, whereas Matthew draws out the heart attitude underneath. Some scholars believe Jesus taught this material on more than one occasion, while others think two Gospel writers adapted one body of teaching for their audiences. In either case the accounts fit together well. Matthew keeps us from assuming poverty saves by itself, and Luke keeps us from turning genuine hunger and genuine wealth into mere metaphors.",
       },
       {
         type: "h2",

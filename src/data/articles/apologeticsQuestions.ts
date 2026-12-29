@@ -125,7 +125,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The hope of the [gospel](/protestantism/what-is-the-gospel) faces forward. Paul—who endured beatings, shipwreck, and prison—wrote that \"the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us\" (Romans 8:18). In Revelation 21:4, God promises a restored creation in which He \"will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more.\" Because Jesus rose bodily from the grave, that promise rests on an event, not on wishful thinking.",
+        text: "The hope of the [gospel](/protestantism/what-is-the-gospel) faces forward. Paul—who endured beatings, shipwreck, and prison—wrote that \"the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us\" (Romans 8:18). In Revelation 21:4, God promises a restored creation in which He \"will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more.\" Because Jesus rose bodily from the grave, that promise rests on an event, not on wishful thinking.",
       },
       {
         type: "h2",
@@ -358,7 +358,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The authors of the New Testament were Jews wholeheartedly committed to one God, and yet they described Jesus in language reserved for God. John begins his Gospel, \"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1), and soon adds that \"the Word became flesh, and lived among us\" (1:14). Near the end of that same Gospel, Thomas—the one who had doubted—meets the risen Jesus and exclaims, \"My Lord and my God!\" (John 20:28). Jesus offers no correction.",
+        text: "The authors of the New Testament were Jews wholeheartedly committed to one God, and yet they described Jesus in language reserved for God. John begins his Gospel, \"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1), and soon adds that \"the Word became flesh and lived among us\" (1:14). Near the end of that same Gospel, Thomas—the one who had doubted—meets the risen Jesus and exclaims, \"My Lord and my God!\" (John 20:28). Jesus offers no correction.",
       },
       {
         type: "p",

@@ -239,7 +239,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In this brief address the charge \"be strong and courageous\" comes three times (1:6, 7, 9), and in verse 18 the people repeat it to Joshua. It also echoes Deuteronomy 31, where Moses commissioned Joshua before the whole nation in nearly the same terms: \"Be strong and courageous. Don't be afraid or scared of them; for Yahweh your God himself is who goes with you. He will not fail you nor forsake you\" (Deuteronomy 31:6). The repetition is purposeful. Joshua needed the reminder more than once—an encouragement for anyone whose courage drains away during the week.",
+        text: "In this brief address the charge \"be strong and courageous\" comes three times (1:6, 7, 9), and in verse 18 the people repeat it to Joshua. It also echoes Deuteronomy 31, where Moses commissioned Joshua before the whole nation in nearly the same terms: \"Be strong and courageous. Don't be afraid or scared of them, for Yahweh your God himself is who goes with you. He will not fail you nor forsake you\" (Deuteronomy 31:6). The repetition is purposeful. Joshua needed the reminder more than once—an encouragement for anyone whose courage drains away during the week.",
       },
       {
         type: "p",
@@ -573,7 +573,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Hebrew verb translated \"renew\" can suggest changing or exchanging, rather like changing into fresh clothes. People who wait on God are not just clenching their jaws and trying harder; they receive a new supply of strength that he gives. Paul speaks of the same thing in 2 Corinthians 4:16: \"though our outward man is decaying, yet our inward man is renewed day by day.\"",
+        text: "The Hebrew verb translated \"renew\" can suggest changing or exchanging, rather like changing into fresh clothes. People who wait on God are not just clenching their jaws and trying harder; they receive a new supply of strength that he gives. Paul speaks of the same thing in 2 Corinthians 4:16: \"though our outward person is decaying, yet our inward person is renewed day by day.\"",
       },
       {
         type: "h3",

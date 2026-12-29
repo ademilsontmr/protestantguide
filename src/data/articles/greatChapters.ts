@@ -88,7 +88,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Paul opens by taking the abilities Corinth prized most and stretching each to an extreme. Someone might speak every human and angelic language, but without love they become \"sounding brass, or a clanging cymbal,\" the empty clatter familiar from the city’s pagan temples. Someone might prophesy, grasp every mystery, and have faith enough to move mountains, yet without love they are \"nothing.\" Even giving away all one owns, or surrendering one’s body, gains nothing if love is absent. The surprise is that a person can perform remarkable religious acts purely to build a reputation, and God looks past the gift to the motive.",
+        text: "Paul opens by taking the abilities Corinth prized most and stretching each to an extreme. Someone might speak every human and angelic language, but without love they become \"sounding brass or a clanging cymbal,\" the empty clatter familiar from the city’s pagan temples. Someone might prophesy, grasp every mystery, and have faith enough to move mountains, yet without love they are \"nothing.\" Even giving away all one owns, or surrendering one’s body, gains nothing if love is absent. The surprise is that a person can perform remarkable religious acts purely to build a reputation, and God looks past the gift to the motive.",
       },
       {
         type: "h3",
@@ -234,7 +234,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The poem begins by asking a question: \"Who can find a worthy woman? For her price is far above rubies. The heart of her husband trusts in her. He shall have no lack of gain. She does him good, and not harm, all the days of her life\" (31:10–12).",
+        text: "The poem begins by asking a question: \"Who can find a worthy woman? For her value is far above rubies. The heart of her husband trusts in her. He shall have no lack of gain. She does him good, and not harm, all the days of her life\" (31:10–12).",
       },
       {
         type: "p",

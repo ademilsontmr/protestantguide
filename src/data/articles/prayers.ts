@@ -47,7 +47,7 @@ export const prayersArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Nowhere in Scripture is prayer for healing treated like a coin dropped into a machine. It is the language of people who know they cannot save themselves: Hezekiah turning his face to the wall (Isaiah 38), Hannah weeping at Shiloh (1 Samuel 1), and the leper kneeling before Jesus with the words, \"Lord, if you will, you can make me clean\" (Matthew 8:2). Protestants bring their sickness to God because He is good, because Christ carried our diseases in a deeper sense, and because the Spirit intercedes for us with groans when we are weak (Romans 8:26).",
+        text: "Nowhere in Scripture is prayer for healing treated like a coin dropped into a machine. It is the language of people who know they cannot save themselves: Hezekiah turning his face to the wall (Isaiah 38), Hannah weeping at Shiloh (1 Samuel 1), and the leper kneeling before Jesus with the words, \"Lord, if you want to, you can make me clean\" (Matthew 8:2). Protestants bring their sickness to God because He is good, because Christ carried our diseases in a deeper sense, and because the Spirit intercedes for us with groans when we are weak (Romans 8:26).",
       },
       {
         type: "h2",
@@ -193,7 +193,7 @@ export const prayersArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Morning: \"Lead us not into temptation, but deliver us from evil\" (Matthew 6:13).",
+          "Morning: \"Bring us not into temptation, but deliver us from the evil one\" (Matthew 6:13).",
           "Travel: place the highway, the flight crew, and every appointment in God’s care (Psalm 121).",
           "Children: ask blessing on their classroom, their friends, and their conscience (Mark 10:14–16).",
           "Night: Psalm 4:8 — rest in peace, for the Lord keeps you safe.",
@@ -494,7 +494,7 @@ export const prayersArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Start simply: \"Thank You that You hear me\" (Psalm 116:1–2).",
+          "Start simply: \"I love Yahweh, because he listens to my voice\" (Psalm 116:1).",
           "Let trusted friends pray blessings over you that you cannot feel yet.",
           "Pray Psalm 103 slowly, borrowing its words as your own.",
           "Recall Paul and Silas singing hymns in a prison cell (Acts 16:25).",

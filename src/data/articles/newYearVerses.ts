@@ -58,11 +58,11 @@ export const newYearVerseArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "[Lamentations 3](/bible/lamentations/3):22–23 — \"It is because of Yahweh's loving kindnesses that we are not consumed, because his compassion doesn't fail. They are new every morning. Great is your faithfulness.\"",
+          "[Lamentations 3](/bible/lamentations/3):22–23 — \"It is because of Yahweh's loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.\"",
           "Hebrews 13:8 — \"Jesus Christ is the same yesterday, today, and forever.\"",
           "Psalm 65:11 — \"You crown the year with your bounty. Your carts overflow with abundance.\"",
           "Deuteronomy 31:8 — \"Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don't be afraid. Don't be discouraged.\"",
-          "1 Samuel 7:12 — \"Then Samuel took a stone, and set it between Mizpah and Shen, and called its name Ebenezer, saying, 'Yahweh helped us until now.'\"",
+          "1 Samuel 7:12 — \"Then Samuel took a stone and set it between Mizpah and Shen, and called its name Ebenezer, saying, 'Yahweh helped us until now.'\"",
           "Psalm 23:6 — \"Surely goodness and loving kindness shall follow me all the days of my life, and I will dwell in Yahweh's house forever.\"",
         ],
       },
@@ -80,9 +80,9 @@ export const newYearVerseArticles: ProtestantArticle[] = [
           "[Isaiah 43](/bible/isaiah/43):18–19 — \"Don't remember the former things, and don't consider the things of old. Behold, I will do a new thing. It springs out now. Don't you know it? I will even make a way in the wilderness, and rivers in the desert.\"",
           "2 Corinthians 5:17 — \"Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.\"",
           "Ezekiel 36:26 — \"I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh.\"",
-          "Philippians 3:13–14 — \"forgetting the things which are behind, and stretching forward to the things which are before, I press on toward the goal for the prize of the high calling of God in Christ Jesus.\"",
+          "Philippians 3:13–14 — \"forgetting the things which are behind and stretching forward to the things which are before, I press on toward the goal for the prize of the high calling of God in Christ Jesus.\"",
           "Revelation 21:5 — \"He who sits on the throne said, 'Behold, I am making all things new.'\"",
-          "2 Corinthians 4:16 — \"Therefore we don't faint, but though our outward man is decaying, yet our inward man is renewed day by day.\"",
+          "2 Corinthians 4:16 — \"Therefore we don't faint, but though our outward person is decaying, yet our inward person is renewed day by day.\"",
         ],
       },
       {
@@ -102,7 +102,7 @@ export const newYearVerseArticles: ProtestantArticle[] = [
           "James 4:14–15 — \"you don't know what your life will be like tomorrow... For you ought to say, 'If the Lord wills, we will both live, and do this or that.'\"",
           "Psalm 90:12 — \"So teach us to count our days, that we may gain a heart of wisdom.\"",
           "Psalm 90:17 — \"Let the favor of the Lord our God be on us. Establish the work of our hands for us.\"",
-          "Galatians 6:9 — \"Let's not be weary in doing good, for we will reap in due season, if we don't give up.\"",
+          "Galatians 6:9 — \"Let's not be weary in doing good, for we will reap in due season if we don't give up.\"",
         ],
       },
       {

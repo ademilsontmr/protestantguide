@@ -227,7 +227,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jesus never refers to the Spirit as a thing. He promises “another Counselor” who “will be with you forever” (John 14:16), and the word another suggests someone of the same kind as Jesus. He adds that this Counselor “will teach you all things, and will remind you of all that I said to you” (John 14:26). Only a person teaches and reminds.",
+        text: "Jesus never refers to the Spirit as a thing. He promises “another Counselor, that he may be with you forever” (John 14:16), and the word another suggests someone of the same kind as Jesus. He adds that this Counselor “will teach you all things, and will remind you of all that I said to you” (John 14:26). Only a person teaches and reminds.",
       },
       {
         type: "ul",
@@ -402,7 +402,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Lutheran, Reformed, Presbyterian, Anglican, and Methodist churches baptize adult converts and also the babies of believing parents. Their case rests on the claim that God’s covenant has always embraced children: boys in Israel were circumcised in infancy, and Colossians 2:11–12 connects circumcision with baptism. At Pentecost Peter declared, “the promise is to you, and to your children” (Acts 2:39), and Acts reports whole households receiving baptism, as when the jailer at Philippi “was immediately baptized, he and all his household” (Acts 16:33). These traditions add that baptizing infants shows grace arriving before any human response, and they look for baptized children to own the faith personally as they mature, frequently through confirmation.",
+        text: "Lutheran, Reformed, Presbyterian, Anglican, and Methodist churches baptize adult converts and also the babies of believing parents. Their case rests on the claim that God’s covenant has always embraced children: boys in Israel were circumcised in infancy, and Colossians 2:11–12 connects circumcision with baptism. At Pentecost Peter declared, “the promise is to you and to your children” (Acts 2:39), and Acts reports whole households receiving baptism, as when the jailer at Philippi “was immediately baptized, he and all his household” (Acts 16:33). These traditions add that baptizing infants shows grace arriving before any human response, and they look for baptized children to own the faith personally as they mature, frequently through confirmation.",
       },
       {
         type: "h2",
@@ -516,7 +516,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Jesus spoke of his Father’s house, with its “many homes,” as a place ready for guests, and he told his friends, “I am going to prepare a place for you” (John 14:2). The core of that promise is a relationship, as the next verse shows: “I will come again, and will receive you to myself; that where I am, you may be there also” (John 14:3). A heaven without Jesus would not be heaven.",
+        text: "Jesus spoke of his Father’s house, with its “many homes,” as a place ready for guests, and he told his friends, “I am going to prepare a place for you” (John 14:2). The core of that promise is a relationship, as the next verse shows: “I will come again and will receive you to myself; that where I am, you may be there also” (John 14:3). A heaven without Jesus would not be heaven.",
       },
       {
         type: "h2",
@@ -524,7 +524,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The time between death and the final resurrection is what theologians call the “intermediate state.” According to the New Testament, believers who die pass at once into the Lord’s presence. On the cross Jesus assured the repentant thief, “today you will be with me in Paradise” (Luke 23:43). Paul, uncertain whether he would be executed, wrote that “to die is gain” and spoke of longing “to depart and be with Christ, which is far better” (Philippians 1:21, 23). In another letter he described believers as ready “to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8).",
+        text: "The time between death and the final resurrection is what theologians call the “intermediate state.” According to the New Testament, believers who die pass at once into the Lord’s presence. On the cross Jesus assured the repentant thief, “today you will be with me in Paradise” (Luke 23:43). Paul, uncertain whether he would be executed, wrote that “to die is gain” and spoke of longing “to depart and be with Christ, which is far better” (Philippians 1:21–23). In another letter he described believers as ready “to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8).",
       },
       {
         type: "p",
@@ -540,7 +540,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Christian faith does not promise that souls will be freed from bodies for good. In the Apostles’ Creed believers confess “the resurrection of the body,” and Jesus’ own rising is the pattern. He invited his frightened disciples to touch him, since “a spirit doesn't have flesh and bones” (Luke 24:39). Paul names the risen Christ “the first fruits of those who are asleep” (1 Corinthians 15:20), the first sheaf of a harvest still to be gathered.",
+        text: "The Christian faith does not promise that souls will be freed from bodies for good. In the Apostles’ Creed believers confess “the resurrection of the body,” and Jesus’ own rising is the pattern. He invited his frightened disciples to touch him, since “a spirit doesn't have flesh and bones” (Luke 24:39). Paul names the risen Christ “the first fruit of those who are asleep” (1 Corinthians 15:20), the first sheaf of a harvest still to be gathered.",
       },
       {
         type: "p",
@@ -556,7 +556,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "In [Revelation 21](/bible/revelation/21), John’s vision brings all of these promises together: “I saw a new heaven and a new earth” (Revelation 21:1), and a voice declared, “Behold, God's dwelling is with people, and he will dwell with them” (21:3). Then follows a promise that has consoled grieving people for centuries: God “will wipe away every tear from their eyes,” and death, mourning, and pain will be gone for good (21:4). The narrative that opened in a garden closes in a city-garden, the curse removed and God dwelling among his people with nothing in between.",
+        text: "In [Revelation 21](/bible/revelation/21), John’s vision brings all of these promises together: “I saw a new heaven and a new earth” (Revelation 21:1), and a voice declared, “Behold, God's dwelling is with people; and he will dwell with them” (21:3). Then follows a promise that has consoled grieving people for centuries: God “will wipe away every tear from their eyes,” and death, mourning, and pain will be gone for good (21:4). The narrative that opened in a garden closes in a city-garden, the curse removed and God dwelling among his people with nothing in between.",
       },
       {
         type: "h2",
@@ -567,7 +567,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
         items: [
           "We will behold God. “They will see his face” (Revelation 22:4). The church has named this the beatific vision, the highest delight of the redeemed.",
           "Evil will be banished. “There will be no curse any more” (Revelation 22:3). Sin, injustice, and death will have no place in the new creation.",
-          "Life will be full of purpose. “His servants will serve him” and they “reign forever and ever” (Revelation 22:3, 5). Rest there means work freed from futility, not idleness.",
+          "Life will be full of purpose. “His servants will serve him” and they “reign forever and ever” (Revelation 22:3–5). Rest there means work freed from futility, not idleness.",
           "God’s family will be richly varied. John beheld “a great multitude... out of every nation and of all tribes, peoples, and languages” (Revelation 7:9).",
           "It will exceed anything we can picture: what “an eye didn't see, and an ear didn't hear” is what “God has prepared for those who love him” (1 Corinthians 2:9).",
         ],
@@ -652,7 +652,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
         type: "ul",
         items: [
           "Christ will come back in glory, and the nations will see the Son of Man arriving on the clouds “with power and great glory” (Matthew 24:30).",
-          "The dead will rise, for “all who are in the tombs will hear his voice, and will come out” (John 5:28–29).",
+          "The dead will rise, for “all who are in the tombs will hear his voice and will come out” (John 5:28–29).",
           "A final judgment is coming: “we must all be revealed before the judgment seat of Christ” (2 Corinthians 5:10), on the day God has fixed to “judge the world in righteousness” (Acts 17:31).",
           "God will renew everything, creating new heavens and a new earth where his people will live with him forever. Read [What Is Heaven?](/protestantism/what-is-heaven).",
           "Nobody knows the date, so Christians are summoned to readiness, faithfulness, and hope.",
@@ -664,7 +664,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Everything starts with [1 Thessalonians 4](/bible/1-thessalonians/4), where Paul says the Lord will come down from heaven with a shout and a trumpet blast. Those who died in Christ rise first, and then living believers “will be caught up together with them in the clouds, to meet the Lord in the air” (1 Thessalonians 4:16–17), so that they remain with him forever. In 1 Corinthians 15:52 Paul says it will occur “in the twinkling of an eye, at the last trumpet.”",
+        text: "Everything starts with [1 Thessalonians 4](/bible/1-thessalonians/4), where Paul says the Lord will come down from heaven with a shout and a trumpet blast. Those who died in Christ rise first, and then living believers “will be caught up together with them in the clouds to meet the Lord in the air” (1 Thessalonians 4:16–17), so that they remain with him forever. In 1 Corinthians 15:52 Paul says it will occur “in the twinkling of an eye, at the last trumpet.”",
       },
       {
         type: "p",
@@ -737,7 +737,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The Bible’s stress falls on being prepared, not on guessing: “be ready, for in an hour that you don't expect, the Son of Man will come” (Matthew 24:44). Even the waiting is a mercy: the Lord delays because he does not want anyone to perish and longs for all “to come to repentance” (2 Peter 3:9).",
+        text: "The Bible’s stress falls on being prepared, not on guessing: “be ready, for in an hour that you don't expect, the Son of Man will come” (Matthew 24:44). Even the waiting is a mercy: the Lord delays because he does not want anyone to perish and wants that “all should come to repentance” (2 Peter 3:9).",
       },
       {
         type: "h2",

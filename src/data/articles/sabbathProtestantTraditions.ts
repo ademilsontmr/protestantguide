@@ -40,8 +40,8 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
       url: "https://www.adventist.org/en/beliefs/god-creation/sabbath/",
     },
     {
-      label: "Seventh Day Baptist General Conference — heritage",
-      url: "https://www.seventh-daybaptist.org/heritage/",
+      label: "Seventh Day Baptist General Conference — About us",
+      url: "https://www.seventhdaybaptist.org/about-us/",
     },
     {
       label: "Westminster Confession of Faith — Of Religious Worship and the Sabbath Day",
@@ -60,8 +60,8 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
       url: "https://www.britannica.com/topic/Sabbath",
     },
     {
-      label: "Ligonier Ministries — The Sabbath Day and the Lord's Day",
-      url: "https://www.ligonier.org/learn/articles/sabbath-day-and-lords-day",
+      label: "Ligonier Ministries — The Sabbath",
+      url: "https://learn.ligonier.org/guides/the-sabbath",
     },
   ],
   blocks: [
@@ -119,7 +119,7 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
     },
     {
       type: "p",
-      text: "Few evangelicals now speak of a “Christian Sabbath,” but weekend travel leagues, Sunday shifts, and constant screens have pushed the question of rest back onto the table. Reformed teachers such as R.C. Sproul and those who continue his work at Ligonier separate the issue into a **creation ordinance**, its **Mosaic form**, and the **New Covenant Lord's Day**—a framework laid out in [their article on the Sabbath and the Lord's Day](https://www.ligonier.org/learn/articles/sabbath-day-and-lords-day). Many Baptists and charismatic churches, by contrast, focus on **assembling together** rather than on calendar details: if the people gather and Christ is preached, they are glad and leave sunset calculations aside.",
+      text: "Few evangelicals now speak of a “Christian Sabbath,” but weekend travel leagues, Sunday shifts, and constant screens have pushed the question of rest back onto the table. Reformed teachers such as R.C. Sproul and those who continue his work at Ligonier separate the issue into a **creation ordinance**, its **Mosaic form**, and the **New Covenant Lord's Day**—a framework laid out in [their guide to the Sabbath](https://learn.ligonier.org/guides/the-sabbath). Many Baptists and charismatic churches, by contrast, focus on **assembling together** rather than on calendar details: if the people gather and Christ is preached, they are glad and leave sunset calculations aside.",
     },
     {
       type: "h2",
@@ -135,7 +135,7 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
     },
     {
       type: "p",
-      text: "In 1650s England, some Baptists studying Scripture apart from the established church concluded that apostolic practice pointed to Saturday worship. Congregations in Rhode Island carried that conviction to America, and the line continues today as the [Seventh Day Baptist General Conference](https://www.seventh-daybaptist.org/heritage/). The body is modest in size but historically important, since it shows that Sabbath-keeping Protestantism existed two centuries before Adventism. Members hold to believer's baptism and congregational church government, and many congregations celebrate the Lord's Supper on Saturday. Their history demonstrates that a seventh-day conviction can sit comfortably alongside the classic Baptist commitment to freedom of conscience.",
+      text: "In 1650s England, some Baptists studying Scripture apart from the established church concluded that apostolic practice pointed to Saturday worship. Congregations in Rhode Island carried that conviction to America, and the line continues today as the [Seventh Day Baptist General Conference](https://www.seventhdaybaptist.org/about-us/). The body is modest in size but historically important, since it shows that Sabbath-keeping Protestantism existed two centuries before Adventism. Members hold to believer's baptism and congregational church government, and many congregations celebrate the Lord's Supper on Saturday. Their history demonstrates that a seventh-day conviction can sit comfortably alongside the classic Baptist commitment to freedom of conscience.",
     },
     {
       type: "h3",

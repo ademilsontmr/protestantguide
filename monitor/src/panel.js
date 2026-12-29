@@ -58,7 +58,16 @@ ${list ? `<fieldset class="filter"><legend>Mostrar</legend><label><input type="r
 
 const STATES = { published: ['new', 'Publicado'], writing: ['upd', 'Em produção'], late: ['red', 'Atrasado'], waiting: ['', 'Aguardando'], none: ['', 'Sem publicação hoje'] };
 
-export function panel({ S, status, error, t: now, msg, ready, site }) {
+/** The Bible of the site against its publisher, eBible.org (scripts/check-bible.mjs). */
+function bibleSection(b) {
+  const run = link(`${ACTIONS}/workflows/bible.yml`, 'Ver no GitHub');
+  if (!b?.t) return `<h2 id="texto">Texto da Bíblia</h2><p class="box empty">Ainda não há resultado da conferência. ${run}</p>`;
+  const rows = b.examples.map((x) => [`<b>${e(x.ref)}</b>`, e(x.ours || '–'), e(x.official || '–')]);
+  const more = [b.liveBad.length && `Capítulos diferentes no ar: ${e(b.liveBad.join(', '))}.`, b.quotes.length && `Citações que não batem com o texto: ${e(b.quotes.join(' · '))}.`].filter(Boolean);
+  return `<h2 id="texto">Texto da Bíblia</h2><p class="sub">${n(b.verses)} versículos comparados com o editor oficial, eBible.org, toda segunda-feira. ${b.changed ? `${plural(b.changed, 'diferente', 'diferentes')}.` : b.errors.length ? '' : 'Todos iguais.'} Última conferência: ${when(Date.parse(b.t))}. ${run}</p>${more.map((x) => `<p class="sub">${x}</p>`).join('')}${rows.length ? table(['Versículo', 'No site', 'No texto oficial'], rows, '') : ''}`;
+}
+
+export function panel({ S, status, error, bible, t: now, msg, ready, site }) {
   const runs = S.runs, last = runs[0], off = Boolean(S.pending);
   const slots = status ? today(status.diario, now) : [], done = slots.filter((s) => s.article).length;
   const pages = status && pagesSection({ events: status.events, site, now });
@@ -70,13 +79,19 @@ export function panel({ S, status, error, t: now, msg, ready, site }) {
     last && now - last.t > 3 * 36e5 && `A verificação de hora em hora está atrasada. A última foi ${relative(last.t, now)}.`,
     last?.errors.length > 0 && `A última verificação encontrou: ${e(last.errors.join('; '))}`,
     outcome?.result === 'falhou' && `A publicação pedida em ${when(outcome.t)} não chegou ao site. Veja o erro no Cloudflare Pages.`,
+    bible?.unread && `Não consegui ler a conferência do texto da Bíblia: ${e(bible.unread)}`,
+    bible?.changed > 0 && `${plural(bible.changed, 'versículo difere', 'versículos diferem')} do texto oficial. <a href="#texto">Ver</a>`,
+    bible?.liveBad?.length > 0 && `${plural(bible.liveBad.length, 'capítulo no ar difere', 'capítulos no ar diferem')} do texto do projeto. <a href="#texto">Ver</a>`,
+    bible?.quotes?.length > 0 && `${plural(bible.quotes.length, 'citação da Bíblia não bate', 'citações da Bíblia não batem')} com o texto. <a href="#texto">Ver</a>`,
+    bible?.errors?.length > 0 && `A conferência do texto da Bíblia não terminou: ${e(bible.errors.join('; '))}`,
+    bible?.t && now - Date.parse(bible.t) > 9 * DAY && `O texto da Bíblia não é conferido desde ${when(Date.parse(bible.t))}.`,
     !ready && 'O botão "Publicar de novo" não está ligado: falta o segredo DEPLOY_HOOK_URL.',
   ].filter(Boolean);
   const kpi = (label, value, note, bad) => `<div${bad ? ' class="bad"' : ''}><span>${label}</span><b>${value}</b><small>${note}</small></div>`;
   const fold = (title, body) => `<details class="box fold"><summary>${title}</summary>${body}</details>`;
   const next = nextRun(now, status?.diario);
   const sections = status?.sections;
-  const content = sections && [['Artigos', sections.artigos, 'Um novo por dia'], ['Páginas que mudam de ano', sections.anuais, 'O robô renova entre outubro e novembro'], ['Bíblia', sections.biblia, 'Não vence']];
+  const content = sections && [['Artigos', sections.artigos, 'Um novo por dia'], ['Páginas que mudam de ano', sections.anuais, 'O robô renova entre outubro e novembro'], ['Bíblia', sections.biblia, 'Conferida toda segunda-feira']];
 
   return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Painel do Protestant Guide</title><style>${CSS}</style></head>
 <body><header><div class="in"><div><h1>Painel do Protestant Guide</h1><p>Horários de Brasília</p></div><nav>${button('Verificar agora')}${link(site, 'Abrir o site')}</nav></div></header><main>
@@ -86,6 +101,7 @@ ${msg ? `<p class="info" role="status">${e(msg)}</p>` : ''}${off ? `<p class="in
 <h2>Artigos de hoje</h2>${table(['Tipo', 'Situação', 'Artigo'], slots.map((s) => { const [kind, text] = STATES[s.state]; return [`<b>${s.name}</b><br><small>${clock(s.start)}</small>`, `<span class="tag ${kind}">${text}</span>`, s.article ? `${link(`${site}${s.article.path}`, s.article.title)}<br><small>${when(Date.parse(s.article.t))}</small>` : '–']; }), 'Aparece quando o site responder.')}
 <p class="sub" style="margin-top:.8rem">${link(ROUTINES, 'Tarefa que escreve')} · ${link(ACTIONS, 'Robô que confere e publica')}</p>
 ${pages?.html ?? ''}
+${bibleSection(bible)}
 <h2>Conteúdo do site</h2><p class="sub">${n(status?.pages)} páginas no mapa do site. Última publicação: ${when(status && Date.parse(status.built))}.</p>${table(['Seção', 'Páginas', 'Validade'], (content ?? []).map(([a, b, c]) => [`<b>${a}</b>`, n(b), c]), 'Aparece quando o site responder.')}
 <div style="margin-top:.8rem">${button('Publicar de novo', { build: true, off: off || !ready })}</div>
 ${fold(`Artigos do robô (${status?.diario.length ?? 0})`, table(['Quando', 'Tipo', 'Artigo'], (status?.diario ?? []).map((a) => [when(Date.parse(a.t)), `<span class="tag ${a.tipo === 'novo' ? 'new' : 'upd'}">${a.tipo === 'novo' ? 'Novo' : a.year ? `Renovado para ${a.year}` : 'Melhorado'}</span>`, link(`${site}${a.path}`, a.title)]), 'Nenhum ainda.'))}

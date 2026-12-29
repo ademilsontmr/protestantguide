@@ -25,7 +25,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         q: "What short Bible verse should I memorize first?",
-        a: "Many adults begin with Psalm 23:1, \"Yahweh is my shepherd: I shall lack nothing.\" It is short, it has a natural rhythm, and it opens a chapter almost everyone recognizes. Hebrews 13:8 and Romans 8:1 make equally easy first steps.",
+        a: "Many adults begin with Psalm 23:1, \"Yahweh is my shepherd; I shall lack nothing.\" It is short, it has a natural rhythm, and it opens a chapter almost everyone recognizes. Hebrews 13:8 and Romans 8:1 make equally easy first steps.",
       },
       {
         q: "Is quoting a short verse out of context a problem?",
@@ -68,7 +68,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
           "Romans 8:1 — \"There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.\"",
           "2 Corinthians 5:17 — \"Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.\"",
           "Hebrews 13:8 — \"Jesus Christ is the same yesterday, today, and forever.\"",
-          "1 John 1:9 — \"If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.\"",
+          "1 John 1:9 — \"If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.\"",
           "John 8:32 — \"You will know the truth, and the truth will make you free.\"",
         ],
       },
@@ -91,7 +91,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Psalm 23:1 — \"Yahweh is my shepherd: I shall lack nothing.\"",
+          "Psalm 23:1 — \"Yahweh is my shepherd; I shall lack nothing.\"",
           "Psalm 34:8 — \"Oh taste and see that Yahweh is good. Blessed is the man who takes refuge in him.\"",
           "Nahum 1:7 — \"Yahweh is good, a stronghold in the day of trouble; and he knows those who take refuge in him.\"",
           "Isaiah 26:4 — \"Trust in Yahweh forever; for in Yah, Yahweh, is an everlasting Rock.\"",
@@ -142,7 +142,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "1 Corinthians 10:31 — \"Whether therefore you eat, or drink, or whatever you do, do all to the glory of God.\"",
+          "1 Corinthians 10:31 — \"Whether therefore you eat or drink, or whatever you do, do all to the glory of God.\"",
           "1 Corinthians 16:13 — \"Watch! Stand firm in the faith! Be courageous! Be strong!\"",
           "Romans 12:21 — \"Don’t be overcome by evil, but overcome evil with good.\"",
           "Colossians 3:2 — \"Set your mind on the things that are above, not on the things that are on the earth.\"",
@@ -321,7 +321,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
         items: [
           "Luke 17:15–16 — \"One of them, when he saw that he was healed, turned back, glorifying God with a loud voice. He fell on his face at Jesus’ feet, giving him thanks; and he was a Samaritan.\"",
           "Luke 17:17–18 — \"Weren’t the ten cleansed? But where are the nine? Were there none found who returned to give glory to God, except this foreigner?\"",
-          "John 6:11 — \"Jesus took the loaves; and having given thanks, he distributed to the disciples.\"",
+          "John 6:11 — \"Jesus took the loaves, and having given thanks, he distributed to the disciples.\"",
           "Matthew 26:27 — \"He took the cup, gave thanks, and gave to them, saying, ‘All of you drink it.’\"",
         ],
       },
@@ -345,10 +345,10 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
         type: "ul",
         items: [
           "1 Thessalonians 5:18 — \"In everything give thanks, for this is the will of God in Christ Jesus toward you.\"",
-          "Ephesians 5:20 — \"giving thanks always concerning all things in the name of our Lord Jesus Christ, to God, even the Father.\"",
+          "Ephesians 5:20 — \"giving thanks always concerning all things in the name of our Lord Jesus Christ to God, even the Father.\"",
           "Colossians 3:15 — \"And let the peace of God rule in your hearts, to which also you were called in one body, and be thankful.\"",
-          "Colossians 3:17 — \"Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father, through him.\"",
-          "Colossians 2:6–7 — \"As therefore you received Christ Jesus, the Lord, walk in him, rooted and built up in him, and established in the faith, even as you were taught, abounding in it in thanksgiving.\"",
+          "Colossians 3:17 — \"Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him.\"",
+          "Colossians 2:6–7 — \"As therefore you received Christ Jesus the Lord, walk in him, rooted and built up in him and established in the faith, even as you were taught, abounding in it in thanksgiving.\"",
           "Colossians 4:2 — \"Continue steadfastly in prayer, watching in it with thanksgiving.\"",
           "Philippians 1:3 — \"I thank my God whenever I remember you.\"",
         ],
@@ -368,7 +368,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Habakkuk 3:17–18 — \"For though the fig tree doesn’t flourish, nor fruit be in the vines; the labor of the olive fails, the fields yield no food… yet I will rejoice in Yahweh. I will be joyful in the God of my salvation!\"",
+          "Habakkuk 3:17–18 — \"For even though the fig tree doesn’t flourish, nor fruit be in the vines, the labor of the olive fails, the fields yield no food… yet I will rejoice in Yahweh. I will be joyful in the God of my salvation!\"",
           "Daniel 6:10 — Daniel \"kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before.\"",
           "Jonah 2:9 — \"But I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed. Salvation belongs to Yahweh.\"",
           "Psalm 50:23 — \"Whoever offers the sacrifice of thanksgiving glorifies me.\"",
@@ -506,7 +506,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
           "Mark 4:40 — \"Why are you so afraid? How is it that you have no faith?\"",
           "Mark 5:36 — \"Don’t be afraid, only believe.\"",
           "Luke 12:32 — \"Don’t be afraid, little flock, for it is your Father’s good pleasure to give you the Kingdom.\"",
-          "Matthew 10:29–31 — \"Aren’t two sparrows sold for an assarion coin? Not one of them falls on the ground apart from your Father’s will, but the very hairs of your head are all numbered. Therefore don’t be afraid. You are of more value than many sparrows.\"",
+          "Matthew 10:29–31 — \"Aren’t two sparrows sold for an assarion coin? Not one of them falls to the ground apart from your Father’s will. But the very hairs of your head are all numbered. Therefore don’t be afraid. You are of more value than many sparrows.\"",
         ],
       },
       {
@@ -524,8 +524,8 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Deuteronomy 31:6 — \"Be strong and courageous. Don’t be afraid or scared of them; for Yahweh your God himself is who goes with you. He will not fail you nor forsake you.\"",
-          "2 Kings 6:16 — \"Don’t be afraid; for those who are with us are more than those who are with them.\"",
+          "Deuteronomy 31:6 — \"Be strong and courageous. Don’t be afraid or scared of them, for Yahweh your God himself is who goes with you. He will not fail you nor forsake you.\"",
+          "2 Kings 6:16 — \"Don’t be afraid, for those who are with us are more than those who are with them.\"",
           "Psalm 3:6 — \"I will not be afraid of tens of thousands of people who have set themselves against me on every side.\"",
           "Psalm 118:6 — \"Yahweh is on my side. I will not be afraid. What can man do to me?\"",
           "Hebrews 13:6 — \"So that with good courage we say, ‘The Lord is my helper. I will not fear. What can man do to me?’\"",
@@ -553,9 +553,9 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
         items: [
           "Proverbs 29:25 — \"The fear of man proves to be a snare, but whoever puts his trust in Yahweh is kept safe.\"",
           "Isaiah 51:12 — \"I, even I, am he who comforts you. Who are you, that you are afraid of man who shall die, and of the son of man who will be made as grass?\"",
-          "Isaiah 8:12–13 — \"Neither fear their threats, nor be terrorized. Yahweh of Armies is who you must respect as holy. He is the one you must fear.\"",
+          "Isaiah 8:12–13 — \"Don't fear their threats or be terrorized. Yahweh of Armies is who you must respect as holy. He is the one you must fear.\"",
           "Matthew 10:28 — \"Don’t be afraid of those who kill the body, but are not able to kill the soul.\"",
-          "Proverbs 1:7 — \"The fear of Yahweh is the beginning of knowledge; but the foolish despise wisdom and instruction.\"",
+          "Proverbs 1:7 — \"The fear of Yahweh is the beginning of knowledge, but the foolish despise wisdom and instruction.\"",
           "Psalm 115:11 — \"You who fear Yahweh, trust in Yahweh! He is their help and their shield.\"",
         ],
       },
@@ -671,7 +671,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
           "Psalm 139:13–14 — \"For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made.\"",
           "Ephesians 2:10 — \"For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.\"",
           "Galatians 3:28 — \"There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus.\"",
-          "1 Peter 3:4 — \"the hidden person of the heart, in the incorruptible adornment of a gentle and quiet spirit, which is very precious in the sight of God.\"",
+          "1 Peter 3:4 — \"the hidden person of the heart, in the incorruptible adornment of a gentle and quiet spirit, which is very precious in God's sight.\"",
           "Proverbs 31:30 — \"Charm is deceitful, and beauty is vain; but a woman who fears Yahweh, she shall be praised.\"",
         ],
       },
@@ -731,7 +731,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
           "Proverbs 14:1 — \"Every wise woman builds her house, but the foolish one tears it down with her own hands.\"",
           "Proverbs 3:15 — wisdom \"is more precious than rubies. None of the things you can desire are to be compared to her.\"",
           "Titus 2:3 — older women are to be \"reverent in behavior, not slanderers nor enslaved to much wine, teachers of that which is good.\"",
-          "2 Timothy 1:5 — \"the sincere faith that is in you, which lived first in your grandmother Lois, and your mother Eunice.\"",
+          "2 Timothy 1:5 — \"the sincere faith that is in you, which lived first in your grandmother Lois and your mother Eunice.\"",
         ],
       },
       {
@@ -751,7 +751,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
         items: [
           "Luke 1:38 — \"Behold, the servant of the Lord; let it be done to me according to your word.\"",
           "Luke 1:46–47 — \"My soul magnifies the Lord. My spirit has rejoiced in God my Savior.\"",
-          "Luke 8:1–3 — the twelve were with Jesus, \"and certain women who had been healed… Mary who was called Magdalene… Joanna… Susanna; and many others; who served them from their possessions.\"",
+          "Luke 8:1–3 — the twelve were with Jesus, \"and certain women who had been healed… Mary who was called Magdalene… Joanna… Susanna; and many others who served them from their possessions.\"",
           "Luke 10:42 — \"One thing is needed. Mary has chosen the good part, which will not be taken away from her.\"",
           "John 11:27 — Martha said, \"Yes, Lord. I have come to believe that you are the Christ, God’s Son, he who comes into the world.\"",
           "Mark 14:9 — \"Wherever this Good News may be preached throughout the whole world, that which this woman has done will also be spoken of for a memorial of her.\"",

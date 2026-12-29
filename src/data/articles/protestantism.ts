@@ -183,7 +183,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     updateNote: "Rewritten with fresh explanations, topic-specific sources, and new internal links.",
     sources: [
       { label: "Pew Research — Protestant classification", url: "https://www.pewresearch.org/religion/" },
-      { label: "Pew Research — Global Christianity", url: "https://www.pewresearch.org/religion/feature/global-christianity/" },
+      { label: "Pew Research — Global Christianity (2011)", url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/" },
       { label: "National Council of Churches (USA)", url: "https://nationalcouncilofchurches.us/" },
     ],
     readMinutes: 12,

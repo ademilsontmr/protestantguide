@@ -72,7 +72,7 @@ only imported at build time. `npm run catalog` (`scripts/emit-article-catalog.mj
   article inline, so the browser never downloads all bodies.
 
 **Bible.** `data/web-bible-chapters.json.gz` is the single source of the World English Bible text
-(public domain). `npm run fetch:web-bible` rebuilds it. At build time it is used for the
+(public domain). `npm run fetch:web-bible` rebuilds it from the publisher, eBible.org, and `npm run check:bible` compares it. At build time it is used for the
 prerendered chapter HTML and emitted as `dist/bible-data/web/<book>/<chapter>.json`, which the
 chapter page reads after hydration.
 

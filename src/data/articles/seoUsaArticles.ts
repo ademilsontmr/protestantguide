@@ -80,7 +80,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
           "Psalm 91:4 — \"under his wings\" and \"shield and rampart\" (images of a mother bird and a city wall).",
           "Psalm 91:10 — no plague coming near your tent (handle with pastoral tenderness during epidemics).",
           "Psalm 91:11–12 — angelic guarding (never a license for reckless risks that test God).",
-          "Psalm 91:14–16 — \"Because he loves me… I will deliver him… honor him.\"",
+          "Psalm 91:14–16 — \"Because he has set his love on me, therefore I will deliver him… and honor him.\"",
         ],
       },
       {
@@ -840,7 +840,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "When rising prices, toddlers, overnight shifts, or worry rob them of rest, many Americans search for a “prayer for sleep.” The CDC treats insufficient sleep as a public health concern, and pastors know the 2 a.m. messages from church members whose minds will not switch off. Protestant faith offers no pagan bedtime rituals. Instead it hands us the evening voice of the Psalms: \"In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety\" (Psalm 4:8). The peace in view is shalom—secure belonging to God—not a life free of every problem.",
+        text: "When rising prices, toddlers, overnight shifts, or worry rob them of rest, many Americans search for a “prayer for sleep.” The CDC treats insufficient sleep as a public health concern, and pastors know the 2 a.m. messages from church members whose minds will not switch off. Protestant faith offers no pagan bedtime rituals. Instead it hands us the evening voice of the Psalms: \"In peace I will both lay myself down and sleep, for you alone, Yahweh, make me live in safety\" (Psalm 4:8). The peace in view is shalom—secure belonging to God—not a life free of every problem.",
       },
       {
         type: "h2",

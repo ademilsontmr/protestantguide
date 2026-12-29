@@ -147,7 +147,7 @@ export const calvinismVsArminianismArticle: ProtestantArticle = {
     },
     {
       type: "p",
-      text: "Calvinism speaks of irresistible grace, though effectual calling is the more careful term. When God summons the elect, the Spirit gives them a new heart, and they come to Christ gladly. Jesus says, \"No one can come to me unless the Father who sent me draws him, and I will raise him up in the last day\" (John 6:44), and also \"All those whom the Father gives me will come to me\" (John 6:37).",
+      text: "Calvinism speaks of irresistible grace, though effectual calling is the more careful term. When God summons the elect, the Spirit gives them a new heart, and they come to Christ gladly. Jesus says, \"No one can come to me unless the Father who sent me draws him; and I will raise him up in the last day\" (John 6:44), and also \"All those whom the Father gives me will come to me\" (John 6:37).",
     },
     {
       type: "p",
@@ -189,7 +189,7 @@ export const calvinismVsArminianismArticle: ProtestantArticle = {
     },
     {
       type: "p",
-      text: "What is actually disputed is the sequence and the causes within a salvation that both camps credit entirely to grace. Paul keeps both emphases in a single breath: \"work out your own salvation with fear and trembling. For it is God who works in you both to will and to work, for his good pleasure\" (Philippians 2:12–13).",
+      text: "What is actually disputed is the sequence and the causes within a salvation that both camps credit entirely to grace. Paul keeps both emphases in a single breath: \"work out your own salvation with fear and trembling. For it is God who works in you both to will and to work for his good pleasure\" (Philippians 2:12–13).",
     },
     {
       type: "h2",

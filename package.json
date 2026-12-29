@@ -17,6 +17,7 @@
     "audit:articles": "npx tsx scripts/audit-article-uniqueness.mjs",
     "audit:keywords": "npx tsx scripts/audit-page-keywords.mjs",
     "generate:scripture-pool": "npx tsx scripts/generate-scripture-pool.mjs",
+    "check:bible": "npx tsx scripts/check-bible.mjs",
     "fetch:web-bible": "npx tsx scripts/fetch-web-bible.mjs",
     "prebuild": "npm run catalog && npm run sitemap && npm run audit:articles && npm run audit:keywords && npm run audit:seo && npx tsx scripts/audit-book-intros.ts && npx tsx scripts/audit-reflections.ts && npm run audit:guide",
     "postbuild": "vite build --config vite.ssr.config.ts && npx tsx scripts/emit-bible-json.mjs && npx tsx scripts/prerender-static.mjs && npm run og && npx tsx scripts/audit-og-images.mjs && npm run audit:headings && npx tsx scripts/emit-status.mjs",

@@ -45,6 +45,15 @@ test('the panel escapes titles and works without data', () => {
   assert.ok(!html.includes('<b>A<') && !html.includes('<b>A &') && html.includes('Tudo em dia') && html.includes('e mais 41') && html.includes('2 de 2') && html.includes('07:40'));
   assert.ok(panel({ ...base, S: { runs: [], pending: null }, status: null, error: 'HTTP 500' }).includes('Não consegui ler o site'));
 });
+test('the panel warns when the Bible text differs or was not checked', () => {
+  const now = T('2027-01-04T12:30:00Z'), b = { t: '2027-01-04T11:55:00Z', verses: 31098, changed: 0, examples: [], live: 66, liveBad: [], quotes: [], errors: [] };
+  const html = (bible) => panel({ t: now, site: 'https://x.test', ready: true, S: { runs: [{ t: now, kind: 'hora', errors: [], action: 'Site no ar' }], pending: null }, status: status({ diario: [article('2027-01-04T10:40:00Z'), article('2027-01-04T10:40:00Z', 'melhorado')] }), bible });
+  assert.ok(html(b).includes('Tudo em dia') && html(b).includes('Todos iguais'));
+  const bad = html({ ...b, changed: 1, examples: [{ ref: 'John 3:16', ours: '<b>a</b>', official: 'b' }] });
+  assert.ok(bad.includes('1 versículo difere do texto oficial') && bad.includes('John 3:16') && !bad.includes('<b>a</b>'));
+  for (const [o, text] of [[{ liveBad: ['john/3'] }, 'capítulo no ar difere'], [{ quotes: ['x'] }, 'citação da Bíblia não bate'], [{ errors: ['HTTP 503'] }, 'não terminou'], [{ t: '2026-12-20T11:55:00Z' }, 'não é conferido desde']]) assert.ok(html({ ...b, ...o }).includes(text), text);
+  assert.ok(html({ unread: 'HTTP 404' }).includes('Não consegui ler a conferência'));
+});
 test('only the user admin with the password opens it', async () => {
   const ask = (p, user = 'admin') => new Request('https://p.test/', p ? { headers: { authorization: `Basic ${btoa(`${user}:${p}`)}` } } : {});
   assert.equal(await allowed(ask('twelve-chars-ok'), 'twelve-chars-ok'), true);

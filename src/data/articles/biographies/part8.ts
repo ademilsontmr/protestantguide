@@ -82,7 +82,7 @@ export const biographiesPart8: ProtestantArticle[] = [
       { type: "h2", text: "Spiritual crisis and conversion" },
       {
         type: "p",
-        text: "Owen’s mind was well stocked with Reformed theology, but for several years his heart had no rest. He sank into a long depression and doubted whether he truly belonged to Christ. Around 1642 he moved to London, and one Sunday he went with a cousin to hear the famous Presbyterian Edmund Calamy at St. Mary Aldermanbury. Calamy did not appear. A substitute, a country preacher whose name Owen never learned, preached on Matthew 8:26: “Why are ye fearful, O ye of little faith?”",
+        text: "Owen’s mind was well stocked with Reformed theology, but for several years his heart had no rest. He sank into a long depression and doubted whether he truly belonged to Christ. Around 1642 he moved to London, and one Sunday he went with a cousin to hear the famous Presbyterian Edmund Calamy at St. Mary Aldermanbury. Calamy did not appear. A substitute, a country preacher whose name Owen never learned, preached on Matthew 8:26: “Why are ye fearful, O ye of little faith?” (KJV).",
       },
       {
         type: "p",

@@ -19,7 +19,7 @@ export const incarnationArticles: ProtestantArticle[] = [
     faq: [
       {
         q: "What is the incarnation in simple terms?",
-        a: "The incarnation is God the Son becoming a human being without ceasing to be God. The word comes from Latin and means \"in flesh.\" It rests on John 1:14: \"The Word became flesh, and lived among us.\" Jesus is one person who is fully God and fully human.",
+        a: "The incarnation is God the Son becoming a human being without ceasing to be God. The word comes from Latin and means \"in flesh.\" It rests on John 1:14: \"The Word became flesh and lived among us.\" Jesus is one person who is fully God and fully human.",
       },
       {
         q: "Why did Jesus have to be both God and man?",
@@ -95,7 +95,7 @@ export const incarnationArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "The key sentence is John 1:14: \"The Word became flesh, and lived among us.\" Each part matters. The Word is the one John has already described in verse 1, who was with God and was God, and through whom all things were made. He did not begin to exist in Bethlehem. \"Flesh\" is a blunt choice. John could have written that the Word appeared as a man or took a body, but he used the ordinary word for human life in its weakness, the kind that gets tired and bleeds. And \"lived among us\" is literally \"pitched his tent among us,\" an echo of the tabernacle where God's glory stayed with Israel in the desert.",
+        text: "The key sentence is John 1:14: \"The Word became flesh and lived among us.\" Each part matters. The Word is the one John has already described in verse 1, who was with God and was God, and through whom all things were made. He did not begin to exist in Bethlehem. \"Flesh\" is a blunt choice. John could have written that the Word appeared as a man or took a body, but he used the ordinary word for human life in its weakness, the kind that gets tired and bleeds. And \"lived among us\" is literally \"pitched his tent among us,\" an echo of the tabernacle where God's glory stayed with Israel in the desert.",
       },
       {
         type: "p",
@@ -140,7 +140,7 @@ export const incarnationArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "\"No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him\" (John 1:18). God had spoken before, through the prophets, \"at many times and in various ways\" (Hebrews 1:1). In Jesus he came in person. When Philip asked to see the Father, Jesus answered, \"He who has seen me has seen the Father\" (John 14:9).",
+        text: "\"No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him\" (John 1:18). God had spoken before, through the prophets, \"at many times and in various ways\" (Hebrews 1:1). In Jesus he came in person. When Philip asked to see the Father, Jesus answered, \"He who has seen me has seen the Father\" (John 14:9).",
       },
       {
         type: "p",
@@ -192,7 +192,7 @@ export const incarnationArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Paul does not stop at forgiveness. God sent his Son, he says, so \"that we might receive the adoption of children\" (Galatians 4:5). The Son by nature became our brother, so that we might become children by grace. Athanasius could say it in startling words: \"He was made man that we might be made God.\" He did not mean that we stop being creatures or turn into little deities. Protestants usually prefer the Bible's own language here, which speaks of adoption, union with Christ, and being changed to resemble him (Romans 8:29).",
+        text: "Paul does not stop at forgiveness. God sent his Son, he says, so \"that we might receive the adoption as children\" (Galatians 4:5). The Son by nature became our brother, so that we might become children by grace. Athanasius could say it in startling words: \"He was made man that we might be made God.\" He did not mean that we stop being creatures or turn into little deities. Protestants usually prefer the Bible's own language here, which speaks of adoption, union with Christ, and being changed to resemble him (Romans 8:29).",
       },
       {
         type: "p",
@@ -220,7 +220,7 @@ export const incarnationArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "That small phrase holds much of what the Reformation wanted to recover. If God had to come down to us, then nobody was going to climb up to him. The incarnation leaves no room for a ladder of merit, and it leaves no gap for another mediator to fill. \"For there is one God, and one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all\" (1 Timothy 2:5–6). When Protestants say [Christ alone](/protestantism/solus-christus), they are drawing the conclusion of Christmas. The bridge has been built from God's side, and it is a person.",
+        text: "That small phrase holds much of what the Reformation wanted to recover. If God had to come down to us, then nobody was going to climb up to him. The incarnation leaves no room for a ladder of merit, and it leaves no gap for another mediator to fill. \"For there is one God and one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all\" (1 Timothy 2:5–6). When Protestants say [Christ alone](/protestantism/solus-christus), they are drawing the conclusion of Christmas. The bridge has been built from God's side, and it is a person.",
       },
       {
         type: "p",
@@ -254,7 +254,7 @@ export const incarnationArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "So the answer to the question is finally not an argument but a motive. \"By this God's love was revealed in us, that God has sent his one and only Son into the world that we might live through him\" (1 John 4:9). He became man because he loved us and would not save us from a distance. The right response is the shepherds' response, to go and see, and then to trust him. If you have never done that, our plain-English guide to [the gospel](/protestantism/what-is-the-gospel) is a good place to begin.",
+        text: "So the answer to the question is finally not an argument but a motive. \"By this God's love was revealed in us, that God has sent his only born Son into the world that we might live through him\" (1 John 4:9). He became man because he loved us and would not save us from a distance. The right response is the shepherds' response, to go and see, and then to trust him. If you have never done that, our plain-English guide to [the gospel](/protestantism/what-is-the-gospel) is a good place to begin.",
       },
       {
         type: "h2",

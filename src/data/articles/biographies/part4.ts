@@ -16,7 +16,7 @@ export const biographiesPart4: ProtestantArticle[] = [
     readMinutes: 7,
     sources: [
       { label: "Britannica — George Whitefield", url: "https://www.britannica.com/biography/George-Whitefield" },
-      { label: "Christian History Institute — George Whitefield", url: "https://christianhistoryinstitute.org/magazine/issue/george-whitefield" },
+      { label: "Christian History — George Whitefield (issue 38)", url: "https://www.christianitytoday.com/christian-history/1993/issue-38/" },
       { label: "CCEL — George Whitefield", url: "https://ccel.org/ccel/whitefield" },
     ],
     faq: [

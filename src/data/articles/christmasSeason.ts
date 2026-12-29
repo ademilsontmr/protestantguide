@@ -110,7 +110,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
           "Isaiah 9:6 — \"For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.\"",
           "Isaiah 9:2 — \"The people who walked in darkness have seen a great light. The light has shined on those who lived in the land of the shadow of death.\"",
           "Isaiah 7:14 — \"Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel.\"",
-          "Micah 5:2 — \"But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me that is to be ruler in Israel; whose goings out are from of old, from ancient times.\"",
+          "Micah 5:2 — \"But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times.\"",
           "Isaiah 60:1 — \"Arise, shine; for your light has come, and Yahweh's glory has risen on you.\"",
           "Isaiah 9:7 — \"Of the increase of his government and of peace there shall be no end, on David's throne, and on his kingdom.\"",
           "Isaiah 11:1–2 — \"A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit. Yahweh's Spirit will rest on him.\"",
@@ -140,7 +140,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
           "Luke 1:30–31 — \"Don't be afraid, Mary, for you have found favor with God. Behold, you will conceive in your womb and give birth to a son, and shall name him 'Jesus.'\"",
           "Luke 1:32–33 — \"He will be great and will be called the Son of the Most High... There will be no end to his Kingdom.\"",
           "Matthew 1:21 — \"She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.\"",
-          "Matthew 1:23 — \"Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel; which is, being interpreted, 'God with us.'\"",
+          "Matthew 1:23 — \"Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel, which is, being interpreted, 'God with us.'\"",
           "Luke 1:46–47 — Mary said, \"My soul magnifies the Lord. My spirit has rejoiced in God my Savior.\"",
         ],
       },
@@ -155,7 +155,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Luke 2:7 — \"She gave birth to her firstborn son. She wrapped him in bands of cloth, and laid him in a feeding trough, because there was no room for them in the inn.\"",
+          "Luke 2:7 — \"She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.\"",
           "Luke 2:10–11 — \"Don't be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David's city, a Savior, who is Christ the Lord.\"",
           "Luke 2:12 — \"This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.\"",
           "Luke 2:14 — \"Glory to God in the highest, on earth peace, good will toward men.\"",
@@ -185,8 +185,8 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "John 1:14 — \"The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth.\"",
-          "Galatians 4:4–5 — \"When the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law, that we might receive the adoption of children.\"",
+          "John 1:14 — \"The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.\"",
+          "Galatians 4:4–5 — \"When the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law, that we might receive the adoption as children.\"",
           "1 Timothy 1:15 — \"Christ Jesus came into the world to save sinners, of whom I am chief.\"",
           "Titus 2:11 — \"For the grace of God has appeared, bringing salvation to all men.\"",
           "2 Corinthians 9:15 — \"Now thanks be to God for his unspeakable gift!\"",

@@ -713,7 +713,7 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Chapters 1–4 make a natural study to share with skeptical friends, while chapters 13–17 stretch mature believers on love and unity. The church’s mission grows out of Jesus’ words, “as the Father sent me, so I send you” (John 20:21).",
+        text: "Chapters 1–4 make a natural study to share with skeptical friends, while chapters 13–17 stretch mature believers on love and unity. The church’s mission grows out of Jesus’ words, “As the Father has sent me, even so I send you” (John 20:21).",
       },
       {
         type: "h2",

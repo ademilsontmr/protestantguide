@@ -90,7 +90,7 @@ export const GUIDE_PARTS: GuidePart[] = [
             verse: {
               ref: "Luke 15:20",
               at: "luke/15:20",
-              text: "But while he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him.",
+              text: "But while he was still far off, his father saw him and was moved with compassion, and ran, fell on his neck, and kissed him.",
             },
           },
           {
@@ -206,7 +206,7 @@ export const GUIDE_PARTS: GuidePart[] = [
             verse: {
               ref: "John 1:14",
               at: "john/1:14",
-              text: "The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth.",
+              text: "The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.",
             },
           },
           {
@@ -258,7 +258,7 @@ export const GUIDE_PARTS: GuidePart[] = [
             verse: {
               ref: "2 Corinthians 5:21",
               at: "2-corinthians/5:21",
-              text: "For him who knew no sin he made to be sin on our behalf; so that in him we might become the righteousness of God.",
+              text: "For him who knew no sin he made to be sin on our behalf, so that in him we might become the righteousness of God.",
             },
           },
           {
@@ -287,7 +287,7 @@ export const GUIDE_PARTS: GuidePart[] = [
             verse: {
               ref: "John 3:16",
               at: "john/3:16",
-              text: "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.",
+              text: "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
             },
           },
           { type: "h", text: "How do I receive this?" },
@@ -425,7 +425,7 @@ export const GUIDE_PARTS: GuidePart[] = [
             verse: {
               ref: "1 Timothy 2:5",
               at: "1-timothy/2:5",
-              text: "For there is one God, and one mediator between God and men, the man Christ Jesus…",
+              text: "For there is one God and one mediator between God and men, the man Christ Jesus…",
             },
           },
           {
@@ -472,7 +472,7 @@ export const GUIDE_PARTS: GuidePart[] = [
             verse: {
               ref: "1 Corinthians 10:31",
               at: "1-corinthians/10:31",
-              text: "Whether therefore you eat, or drink, or whatever you do, do all to the glory of God.",
+              text: "Whether therefore you eat or drink, or whatever you do, do all to the glory of God.",
             },
           },
           {
@@ -684,7 +684,7 @@ export const GUIDE_PARTS: GuidePart[] = [
             verse: {
               ref: "Revelation 21:3-4",
               at: "revelation/21:3-4",
-              text: "“Behold, God’s dwelling is with people, and he will dwell with them, and they will be his people, and God himself will be with them as their God. He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.”",
+              text: "“Behold, God’s dwelling is with people; and he will dwell with them, and they will be his people, and God himself will be with them as their God. He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more. The first things have passed away.”",
             },
           },
           {
@@ -755,7 +755,7 @@ export const GUIDE_PARTS: GuidePart[] = [
     verse: {
       ref: "Matthew 11:29",
       at: "matthew/11:29",
-      text: "Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls.",
+      text: "Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls.",
     },
     chapters: [
       {
@@ -842,7 +842,7 @@ export const GUIDE_PARTS: GuidePart[] = [
             verse: {
               ref: "1 John 1:9",
               at: "1-john/1:9",
-              text: "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.",
+              text: "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.",
             },
           },
           {
@@ -988,7 +988,7 @@ export const PROMISES: { when: string; at: string; ref: string; text: string }[]
   { when: "When you are anxious", ref: "1 Peter 5:7", at: "1-peter/5:7", text: "casting all your worries on him, because he cares for you." },
   { when: "When you feel weak", ref: "2 Corinthians 12:9", at: "2-corinthians/12:9", text: "“My grace is sufficient for you, for my power is made perfect in weakness.”" },
   { when: "When you feel alone", ref: "Deuteronomy 31:8", at: "deuteronomy/31:8", text: "He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged." },
-  { when: "When you start again", ref: "Lamentations 3:22-23", at: "lamentations/3:22-23", text: "his compassion doesn’t fail. They are new every morning. Great is your faithfulness." },
+  { when: "When you start again", ref: "Lamentations 3:22-23", at: "lamentations/3:22-23", text: "his mercies don’t fail. They are new every morning. Great is your faithfulness." },
   { when: "When you are afraid of the future", ref: "Romans 8:38-39", at: "romans/8:38-39", text: "nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord." },
   { when: "When you wonder if God delights in his people", ref: "Zephaniah 3:17", at: "zephaniah/3:17", text: "He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing." },
 ];
