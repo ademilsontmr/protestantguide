@@ -185,3 +185,4 @@ In this order. The numbers are impressions and average position on Google in the
 | `bible-guides/bible-verses-for-new-year` | 11-10 | next | The weekday of January 1, "begins on", the year in the headings |
 | `prayers/new-year-prayer` | 11-12 | next | The year inside the prayers and the headings |
 | `devotionals/new-testament-reading-plan` | 11-20 | next | All the weeks again, from the first weekday of January |
+| `protestantism/why-was-jesus-baptized` | 11-25 | next | The date of Baptism of the Lord in the text and the questions, the readings of the lectionary and the address of its source, the year of the cycle |
