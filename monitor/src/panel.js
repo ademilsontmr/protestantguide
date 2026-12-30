@@ -56,7 +56,7 @@ function pagesSection({ events, site, now }) {
 ${list ? `<fieldset class="filter"><legend>Mostrar</legend><label><input type="radio" name="f" id="f-all" checked>Todas</label><label><input type="radio" name="f" id="f-new">Novas</label><label><input type="radio" name="f" id="f-upd">Atualizadas</label></fieldset>${list}` : '<p class="box empty">Nenhuma página criada ou atualizada nos últimos 7 dias.</p>'}` };
 }
 
-const STATES = { published: ['new', 'Publicado'], writing: ['upd', 'Em produção'], late: ['red', 'Atrasado'], waiting: ['', 'Aguardando'], none: ['', 'Sem publicação hoje'] };
+const STATES = { published: ['new', 'Publicado'], writing: ['upd', 'Em produção'], late: ['red', 'Atrasado'], skipped: ['', 'Pulado'], waiting: ['', 'Aguardando'], none: ['', 'Sem publicação hoje'] };
 
 /** The Bible of the site against its publisher, eBible.org (scripts/check-bible.mjs). */
 function bibleSection(b) {
@@ -69,7 +69,7 @@ function bibleSection(b) {
 
 export function panel({ S, status, error, bible, t: now, msg, ready, site }) {
   const runs = S.runs, last = runs[0], off = Boolean(S.pending);
-  const slots = status ? today(status.diario, now) : [], done = slots.filter((s) => s.article).length;
+  const slots = status ? today(status.diario, now, status.pulados) : [], done = slots.filter((s) => s.article).length;
   const pages = status && pagesSection({ events: status.events, site, now });
   const outcome = runs.find((r) => r.result && r.result !== 'publicando');
   const alerts = [
@@ -98,13 +98,14 @@ export function panel({ S, status, error, bible, t: now, msg, ready, site }) {
 ${msg ? `<p class="info" role="status">${e(msg)}</p>` : ''}${off ? `<p class="info">Uma publicação está em andamento desde ${when(S.pending)}.</p>` : ''}
 <div class="state${alerts.length ? ' bad' : ''}" role="status">${alerts.length ? `Precisa de atenção<ul>${alerts.map((a) => `<li>${a}</li>`).join('')}</ul>` : 'Tudo em dia. Nada precisa da sua revisão.'}</div>
 <div class="box kpis">${kpi('Artigos de hoje', status ? `${done} de ${slots.length}` : '–', status ? 'Um novo e um melhorado' : 'Sem dados do site', slots.some((s) => s.state === 'late'))}${kpi('Próxima publicação', relative(next, now), when(next))}${kpi('Mudanças em páginas, 7 dias', pages ? n(pages.a + pages.b) : '–', pages ? counts(pages.a, pages.b) || 'Nenhuma' : 'Sem dados do site')}${kpi('Última verificação', last ? relative(last.t, now) : 'Nunca', last ? `${when(last.t)}, ${e(last.action.toLowerCase())}` : 'Ainda não rodou', last?.errors.length)}</div>
-<h2>Artigos de hoje</h2>${table(['Tipo', 'Situação', 'Artigo'], slots.map((s) => { const [kind, text] = STATES[s.state]; return [`<b>${s.name}</b><br><small>${clock(s.start)}</small>`, `<span class="tag ${kind}">${text}</span>`, s.article ? `${link(`${site}${s.article.path}`, s.article.title)}<br><small>${when(Date.parse(s.article.t))}</small>` : '–']; }), 'Aparece quando o site responder.')}
+<h2>Artigos de hoje</h2>${table(['Tipo', 'Situação', 'Artigo'], slots.map((s) => { const [kind, text] = STATES[s.state]; return [`<b>${s.name}</b><br><small>${clock(s.start)}</small>`, `<span class="tag ${kind}">${text}</span>`, s.article ? `${link(`${site}${s.article.path}`, s.article.title)}<br><small>${when(Date.parse(s.article.t))}</small>` : s.skip ? `${e(s.skip.assunto)}<br><small>${e(s.skip.motivo)}</small>` : '–']; }), 'Aparece quando o site responder.')}
 <p class="sub" style="margin-top:.8rem">${link(ROUTINES, 'Tarefa que escreve')} · ${link(ACTIONS, 'Robô que confere e publica')}</p>
 ${pages?.html ?? ''}
 ${bibleSection(bible)}
 <h2>Conteúdo do site</h2><p class="sub">${n(status?.pages)} páginas no mapa do site. Última publicação: ${when(status && Date.parse(status.built))}.</p>${table(['Seção', 'Páginas', 'Validade'], (content ?? []).map(([a, b, c]) => [`<b>${a}</b>`, n(b), c]), 'Aparece quando o site responder.')}
 <div style="margin-top:.8rem">${button('Publicar de novo', { build: true, off: off || !ready })}</div>
 ${fold(`Artigos do robô (${status?.diario.length ?? 0})`, table(['Quando', 'Tipo', 'Artigo'], (status?.diario ?? []).map((a) => [when(Date.parse(a.t)), `<span class="tag ${a.tipo === 'novo' ? 'new' : 'upd'}">${a.tipo === 'novo' ? 'Novo' : a.year ? `Renovado para ${a.year}` : 'Melhorado'}</span>`, link(`${site}${a.path}`, a.title)]), 'Nenhum ainda.'))}
+${fold(`Pulados pelo robô (${status?.pulados?.length ?? 0})`, table(['Quando', 'Tipo', 'Assunto e motivo'], (status?.pulados ?? []).map((x) => [when(Date.parse(x.t)), x.tipo === 'novo' ? 'Artigo novo' : 'Melhoria', `${e(x.assunto)}<br><small>${e(x.motivo)}</small>`]), 'Nenhum. Quando o robô não consegue confirmar um texto, ele não publica e o motivo aparece aqui.'))}
 ${fold(`Últimas verificações (${Math.min(runs.length, 25)})`, table(['Quando', 'Tipo', 'Resultado', 'Erros'], runs.slice(0, 25).map((r) => [when(r.t), r.kind === 'manual' ? 'Manual' : 'De hora em hora', `${r.result ? `<span class="tag ${{ ok: 'new', falhou: 'red' }[r.result] ?? 'upd'}">${e(r.result === 'ok' ? 'publicado' : r.result)}</span> ` : ''}${e(r.action)}`, e(r.errors.join('; ') || '–')]), 'Ainda não rodou.'))}
 <footer>Verificação automática de hora em hora.</footer></main></body></html>`;
 }

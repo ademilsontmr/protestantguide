@@ -2,7 +2,8 @@
 
 One new article and one improved article a day. A Claude scheduled task writes them in a branch `claude/daily-<date>`; the
 GitHub Action "Daily articles" checks them, puts them into `src/data/articles/daily.json`, builds the whole site and pushes
-to main. Cloudflare Pages publishes main in a few minutes. `daily/log.json` is the history.
+to main. Cloudflare Pages publishes main in a few minutes. `daily/log.json` is the history, `daily/proofs/` keeps the source of
+each fact, and `daily/skipped.json` says what was left out and why.
 
 **The addresses have no year.** An article about a date that returns keeps its address, and its place in Google, for good:
 only the title, the description and the text move to the next year. The table "The yearly articles" says when; on such a day
@@ -30,6 +31,7 @@ You write for protestantguide.com (Protestant Guide), an independent English-lan
 - `git fetch origin main && git checkout -B work origin/main && npm ci --no-audit --no-fund && npm run -s catalog`
 - `npm run -s daily today`. If the new and the improved article of today both exist, stop and say so. If only one exists, do only the other.
 - If a branch `origin/claude/daily-<date>` of today exists, it was refused or is being published. If main does not have it after 20 minutes, find out why with the checker, correct it and deliver again as `claude/daily-<date>-2`.
+- Read `docs/writing-and-facts.md` completely. It says how the text must sound and how each fact is proven, and the checker applies it.
 
 ## 2. The new article
 
@@ -53,7 +55,8 @@ No news, no politics, no candidates, no rumors about pastors or churches, no med
   "related": ["three-to-five", "slugs-of-the", "same-pillar"],
   "faq": [{ "q": "", "a": "" }],
   "sources": [{ "label": "Heidelberg Catechism, Questions 1–2 — Christian Reformed Church", "url": "https://…" }],
-  "blocks": [{ "type": "p", "text": "" }, { "type": "h2", "text": "" }, { "type": "h3", "text": "" }, { "type": "ul", "items": [""] }]
+  "blocks": [{ "type": "p", "text": "" }, { "type": "h2", "text": "" }, { "type": "h3", "text": "" }, { "type": "ul", "items": [""] }],
+  "facts": []
 }
 ```
 
@@ -88,6 +91,7 @@ No news, no politics, no candidates, no rumors about pastors or churches, no med
 
 ## 4. Rules of both
 
+- **Language and facts:** `docs/writing-and-facts.md`, all of it. While you read a source, keep its address and the exact words of each fact: part 5 asks for them.
 - **English only.** Natural, clear, warm and reverent, as a well-read Christian would explain it to a friend: plain words, concrete examples, sentences of different lengths. No stock phrases ("delve", "rich tapestry", "in today's world"), no "not just X, but Y" as a habit, no groups of three by reflex. In new text, no dashes as punctuation ("—", " – "): use a comma, a colon or a new sentence. The short "–" is for ranges (John 3:16–17).
 - **Fair to every church.** The site is Protestant and serves Lutherans, Reformed, Anglicans, Baptists, Methodists, Pentecostals and others. Where they disagree (baptism, the Lord's Supper, election, spiritual gifts, the end times, women in ministry), say who teaches what and why, each from its own documents, and do not declare a winner. Explain Catholic and Orthodox teaching as they would say it themselves, from their own sources, with respect.
 - **Sources.** Open the pages you rely on in this run: confessions and catechisms on the site of a church that uses them, denominational sites, the works of the Reformers (ccel.org, Project Gutenberg, New Advent for the Fathers), Encyclopaedia Britannica, universities, museums, Pew Research for numbers. At least 4 in the new article, 3 in the improved one, always the exact page. No forums, wikis, videos or social networks. Two sources for each date of history. Never write a church's teaching from memory. If a site refuses automated reading, do not work around it; use another source.
@@ -103,16 +107,17 @@ No news, no politics, no candidates, no rumors about pastors or churches, no med
 
 ## 5. Check
 
-- Reread both texts one fact at a time against the pages you opened. Correct or remove what does not match exactly.
-- `npm run -s daily check` until it prints OK. Read its warnings too, above all "similar article". Never edit the checker, the workflow or this file.
+- The texts are finished; now check them as a separate job, as parts 2 and 3 of `docs/writing-and-facts.md` say: open each source again, compare it with our sentence, and write the proof in the field `facts` of the file. `npm run -s daily facts` lists the sentences without one. Correct or remove what does not match exactly.
+- Read both texts aloud once more and rewrite what you would not say to a friend.
+- `npm run -s daily check` until it prints OK. Read its warnings too, above all "similar article". The language of the whole improved article is checked, old sentences too: replace each empty one with a fact, an explanation or something to do, or take it out. If a text does not pass, follow part 4 of `docs/writing-and-facts.md`. Never edit the checker, the workflow or this file.
 - `git status` must show only files in `daily/`.
 
 ## 6. Deliver
 
 - Branch `claude/daily-<date>` (New York date) from origin/main, one commit with only `daily/new.json` and `daily/improve.json` (or `daily/renew.json`). Message: `[CF-Pages-Skip] Daily articles <date>`. Push it. Never push to main, never open a pull request.
-- Every 30 seconds, up to 40 times: `git fetch -q origin main && git show origin/main:daily/log.json | grep -q '"id": "<pillar>/<slug>"'`, for each article (a renewed or improved one also needs today's `"date"`). If it does not arrive, say so clearly.
+- Every 30 seconds, up to 40 times: `git fetch -q origin main && git show origin/main:daily/log.json | grep -q '"id": "<pillar>/<slug>"'`, for each article (a renewed or improved one also needs today's `"date"`). If it does not arrive, follow part 4 of `docs/writing-and-facts.md`, and say so clearly.
 - Then wait for the site in the foreground, up to 20 minutes, checking every 30 seconds: the new article answers 200, and the HTML of the improved one contains `"dateModified":"<date>`. When both are live, `npm run -s indexnow -- https://protestantguide.com/<new>/ https://protestantguide.com/<improved>/`.
-- Finish with a short report in Brazilian Portuguese: the two addresses, why this new topic, the title of the improved article before and after and what changed, the sources you opened, and whether they are live. If something was not delivered, say exactly why.
+- Finish with a short report in Brazilian Portuguese: the two addresses, why this new topic, the title of the improved article before and after and what changed, the sources you opened, how many facts were proven and which ones you took out because they could not be, and whether they are live. If something was not delivered, say exactly why.
 
 ---
 

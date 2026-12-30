@@ -12,13 +12,14 @@ const at = (date) => { const x = Date.parse(`${date}T${String(HOUR + 5).padStart
 /** The moment the robot starts on the day of t. */
 export const start = (t) => at(day(t));
 
-/** Today's two articles: published, waiting, writing (the hour has come), late, or none (the robot found no new subject). */
-export function today(diario, t) {
+/** Today's two articles: published, skipped (the robot left it out and said why), waiting, writing (the hour has come), late, or none (the robot found no new subject). */
+export function today(diario, t, pulados = []) {
   const done = diario.filter((a) => day(Date.parse(a.t)) === day(t)), s = start(t);
   return [['novo', 'Artigo novo'], ['melhorado', 'Artigo melhorado']].map(([tipo, name]) => {
     const article = done.find((a) => a.tipo === tipo) ?? null;
-    const state = article ? 'published' : t < s ? 'waiting' : done.length && t > Date.parse(done[0].t) + 30 * MIN ? 'none' : t < s + LATE ? 'writing' : 'late';
-    return { tipo, name, start: s, article, state };
+    const skip = article ? null : pulados.find((x) => x.tipo === tipo && day(Date.parse(x.t)) === day(t)) ?? null;
+    const state = article ? 'published' : skip ? 'skipped' : t < s ? 'waiting' : done.length && t > Date.parse(done[0].t) + 30 * MIN ? 'none' : t < s + LATE ? 'writing' : 'late';
+    return { tipo, name, start: s, article, skip, state };
   });
 }
 /** The next time the robot starts; tomorrow when today's articles are already out. */

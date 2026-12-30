@@ -12,6 +12,7 @@ const status = {
   sections: { artigos: PROTESTANT_ARTICLES.length, anuais: yearly, biblia: paths.filter((p) => /^\/bible\/./.test(p)).length },
   events: diario.map((d) => ({ t: d.t, new: d.tipo === "novo", n: 1, pages: [[d.path, d.title]] })),
   diario,
+  pulados: JSON.parse(fs.readFileSync("daily/skipped.json", "utf8")).slice(0, 30).map((s) => ({ tipo: s.kind === "new" ? "novo" : "melhorado", assunto: s.subject, motivo: s.reason, date: s.date, t: s.t })),
 };
 fs.writeFileSync("dist/status.json", `${JSON.stringify(status)}\n`);
 console.log(`Status for the panel: ${status.pages} pages, ${diario.length} articles of the routine`);

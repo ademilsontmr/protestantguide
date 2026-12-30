@@ -8,12 +8,16 @@
  *   npm run -s daily show <slug>      the whole text of an article
  *   npm run -s daily next             writes the file to edit: the yearly article that is due, or the next of the queue
  *   npm run -s daily calendar [date]  the yearly articles due on a day (default: today)
+ *   npm run -s daily facts            the sentences of the files in daily/ that still need a proof
  *   npm run -s daily check            prints OK or every problem (exit 1) of the files in daily/
  *   npm run -s daily register         puts them into the site and deletes them from daily/
  *
- * daily/new.json      { pillar, topic, slug, title, description, keywords, related, faq, sources, blocks }
- * daily/improve.json  { pillar, slug, title, description, keywords, updateNote, faq, sources, blocks }
+ * daily/new.json      { pillar, topic, slug, title, description, keywords, related, faq, sources, blocks, facts }
+ * daily/improve.json  { pillar, slug, title, description, keywords, updateNote, faq, sources, blocks, facts }
  * daily/renew.json    the same as improve, for a yearly article
+ *
+ * How the texts must sound and how each fact is proven: docs/writing-and-facts.md. A text left out is delivered as a file
+ * with only { "skip": { "subject", "reason" } }; register writes the reason in daily/skipped.json.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -23,6 +27,8 @@ import { PILLAR_TOPICS } from "../src/data/pillarTopics.ts";
 import { countWordsInBlocks, computeReadMinutes } from "../src/lib/readMinutes.ts";
 import { findDuplicateBodyTexts } from "../src/lib/assertUniqueArticleBodies.ts";
 import { normalizeKeywords } from "../src/lib/keywordNormalize.ts";
+import { findHabits, languageProblems, plainText } from "./natural-language.mjs";
+import { factProblems, norm, unproven } from "./facts.mjs";
 
 const root = process.cwd();
 const at = (f) => path.join(root, f);
@@ -32,12 +38,16 @@ const save = (f, data, indent = 1) => fs.writeFileSync(at(f), `${JSON.stringify(
 const SITE = "https://protestantguide.com";
 const STORE = "src/data/articles/daily.json", LOG = "daily/log.json", DOC = "docs/daily.md";
 const WINDOW = 60; // days a renewal waits for its turn; later than that, it waits for the next year
+const SKIPPED = "daily/skipped.json", PROOFS = "daily/proofs";
 const REST = 60; // days before the same article may change again, so that its result can be measured
 const KINDS = ["new", "improve", "renew"];
 const BLOCKS = new Set(["p", "h2", "h3", "ul"]);
 
 const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 const log = () => JSON.parse(read(LOG));
+/** What the writer left out, with the reason. An article of the queue waits 30 days, a yearly one 3, before it is tried again. */
+const skipped = () => (has(SKIPPED) ? JSON.parse(read(SKIPPED)) : []);
+const isPaused = (id, days, date = today()) => skipped().some((s) => s.subject === id && Date.parse(date) - Date.parse(s.date) < days * 864e5);
 const all = PROTESTANT_ARTICLES;
 const key = (a) => `${a.pillar}/${a.slug}`;
 const bySlug = (slug) => all.find((a) => a.slug === slug || key(a) === slug);
@@ -68,7 +78,7 @@ function renewals(date = today()) {
       if (start > date) start = `${Number(date.slice(0, 4)) - 1}-${row.from}`;
       if (Date.parse(date) - Date.parse(start) > WINDOW * 864e5) return [];
       const year = Number(start.slice(0, 4)) + (row.which === "next" ? 1 : 0);
-      return done.some((l) => l.id === row.id && l.year >= year) || says(dated(article), year) ? [] : [{ ...row, start, year }];
+      return isPaused(row.id, 3, date) || done.some((l) => l.id === row.id && l.year >= year) || says(dated(article), year) ? [] : [{ ...row, start, year }];
     })
     .sort((a, b) => a.start.localeCompare(b.start));
 }
@@ -105,16 +115,49 @@ function quotes(g) {
   return wrong;
 }
 
+/** The paragraphs a reader sees, for the language and the facts. */
+const paragraphsOf = (g) => [g.description, ...g.blocks.flatMap((b) => (b.type === "p" ? [b.text] : b.type === "ul" ? b.items.map((i) => (/[.!?:]["”')]*$/.test(i) ? i : `${i}.`)) : [])), ...(g.faq ?? []).map((f) => f.a)];
+let bibleText;
+/** Quotations that are, letter by letter, in a chapter of our Bible named in the same paragraph: they need no other proof. */
+function scripture(g) {
+  bibleText ??= JSON.parse(zlib.gunzipSync(fs.readFileSync(at("data/web-bible-chapters.json.gz"))).toString("utf8"));
+  return paragraphsOf(g).flatMap((p) => {
+    const text = plainText(p), chapters = [...text.matchAll(/((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\d+)/g)].map(([, book, n]) => letters((bibleText[`${book.toLowerCase().replace(/ /g, "-").replace(/^psalm$/, "psalms")}/${n}`]?.verses ?? []).map((v) => v.text).join(" ")));
+    return [...text.matchAll(/"([^"]+)"/g)].map((m) => m[1]).filter((q) => letters(q).length > 8 && chapters.some((c) => c.includes(letters(q)))).map(norm);
+  });
+}
+/** An improved article may lose its empty sentences, and little else. */
+const hollow = (g) => [...new Set(findHabits(paragraphsOf(g)).map((h) => h.text))].reduce((n, t) => n + t.split(" ").length, 0);
+
+/** How the text sounds, and the proof of each new fact. The whole text of an improved article answers for its language; a yearly one, only what is new in it. */
+async function checkWriting(g, old, need, warn, renewed) {
+  const now = paragraphsOf(g), before = old ? paragraphsOf(old) : [], known = new Set(before);
+  for (const p of languageProblems(renewed ? now.filter((p) => !known.has(p)) : now, { page: !!old && !renewed })) need(false, p);
+  const facts = await factProblems({ paragraphs: now, before, facts: g.facts, verified: scripture(g) });
+  for (const p of facts.problems) need(false, p);
+  facts.warnings.forEach(warn);
+  const left = [...new Set(findHabits(now.filter((p) => known.has(p))).filter((h) => h.kind !== "pair").map((h) => h.text))];
+  if (renewed && left.length) warn(`${left.length} old sentences sound empty or made for effect; rewrite or remove them:\n${left.slice(0, 40).map((t) => `  ${t.slice(0, 200)}`).join("\n")}`);
+}
+
 async function checkOne(kind) {
   const problems = [], warnings = [], need = (ok, text) => ok || problems.push(`${kind}: ${text}`), warn = (t) => warnings.push(`${kind}: ${t}`);
   const isNew = kind === "new", day = today(), done = log();
   let g;
   try { g = JSON.parse(read(`daily/${kind}.json`)); } catch (e) { return { problems: [`${kind}: daily/${kind}.json: ${e.message}`], warnings }; }
+  if (g.skip) {
+    const { subject, reason } = g.skip;
+    need(typeof subject === "string" && subject.trim().length >= 3 && subject.length <= 120, "skip.subject is <pillar>/<slug> of the article, or the subject of the new one");
+    need(isNew || bySlug(subject), "skip.subject must be <pillar>/<slug> of the article");
+    need(typeof reason === "string" && reason.trim().length >= 20 && reason.length <= 400, "skip.reason says why in Portuguese, in 20 to 400 characters");
+    need(Object.keys(g).length === 1, 'a skipped text has only { "skip": { "subject", "reason" } }');
+    return { problems, warnings, id: `skipped ${subject}`, words: 0 };
+  }
   const text = isNew ? ["pillar", "topic", "slug", "title", "description", "keywords"] : ["pillar", "slug", "title", "description", "keywords", "updateNote"];
   const lists = isNew ? ["related", "faq", "sources", "blocks"] : ["faq", "sources", "blocks"];
   for (const f of text) need(typeof g[f] === "string" && g[f].trim(), `${f} is empty`);
   for (const f of lists) need(Array.isArray(g[f]) && g[f].length, `${f} is empty`);
-  for (const f of Object.keys(g)) need(text.includes(f) || lists.includes(f), `the field ${f} is not used here`);
+  for (const f of Object.keys(g)) need(text.includes(f) || lists.includes(f) || f === "facts", `the field ${f} is not used here`);
   if (problems.length) return { problems, warnings };
   for (const b of g.blocks) need(BLOCKS.has(b.type) && (b.type === "ul" ? Array.isArray(b.items) && b.items.length && b.items.every((x) => typeof x === "string" && x.trim()) : typeof b.text === "string" && b.text.trim()), `a block must be { type: p, h2 or h3, text } or { type: ul, items }: ${JSON.stringify(b).slice(0, 90)}`);
   for (const f of g.faq) need(typeof f.q === "string" && f.q.trim().endsWith("?") && typeof f.a === "string" && f.a.trim(), `each question is { q, a } and q ends with "?": ${JSON.stringify(f).slice(0, 90)}`);
@@ -143,11 +186,11 @@ async function checkOne(kind) {
     if (!old) return { problems, warnings };
     need(!done.some((l) => l.kind === "improved" && l.date === day), "an article was already improved today");
     need(JSON.stringify(g.blocks) !== JSON.stringify(old.blocks), "the text did not change");
-    need(words >= countWordsInBlocks(old.blocks) * 0.85, `the text went from ${countWordsInBlocks(old.blocks)} to ${words} words; keep what is good`);
+    need(words >= (countWordsInBlocks(old.blocks) - hollow(old)) * 0.85, `the text went from ${countWordsInBlocks(old.blocks)} to ${words} words; keep what is good`);
     need(g.faq.length >= (old.faq?.length ?? 0), "a question was removed");
     need(g.updateNote.length >= 30 && g.updateNote.length <= 180, `updateNote has ${g.updateNote.length} characters; tell the reader in 30 to 180 what changed`);
     const kept = new Set(links(g).map((l) => bare(l.href)));
-    for (const l of links(old)) if (!kept.has(bare(l.href)) && (l.href.startsWith("/") || /guidecatholic|catholicbibleonline/.test(l.href))) need(false, `a good link was removed: ${l.href}`);
+    for (const l of links(old)) if (!kept.has(bare(l.href)) && (l.href.startsWith("/") || /(?:guidecatholic|catholicbibleonline)\.com\/./.test(l.href))) need(false, `a good link was removed: ${l.href}`);
     if (kind === "improve") {
       need(queue().some((q) => q.id === key(g)), `${key(g)} is not in the queue of ${DOC}`);
       need(!done.some((l) => l.id === key(g) && Date.parse(day) - Date.parse(l.date) < REST * 864e5), `it already changed in the last ${REST} days`);
@@ -230,6 +273,7 @@ async function checkOne(kind) {
       else if (!r.ok) warn(`answered ${r.status}, could not confirm: ${url}`);
     } catch (e) { warn(`did not open (${e.message}): ${url}`); }
   }));
+  await checkWriting(g, old, need, warn, kind === "renew");
   return { problems, warnings, words, id: key(g) };
 }
 
@@ -238,8 +282,18 @@ const kinds = () => KINDS.filter((k) => has(`daily/${k}.json`));
 function register() {
   const store = JSON.parse(read(STORE)), done = log(), day = today(), t = new Date().toISOString();
   const due = new Map(renewals().map((x) => [x.id, x.year]));
+  const left = skipped();
   for (const kind of kinds()) {
-    const g = JSON.parse(read(`daily/${kind}.json`)), id = key(g), old = bySlug(id), i = store.findIndex((a) => key(a) === id);
+    const { facts, ...g } = JSON.parse(read(`daily/${kind}.json`));
+    if (g.skip) {
+      left.unshift({ kind: kind === "new" ? "new" : "improve", subject: g.skip.subject.trim(), reason: g.skip.reason.trim(), date: day, t });
+      fs.rmSync(at(`daily/${kind}.json`));
+      console.log(`skipped ${g.skip.subject.trim().replace(/,/g, "")}`);
+      continue;
+    }
+    // the proofs of the text stay in the repository, outside the site
+    if (facts?.length) { fs.mkdirSync(at(PROOFS), { recursive: true }); save(`${PROOFS}/${g.pillar}--${g.slug}.json`, facts); }
+    const id = key(g), old = bySlug(id), i = store.findIndex((a) => key(a) === id);
     const article = kind === "new"
       ? { ...g, published: day, readMinutes: computeReadMinutes(g.blocks) }
       : { ...old, ...g, published: old.published, updated: day, readMinutes: computeReadMinutes(g.blocks) };
@@ -252,12 +306,14 @@ function register() {
   }
   save(STORE, store);
   save(LOG, done);
+  save(SKIPPED, left.slice(0, 200));
 }
 
 const [command, ...rest] = process.argv.slice(2);
 if (command === "today") {
   const d = log().filter((l) => l.date === today()), of = (k) => d.find((l) => l.kind === k)?.id ?? "not yet";
   console.log(`${today()} | new: ${of("new")} | improved: ${of("improved")}`);
+  for (const s of skipped().filter((x) => x.date === today())) console.log(`skipped today (${s.kind}): ${s.subject}`);
 } else if (command === "calendar") {
   for (const x of renewals(rest[0])) console.log(`${x.start} | ${x.year} | ${x.id}`);
 } else if (command === "find" && rest.length) {
@@ -267,7 +323,7 @@ if (command === "today") {
 else if (command === "next") {
   const done = log(), over = done.some((l) => l.kind === "improved" && l.date === today()), row = over ? null : renewals()[0];
   const waits = (l) => !l.year || Date.parse(today()) - Date.parse(l.date) < REST * 864e5; // a renewed article still gets its improvement, later
-  const q = over || row ? null : queue().find((x) => !done.some((l) => l.id === x.id && waits(l)));
+  const q = over || row ? null : queue().find((x) => !isPaused(x.id, 30) && !done.some((l) => l.id === x.id && waits(l)));
   if (!row && !q) console.log("DONE or EMPTY: an article was already improved today, or the queue needs new articles");
   else {
     const id = (row ?? q).id, a = bySlug(id), file = `daily/${row ? "renew" : "improve"}.json`;
@@ -275,6 +331,11 @@ else if (command === "next") {
     save(file, { pillar: a.pillar, slug: a.slug, title: a.title, description: a.description, keywords: a.keywords, updateNote: "", faq: a.faq ?? [], sources: a.sources ?? [], blocks: a.blocks });
     console.log(row ? `RENEW FOR ${row.year}: follow part 3b\nlook at: ${row.note}` : `searches: ${q.searches}\nlook at: ${q.note}`);
     console.log(`article: ${SITE}/${id}/ | ${countWordsInBlocks(a.blocks)} words, last change ${a.updated ?? a.published}\nEdit ${file}.`);
+  }
+} else if (command === "facts") {
+  for (const k of kinds()) {
+    const g = JSON.parse(read(`daily/${k}.json`)), old = all.find((a) => key(a) === key(g));
+    if (!g.skip) console.log(`${k}:\n${unproven({ paragraphs: paragraphsOf(g), before: old ? paragraphsOf(old) : [], facts: g.facts, verified: scripture(g) }).join("\n") || "every sentence has its proof"}`);
   }
 } else if (command === "check") {
   const found = [];
@@ -288,6 +349,6 @@ else if (command === "next") {
 } else if (command === "register") register();
 else if (command === "audit-quotes") for (const a of all) for (const q of quotes(a)) console.log(`${key(a)} | ${q}`);
 else {
-  console.error("Usage: npm run -s daily today | find <words> | show <slug> | next | calendar [date] | check | register");
+  console.error("Usage: npm run -s daily today | find <words> | show <slug> | next | calendar [date] | facts | check | register");
   process.exit(1);
 }
