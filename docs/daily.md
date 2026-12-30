@@ -125,10 +125,19 @@ No news, no politics, no candidates, no rumors about pastors or churches, no med
 
 In this order. The numbers are impressions and average position on Google in the 4 weeks to 2026-12-26. "Few clicks" means that the title and the description do not convince: they come first. Skip an article when a sister article here already gives the answer, and link the two.
 
+The articles marked "Sounds artificial" come first: the owner asked for them on December 30, 2026.
+
 | Article | Searches | Look at |
 |---|---|---|
 | `devotionals/daniel-fast-21-days` | daniel fast, 21 days, food list (913, 32) | January is its season. A clear list of what to eat and avoid, day by day, and who should ask a doctor first |
+| `bible-study/armor-of-god-ephesians-6` | Search it: armor of god ephesians 6 | Sounds artificial: rewrite every slogan and empty sentence as a fact, an explanation or something to do. |
+| `protestantism/sola-fide` | Search it: sola fide | Sounds artificial: rewrite every slogan and empty sentence as a fact, an explanation or something to do. |
+| `prayers/lords-prayer-meaning` | Search it: lords prayer meaning | Sounds artificial: rewrite every slogan and empty sentence as a fact, an explanation or something to do. |
+| `christian-living/christian-marriage-biblical-principles` | Search it: christian marriage biblical principles | Sounds artificial: rewrite every slogan and empty sentence as a fact, an explanation or something to do. |
+| `bible-guides/isaiah-40-31-meaning` | Search it: isaiah 40 31 meaning | Sounds artificial: rewrite every slogan and empty sentence as a fact, an explanation or something to do. |
+| `prayers/prayer-of-gratitude-and-thanksgiving` | Search it: prayer of gratitude and thanksgiving | Sounds artificial: rewrite every slogan and empty sentence as a fact, an explanation or something to do. |
 | `protestantism/what-is-protestantism` | protestantism (2,589, 11), protestantism meaning, protestant faith | The biggest search of the site, few clicks. A definition in the first lines, what Protestants believe, how many they are, with sources |
+| `protestantism/what-is-the-gospel` | Search it: what is the gospel | Sounds artificial: rewrite every slogan and empty sentence as a fact, an explanation or something to do. |
 | `protestantism/baptist-vs-protestant` | baptist vs protestant, difference between protestant and baptist (1,273, 7) | First page already, few clicks: answer in the title and the description. Keep it distinct from are-baptists-protestant |
 | `protestantism/are-baptists-protestant` | are baptists protestants, is baptist protestant (850, 9) | Few clicks. The historical argument on both sides (Landmark view and English Separatists) |
 | `protestantism/holiness-movement-nazarene-wesleyan` | holiness movement (542, 10) | No clicks. One of the shortest texts of the site: history, leaders, churches, entire sanctification |
@@ -178,7 +187,7 @@ In this order. The numbers are impressions and average position on Google in the
 | `bible-guides/good-morning-bible-verses` | good morning bible verses (211, 33) | |
 | `bible-guides/how-to-read-the-bible-for-beginners` | how to start reading the bible, bible explained for beginners (240, 55) | The shortest text of the site |
 | `christian-living/bible-verses-about-forgiveness` | bible verses about forgiveness (609, 44) | |
-| `bible-guides/bible-verses-about-strength` | bible verses about strength (940, 72) | Short text |
+| `bible-guides/bible-verses-about-strength` | bible verses about strength (940, 72) | Sounds artificial: rewrite every slogan and empty sentence as a fact, an explanation or something to do. Short text |
 | `bible-study/ten-commandments` | ten commandments (1,168, 73) | How Lutherans and Reformed number them |
 | `prayers/prayer-for-peace-and-sleep` | prayer for sleep (18, 9) | Short text |
 | `prayers/prayer-for-healing-and-strength` | prayer for healing (135, 57) | Short text; Matthew 8:2 is not quoted exactly |
