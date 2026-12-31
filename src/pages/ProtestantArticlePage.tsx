@@ -29,7 +29,7 @@ import {
 } from "@/lib/articleEeat";
 import { guideTrail } from "@/lib/guideCategories";
 import NotFound from "@/pages/NotFound";
-import { absoluteUrl, pageTitle } from "@/lib/site";
+import { absoluteUrl, linkTo, pageTitle } from "@/lib/site";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
 import { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";
 import { ProtestantDenominationsHub } from "@/components/protestantism/ProtestantDenominationsHub";
@@ -179,7 +179,7 @@ export default function ProtestantArticlePage() {
                       </p>
                       <p className="text-sm text-text-muted mb-3">
                         From{" "}
-                        <Link to={crossPillar.pillarPath} className="text-primary hover:underline">
+                        <Link to={linkTo(crossPillar.pillarPath)} className="text-primary hover:underline">
                           {crossPillar.pillarLabel}
                         </Link>
                       </p>
