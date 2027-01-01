@@ -1,0 +1,29 @@
+# Tells IndexNow which pages are new or updated, from the robot or by hand. Three times a day, and it takes seconds.
+# The branch "indexnow" keeps the last accepted notice, always in one commit.
+name: IndexNow
+on:
+  schedule:
+    - cron: "37 11,17,23 * * *" # 7:37 am, 1:37 pm and 7:37 pm in New York, an hour later in summer
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: indexnow
+jobs:
+  notice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - run: |
+          state="$RUNNER_TEMP/pages.json"
+          if git fetch -q --depth 1 origin indexnow; then git show FETCH_HEAD:pages.json > "$state"; fi
+          [ -s "$state" ] && cp "$state" "$RUNNER_TEMP/before.json" || rm -f "$state"
+          node scripts/indexnow-changed.mjs "$state"
+          cmp -s "$state" "$RUNNER_TEMP/before.json" && exit 0
+          mkdir "$RUNNER_TEMP/branch" && cp "$state" "$RUNNER_TEMP/branch/pages.json"
+          url=$(git remote get-url origin) auth=$(git config --get http.https://github.com/.extraheader)
+          cd "$RUNNER_TEMP/branch" && git init -q -b indexnow && git add pages.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "[CF-Pages-Skip] Last notice to IndexNow"
+          git -c http.https://github.com/.extraheader="$auth" push -qf "$url" indexnow
