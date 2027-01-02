@@ -3,7 +3,7 @@ import { ChevronRight } from "lucide-react";
 import { linkTo } from "@/lib/site";
 import { ArticleRichText } from "@/components/content/ArticleRichText";
 import {
-  EDITORIAL_MISSION,
+  EDITORIAL_SUMMARY,
   EDITORIAL_TEAM_NAME,
   formatArticleDate,
   type ArticleFaqItem,
@@ -46,35 +46,37 @@ export function ArticleEditorialBox({
 }) {
   return (
     <section
-      className="mb-6 rounded-xl border border-border/70 bg-surface/80 p-5 md:p-6 shadow-sm"
+      className="mb-6 rounded-xl border border-border/70 bg-surface/80 p-4 md:px-5 shadow-sm"
       aria-labelledby="editorial-byline"
     >
-      <div className="flex gap-4">
+      <div className="flex items-center gap-3">
         <div
-          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-button-text"
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-button-text"
           aria-hidden
         >
           PG
         </div>
-        <div className="min-w-0 flex-1">
-          <p id="editorial-byline" className="font-display text-lg font-semibold text-primary">
-            <Link to="/editorial-team/" className="hover:underline">
-              {EDITORIAL_TEAM_NAME}
-            </Link>
-          </p>
-          <p className="text-xs font-medium uppercase tracking-wide text-text-muted">Editorial Team</p>
-          <p className="mt-3 text-sm text-text-muted">
-            <span className="font-medium text-text">Published</span> {formatArticleDate(published)}
-            {updated !== published && (
-              <>
-                <span className="mx-2 text-border">·</span>
-                <span className="font-medium text-text">Updated</span> {formatArticleDate(updated)}
-              </>
-            )}
-          </p>
-          <p className="mt-3 text-sm leading-relaxed text-text-muted">{EDITORIAL_MISSION}</p>
-        </div>
+        <p id="editorial-byline" className="min-w-0 font-display text-base font-semibold leading-snug text-primary">
+          <Link to="/editorial-team/" className="hover:underline">
+            {EDITORIAL_TEAM_NAME}
+          </Link>
+        </p>
       </div>
+      <p className="mt-3 whitespace-nowrap text-xs text-text-muted sm:text-sm">
+        <span className="font-medium text-text">Published</span> {formatArticleDate(published, "short")}
+        {updated !== published && (
+          <>
+            <span className="mx-1.5 text-border">·</span>
+            <span className="font-medium text-text">Updated</span> {formatArticleDate(updated, "short")}
+          </>
+        )}
+      </p>
+      <p className="mt-2 text-sm leading-relaxed text-text-muted">
+        {EDITORIAL_SUMMARY}{" "}
+        <Link to="/editorial-team/" className="whitespace-nowrap font-medium text-accent-ink hover:underline">
+          About our editorial team
+        </Link>
+      </p>
     </section>
   );
 }

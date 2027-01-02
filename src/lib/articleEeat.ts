@@ -7,8 +7,7 @@ export type ArticleFaqItem = { question: string; answer: string };
 
 export const EDITORIAL_TEAM_NAME = "Protestant Guide Editorial Team";
 
-export const EDITORIAL_MISSION =
-  "The Protestant Guide editorial team researches Protestant Bible teaching, prayer, devotion, and church life. Guides are reviewed for Scripture alignment, plain-language clarity, and usefulness for everyday discipleship before publication.";
+export const EDITORIAL_SUMMARY = "Bible teaching, prayer and church life in plain English.";
 
 /** Default content review stamp when an article has no custom `updated` field. */
 export const DEFAULT_CONTENT_REVIEWED = "2026-11-09";
@@ -169,14 +168,14 @@ export function getTocFromArticle(article: ProtestantArticle): { id: string; lab
     .map((b) => ({ id: slugifyHeading(b.text), label: b.text }));
 }
 
-export function formatArticleDate(iso: string): string {
+export function formatArticleDate(iso: string, month: "long" | "short" = "long"): string {
   const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
   const date = match
     ? new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]))
     : new Date(iso);
   return date.toLocaleDateString("en-US", {
     year: "numeric",
-    month: "long",
+    month,
     day: "numeric",
   });
 }
